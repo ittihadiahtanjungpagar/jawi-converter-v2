@@ -1,0 +1,299 @@
+const fs = require('fs');
+const path = 'C:/Users/SufiGamerZ/Desktop/Webapps/jawiconverterv2/jawi-converter.html';
+const html = fs.readFileSync(path, 'utf8');
+
+const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
+let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
+if (!js) throw new Error('blok skrip enjin tidak dijumpai');
+// buang bahagian DOM
+const cut = js.indexOf('   6. ANTARA MUKA');
+if (cut < 0) throw new Error('penanda seksyen 6 tidak dijumpai');
+const head = js.lastIndexOf('/* ====', cut);
+js = js.slice(0, head);
+js = js.replace('"use strict";', '');
+js += '\nmodule.exports = { convertWord, OPTIONS, convert, needsReview };\n})();';
+
+const Module = require('module');
+const mod = new Module('engine');
+mod._compile(js, 'engine.js');
+const { convertWord, convert } = mod.exports;
+const OPTIONS = { affix: true, hamzah: true, qaf: true, digits: false };
+
+const TESTS = [
+  ["bapa","باڤ"],["nama","نام"],["mata","مات"],["kata","کات"],["saya","ساي"],
+  ["cuba","چوبا"],["sekolah","سکوله"],["buku","بوکو"],["guru","ݢورو"],
+  ["rumah","رومه"],["makan","ماکن"],["orang","اورڠ"],["datang","داتڠ"],
+  ["selamat","سلامت"],["dunia","دنيا"],["hanya","هاڽ"],["raja","راج"],
+  ["raya","راي"],["baca","باچ"],["rasa","راس"],["sapa","ساڤ"],
+  ["raba","راب"],["mana","مان"],["sama","سام"],["baka","باک"],
+  ["raga","راݢ"],["neraka","نراک"],["ramai","راماي"],["pulau","ڤولاو"],
+  ["ibu","ايبو"],["ubi","اوبي"],["ekor","ايکور"],["obor","اوبور"],
+  ["sempit","سمڤيت"],["hampir","همڤير"],["kiri","کيري"],["biru","بيرو"],
+  ["soto","سوتو"],["sate","ساتي"],["empat","امڤت"],["abu","ابو"],
+  ["sampan","سمڤن"],["wang","واڠ"],["dewan","ديوان"],["mewah","ميواه"],
+  ["tewas","تيواس"],["tengok","تيڠوق"],["tiga","تيݢ"],["kita","کيت"],
+  ["mereka","مريک"],["jika","جک"],["juga","جوݢ"],["pada","ڤد"],
+  ["suka","سوک"],["lima","ليم"],["ini","اين"],["itu","ايت"],
+  ["dan","دان"],["ada","اد"],["membaca","ممباچ"],["makanan","ماکنن"],
+  ["keempat","کأمڤت"],
+  ["nasi","ناسي"],["teh","تيه"],["lemak","لمق"],["minum","مينوم"],
+  ["tarik","تاريق"],["banyak","باڽق"],["tidak","تيدق"],["rumahnya","رومهڽ"],
+  ["membacakan","ممباچاکن"],["pelajar","ڤلاجر"],["seorang","سأورڠ"],
+  ["keadaan","کأداءن"],["bermain","برماءين"],["malaysia","مليسيا"],
+  ["melayu","ملايو"],["pergi","ڤرݢي"],["belajar","بلاجر"],["menulis","منوليس"],
+  ["mengambil","مڠمبيل"],["bertanya","برتاڽ"],["kerajaan","کراجاءن"],
+  ["berita","بريتا"],["lelaki","للاکي"],["keluarga","کلوارݢ"],["kampung","کامڤوڠ"],
+  ["bandar","باندر"],["warna","ورنا"],["lama","لاما"],["harimau","هريماو"],
+  ["kereta","کريتا"],["kepada","کڤد"],["daripada","درڤد"],["sahaja","سهاج"],
+  ["televisyen","تيليۏيشن"],["manusia","ماءنسي"],["khabar","خبر"],["akhbar","اخبار"],
+  ["masyarakat","مشارکت"],["arab","عرب"],["kuat","قوات"],["sihat","صيحت"],
+  ["faham","فهم"],["zaman","زمان"],["zakat","زکاة"],["syarat","شرط"],
+  ["syarikat","شريکت"],["khas","خاص"],["quran","قرءان"],["qari","قاريء"],
+  ["wuduk","وضوء"],["zalim","ظاليم"],["kaum","قوم"],["maaf","معاف"],
+  ["saat","ساعت"],["sahabat","صحابت"],["pendek","ڤينديق"],["boleh","بوليه"],
+  ["sejarah","سجاره"],["penulisan","ڤنوليسن"],["mengajar","مڠاجر"],
+  ["menyampaikan","مڽمڤايکن"],["kemajuan","کماجوان"],["perempuan","ڤرمڤوان"],
+  ["pakaian","ڤاکاين"],["keahlian","کأهلين"],["mengubah","مڠوبه"],
+  ["mengali","مڠالي"],["mengangkat","مڠڠکت"],["menyala","مڽالا"],
+  ["menyanyi","مڽاڽي"],["menari","مناري"],["mencari","منچاري"],
+  ["memberi","ممبري"],["tujuan","توجوان"],
+  ["di","د"],["dia","دي"],["ia","اي"],["ke","ک"],
+  ["bahasa","بهاس"],["bahawa","بهاوا"],["bahagia","بهاݢيا"],["bahaya","بهاي"],
+  ["malaikat","ملائکة"],["akhirat","اخرة"],["solat","صلاة"],["masjid","مسجد"],
+  ["kitab","کتاب"],["muhammad","محمد"],["nabi","نبي"],["rasul","رسول"],
+  ["ijazah","اجازه"],["ilmiah","علميه"],["ulama","علماء"],["hikmat","حکمت"],
+  ["kalam","کلام"],["iman","ايمان"],["islam","إسلام"],["ihsan","احسان"],
+  ["takwa","تقوى"],["doa","دعاء"],["fitrah","فطره"],["sedekah","صدقه"],
+  ["haji","حج"],["umrah","عمرة"],["ramadan","رمضان"],["syawal","شوال"],
+  ["aidilfitri","عيد الفطري"],["aidiladha","عيد الأضحى"],["korban","قربان"],["akikah","عقيقه"],
+  ["nikah","نکاح"],["talak","طلاق"],["rujuk","روجوع"],["azan","اذان"],
+  ["imam","امام"],["khatib","خطيب"],["bilal","بلال"],["surah","سورة"],
+  ["ayat","ايات"],["hadis","حديث"],["sunnah","سنة"],["wajib","واجب"],
+  ["sunat","سنة"],["haram","حرام"],["halal","حلال"],["makruh","مکروه"],
+  ["syukur","شکور"],["sabar","صبر"],["tawakal","توکل"],["ikhlas","اخلاص"],
+  ["amanah","امانه"],["adab","ادب"],["akhlak","اخلاق"],["ilmu","علمو"],
+  ["hikmah","حکمه"],["falsafah","فلسفه"],["mantik","منطق"],["alam","عالم"],
+  ["insan","انسان"],["jin","جين"],["syaitan","شيطان"],["iblis","ابليس"],
+  ["nafsu","نفسو"],["roh","روح"],["kubur","قبور"],["syurga","شرݢ"],
+  ["hisab","حساب"],["sirat","سيرت"],["mahsyar","محشر"],["kiamat","قيامة"],
+  ["barzakh","برزخ"],["jibril","جبريل"],["mikail","ميکائيل"],["izrail","عزرائيل"],
+  ["israfil","اسرافيل"],["izin","ايذين"],["ghaib","غاءيب"],["syarak","شرع"],
+  ["syariat","شريعة"],["fatwa","فتوى"],["hukum","حکوم"],["hakim","حاکيم"],
+  ["adil","عاديل"],["taubat","توبة"],["istighfar","استغفار"],["selawat","صلوات"],
+  ["salam","سلام"],["assalamualaikum","السلام عليکم"],["bismillah","بسم الله"],["alhamdulillah","الحمد لله"],
+  ["subhanallah","سبحان الله"],["astaghfirullah","استغفرالله"],["israk","اسراء"],["mikraj","معراج"],
+  ["hijrah","هجرة"],["alquran","القرءان"],["inggeris","ايڠݢريس"],["memahami","ممهمي"],
+  ["pemahaman","ڤمهمن"],["persahabatan","ڤرصحابتن"],["kesihatan","کصيحتن"],
+  ["keadaannya","کأداءنڽ"],["makanannya","ماکننڽ"],["bacaannya","باچاءنڽ"],["kegunaannya","کݢوناءنڽ"],
+  ["al","ال"],
+  ["ibadah","عبادة"],["ibarat","عبارت"],["amal","عمل"],["amalan","عملن"],
+  ["akal","عقل"],["akidah","عقيدة"],["adat","عادت"],["fitnah","فتنه"],
+  ["fasih","فصيح"],["fardu","فرض"],["fajar","فجر"],["hadiah","هديه"],
+  ["hadir","حاضير"],["hak","حق"],["hakikat","حقيقت"],["hal","حال"],
+  ["hasrat","حسرت"],["hayat","حيات"],["hidayah","هداية"],["hijab","حجاب"],
+  ["hikayat","حکايت"],["huruf","حروف"],["hukuman","حکومن"],["insaf","انصاف"],
+  ["istiadat","استعادت"],["jemaah","جماعه"],["jasad","جسد"],["jihad","جهاد"],
+  ["junub","جنب"],["juzuk","جزوء"],["kaedah","قاعده"],["kalimah","کلمه"],
+  ["kamus","قاموس"],["khalifah","خليفه"],["khasiat","خاصيت"],["khianat","خيانت"],
+  ["khidmat","خدمت"],["khilaf","خلاف"],["khutbah","خطبه"],["khusus","خصوص"],
+  ["kiblat","قبلة"],["kufur","کفور"],["lafaz","لفظ"],["makam","مقام"],
+  ["makmur","معمور"],["maksiat","معصية"],["maksud","مقصود"],["manfaat","منفعت"],
+  ["mayat","ميت"],["muafakat","موافقت"],["mufti","مفتي"],["mukjizat","معجزة"],
+  ["mukmin","موءمن"],["munafik","منافق"],["murtad","مرتد"],["musafir","مسافير"],
+  ["musibat","مصيبة"],["mutlak","مطلق"],["nafkah","نفقه"],["najis","نجيس"],
+  ["nasib","نصيب"],["nasyid","نشيد"],["nikmat","نعمت"],["niat","نية"],
+  ["nifas","نفاس"],["nur","نور"],["nujum","نجوم"],["pahala","ڤهالا"],
+  ["rasuah","رسواه"],["rezeki","رزقي"],["riba","ريبا"],["rohani","روحاني"],
+  ["sahur","سحور"],["salih","صالح"],["silsilah","سلسلة"],["syair","شعير"],
+  ["tahajud","تهجد"],["tahniah","تهنيئه"],["takbir","تکبير"],["tamadun","تمدون"],
+  ["tayamum","تيمم"],["tazkirah","تذکرة"],["umur","عمور"],["unsur","عنصور"],
+  ["ustaz","استاذ"],["usul","اصول"],["wahyu","وحي"],["wakaf","وقف"],
+  ["waktu","وقتو"],["wasiat","وصيت"],["wujud","وجود"],["yakin","يقين"],
+  ["yatim","يتيم"],["zahir","ظاهير"],["zaitun","زيتون"],["zikir","ذيکير"],
+  ["zohor","ظهر"],["zuhud","زهد"],
+  ["beriman","برايمان"],["beribadah","برعبادة"],["bersolat","برصلاة"],["berdoa","بردعاء"],
+  ["berzikir","برذيکير"],["beramal","برعمل"],["berhukum","برحکوم"],["menghukum","مڠحکوم"],
+  ["mengamalkan","مڠعملکن"],["keimanan","کأيمانن"],["keadilan","کعاديلن"],["kezaliman","کظاليمن"],
+  ["kefahaman","کفهمن"],["ibadahnya","عبادةڽ"],["amalannya","عملنڽ"],["berjalan","برجالن"],
+  ["tujuan","توجوان"],
+  ["mengamal","مڠعمل"],["pengamal","ڤڠعمل"],["pengamalan","ڤڠعملن"],["memakmurkan","ممعمورکن"],
+  ["setiap","ستياڤ"],["sedia","سديا"],["berhak","برحق"],
+  ["hajat","حاجت"],["berhajat","برحاجت"],["kemanusiaan","کماءنسياءن"],
+  ["aman","امان"],["keamanan","کأمانن"],["mengamankan","مڠامانکن"],["alami","عالمي"],
+  ["mengalami","مڠالمي"],["menginsafkan","مڠينصافکن"],["mengakali","مڠعقلي"],["mengadabi","مڠادبي"],
+  ["alfatihah","الفاتحة"],["albaqarah","البقرة"],["alikhlas","الإخلاص"],["alfalaq","الفلق"],
+  ["alkafirun","الکافرون"],["alfil","الفيل"],["almulk","الملک"],["alqadr","القدر"],
+  ["kemanusiaannya","کماءنسياءنڽ"],["menginsafi","مڠينصافي"],["dakwah","دعوه"],["hasad","حسد"],
+  ["ilham","الهام"],["iktikad","اعتقاد"],["fasal","فصل"],["batal","بطل"],
+  ["aib","عاءيب"],["akibat","عاقبة"],["asyik","عاشيق"],["makrifat","معرفة"],
+  ["tasawuf","تصوف"],["warak","ورع"],["ibadat","عبادة"],
+  ["kebaikan","کباءيقن"],["keburukan","کبوروقن"],["kebajikan","کباجيقن"],["keasyikan","کعاشيقن"],
+  ["kebanyakan","کباڽقن"],["kekhusyukan","کخشوعن"],["khusyuk","خشوع"],["kebijakan","کبيجقن"],
+  ["kebaikannya","کباءيقنڽ"],["keburukannya","کبوروقنڽ"],["kebajikannya","کباجيقنڽ"],
+  ["keasyikannya","کعاشيقنڽ"],["kebanyakannya","کباڽقنڽ"],
+  ["keberkesanan","کبرکسنن"],
+  ["tarikan","تاريقن"],["penarikan","ڤناريقن"],["peletakan","ڤلتقن"],["pembaikan","ڤمباءيقن"],
+  ["perbaikan","ڤرباءيقن"],["kenaikan","کناءيقن"],["penaikan","ڤناءيقن"],["pembentukan","ڤمبنتوقن"],
+  ["bentukan","بنتوقن"],["petikan","ڤتيقن"],["didikan","ديديقن"],["didik","ديديق"],
+  ["mendidik","منديديق"],["pendidik","ڤنديديق"],["pendidikan","ڤنديديقن"],["berpendidikan","برڤنديديقن"],
+  ["usikan","اوسيقن"],["pijakan","ڤيجقن"],["cetak","چيتق"],["cetakan","چيتقن"],
+  ["percetakan","ڤرچيتقن"],["memperbaiki","ممڤرباءيقي"],["diperbaiki","دڤرباءيقي"],
+  ["membaiki","ممباءيقي"],["dibaiki","دباءيقي"],["baiki","باءيقي"],
+  ["menziarahi","منزيارهي"],["diziarahi","دزيارهي"],["menghakimi","مڠحاکيمي"],
+  ["dihakimi","دحاکيمي"],["memiliki","مميليقي"],["dimiliki","دميليقي"],
+  ["mencintai","منچينتاءي"],["dicintai","دچينتاءي"],
+  ["rm","رم"],["dbp","دبڤ"],["tv","تۏ"],
+  ["alamin","الأمين"],
+  ["tempoh","تيمڤوه"],["ember","ايمبير"],["nelayan","نلاين"],["qur'an","قرءان"],
+  ["ketika","کتيک"],["tiada","تياد"],["bagaimana","باݢايمان"],["dari","دري"],
+  ["oleh","اوليه"],["keluar","کلوار"],["buka","بوک"],["jawab","جواب"],
+  ["perasaan","ڤراساءن"],["alamat","علامت"],["majalah","مجله"],["cerita","چريتا"],
+  ["sastera","سسترا"],["puisi","ڤوءيسي"],["web","ويب"],["data","داتا"],
+  ["mesin","ميسين"],["enjin","اينجين"],["tentera","تنترا"],["subuh","صبح"],
+  ["asar","عصر"],["maghrib","مغرب"],["jingga","جيڠݢ"],["gereja","ݢريجا"],
+  ["kuil","کوءيل"],["bank","بڠک"],["stesen","ستيسين"],["rakyat","رعيت"],
+  ["kakitangan","کاکيتاڠن"],["daerah","داءيره"],["pen","ڤين"],["beg","بيݢ"],
+  ["dompet","دومڤيت"],["duit","دوءيت"],["kecewa","کچيوا"],["tamat","تمت"],
+  ["lewat","ليوات"],["segera","سݢرا"],["bagaimanapun","باݢايماناڤون"],["biarpun","بيارڤون"],
+  ["seraya","سرايا"],["apatah","اڤاته"],["pasti","ڤستي"],["terima","تريما"],
+  ["eja","ايجا"],["bahagi","بهاݢي"],["darab","ضرب"],["hasil","حاصيل"],
+  ["lantik","لانتيق"],["sambung","سامبوڠ"],["perang","ڤرڠ"],["tandas","تاندس"],
+  ["hantar","هانتر"],["beritahu","بريتاهو"],["pemasakan","ڤماسقن"],["kecantikan","کچنتيقن"],
+  ["internet","اينترنيت"],["pensyarah","ڤنشرح"],["peniaga","ڤنياݢ"],["isyak","عشاء"],
+  ["presiden","ڤريسيدن"],["kementerian","کمنترين"],["sebahagian","سبهاݢين"],["walaupun","والاوڤون"],
+  ["rehat","ريحت"],["syarah","شرح"],["berehat","بريحت"],
+  ["membuka","ممبوک"],["dibuka","دبوک"],["terbuka","تربوک"],["pembukaan","ڤمبوکاءن"],
+  ["membukakan","ممبوکاکن"],["dibukakan","دبوکاکن"],["diterima","دتريما"],
+  ["penerimaan","ڤنريماءن"],["terimaan","تريماءن"],["jawapan","جواڤن"],
+  ["melempar","مليمڤر"],["menyambung","مڽامبوڠ"],["menamatkan","منمتکن"],
+  ["memeriksa","ممريقسا"],["berusaha","براوسها"],["berenang","برنڠ"],
+  ["terpaksa","ترڤقسا"],["menguasai","مڠواساءي"],["mengetahui","مڠتاهوءي"],
+  ["menyelesaikan","مڽلسايکن"],["menghormati","مڠحرمتي"],["memarahi","ممارهي"],
+  ["mempelajari","ممڤلاجري"],["difahami","دفهمي"],["diketahui","دکتاهوءي"],
+  ["ditanya","دتاڽ"],["diselesaikan","دسلسايکن"],["dihormati","دحرمتي"],
+  ["dipelajari","دڤلاجري"],["diperiksa","دڤريقسا"],["terendah","ترنده"],
+  ["penyair","ڤڽعير"],["adakan","اداکن"],["mendekati","مندکتي"],
+  ["menghadiri","مڠحاضيري"],["menempati","منمڤتي"],["mengingkari","مڠيڠکري"],
+  ["menyesali","مڽسلي"],["melukai","ملوکاءي"],["bangsanya","بڠساڽ"],
+  ["agamanya","اݢامڽ"],["bangsa","بڠسا"],["agama","اݢام"],["kuasa","کواس"],
+  ["berkuasa","برکواس"],["penguasa","ڤڠواس"],["dikuasai","دکواساءي"],
+  ["kekuasaan","ککواساءن"],["kuasai","کواساءي"],["luka","لوک"],
+  ["lukanya","لوکڽ"],["selesai","سلساي"],["hormat","حرمت"],["renang","رنڠ"],
+  ["rendah","رنده"],["periksa","ڤريقسا"],["paksa","ڤقسا"],["usaha","اوسها"],
+  ["tanya","تاڽ"],["adakah","اداکه"],["adanya","اداڽ"],
+  ["pengusaha","ڤڠوسها"],["mengusahakan","مڠوسهاکن"],["diusahakan","دأوسهاکن"],
+  ["usahawan","اوسهاون"],["memaksa","ممقسا"],["pemeriksa","ڤمريقسا"],
+  ["pemeriksaan","ڤمريقساءن"],["penghormatan","ڤڠحرمتن"],
+  ["pertanyaan","ڤرتاڽاءن"],["bertanyakan","برتاڽاکن"],
+  ["ditanyakan","دتاڽاکن"],["menanyakan","مناڽاکن"],["menanya","مناڽ"],
+  ["kebangsaan","کبڠساءن"],["keagamaan","کأݢاماءن"],["beragama","براݢام"],
+  ["mengakui","مڠاکوءي"],["diakui","دأکوءي"],["akui","اکوءي"],
+  ["mengetahuinya","مڠتاهوءيڽ"],["penyelesaian","ڤڽلساين"],
+  ["mempelajarinya","ممڤلاجريڽ"],["melukainya","ملوکاءيڽ"],
+  ["dikuasainya","دکواساءيڽ"],["mengusul","مڠوصول"],["mengusulkan","مڠوصولکن"],
+  ["pengusul","ڤڠوصول"],["pengusulan","ڤڠوصولن"],["berusahawan","براوسهاون"],
+  ["keusahawanan","کأوسهاونن"],["apakah","اڤاکه"],["manakah","ماناکه"],
+  ["dimanakah","دماناکه"],["bacalah","باچاله"],["kerjasama","کرجاسام"],
+  ["kesejahteraan","کسجهتراءن"],["kerosakan","کروسقن"],["keberangkatan","کبراڠکتن"],
+  ["kemasukan","کماسوقن"],["pelaksanaan","ڤلقساناءن"],["pengiktirafan","ڤڠيعترافن"],
+  ["pengenalan","ڤڠنلن"],["memperoleh","ممڤراوليه"],["memperkenalkan","ممڤرکنلکن"],
+  ["diperkenalkan","دڤرکنلکن"],["mempercayai","ممڤرچاياءي"],["dipercayai","دڤرچاياءي"],
+  ["memperbesar","ممڤربسر"],["memperkecil","ممڤرکچيل"],["mempercepat","ممڤرچڤت"],
+  ["mempersiapkan","ممڤرسياڤکن"],["mempersoalkan","ممڤرسوءالکن"],
+  ["memperjuangkan","ممڤرجواڠکن"],["memperindah","ممڤراينده"],["memperluas","ممڤرلواس"],
+  ["melaksanakan","ملقساناکن"],["dilaksanakan","دلقساناکن"],["menaiki","مناءيقي"],
+  ["menduduki","مندودوقي"],["menikmati","منعمتي"],["mengingati","مڠيڠتي"],
+  ["mengecapi","مڠچڤي"],["kepercayaan","کڤرچاياءن"],["bukakan","بوکاکن"],
+  ["muslimat","مسلمات"],["muslimin","مسلمين"],["sifat","صيفت"],["iradat","ارادة"],
+  ["kudrat","قدرة"],["pertama","ڤرتام"],["sehingga","سهيڠݢ"],["selama","سلاما"],
+  ["restoran","ريستورن"],["hotel","هوتيل"],["jurutera","جوروترا"],["mahkamah","محکمه"],
+  ["berilmu","برعلمو"],
+  ["dahulu","دهولو"],["sebelah","سبله"],["saudara","ساودارا"],["rukuk","رکوع"],
+  ["tarawih","تراويح"],["aqiqah","عقيقة"],["yasin","يس"],["zuhur","ظهر"],
+  ["jumaat","جمعة"],["sujud","سوجود"],["sains","ساءينس"],["supaya","سوڤايا"],
+  ["projek","ڤروجيک"],["elektrik","ايليکتريک"],["matematik","ماتماتيک"],
+  ["geografi","ݢيوݢرافي"],["drama","دراما"],["teater","تياتر"],
+  ["teknologi","تيکنولوݢي"],["digital","ديݢيتل"],["leher","ليهير"],
+  ["rambut","رامبوت"],["rambutan","رمبوتن"],["sandal","ساندل"],
+  ["pensel","ڤينسيل"],["hingga","هيڠݢ"]
+];
+
+let pass = 0;
+for (const [rumi, exp] of TESTS) {
+  const got = convertWord(rumi, OPTIONS).text;
+  const ok = got === exp;
+  if (ok) pass++;
+  console.log((ok ? 'PASS' : 'FAIL') + '  ' + rumi.padEnd(12) + got.padEnd(12) + (ok ? '' : '  dijangka: ' + exp));
+}
+console.log('\n' + pass + '/' + TESTS.length + ' (' + Math.round(pass/TESTS.length*100) + '%)');
+
+// Ujian peringkat teks: kata ganda, tanda baca, al-
+const TEXT_TESTS = [
+  ["Kanak-kanak bermain di halaman.", "کانق٢ برماءين د هالمن."],
+  ["Dia berhati-hati dan bertubi-tubi.", "دي برهاتي-هاتي دان برتوبي-توبي."],
+  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوک-سوک."],
+  ["Rumah-rumahnya besar.", "رومه٢ڽ بسر."],
+  ["Sebaik-baiknya kita bersabar.", "سباءيق-باءيقڽ کيت برصبر."],
+  ["Dia berkata-kata.", "دي برکاتا-کات."],
+  ["Al-Quran dan hadis.", "القرءان دان حديث."],
+  ["Al-Fatihah dan al-Ikhlas.", "الفاتحة دان الإخلاص."],
+  ["Bismillah, alhamdulillah; subhanallah?", "بسم الله، الحمد لله؛ سبحان الله؟"],
+  ["Jumlah 1,000 ringgit.", "جومله 1,000 ريڠݢيت."],
+  ["Email saya ali@contoh.com.", "اماءيل ساي ali@contoh.com."],
+  ["Lawati " + "https" + "://dbp.gov.my" + " sekarang.", "لاواتي " + "https" + "://dbp.gov.my" + " سکارڠ."],
+  ["RM1,250.50 dan RM50 sahaja.", "رم1,250.50 دان رم50 سهاج."],
+  ["RM (Ringgit Malaysia) sahaja.", "رم (ريڠݢيت مليسيا) سهاج."],
+  ["Al-Qur'an dan Al-Amin.", "القرءان دان الأمين."],
+  ["Ketika itu, dia membuka majalah di stesen.", "کتيک ايت، دي ممبوک مجله د ستيسين."],
+  ["Dia berusaha menyelesaikan pertanyaan itu.", "دي براوسها مڽلسايکن ڤرتاڽاءن ايت."],
+  ["Mereka mempercayai pengiktirafan itu.", "مريک ممڤرچاياءي ڤڠيعترافن ايت."]
+];
+let tpass = 0;
+for (const [src, exp] of TEXT_TESTS) {
+  const got = convert(src, OPTIONS);
+  const ok = got === exp;
+  if (ok) tpass++;
+  console.log((ok ? 'PASS' : 'FAIL') + '  ' + src.padEnd(42) + (ok ? '' : '\n      dapat: ' + got + '\n      jangka: ' + exp));
+}
+
+// Ujian pilihan angka Arab (OPTIONS enjin, bukan objek setempat)
+const engOpts = mod.exports.OPTIONS;
+const dgBefore = engOpts.digits;
+engOpts.digits = true;
+const dgGot = convert("Tahun 2026, RM1,250.50 dan " + "https" + "://dbp.gov.my/2026.");
+engOpts.digits = dgBefore;
+const dgExp = "تاهون ٢٠٢٦، رم١,٢٥٠.٥٠ دان " + "https" + "://dbp.gov.my/2026.";
+const dgOk = dgGot === dgExp;
+console.log((dgOk ? 'PASS' : 'FAIL') + '  angka Arab 2026 → ٢٠٢٦' +
+  (dgOk ? '' : '\n      dapat: ' + dgGot + '\n      jangka: ' + dgExp));
+
+const REVIEW_TESTS = [
+  ["lemak", false], ["bekerja", false], ["Esok", false], ["RM", false],
+  ["rumah", false], ["pensel", false], ["matematik", false], ["kpt", true]
+];
+let rpass = 0;
+for (const [w, exp] of REVIEW_TESTS) {
+  const got = mod.exports.needsReview(w);
+  const ok = got === exp;
+  if (ok) rpass++;
+  console.log((ok ? 'PASS' : 'FAIL') + '  semak ' + w.padEnd(12) + (ok ? '' : ' dapat ' + got + ' jangka ' + exp));
+}
+console.log('Semak: ' + rpass + '/' + REVIEW_TESTS.length);
+
+function stripMarked(s) {
+  return s.replace(/[\uE100-\uE102]/g, '').replace(/[\uE200-\uE8FF]/g, '');
+}
+const MARK_SRC = "Rumah saya di Al-Quran; kanak-kanak bermain. Emel ali@contoh.com, layari https://dbp.gov.my. Kata 😀 dan 中文.";
+const markPlain = convert(MARK_SRC, OPTIONS);
+const markOn = convert(MARK_SRC, { marked: true });
+const markClean = stripMarked(markOn) === markPlain;
+const markExists = /\uE100/.test(markOn) && /\uE102/.test(markOn);
+console.log((markClean ? 'PASS' : 'FAIL') + '  penanda: teks bersih sama');
+console.log((markExists ? 'PASS' : 'FAIL') + '  penanda: ada dalam mod bertanda');
+
+console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
+  (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0)) + '/' +
+  (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2));
+
+console.log('\n--- sampel ---');
+console.log(convert("Selamat datang ke Malaysia. Saya suka makan nasi lemak dan minum teh tarik.", OPTIONS));

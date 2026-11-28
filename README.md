@@ -1,0 +1,142 @@
+# Penukar Jawi v2 — repo projek
+
+Tarikh: 28 November 2026
+
+## 1. Apa projek ini
+
+Aplikasi HTML **satu fail** untuk menukar teks Rumi kepada tulisan Jawi mengikut peraturan PEJYD/DBP. Ia berfungsi **sepenuhnya luar talian** di dalam pelayar — tiada CDN, tiada `http`, tiada pelayan, tiada data dihantar keluar.
+
+Kegunaan utama: fail ini dihantar melalui **WhatsApp** kepada pelajar, kemudian pelajar membukanya dengan Chrome di telefon (dari WhatsApp atau folder Downloads). Tidak perlu hosting, tidak perlu pemasangan.
+
+Deliverable: **`jawi-converter.html`** (259,682 bait).
+
+## 2. Cara guna (untuk pelajar)
+
+1. Terima fail `jawi-converter.html` through WhatsApp.
+2. Pilih **Open with Chrome** / buka dari Downloads using Chrome.
+3. Taip Rumi di panel kiri; Jawi muncul di panel kanan.
+4. Ketik mana-mana kata Jawi untuk membuka **kad kata** (Rumi, Jawi, suku kata, cara ejaan).
+5. Butang **Senarai kata** atau lencana **perlu semak** membuka senarai kata.
+6. Panel **Latihan ejaan**: 10 kata rawak, taip Jawi, tekan **Semak**, skor dipaparkan.
+7. Papan kekunci Jawi tersedia dalam latihan (boleh ditogol); sesuai untuk telefon.
+8. Panel **Jawi → Rumi**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
+
+Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
+
+## 3. Ciri lengkap
+
+### Penukaran
+- Rumi → Jawi dengan imbuhan, hamzah, qaf akhir, angka Arab (pilihan).
+- Ejaan disemak terhadap **Kamus Dewan Perdana (DBP)** dan **eJawiMakmur (MUIP)** bagi 1,271 kata.
+- Kata ganda penuh guna angka `٢`; tanda baca Jawi `، ؛ ؟`.
+- 691 ujian kata + 18 ujian ayat + 1 ujian digit + 8 ujian semak + 2 ujian penanda.
+
+### Pembelajaran
+- **Kad kata** setiap perkataan: Jawi besar, suku kata, ayat mesra pelajar, butiran teknikal boleh lipat.
+- **Isyarat "perlu semak"** untuk `e` yang tidak diketahui atau kata tanpa vokal; lencana membuka senarai tertapis.
+- **Had 200 kata**: hanya 200 unit pertama ditanda/boleh diketuk; teks lebih panjang tetap ditukar penuh dengan nota.
+- **Chip contoh** dalam keadaan kosong.
+- **Mod latihan**: 10 kata dari `TESTS`, penilaian guna `REF_OPTIONS` tetap (skor tidak berubah bila suis utama ditogol), skor terbaik dalam `localStorage`.
+- **Papan kekunci Jawi**: 46 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam.
+
+### Audio
+- Butang **Dengar** guna Web Speech API.
+- Suara `ms-*` dipilih automatik bila dipasang; jika tiada, suara lalai dipakai dengan `lang` suara itu (bukan paksa `ms-MY`).
+- Pemilih suara dan slider laju (`0.8`–`1.4`, lalai `1.0`) dalam kad kata; disimpan dalam `localStorage`.
+- `cancel()` sebelum setiap bacaan; kegagalan senyap tanpa ralat konsol.
+
+### Jawi → Rumi
+- Peta songsang dari `TESTS` dan `EXCEPTIONS`.
+- Padanan penuh diutamakan (`ماکنن` → `makanan`), kemudian padanan frasa sehingga 4 token (`بسم الله` → `bismillah`).
+- Jika padanan tidak unik atau imbuhan dibuang, hasil dilabel **anggaran** dengan alternatif.
+- Token tidak dikenali kekal dengan tanda `?`.
+
+### Ujian dalam halaman
+- Panel `Tentang enjin` di footer tertutup; jadual penuh hanya muncul selepas **Jalankan ujian**.
+- Suite tetap dijalankan semasa muat ke bekas tersembunyi untuk pengesahan automatik.
+
+## 4. Struktur repo
+
+| Fail | Tujuan |
+|---|---|
+| `jawi-converter.html` | **Deliverable utama**. Satu fail, luar talian, semua CSS/JS/fon/ujian tertanam. |
+| `jawiconverter.md` | Rekod projek: sejarah audit, peraturan ejaan, keputusan reka bentuk, log versi. |
+| `jawi-converter.backup.html` | Salinan asal lama; menyimpan senarai `TESTS` untuk aliran build lama. |
+| `tools/test-jawi.js` | Harness ujian Node. Menyalin enjin dari `jawi-converter.html` dan menjalankan 720 ujian. |
+| `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 32 semakan (kad, audio, latihan, papan kekunci, songsang, dll.). |
+| `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
+| `tools/style.css`, `tools/body.html` | Sumber reka bentuk yang telah diserap ke dalam deliverable. **Jangan guna untuk build semula.** |
+| `tools/checkpoints/` | Salinan fail pada setiap checkpoint (01–10) sebagai ganti commit sebelum repo git wujud. |
+| `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |
+| `docs/superpowers/plans/` | Tiga pelan pelaksanaan task-by-task. |
+| `.superpowers/sdd/` | Ledger keputusan (rulings) dan rekod siap untuk setiap pelan. |
+
+## 5. Ujian dan pengesahan
+
+```powershell
+# Ujian enjin Node
+node tools/test-jawi.js
+# Jangkaan: "jumlah 720/720"
+
+# Semakan ID DOM
+node tools/check-ids.js
+# Jangkaan: "missing: (none)"
+
+# Ujian UI dalam pelayar
+python -m http.server 8765 --bind 127.0.0.1
+# Buka http://127.0.0.1:8765/tools/ui-smoke.html
+# Jangkaan: 32 / 32 lulus
+```
+
+Status semasa:
+
+| Semakan | Keputusan |
+|---|---|
+| Ujian Node | 720/720 |
+| Ujian dalam halaman | 709/709 |
+| Ujian UI | 32/32 |
+| Ralat konsol | 0 |
+| Limpahan mendatar 360px | Tiada |
+| Rujukan rangkaian | 0 |
+| Saiz fail | 259,682 bait |
+
+## 6. Seni bina ringkas
+
+- Semua kod dalam satu IIFE di dalam `jawi-converter.html`.
+- Enjin: `convertWord(raw, opts)` untuk satu kata, `convert(text, opts)` untuk ayat.
+- `LAST_DEBUG` menyimpan `{ word, jawi, syls, notes }` bagi setiap kata; kad kata guna `d.jawi`, bukan gabungan suku kata.
+- Mod bertanda `convert(text, { marked:true })` menyisip penanda PUA `\uE100` + indeks + `\uE101` … `\uE102`; UI membina `span.kata`, manakala salinan/muat turun guna teks bersih.
+- Penandaan berhenti selepas 200 unit kata.
+- `AUDIO` menyimpan suara dan laju; `bestVoice()` membaca `getVoices()`, mengutamakan `ms-*`.
+- `PRACTICE` menyimpan turutan soalan, indeks, skor dan skor terbaik.
+- `REVERSE` ialah peta Jawi ternormalisasi → senarai Rumi unik.
+
+## 7. Keputusan penting
+
+- **PWA tidak dibina.** Service worker tidak boleh didaftarkan dari `file://` atau lampiran WhatsApp. PWA hanya mungkin jika dihos pada HTTPS — di luar skop pengedaran ini.
+- `build.js` **jangan dijalankan** ke atas fail v2; ia akan menulis semula UI daripada `shell.html` lama dan memadam reka bentuk pelajar.
+- Latihan guna `REF_OPTIONS = { affix:true, hamzah:true, qaf:true, digits:false }`, bukan suis semasa, supaya markah konsisten.
+- Jawi→Rumi ialah **best-effort**, bukan transliterasi sempurna; `e` pepet/taling dan hamzah tidak boleh dipulihkan dengan tepat.
+- Sebelum repo git wujud, checkpoint salinan fail digunakan sebagai ganti commit. Ledger `.superpowers/sdd/` menyimpan semua rulings.
+
+## 8. Batasan dan kerja tertangguh
+
+- Audio bergantung pada suara yang dipasang pada peranti; tanpa suara Melayu, sebutan kekal Inggeris.
+- Mod latihan: `focus()` pada setiap soalan boleh membuka papan kekunci asli telefon dan menutup kekunci Jawi.
+- Nota enjin ringkas belum dipaparkan pada jawapan salah.
+- 46 kekunci menggunakan `flex-wrap`, bukan tiga baris boleh skrol.
+- Frasa dengan tanda baca di hujung (`بسم الله،`) masih menghasilkan `? ?`.
+- PWA, papan kekunci sistem, dan transliterasi songsang sempurna tidak termasuk.
+
+## 9. Sejarah ringkas
+
+1. Asas enjin + audit DBP/MUIP (#1–#4).
+2. Reka bentuk semula pelajar: kad kata, isyarat semak, had 200 kata, chip, audio, footer.
+3. Semakan kod bebas: pembetulan `d.jawi`, `LAST_DEBUG`, tab order, audio selamat.
+4. Penalaan audio: auto-suara, pemilih suara, slider laju, storan selamat.
+5. Fasa 2 untuk WhatsApp/telefon: latihan, papan kekunci Jawi, Jawi→Rumi, semakan akhir.
+6. Repo git dicipta dan commit awal dibuat dengan semua konteks ini.
+
+---
+
+Nota: repo ini menggunakan identiti commit tempatan `OpenCode Agent <opencode@local>` kerana tiada konfigurasi git global pada mesin ini.

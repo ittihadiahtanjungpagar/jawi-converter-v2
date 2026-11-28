@@ -1,0 +1,509 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI smoke — Jawi Converter v2</title>
+<style>
+  body{font:14px/1.6 'Segoe UI',system-ui,sans-serif;background:#F3EEE4;color:#14181D;margin:0;padding:20px}
+  h1{font-size:1.2rem;margin:0 0 4px}
+  p{margin:4px 0}
+  #frame{width:1000px;max-width:100%;height:520px;border:1px solid #DED5C3;background:#fff;margin:14px 0}
+  .pass{color:#15803D;font-weight:600}
+  .fail{color:#B42318;font-weight:600}
+  code{font-family:ui-monospace,Consolas,monospace}
+</style>
+</head>
+<body>
+<h1>UI smoke — Jawi Converter v2</h1>
+<p>Semakan automatik ke atas hasil penukaran, kad kata, lencana, had 200 kata, chip, tema dan urutan Tab.</p>
+<iframe id="frame" src="../jawi-converter.html" title="Jawi Converter"></iframe>
+<div id="results" data-results="running">Menunggu iframe…</div>
+<script>
+(function () {
+  var frame = document.getElementById('frame');
+  var box = document.getElementById('results');
+  frame.src = '../jawi-converter.html?v=' + Date.now();
+  var rows = [];
+  var errors = [];
+  var ran = false;
+
+  function check(name, fn) {
+    try {
+      var detail = fn();
+      if (detail === true) detail = '';
+      rows.push({ name: name, ok: true, detail: detail });
+    } catch (e) {
+      rows.push({ name: name, ok: false, detail: String(e && e.message || e) });
+    }
+  }
+
+  function assert(cond, msg) {
+    if (!cond) throw new Error(msg);
+    return true;
+  }
+
+  function run() {
+    var w = frame.contentWindow;
+    var d = frame.contentDocument;
+    if (!d || !d.body || !d.getElementById('rumi') || ran) return;
+    ran = true;
+    w.onerror = function (msg) { errors.push(String(msg)); };
+
+    function set(txt) {
+      var i = d.getElementById('rumi');
+      i.value = txt;
+      i.dispatchEvent(new w.Event('input', { bubbles: true }));
+    }
+    function spans() { return [].slice.call(d.querySelectorAll('#jawi .kata')); }
+    function card() {
+      var el = d.getElementById('kadKata');
+      var jawi = el.querySelector('.kad-jawi');
+      var title = d.getElementById('kadTajuk');
+      return { open: el.open, jawi: jawi ? jawi.textContent : '', title: title ? title.textContent : '' };
+    }
+
+    check('kad guna Jawi sebenar (kemajuan/perempuan/keadaan)', function () {
+      set('Kemajuan dan perempuan dan keadaan.');
+      var list = spans();
+      assert(list.length === 5, 'jumlah span = ' + list.length);
+      var seen = [];
+      for (var k = 0; k < list.length; k++) {
+        if (['کماجوان', 'ڤرمڤوان', 'کأداءن'].indexOf(list[k].textContent) < 0) continue;
+        list[k].click();
+        var c = card();
+        assert(c.open, 'kad tidak terbuka');
+        assert(c.jawi === list[k].textContent,
+          list[k].textContent + ' lawan kad ' + c.jawi);
+        d.getElementById('kadKata').close();
+        seen.push(c.jawi);
+      }
+      assert(seen.length === 3, 'kata sasaran dijumpai ' + seen.length);
+      return seen.join(', ');
+    });
+
+    check('klik kata selepas Jalankan ujian kekal betul', function () {
+      set('Kemajuan dan pensel.');
+      d.getElementById('btnRunTests').click();
+      var c0 = card();
+      assert(!c0.open, 'kad terbuka sebelum klik');
+      var first = spans()[0];
+      first.click();
+      var c = card();
+      assert(c.open, 'kad tidak terbuka selepas ujian');
+      assert(c.title === 'Kemajuan', 'tajuk = ' + c.title);
+      assert(c.jawi === first.textContent, 'Jawi kad = ' + c.jawi);
+      d.getElementById('kadKata').close();
+      return c.title + ' → ' + c.jawi;
+    });
+
+    check('span kata tidak masuk urutan Tab', function () {
+      var bad = d.querySelectorAll('#jawi .kata[tabindex="0"]').length;
+      var good = d.querySelectorAll('#jawi .kata[tabindex="-1"]').length;
+      assert(bad === 0, bad + ' span tabindex="0"');
+      assert(good > 0, 'tiada span dengan tabindex="-1"');
+      return good + ' span, 0 tab stop';
+    });
+
+    check('lencana semak dan senarai tertapis', function () {
+      set('Zebra dan pensel.');
+      var badge = d.getElementById('semakBadge');
+      assert(!badge.hidden, 'lencana disembunyikan');
+      assert(badge.textContent === '1 perlu semak', 'teks = ' + badge.textContent);
+      assert(d.querySelectorAll('#jawi .kata.semak').length === 1, 'bilangan tanda semak');
+      badge.click();
+      var sd = d.getElementById('senaraiKataDialog');
+      assert(sd.open, 'senarai tidak terbuka');
+      assert(sd.querySelectorAll('[data-i]').length === 1, 'item senarai');
+      sd.close();
+      return badge.textContent;
+    });
+
+    check('had 200 kata: penuh, 200 span, nota muncul', function () {
+      set(Array(250).fill('saya').join(' '));
+      assert(spans().length === 200, 'span = ' + spans().length);
+      assert(!d.getElementById('notaPanjang').hidden, 'nota tidak muncul');
+      assert(d.getElementById('semakBadge').hidden, 'lencana patut disorok');
+      assert(d.getElementById('jawi').textContent.length > 500, 'output dipendekkan');
+      return '250 kata → 200 span';
+    });
+
+    check('chip contoh mengisi input', function () {
+      d.getElementById('btnClear').click();
+      var chip = d.querySelector('#contoh [data-contoh]');
+      assert(chip, 'tiada chip');
+      chip.click();
+      assert(d.getElementById('rumi').value === 'Selamat pagi.', 'input salah');
+      assert(d.getElementById('jawi').textContent.length > 0, 'output kosong');
+      return d.getElementById('jawi').textContent;
+    });
+
+    check('tema bertukar', function () {
+      d.getElementById('btnTheme').click();
+      assert(d.documentElement.getAttribute('data-theme') === 'dark', 'gelap gagal');
+      d.getElementById('btnTheme').click();
+      assert(d.documentElement.getAttribute('data-theme') === 'light', 'terang gagal');
+      return 'gelap → terang';
+    });
+
+    check('tiada ralat JavaScript dalam iframe', function () {
+      assert(errors.length === 0, errors.join(' | '));
+      return true;
+    });
+
+    /* ── Audio ─────────────────────────────────────────────────────── */
+
+    function captureSpeech(voices, action) {
+      var s = w.speechSynthesis;
+      var origSpeak = s.speak;
+      var origGet = s.getVoices;
+      var origUtterance = w.SpeechSynthesisUtterance;
+      var captured = null;
+      s.speak = function (u) { captured = u; };
+      if (voices) {
+        s.getVoices = function () { return voices; };
+        w.SpeechSynthesisUtterance = function (text) { this.text = text; };
+      }
+      try { action(); }
+      finally {
+        s.speak = origSpeak;
+        s.getVoices = origGet;
+        w.SpeechSynthesisUtterance = origUtterance;
+      }
+      return captured;
+    }
+
+    set('Rumah saya.');
+    d.querySelectorAll('#jawi .kata')[0].click();
+    var dengar = d.querySelector('#kadKata [data-dengar]');
+    assert(dengar, 'butang Dengar tiada');
+
+    check('lalai rate 1.0 pada utterance', function () {
+      w.localStorage.removeItem('jawi-rate');
+      var u = captureSpeech(null, function () { dengar.click(); });
+      assert(u, 'tiada utterance');
+      assert(u.rate === 1, 'rate = ' + u.rate);
+      return 'rate ' + u.rate;
+    });
+
+    check('pilih suara ms-MY bila ada', function () {
+      w.localStorage.removeItem('jawi-voice');
+      var fake = [{ name: 'Rizwan', lang: 'ms-MY', localService: true, default: false, voiceURI: 'fake-ms' }];
+      var u = captureSpeech(fake, function () { dengar.click(); });
+      assert(u, 'tiada utterance');
+      assert(u.voice && u.voice.voiceURI === 'fake-ms', 'suara = ' + (u.voice && u.voice.voiceURI));
+      assert(u.lang === 'ms-MY', 'lang = ' + u.lang);
+      return u.lang + ' · ' + u.voice.name;
+    });
+
+    check('tiada suara Melayu guna lalai', function () {
+      w.localStorage.removeItem('jawi-voice');
+      var fake = [{ name: 'David', lang: 'en-US', localService: true, default: true, voiceURI: 'en-default' }];
+      var u = captureSpeech(fake, function () { dengar.click(); });
+      assert(u, 'tiada utterance');
+      assert(u.voice && u.voice.voiceURI === 'en-default', 'suara = ' + (u.voice && u.voice.voiceURI));
+      assert(u.lang === 'en-US', 'lang = ' + u.lang);
+      return u.lang + ' · ' + u.voice.name;
+    });
+
+    /* ── Kawalan audio dalam kad ────────────────────────────────────── */
+
+    check('senarai suara diisi dari getVoices()', function () {
+      var sel = d.querySelector('#kadKata [data-voice]');
+      assert(sel, 'pemilih suara tiada');
+      var n = w.speechSynthesis.getVoices().length;
+      if (n > 0) assert(sel.options.length === n, 'opsi = ' + sel.options.length + ', suara = ' + n);
+      return sel.options.length + ' opsi';
+    });
+
+    check('laju klip dan disimpan', function () {
+      var slider = d.querySelector('#kadKata [data-rate]');
+      var out = d.querySelector('#kadKata [data-rate-out]');
+      assert(slider, 'slider laju tiada');
+      assert(out, 'output laju tiada');
+      slider.value = '1.25';
+      slider.dispatchEvent(new w.Event('input', { bubbles: true }));
+      assert(out.textContent === '1.25', 'output = ' + out.textContent);
+      assert(w.localStorage.getItem('jawi-rate') === '1.25', 'storage = ' + w.localStorage.getItem('jawi-rate'));
+      slider.value = '1';
+      slider.dispatchEvent(new w.Event('input', { bubbles: true }));
+      return '1.25 disimpan';
+    });
+
+    check('suara tersimpan yang hilang tidak merompak', function () {
+      w.localStorage.setItem('jawi-voice', 'no-such-voice');
+      var fake = [{ name: 'David', lang: 'en-US', localService: true, default: true, voiceURI: 'en-default' }];
+      var u = captureSpeech(fake, function () { dengar.click(); });
+      assert(u, 'tiada utterance');
+      assert(u.voice && u.voice.voiceURI === 'en-default', 'suara = ' + (u.voice && u.voice.voiceURI));
+      var sel = d.querySelector('#kadKata [data-voice]');
+      assert(sel, 'pemilih suara tiada');
+      assert(sel.value !== 'no-such-voice', 'pemilih guna stale URI');
+      w.localStorage.removeItem('jawi-voice');
+      return 'stale URI diabaikan';
+    });
+
+    check('Dengar tidak mencetuskan ralat', function () {
+      var before = errors.length;
+      dengar.click();
+      assert(errors.length === before, errors.slice(before).join(' | '));
+      return true;
+    });
+
+    check('Dengar berulang tidak bertindih', function () {
+      var s = w.speechSynthesis;
+      var origSpeak = s.speak;
+      var origCancel = s.cancel;
+      var got = [];
+      var cancels = 0;
+      s.speak = function (u) { got.push(u); };
+      s.cancel = function () { cancels++; };
+      try {
+        var slider = d.querySelector('#kadKata [data-rate]');
+        assert(slider, 'slider laju tiada');
+        slider.value = '1.35';
+        slider.dispatchEvent(new w.Event('input', { bubbles: true }));
+        dengar.click(); dengar.click(); dengar.click();
+        assert(cancels === 3, 'cancel = ' + cancels);
+        assert(got.length === 3, 'speak = ' + got.length);
+        for (var i = 0; i < got.length; i++) {
+          assert(Math.abs(got[i].rate - 1.35) < 0.001, 'rate ke-' + (i + 1) + ' = ' + got[i].rate);
+        }
+      } finally {
+        s.speak = origSpeak;
+        s.cancel = origCancel;
+        var reset = d.querySelector('#kadKata [data-rate]');
+        if (reset) {
+          reset.value = '1';
+          reset.dispatchEvent(new w.Event('input', { bubbles: true }));
+        }
+      }
+      return '3 cancel, 3 speak, rate 1.35';
+    });
+
+    function rateFromStorage(value) {
+      w.localStorage.setItem('jawi-rate', value);
+      var u = captureSpeech(null, function () { dengar.click(); });
+      w.localStorage.setItem('jawi-rate', '1');
+      return u && u.rate;
+    }
+
+    check('storan rosak tidak memadam tetapan', function () {
+      var ls = w.localStorage;
+      var origGet = ls.getItem;
+      var slider = d.querySelector('#kadKata [data-rate]');
+      assert(slider, 'slider laju tiada');
+      slider.value = '1.2';
+      slider.dispatchEvent(new w.Event('input', { bubbles: true }));
+      try {
+        ls.getItem = function () { throw new Error('blocked'); };
+        var u = captureSpeech(null, function () { dengar.click(); });
+      } finally {
+        ls.getItem = origGet;
+        w.localStorage.setItem('jawi-rate', '1');
+      }
+      assert(u, 'tiada utterance');
+      assert(Math.abs(u.rate - 1.2) < 0.001, 'rate = ' + u.rate);
+      return 'rate kekal ' + u.rate;
+    });
+
+    check('laju storan rosak jadi 1.0', function () {
+      var r = rateFromStorage('abc');
+      assert(r === 1, 'rate = ' + r);
+      return 'abc → ' + r;
+    });
+
+    check('laju storan 0 diklam ke 0.8', function () {
+      var r = rateFromStorage('0');
+      assert(Math.abs(r - 0.8) < 0.001, 'rate = ' + r);
+      return '0 → ' + r;
+    });
+
+    check('laju storan 9 diklam ke 1.4', function () {
+      var r = rateFromStorage('9');
+      assert(Math.abs(r - 1.4) < 0.001, 'rate = ' + r);
+      return '9 → ' + r;
+    });
+
+    check('suara lewat mengemas kini pemilih', function () {
+      var s = w.speechSynthesis;
+      var origGet = s.getVoices;
+      var fake = [{ name: 'Rizwan', lang: 'ms-MY', localService: true, default: false, voiceURI: 'fake-ms' }];
+      w.localStorage.setItem('jawi-voice', 'no-such-voice');
+      try {
+        s.getVoices = function () { return fake; };
+        s.dispatchEvent(new w.Event('voiceschanged'));
+        var sel = d.querySelector('#kadKata [data-voice]');
+        assert(sel, 'pemilih suara tiada');
+        assert(sel.options.length === 1, 'opsi = ' + sel.options.length);
+        assert(sel.value !== 'no-such-voice', 'pemilih guna stale URI');
+      } finally {
+        s.getVoices = origGet;
+        w.localStorage.removeItem('jawi-voice');
+      }
+      return 'voiceschanged → 1 opsi';
+    });
+
+    d.getElementById('kadKata').close();
+
+    /* ── Mod latihan ───────────────────────────────────────────────── */
+
+    function startDeterministicPractice() {
+      var orig = w.Math.random;
+      w.Math.random = function () { return 0; };
+      try { d.getElementById('latihMula').click(); }
+      finally { w.Math.random = orig; }
+    }
+
+    function answerAndCheck(value) {
+      var box = d.getElementById('latihJawab');
+      box.value = value;
+      box.dispatchEvent(new w.Event('input', { bubbles: true }));
+      d.getElementById('latihSemak').click();
+    }
+
+    check('skor kekal walaupun suis ditogol', function () {
+      var opt = d.getElementById('optAffix');
+      assert(opt, 'suis imbuhan tiada');
+      opt.checked = false;
+      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
+      startDeterministicPractice();
+      assert(d.getElementById('latihSoal').textContent.indexOf('bapa') >= 0,
+        'soalan = ' + d.getElementById('latihSoal').textContent);
+      answerAndCheck('باڤ');
+      var skor = d.getElementById('latihSkor').textContent;
+      assert(skor.indexOf('1 / 10') >= 0, 'skor = ' + skor);
+      opt.checked = true;
+      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
+      return skor;
+    });
+
+    check('jawapan varian diterima', function () {
+      startDeterministicPractice();
+      var langkau = d.getElementById('latihLangkau');
+      for (var i = 0; i < 3; i++) langkau.click();
+      assert(d.getElementById('latihSoal').textContent.indexOf('kata') >= 0,
+        'soalan = ' + d.getElementById('latihSoal').textContent);
+      answerAndCheck('كات\u200c');
+      var maklum = d.getElementById('latihMaklum').textContent;
+      assert(/betul/i.test(maklum), 'maklum = ' + maklum);
+      return maklum;
+    });
+
+    /* ── Papan kekunci Jawi ─────────────────────────────────────────── */
+
+    check('papan kekunci menyisip pada kursor', function () {
+      var box = d.getElementById('latihJawab');
+      var key = d.querySelector('#latihPapan [data-jawi="ک"]');
+      var back = d.querySelector('#latihPapan [data-backspace]');
+      assert(key, 'kekunci ک tiada');
+      assert(back, 'kekunci padam tiada');
+      box.value = 'ab';
+      box.setSelectionRange(1, 1);
+      key.click();
+      assert(box.value === 'aکb', 'nilai = ' + box.value);
+      back.click();
+      assert(box.value === 'ab', 'nilai selepas padam = ' + box.value);
+      return 'sisip + padam';
+    });
+
+    check('papan kekunci meliputi semua aksara soalan', function () {
+      var need = ['ک','ع','ح','ص','أ','ط','ض','ظ','ى','إ','٢','،','؟'];
+      var keys = [].slice.call(d.querySelectorAll('#latihPapan [data-jawi]'))
+        .map(function (b) { return b.getAttribute('data-jawi'); });
+      var miss = need.filter(function (ch) { return keys.indexOf(ch) < 0; });
+      assert(miss.length === 0, 'aksara hilang: ' + miss.join(''));
+      return need.length + ' aksara ada';
+    });
+
+    /* ── Jawi → Rumi ────────────────────────────────────────────────── */
+
+    function songsang(value) {
+      var box = d.getElementById('songsangIn');
+      box.value = value;
+      box.dispatchEvent(new w.Event('input', { bubbles: true }));
+      d.getElementById('songsangButang').click();
+      return d.getElementById('songsangOut').textContent;
+    }
+
+    check('songsang padanan tepat', function () {
+      var out = songsang('سلامت');
+      assert(out.indexOf('selamat') >= 0, 'output = ' + out);
+      assert(out.indexOf('anggaran') < 0, 'output = ' + out);
+      return out;
+    });
+
+    check('songsang frasa', function () {
+      var out = songsang('بسم الله');
+      assert(out.indexOf('bismillah') >= 0, 'output = ' + out);
+      return out;
+    });
+
+    check('songsang anggaran', function () {
+      var out = songsang('سنة');
+      assert(out.indexOf('sunnah') >= 0, 'output = ' + out);
+      assert(out.indexOf('anggaran') >= 0, 'label tiada');
+      assert(out.indexOf('sunat') >= 0, 'alternatif tiada');
+      return out;
+    });
+
+    /* ── Susulan semakan akhir ──────────────────────────────────────── */
+
+    check('langkau tidak tinggalkan maklum balas lama', function () {
+      startDeterministicPractice();
+      answerAndCheck('salah');
+      assert(/Salah/.test(d.getElementById('latihMaklum').textContent), 'tiada maklum salah');
+      d.getElementById('latihLangkau').click();
+      var maklum = d.getElementById('latihMaklum').textContent;
+      assert(maklum === '', 'maklum = ' + maklum);
+      return 'kosong';
+    });
+
+    check('skor terbaik disimpan bila langkau akhir', function () {
+      w.localStorage.removeItem('jawi-practice-best');
+      startDeterministicPractice();
+      answerAndCheck('باڤ');
+      answerAndCheck('نام');
+      answerAndCheck('مات');
+      var langkau = d.getElementById('latihLangkau');
+      for (var i = 0; i < 7; i++) langkau.click();
+      assert(d.getElementById('latihSoal').textContent === 'Tamat.', 'soalan = ' + d.getElementById('latihSoal').textContent);
+      assert(w.localStorage.getItem('jawi-practice-best') === '3',
+        'storan = ' + w.localStorage.getItem('jawi-practice-best'));
+      return '3 disimpan';
+    });
+
+    check('soalan diumumkan', function () {
+      var soal = d.getElementById('latihSoal');
+      assert(soal.getAttribute('aria-live') === 'polite', 'aria-live = ' + soal.getAttribute('aria-live'));
+      return 'polite';
+    });
+
+    check('papan kekunci ada ruang dan hamzah', function () {
+      var keys = [].slice.call(d.querySelectorAll('#latihPapan [data-jawi]'))
+        .map(function (b) { return b.getAttribute('data-jawi'); });
+      assert(keys.indexOf(' ') >= 0, 'kekunci ruang tiada');
+      assert(keys.indexOf('ؤ') >= 0, 'kekunci ؤ tiada');
+      return 'ruang + ؤ';
+    });
+
+    var pass = rows.filter(function (r) { return r.ok; }).length;
+    var html = '<p class="' + (pass === rows.length ? 'pass' : 'fail') + '">' +
+      pass + ' / ' + rows.length + ' lulus</p><ul>' +
+      rows.map(function (r) {
+        return '<li class="' + (r.ok ? 'pass' : 'fail') + '">' +
+          (r.ok ? '✓ ' : '✗ ') + r.name +
+          (r.detail ? ' — <code>' + r.detail + '</code>' : '') + '</li>';
+      }).join('') + '</ul>';
+    box.innerHTML = html;
+    box.setAttribute('data-results', pass + '/' + rows.length);
+  }
+
+  frame.addEventListener('load', run);
+  var doc = frame.contentDocument;
+  if (doc && doc.URL && doc.URL.indexOf('jawi-converter.html') >= 0 &&
+      doc.readyState === 'complete') run();
+})();
+</script>
+</body>
+</html>

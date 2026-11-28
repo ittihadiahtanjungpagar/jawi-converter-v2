@@ -1,0 +1,198 @@
+<div class="app">
+
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">ج</span>
+      <div>
+        <h1>Penukar Jawi</h1>
+        <p>Rumi kepada Jawi · PEJYD / DBP</p>
+      </div>
+    </div>
+    <div class="topbar-actions">
+      <span class="pill">PEJYD</span>
+      <button class="icon-btn" id="btnTheme" type="button" aria-label="Tukar tema terang atau gelap" aria-pressed="false">
+        <svg id="icoSun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M6.3 17.7l-1.4 1.4M19.1 4.9l-1.4 1.4"></path>
+        </svg>
+        <svg id="icoMoon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8Z"></path>
+        </svg>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <p class="lead">Tukar, faham, salin. <span>Ketik mana-mana kata Jawi untuk lihat pecahannya.</span></p>
+
+    <section class="workspace" aria-label="Penukar teks">
+
+      <article class="pane">
+        <div class="pane-head">
+          <h2 id="lblRumi">Tulis Rumi</h2>
+          <div class="pane-tools"><span class="count" id="countRumi">0 aksara</span></div>
+        </div>
+        <textarea id="rumi" spellcheck="false" aria-labelledby="lblRumi"
+          placeholder="Taip atau tampal teks Rumi di sini…"></textarea>
+        <div class="pane-foot">
+          <button class="btn" id="btnSample" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
+            Contoh
+          </button>
+          <button class="btn" id="btnClear" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"></path></svg>
+            Kosongkan
+          </button>
+        </div>
+      </article>
+
+      <div class="swap" aria-hidden="true">
+        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+      </div>
+
+      <article class="pane">
+        <div class="pane-head">
+          <h2 id="lblJawi">Tulisan Jawi</h2>
+          <div class="pane-tools">
+            <span class="count" id="countJawi">0 aksara</span>
+            <button class="badge-semak" id="semakBadge" type="button" hidden></button>
+            <button class="btn btn-ghost" id="senaraiKata" type="button" aria-label="Senarai kata dalam hasil">
+              Senarai kata
+            </button>
+            <button class="icon-btn" id="btnCopyIcon" type="button" aria-label="Salin tulisan Jawi">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+                <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <div id="jawi" class="jawi-out" dir="rtl" tabindex="0" aria-labelledby="lblJawi"><div class="empty"><span class="empty-mark" aria-hidden="true">ج</span><p>Hasil Jawi muncul di sini</p><div class="chips" id="contoh"><button class="chip" type="button" data-contoh="Selamat pagi.">Selamat pagi.</button><button class="chip" type="button" data-contoh="Saya suka nasi lemak.">Saya suka nasi lemak.</button><button class="chip" type="button" data-contoh="Alhamdulillah.">Alhamdulillah.</button></div></div></div>
+
+        <p id="notaPanjang" class="hint" hidden style="margin:0;padding:8px 16px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.76rem">Teks panjang: kad kata dimatikan selepas 200 kata.</p>
+
+        <div class="pane-foot">
+          <div class="sizer" style="flex:1">
+            <label for="optSize">Saiz</label>
+            <input type="range" id="optSize" min="22" max="64" value="30" aria-label="Saiz teks Jawi">
+            <output id="sizeOut" for="optSize">30</output>
+          </div>
+          <button class="btn btn-primary" id="btnCopy" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+              <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
+            </svg>
+            <span>Salin</span>
+          </button>
+          <button class="btn" id="btnDownload" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3v12M7 11l5 5 5-5M4 21h16"></path>
+            </svg>
+            <span class="sr">Muat turun fail teks</span>
+          </button>
+        </div>
+      </article>
+
+    </section>
+
+    <section class="panel controls" aria-label="Pilihan penukaran">
+      <label class="switch">
+        <input type="checkbox" id="optAffix" checked>
+        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+        <span class="switch-text">
+          <b>Kenal imbuhan</b>
+          <span>meN-, ber-, di-, -kan, -an, -nya</span>
+        </span>
+      </label>
+
+      <label class="switch">
+        <input type="checkbox" id="optHamzah" checked>
+        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+        <span class="switch-text">
+          <b>Hamzah</b>
+          <span>baik → باءيق</span>
+        </span>
+      </label>
+
+      <label class="switch">
+        <input type="checkbox" id="optQaf" checked>
+        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+        <span class="switch-text">
+          <b>Kaf akhir jadi qaf</b>
+          <span>tengok → تيڠوق</span>
+        </span>
+      </label>
+
+      <label class="switch">
+        <input type="checkbox" id="optDigits">
+        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
+        <span class="switch-text">
+          <b>Angka Arab</b>
+          <span>2026 → ٢٠٢٦</span>
+        </span>
+      </label>
+    </section>
+
+    <details class="panel" id="dbg">
+      <summary>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        Analisis perkataan
+        <span class="hint">lihat bagaimana setiap kata dipecahkan</span>
+      </summary>
+      <div class="body">
+        <div id="dbgOut"></div>
+      </div>
+    </details>
+
+    <p class="sr" id="liveOut" role="status" aria-live="polite"></p>
+  </main>
+
+  <footer class="colophon">
+    <details class="panel" id="tests">
+      <summary>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        Tentang enjin
+        <span class="hint">710 ujian · 1,271 kata diaudit</span>
+      </summary>
+      <div class="body">
+        <p>Enjin diuji terhadap ejaan DBP dan MUIP. Jadual penuh dimuatkan hanya apabila diminta.</p>
+        <div class="summary-row" style="margin-top:10px">
+          <button class="btn" id="btnRunTests" type="button">Jalankan ujian</button>
+          <p class="stat" id="testLine" style="margin:0">710 ujian sedia ada</p>
+        </div>
+        <div id="testOut" hidden></div>
+      </div>
+    </details>
+
+    <details class="panel" id="nota">
+      <summary>
+        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+        <svg class="note-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg>
+        Nota
+        <span class="hint">sumber rujukan dan had enjin</span>
+      </summary>
+      <div class="body">
+        <p>Ejaan dalam halaman ini dipadankan dengan <i>Kamus Dewan Perdana</i> (DBP) dan
+        <i>eJawiMakmur</i> (MUIP) bagi 1,271 kata yang diaudit. Enjin melaksanakan PEJYD:
+        alif suku kata terbuka, dua belas konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi,
+        dan imbuhan. Kata ganda penuh ditulis dengan <code>٢</code> (<i>kanak-kanak</i> →
+        <span class="j">کانق٢</span>), tanda baca Jawi digunakan (<code>، ؛ ؟</code>), dan
+        kata <i>al-</i> yang ada entri kamus disatukan.</p>
+        <p>Huruf <i>e</i> pepet dan taling ditentukan secara heuristik kerana Rumi tidak
+        membezakannya. Kata yang ditanda "perlu semak" hanya isyarat, bukan keputusan muktamad.
+        Semua pemprosesan berlaku dalam pelayar anda. Tiada teks dihantar ke mana-mana pelayan.</p>
+      </div>
+    </details>
+
+    <p class="engine-line"><b>710 ujian lulus</b> · 1,271 kata diaudit DBP &amp; MUIP</p>
+  </footer>
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
+  <span id="toastText"></span>
+</div>
+
+<dialog id="kadKata" class="sheet" aria-labelledby="kadTajuk"></dialog>
+<dialog id="senaraiKataDialog" class="sheet" aria-labelledby="senaraiTajuk"></dialog>

@@ -1,0 +1,45 @@
+# SDD ledger — plan: C:/Users/SufiGamerZ/Desktop/Webapps/jawiconverterv2/docs/superpowers/plans/2026-11-28-jawi-phase2-mobile.md
+
+Ruling: tiada git dalam folder ini — checkpoint salinan fail dalam tools/checkpoints/ menggantikan commit — kos jika salah: rollback manual, bukan git revert.
+
+Spec: docs/superpowers/specs/2026-11-28-jawi-phase2-mobile-design.md
+
+Pre-flight scan (antara muka dikongsi)
+
+- Task 1 → Task 2: Task 1 produces `PRACTICE`, `normalizeJawi()`, `#latihJawab`; Task 2 consumes kedua-duanya untuk sisip aksara. Selaras.
+- Task 2 → Task 3: tiada antara muka dikongsi; papan kekunci hanya di latihan.
+- Task 1/3 → data: kedua-duanya guna `TESTS`/`EXCEPTIONS` tanpa mengubahnya. Selaras.
+- Task 1: Ruling: pemilihan soalan guna `Math.floor(Math.random()*n)` dengan rawak sifar menghasilkan turutan 0,1,2,…; ini menjadikan ujian deterministik — kos jika salah: ujian tidak boleh diulang.
+- Tiada perubahan enjin; Node kekal 720/720, halaman 709/709, UI smoke sebelum ini 21/21.
+
+Task 1: Ruling: ujian `skor kekal walaupun suis ditogol` mesti menetapkan semula `#optAffix` kepada `true` secara eksplisit — `localStorage` dikongsi satu origin, jadi nilai `was` yang tercemar menulis `affix:false` dan merombak output penukar; kos jika salah: regresi palsu pada ujian kad dan output halaman.
+
+Task 1: complete (checkpoint 10-fasa2.html, tests: `node tools/test-jawi.js` → 720/720; `tools/ui-smoke.html` → 23/23, 2 latihan RED→GREEN; halaman 709/709)
+
+Task 2: complete (tests: `tools/ui-smoke.html` → 25/25, 2 papan kekunci RED→GREEN; Node 720/720; 360px tiada limpahan; 44 kekunci dari data)
+
+Task 3: complete (tests: `tools/ui-smoke.html` → 28/28, 3 songsang RED→GREEN; Node 720/720; halaman 709/709; 0 ralat konsol; 360px tiada limpahan dengan kedua-dua panel terbuka)
+
+Final review: subagent segar, 0 Critical, 5 Important, 4 Minor.
+
+Final: fixed stale feedback — `langkau tidak tinggalkan maklum balas lama` RED → GREEN; `paparSoalan(keepMaklum)` kini mengosongkan maklum untuk soalan baharu.
+
+Final: fixed best-score path — `skor terbaik disimpan bila langkau akhir` RED (storan null) → GREEN (`3`); `selesaiLatihan()` dikongsi oleh `semakJawapan()` dan `paparSoalan()`.
+
+Final: fixed toggle smoke — ujian kini benar-benar menogol `#optAffix` kepada `false`; kod sudah guna `REF_OPTIONS`, jadi ujian lulus.
+
+Final: fixed accessibility — `soalan diumumkan` RED → GREEN; `#latihSoal` ada `aria-live="polite"`.
+
+Final: fixed keypad gaps — `papan kekunci ada ruang dan hamzah` RED → GREEN; 46 kekunci termasuk ruang dan `ؤ`.
+
+Final: minor (deferred): `focus()` pada setiap soalan buka papan kekunci asli di telefon dan menutup kekunci Jawi.
+
+Final: minor (deferred): sebab ringkas daripada nota enjin tidak dipaparkan pada jawapan salah.
+
+Final: minor (deferred): 46 kekunci dalam satu `flex-wrap`, bukan tiga baris boleh skrol seperti spec.
+
+Final: minor (deferred): frasa dengan tanda baca di hujung (`بسم الله،`) masih menghasilkan `? ?`.
+
+Final: Ruling: 14 tingkah laku reviewer set aside diterima — PWA, perfect reverse, tiada perubahan enjin, grading REF_OPTIONS, varian `ك/ڬ`, kursor, `سنة`/`بسم الله`, token `?`, ruang diabaikan dalam `normalizeJawi`, digit Arab, `localStorage` disekat, bias `Math.random`, dedupe `REVERSE`, checkpoint/docs — semuanya sama ada dikehendaki spec, di luar skop, atau kesan kecil kepada pengguna; kos jika salah: satu kes tepi tidak dikawal.
+
+Task 4: complete (checkpoint 10-fasa2.html, tests: Node 720/720; halaman 709/709; UI 32/32; 0 ralat konsol; 360px tiada limpahan; 259,682 bait; 0 rujukan rangkaian)
