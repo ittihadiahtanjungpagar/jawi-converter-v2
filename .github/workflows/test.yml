@@ -24,6 +24,12 @@ jobs:
       - name: DOM id check
         run: node tools/check-ids.js
 
+      - name: Install UI test dependencies
+        run: npm ci
+
+      - name: UI smoke test
+        run: node tools/ui-smoke.ci.js
+
       - name: Offline check
         run: |
           if grep -E 'src="http|href="http|@import|url\(http' jawi-converter.html; then

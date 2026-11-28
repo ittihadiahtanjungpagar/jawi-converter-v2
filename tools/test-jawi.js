@@ -4,7 +4,8 @@ const htmlPath = path.join(__dirname, '..', 'jawi-converter.html');
 const html = fs.readFileSync(htmlPath, 'utf8');
 
 const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
+const fullJs = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
+let js = fullJs;
 if (!js) throw new Error('blok skrip enjin tidak dijumpai');
 // buang bahagian DOM
 const cut = js.indexOf('   6. ANTARA MUKA');
@@ -12,12 +13,12 @@ if (cut < 0) throw new Error('penanda seksyen 6 tidak dijumpai');
 const head = js.lastIndexOf('/* ====', cut);
 js = js.slice(0, head);
 js = js.replace('"use strict";', '');
-js += '\nmodule.exports = { convertWord, OPTIONS, convert, needsReview };\n})();';
+js += '\nmodule.exports = { convertWord, OPTIONS, convert, needsReview, EXCEPTIONS };\n})();';
 
 const Module = require('module');
 const mod = new Module('engine');
 mod._compile(js, 'engine.js');
-const { convertWord, convert } = mod.exports;
+const { convertWord, convert, EXCEPTIONS } = mod.exports;
 const OPTIONS = { affix: true, hamzah: true, qaf: true, digits: false };
 
 const TESTS = [
@@ -292,9 +293,32 @@ const markExists = /\uE100/.test(markOn) && /\uE102/.test(markOn);
 console.log((markClean ? 'PASS' : 'FAIL') + '  penanda: teks bersih sama');
 console.log((markExists ? 'PASS' : 'FAIL') + '  penanda: ada dalam mod bertanda');
 
+const normMatch = fullJs.match(/function normalizeJawi\(s\) \{[\s\S]*?\n\}/);
+const revStart = fullJs.indexOf('/* ── Jawi → Rumi');
+const revEnd = fullJs.indexOf('$("songsangButang")', revStart);
+if (!normMatch || revStart < 0 || revEnd < revStart) {
+  throw new Error('blok songsang tidak dijumpai');
+}
+const reverseMod = new Function('TESTS', 'EXCEPTIONS',
+  normMatch[0] + '\n' + fullJs.slice(revStart, revEnd) +
+  '\nreturn { tukarSongsang, REVERSE, normalizeJawi };')(TESTS, EXCEPTIONS);
+
+let revPass = 0;
+const revFail = [];
+for (const [rumi, jawi] of TESTS) {
+  const r = reverseMod.tukarSongsang(jawi);
+  const k = reverseMod.normalizeJawi(jawi);
+  const senarai = reverseMod.REVERSE[k] || [rumi];
+  const ok = r.teks === senarai[0] || r.alternatif.indexOf(rumi) >= 0;
+  if (ok) revPass++;
+  else revFail.push(rumi + ' / ' + jawi + ' -> ' + r.teks + ' [' + senarai.join('|') + ']');
+}
+console.log('Songsang: ' + revPass + '/' + TESTS.length);
+if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
+
 console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
-  (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0)) + '/' +
-  (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2));
+  (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass) + '/' +
+  (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length));
 
 console.log('\n--- sampel ---');
 console.log(convert("Selamat datang ke Malaysia. Saya suka makan nasi lemak dan minum teh tarik.", OPTIONS));

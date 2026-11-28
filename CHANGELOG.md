@@ -1,0 +1,48 @@
+# Changelog
+
+Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
+
+## [Unreleased]
+
+- Tiada.
+
+## [1.0.1] - 2026-11-28
+
+### Fixed
+
+- Mod latihan tidak lagi memfokuskan kotak jawapan secara automatik pada peranti sentuh, supaya papan kekunci asli tidak menutup papan kekunci Jawi.
+- Jawapan salah kini memaparkan sebab ringkas daripada nota enjin.
+- 46 kekunci Jawi kini berada dalam bekas 150px boleh skrol, bukan satu `flex-wrap` panjang.
+- Songsang Jawi→Rumi membuang tanda baca daripada hujung frasa sebelum padanan: `بسم الله،` → `bismillah,`.
+- Harness ujian Node dan semakan ID guna laluan relatif `__dirname`, supaya CI boleh dijalankan di Linux.
+
+### Added
+
+- Ujian regresi UI dalam CI melalui Puppeteer (`tools/ui-smoke.ci.js`).
+- Ujian songsang ke atas kesemua 691 pasangan `TESTS` dalam harness Node.
+- Laporan Lighthouse dan screenshot pengesahan rupa dalam `tools/visual/`.
+
+## [1.0.0] - 2026-11-28
+
+### Added
+
+- Penukar Rumi→Jawi satu fail, luar talian, untuk fail WhatsApp/telefon.
+- Kad kata: Rumi, Jawi, suku kata, cara ejaan, butiran teknikal.
+- Isyarat "perlu semak" dengan lencana dan senarai tertapis.
+- Had 200 kata dengan nota teks panjang.
+- Audio Rumi melalui Web Speech API: auto-suara `ms-*`, pemilih suara, slider laju.
+- Chip contoh dan panel ujian di footer.
+- Mod latihan 10 kata dengan skor terbaik.
+- Papan kekunci Jawi 46 kekunci untuk telefon.
+- Panel Jawi→Rumi dengan padanan frasa dan label anggaran.
+- Repo GitHub, README, dan GitHub Actions.
+
+### Tests
+
+- Node: 720/720 (then 1411/1411 dengan ujian songsang).
+- Halaman: 709/709.
+- UI smoke: 36/36.
+- Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
+
+[1.0.1]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.1
+[1.0.0]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.0

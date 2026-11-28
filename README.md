@@ -76,11 +76,15 @@ Ayat contoh untuk dihantar:
 | `jawi-converter.html` | **Deliverable utama**. Satu fail, luar talian, semua CSS/JS/fon/ujian tertanam. |
 | `jawiconverter.md` | Rekod projek: sejarah audit, peraturan ejaan, keputusan reka bentuk, log versi. |
 | `jawi-converter.backup.html` | Salinan asal lama; menyimpan senarai `TESTS` untuk aliran build lama. |
-| `tools/test-jawi.js` | Harness ujian Node. Menyalin enjin dari `jawi-converter.html` dan menjalankan 720 ujian. |
-| `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 32 semakan (kad, audio, latihan, papan kekunci, songsang, dll.). |
+| `tools/test-jawi.js` | Harness ujian Node. Menyalin enjin dari `jawi-converter.html`; menjalankan 720 ujian enjin + 691 ujian songsang = 1411. |
+| `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 36 semakan (kad, audio, latihan, papan kekunci, songsang, dll.). |
+| `tools/ui-smoke.ci.js` | Penjalankan UI smoke dalam CI guna Puppeteer dan pelayan statik tempatan. |
 | `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
 | `tools/visual-check.html` | Pembantu screenshot: iframe 360px dengan panel latihan/songsang dibuka. |
-| `tools/visual/` | Tangkapan skrin headless Chrome: `desktop.png`, `mobile-full.png`. |
+| `tools/visual/` | Tangkapan skrin dan laporan Lighthouse: `desktop.png`, `mobile-full.png`, `lighthouse.json`. |
+| `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `puppeteer-core` untuk CI sahaja. |
+| `CHANGELOG.md` | Rekod perubahan mengikut versi. |
+| `DEMO.md` | Demo ringkas, contoh input/output, dan ayat WhatsApp. |
 | `tools/style.css`, `tools/body.html` | Sumber reka bentuk yang telah diserap ke dalam deliverable. **Jangan guna untuk build semula.** |
 | `tools/checkpoints/` | Salinan fail pada setiap checkpoint (01–10) sebagai ganti commit sebelum repo git wujud. |
 | `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |
@@ -90,25 +94,32 @@ Ayat contoh untuk dihantar:
 ## 5. Ujian dan pengesahan
 
 ```powershell
-# Ujian enjin Node
-node tools/test-jawi.js
-# Jangkaan: "jumlah 720/720"
+# Pasang dependency untuk ujian UI (sekali)
+npm ci
+
+# Ujian enjin + songsang
+npm test
+# Jangkaan: "jumlah 1411/1411", "Songsang: 691/691"
 
 # Semakan ID DOM
 node tools/check-ids.js
 # Jangkaan: "missing: (none)"
 
-# Ujian UI dalam pelayar
+# Ujian UI automatik (Puppeteer, Chrome tempatan)
+npm run test:ui
+# Jangkaan: "UI smoke: 36/36 lulus"
+
+# Ujian UI secara manual dalam pelayar
 python -m http.server 8765 --bind 127.0.0.1
 # Buka http://127.0.0.1:8765/tools/ui-smoke.html
-# Jangkaan: 32 / 32 lulus
+# Jangkaan: 36 / 36 lulus
 ```
 
 Status semasa:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node | 720/720 |
+| Ujian Node | 1411/1411 (720 enjin + 691 songsang) |
 | Ujian dalam halaman | 709/709 |
 | Ujian UI | 36/36 |
 | Ralat konsol | 0 |
@@ -116,7 +127,7 @@ Status semasa:
 | Rujukan rangkaian | 0 |
 | Saiz fail | 260,136 bait |
 
-CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin, semakan ID, semakan luar talian, dan semakan saiz.
+CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, ujian UI Puppeteer, semakan luar talian, dan semakan saiz.
 
 Pengesahan rupa telah dibuat dengan headless Chrome pada 1000px dan 360px. Tiada limpahan mendatar; papan kekunci kelihatan dalam tiga baris boleh skrol. Tangkapan skrin disimpan dalam `tools/visual/`.
 

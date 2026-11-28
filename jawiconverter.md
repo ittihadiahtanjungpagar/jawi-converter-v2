@@ -285,7 +285,7 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node (`test-jawi.js`) | **720/720** — 691 kata + 18 teks + 1 digit + 8 semak + 2 penanda |
+| Ujian Node (`test-jawi.js`) | **1411/1411** — 720 ujian enjin + 691 ujian songsang |
 | Ujian dalam halaman | **709/709** |
 | Semakan DBP 283 kata (`verify-dbp.js`) | **237 sama · 0 beza · 46 diabaikan** |
 | Audit #1 lokal | MUIP 609 sama / 5 beza diketahui; DBP 517 sama / 1 artifak |
@@ -398,3 +398,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` jika `AUDIT_TAG` tid
 10. Penalaan audio: auto-pilih suara `ms-MY` bila ada, fallback suara lalai, pemilih suara + slider laju dalam kad, storan `jawi-voice`/`jawi-rate`. Ujian UI 21/21; Node 720/720; halaman 709/709; saiz 247,798 bait. Semakan akhir membaiki tetapan yang terpadam apabila storan disekat.
 11. Fasa 2 untuk pengedaran WhatsApp/telefon: mod latihan 10 kata + skor, papan kekunci Jawi 46 kekunci, panel Jawi→Rumi dengan padanan frasa dan label anggaran. PWA kekal digugurkan kerana service worker tidak boleh didaftarkan daripada lampiran WhatsApp. Ujian UI 32/32; Node 720/720; halaman 709/709; saiz 259,682 bait. Semakan akhir membaiki maklum balas tertinggal, skor terbaik ketika langkau, aria-live soalan, dan kekunci ruang/ؤ.
 12. `v1.0.1`: tiada auto-focus pada peranti sentuh, sebab ringkas daripada nota enjin pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang dibuang sebelum padanan. Ujian UI 36/36; Node 720/720; halaman 709/709; saiz 260,136 bait.
+13. Ujian songsang diperluas ke semua 691 pasangan `TESTS` (Node kini 1411/1411). UI smoke masuk CI melalui Puppeteer. `CHANGELOG.md` dan `DEMO.md` ditambah.

@@ -54,3 +54,5 @@ Susulan v1.0.1 (4 minor dibaiki):
 Pengesahan rupa: headless Chrome 1000px dan 360px melalui `tools/visual-check.html`; tangkapan `tools/visual/desktop.png` dan `tools/visual/mobile-full.png`; susun atur kemas, tiada limpahan, papan kekunci tiga baris kelihatan.
 
 Lighthouse: Accessibility 100, Best Practices 100, SEO 100, 0 failure. Laporan `tools/visual/lighthouse.json`.
+
+Susulan ujian/docs: `tools/test-jawi.js` kini mengekstrak blok songsang dari HTML dan menguji semua 691 pasangan — `Songsang: 691/691`, `jumlah 1411/1411`. Ruling: ujian songsang dibenarkan guna `new Function` ke atas blok HTML kerana fungsi itu dalam IIFE dan tiada API awam; kos jika salah: blok ditukar nama dan harness gagal. UI smoke masuk CI melalui `tools/ui-smoke.ci.js` + `puppeteer-core` (`npm ci`). `CHANGELOG.md` dan `DEMO.md` ditambah.

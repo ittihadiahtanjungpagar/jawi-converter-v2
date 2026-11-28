@@ -1,0 +1,13 @@
+{
+  "name": "jawi-converter-v2",
+  "version": "1.0.1",
+  "private": true,
+  "description": "Offline Rumi to Jawi converter for WhatsApp and phones",
+  "scripts": {
+    "test": "node tools/test-jawi.js",
+    "test:ui": "node tools/ui-smoke.ci.js"
+  },
+  "devDependencies": {
+    "puppeteer-core": "^24.0.0"
+  }
+}
