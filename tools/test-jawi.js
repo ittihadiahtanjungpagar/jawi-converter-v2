@@ -316,9 +316,24 @@ for (const [rumi, jawi] of TESTS) {
 console.log('Songsang: ' + revPass + '/' + TESTS.length);
 if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
 
+const SPECIAL = [
+  ["SWT", "سبحانه وتعالى"],
+  ["SAW", "صلى الله عليه وسلم"],
+  ["al-'Alaq", "العلق"]
+];
+let spass = 0;
+for (const [rumi, jangka] of SPECIAL) {
+  const dapat = convert(rumi, OPTIONS);
+  const ok = dapat === jangka;
+  if (ok) spass++;
+  console.log((ok ? 'PASS' : 'FAIL') + '  khas ' + rumi.padEnd(12) + ' ' + dapat +
+    (ok ? '' : '  dijangka ' + jangka));
+}
+console.log('Khas: ' + spass + '/' + SPECIAL.length);
+
 console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
-  (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass) + '/' +
-  (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length));
+  (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +
+  (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length + SPECIAL.length));
 
 console.log('\n--- sampel ---');
 console.log(convert("Selamat datang ke Malaysia. Saya suka makan nasi lemak dan minum teh tarik.", OPTIONS));

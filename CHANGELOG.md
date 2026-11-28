@@ -2,6 +2,13 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.3] - 2026-11-28
+
+### Added
+
+- Tiga entri `EXCEPTIONS`: `swt` → `سبحانه وتعالى`, `saw` → `صلى الله عليه وسلم`, `alalaq` → `العلق`.
+- Ujian Node untuk ketiga-tiga kes khas dan satu ujian UI tambahan.
+
 ## [1.0.2] - 2026-11-28
 
 ### Added
@@ -59,6 +66,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - UI smoke: 36/36.
 - Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
 
+[1.0.3]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.3
 [1.0.2]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.2
 [1.0.1]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.1
 [1.0.0]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.0

@@ -42,6 +42,7 @@ Ayat contoh untuk dihantar:
 ### Penukaran
 - Rumi → Jawi dengan imbuhan, hamzah, qaf akhir, angka Arab (pilihan).
 - Ejaan disemak terhadap **Kamus Dewan Perdana (DBP)** dan **eJawiMakmur (MUIP)** bagi 1,271 kata.
+- Entri khas untuk singkatan dan frasa Arab: `SWT`, `SAW`, `al-'Alaq`.
 - Kata ganda penuh guna angka `٢`; tanda baca Jawi `، ؛ ؟`.
 - 691 ujian kata + 18 ujian ayat + 1 ujian digit + 8 ujian semak + 2 ujian penanda.
 
@@ -106,7 +107,7 @@ npm ci
 
 # Ujian enjin + songsang
 npm test
-# Jangkaan: "jumlah 1411/1411", "Songsang: 691/691"
+# Jangkaan: "jumlah 1414/1414", "Songsang: 691/691"
 
 # Semakan ID DOM
 node tools/check-ids.js
@@ -134,13 +135,13 @@ Status semasa:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node | 1411/1411 (720 enjin + 691 songsang) |
+| Ujian Node | 1414/1414 (720 enjin + 691 songsang) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 38/38 |
+| Ujian UI | 39/39 |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 261,302 bait |
+| Saiz fail | 261,443 bait |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz.
 
@@ -183,6 +184,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 6. Repo git dicipta dan commit awal dibuat dengan semua konteks ini.
 7. `v1.0.1`: empat pembetulan telefon/UI — tiada auto-focus pada peranti sentuh, sebab ringkas pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang. Ujian UI 36/36.
 8. `v1.0.2`: dialog **Salin Jawi** sebagai fallback apabila clipboard gagal pada `file://` iOS. Ujian UI 38/38.
+9. `v1.0.3`: entri khas `SWT`, `SAW`, `al-'Alaq` ditambah hasil audit karangan. Ujian Node 1414/1414; UI 39/39.
 
 ---
 

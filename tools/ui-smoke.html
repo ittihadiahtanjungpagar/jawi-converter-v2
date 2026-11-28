@@ -566,6 +566,15 @@
       return 'tiada dialog manual';
     });
 
+    check('singkatan khas ditukar', function () {
+      set("SWT SAW al-'Alaq.");
+      var out = d.getElementById('jawi').textContent;
+      assert(out.indexOf('سبحانه وتعالى') >= 0, 'SWT = ' + out);
+      assert(out.indexOf('صلى الله عليه وسلم') >= 0, 'SAW = ' + out);
+      assert(out.indexOf('العلق') >= 0, "al-'Alaq = " + out);
+      return out;
+    });
+
     var pass = rows.filter(function (r) { return r.ok; }).length;
     var html = '<p class="' + (pass === rows.length ? 'pass' : 'fail') + '">' +
       pass + ' / ' + rows.length + ' lulus</p><ul>' +

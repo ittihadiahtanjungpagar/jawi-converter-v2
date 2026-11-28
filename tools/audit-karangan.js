@@ -165,8 +165,8 @@ const norm = s => String(s || '')
     '',
     '## 7. Spot check isu khas',
     '',
-    '- `SWT` → `سوت`, `SAW` → `سو`: singkatan gabungan tidak diterjemahkan. Cadangan: ganti manual dengan `سبحانه وتعالى` / `صلى الله عليه وسلم`, atau tambah entri khas.',
-    "- `al-'Alaq` → `ال-ءالق`: frasa Arab bukan entri `EXCEPTIONS`. Cadangan: tambah entri `al-'alaq`.",
+    '- `SWT` → `سبحانه وتعالى`, `SAW` → `صلى الله عليه وسلم`: dibetulkan dengan entri `EXCEPTIONS` baharu.',
+    "- `al-'Alaq` → `العلق`: dibetulkan dengan entri `alalaq`.",
     '- `Allah` → `الله` dan `Al-Quran` → `القرءان`: betul.',
     '- Nombor bahagian (`1.0`, `2.1`) dan tanda baca dikekalkan; tiada gangguan susun atur.'
   ].join('\n');
