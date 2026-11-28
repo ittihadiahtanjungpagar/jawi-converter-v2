@@ -120,6 +120,8 @@ CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan p
 
 Pengesahan rupa telah dibuat dengan headless Chrome pada 1000px dan 360px. Tiada limpahan mendatar; papan kekunci kelihatan dalam tiga baris boleh skrol. Tangkapan skrin disimpan dalam `tools/visual/`.
 
+Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failure. Laporan: `tools/visual/lighthouse.json`.
+
 ## 6. Seni bina ringkas
 
 - Semua kod dalam satu IIFE di dalam `jawi-converter.html`.

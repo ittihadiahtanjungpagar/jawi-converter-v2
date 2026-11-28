@@ -52,3 +52,5 @@ Susulan v1.0.1 (4 minor dibaiki):
 - Final susulan: `tools/ui-smoke.html` → 36/36; Node 720/720; halaman 709/709; 360px kekunci 150px boleh skrol, tiada limpahan; saiz 260,136 bait.
 
 Pengesahan rupa: headless Chrome 1000px dan 360px melalui `tools/visual-check.html`; tangkapan `tools/visual/desktop.png` dan `tools/visual/mobile-full.png`; susun atur kemas, tiada limpahan, papan kekunci tiga baris kelihatan.
+
+Lighthouse: Accessibility 100, Best Practices 100, SEO 100, 0 failure. Laporan `tools/visual/lighthouse.json`.
