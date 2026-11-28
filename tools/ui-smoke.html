@@ -572,6 +572,9 @@
       assert(out.indexOf('سبحانه وتعالى') >= 0, 'SWT = ' + out);
       assert(out.indexOf('صلى الله عليه وسلم') >= 0, 'SAW = ' + out);
       assert(out.indexOf('العلق') >= 0, "al-'Alaq = " + out);
+      set('mempunyai.');
+      out = d.getElementById('jawi').textContent;
+      assert(out.indexOf('ممڤوڽاءي') >= 0, 'mempunyai = ' + out);
       return out;
     });
 

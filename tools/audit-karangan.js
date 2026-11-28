@@ -75,6 +75,8 @@ const norm = s => String(s || '')
   const unique = [...new Set(rawWords)];
   const dbp = JSON.parse(fs.readFileSync(path.join(__dirname, 'audit', 'dbp-results.json'), 'utf8'));
   const muip = JSON.parse(fs.readFileSync(path.join(__dirname, 'audit', 'muip-results.json'), 'utf8'));
+  const prpmPath = path.join(__dirname, 'audit', 'prpm-results.json');
+  const prpm = fs.existsSync(prpmPath) ? JSON.parse(fs.readFileSync(prpmPath, 'utf8')) : [];
   const dbpMap = new Map(dbp.map(r => [r.word, r]));
   const muipMap = new Map(muip.map(r => [r.word, r]));
 
@@ -99,6 +101,10 @@ const norm = s => String(s || '')
       else muipDiff.push({ word: w, engine: got, muip: m.muip });
     }
   }
+
+  const prpmSame = prpm.filter(r => r.status === 'SAME').length;
+  const prpmDiff = prpm.filter(r => r.status === 'DIFF');
+  const prpmNo = prpm.filter(r => r.status === 'NOENTRY').length;
 
   const report = [
     '# Audit karangan — converter Jawi v2',
@@ -130,7 +136,8 @@ const norm = s => String(s || '')
     '',
     '| Sumber | Kata karangan yang ada dalam audit | Sama | Beza | Tiada entri |',
     '|---|---|---|---|---|',
-    `| DBP | ${dbpHit} | ${dbpSame} | ${dbpDiff.length} | ${dbpNo} |`,
+    `| PRPM (utama) | ${prpm.length} | ${prpmSame} | ${prpmDiff.length} | ${prpmNo} |`,
+    `| DBP (historikal) | ${dbpHit} | ${dbpSame} | ${dbpDiff.length} | ${dbpNo} |`,
     `| MUIP | ${muipHit} | ${muipSame} | ${muipDiff.length} | ${muipNo} |`,
     '',
     '### Beza DBP (maksimum 20)',
@@ -161,6 +168,8 @@ const norm = s => String(s || '')
     '- Beza MUIP yang melibatkan `ny → p` (contoh `mempunyai`, `banyak`) ialah pepijat sistematik MUIP yang sudah didokumentasikan; DBP diutamakan.',
     '- Kata seperti `dengan`, `penting`, `memerlukan` ditanda kerana mengandungi `e` yang tidak ada dalam set kata diketahui; ini isyarat, bukan kesilapan ejaan.',
     '- Tiada permintaan rangkaian semasa penukaran.',
+    '- PRPM@DBP kini rujukan utama. Semakan langsung `prpm-audit.js` terhadap 104 kata karangan: ' +
+      `${prpmSame} sama, ${prpmDiff.length} beza, ${prpmNo} tiada entri.`,
     '- Beza DBP/MUIP di atas berdasarkan data audit historikal (283 kata), bukan semakan manusia baru.',
     '',
     '## 7. Spot check isu khas',
@@ -168,6 +177,7 @@ const norm = s => String(s || '')
     '- `SWT` → `سبحانه وتعالى`, `SAW` → `صلى الله عليه وسلم`: dibetulkan dengan entri `EXCEPTIONS` baharu.',
     "- `al-'Alaq` → `العلق`: dibetulkan dengan entri `alalaq`.",
     '- `Allah` → `الله` dan `Al-Quran` → `القرءان`: betul.',
+    '- `mempunyai` → `ممڤوڽاءي`: diselaraskan dengan PRPM (hamzah sebelum `ي`).',
     '- Nombor bahagian (`1.0`, `2.1`) dan tanda baca dikekalkan; tiada gangguan susun atur.'
   ].join('\n');
 

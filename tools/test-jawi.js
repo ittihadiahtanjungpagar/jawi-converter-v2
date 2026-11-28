@@ -319,7 +319,8 @@ if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
 const SPECIAL = [
   ["SWT", "سبحانه وتعالى"],
   ["SAW", "صلى الله عليه وسلم"],
-  ["al-'Alaq", "العلق"]
+  ["al-'Alaq", "العلق"],
+  ["mempunyai", "ممڤوڽاءي"]
 ];
 let spass = 0;
 for (const [rumi, jangka] of SPECIAL) {

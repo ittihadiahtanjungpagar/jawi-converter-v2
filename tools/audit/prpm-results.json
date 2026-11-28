@@ -1,0 +1,810 @@
+[
+  {
+    "word": "tulisan",
+    "engine": "توليسن",
+    "prpm": [
+      "توليسن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "dan",
+    "engine": "دان",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "manusia",
+    "engine": "ماءنسي",
+    "prpm": [
+      "ماءنسي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "memerlukan",
+    "engine": "ممرلوکن",
+    "prpm": [
+      "ممرلوکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "baik",
+    "engine": "باءيق",
+    "prpm": [
+      "باءيق"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "tiga",
+    "engine": "تيݢ",
+    "prpm": [
+      "تيݢ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "penting",
+    "engine": "ڤنتيڠ",
+    "prpm": [
+      "ڤنتيڠ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "tidak",
+    "engine": "تيدق",
+    "prpm": [
+      "تيدق"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "boleh",
+    "engine": "بوليه",
+    "prpm": [
+      "بوليه"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "ini",
+    "engine": "اين",
+    "prpm": [
+      "اين"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mempunyai",
+    "engine": "ممڤوڽاءي",
+    "prpm": [
+      "ممڤوڽاءي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "besar",
+    "engine": "بسر",
+    "prpm": [
+      "بسر"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "masyarakat",
+    "engine": "مشارکت",
+    "prpm": [
+      "مشارکت"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sangat",
+    "engine": "ساڠت",
+    "prpm": [
+      "ساڠت"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "antara",
+    "engine": "انتارا",
+    "prpm": [
+      "انتارا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sama",
+    "engine": "سام",
+    "prpm": [
+      "سام"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "melayu",
+    "engine": "ملايو",
+    "prpm": [
+      "ملايو"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "bukan",
+    "engine": "بوکن",
+    "prpm": [
+      "بوکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sahaja",
+    "engine": "سهاج",
+    "prpm": [
+      "سهاج"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "memahami",
+    "engine": "ممهمي",
+    "prpm": [
+      "ممهمي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "surat",
+    "engine": "سورت",
+    "prpm": [
+      "سورت"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "menggunakan",
+    "engine": "مڠݢوناکن",
+    "prpm": [
+      "مڠݢوناکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "itu",
+    "engine": "ايت",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "tetapi",
+    "engine": "تتاڤي",
+    "prpm": [
+      "تتاڤي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sejarah",
+    "engine": "سجاره",
+    "prpm": [
+      "سجاره"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "zakat",
+    "engine": "زکاة",
+    "prpm": [
+      "زکاة"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "memberikan",
+    "engine": "ممبريکن",
+    "prpm": [
+      "ممبريکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mengajar",
+    "engine": "مڠاجر",
+    "prpm": [
+      "مڠاجر"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mudah",
+    "engine": "موده",
+    "prpm": [
+      "موده"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pada",
+    "engine": "ڤد",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "daripada",
+    "engine": "درڤد",
+    "prpm": [
+      "درڤد"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "juga",
+    "engine": "جوݢ",
+    "prpm": [
+      "جوݢ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kepada",
+    "engine": "کڤد",
+    "prpm": [
+      "کڤد"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kemajuan",
+    "engine": "کماجوان",
+    "prpm": [
+      "کماجوان"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "negara",
+    "engine": "نݢارا",
+    "prpm": [
+      "نݢارا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "tinggi",
+    "engine": "تيڠݢي",
+    "prpm": [
+      "تيڠݢي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "membaca",
+    "engine": "ممباچ",
+    "prpm": [
+      "ممباچ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "menyampaikan",
+    "engine": "مڽمڤايکن",
+    "prpm": [
+      "مڽمڤايکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "perlu",
+    "engine": "ڤرلو",
+    "prpm": [
+      "ڤرلو"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "akan",
+    "engine": "اکن",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "datang",
+    "engine": "داتڠ",
+    "prpm": [
+      "داتڠ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "penulisan",
+    "engine": "ڤنوليسن",
+    "prpm": [
+      "ڤنوليسن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "budaya",
+    "engine": "بودايا",
+    "prpm": [
+      "بودايا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kerana",
+    "engine": "کران",
+    "prpm": [
+      "کران"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "lama",
+    "engine": "لاما",
+    "prpm": [
+      "لاما"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "zaman",
+    "engine": "زمان",
+    "prpm": [
+      "زمان"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mereka",
+    "engine": "مريک",
+    "prpm": [
+      "مريک"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mempelajari",
+    "engine": "ممڤلاجري",
+    "prpm": [
+      "ممڤلاجري"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pengajaran",
+    "engine": "ڤڠاجرن",
+    "prpm": [
+      "ڤڠاجرن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "bahasa",
+    "engine": "بهاس",
+    "prpm": [
+      "بهاس"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "arab",
+    "engine": "عرب",
+    "prpm": [
+      "عرب"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "guru",
+    "engine": "ݢورو",
+    "prpm": [
+      "ݢورو"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pemahaman",
+    "engine": "ڤمهمن",
+    "prpm": [
+      "ڤمهمن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "banyak",
+    "engine": "باڽق",
+    "prpm": [
+      "باڽق"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "ditulis",
+    "engine": "دتوليس",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "dia",
+    "engine": "دي",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "rasa",
+    "engine": "راس",
+    "prpm": [
+      "راس"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "cinta",
+    "engine": "چينتا",
+    "prpm": [
+      "چينتا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "dunia",
+    "engine": "دنيا",
+    "prpm": [
+      "دنيا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "menyebabkan",
+    "engine": "مڽببکن",
+    "prpm": [
+      "مڽببکن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "bacaan",
+    "engine": "باچاءن",
+    "prpm": [
+      "باچاءن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "buruk",
+    "engine": "بوروق",
+    "prpm": [
+      "بوروق"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "quran",
+    "engine": "قرءان",
+    "prpm": [
+      "قرءان"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "ada",
+    "engine": "اد",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "orang",
+    "engine": "اورڠ",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "pekerjaan",
+    "engine": "ڤکرجاءن",
+    "prpm": [
+      "ڤکرجاءن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "hanya",
+    "engine": "هاڽ",
+    "prpm": [
+      "هاڽ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "atau",
+    "engine": "اتاو",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "sayang",
+    "engine": "سايڠ",
+    "prpm": [
+      "سايڠ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "ibu",
+    "engine": "ايبو",
+    "prpm": [
+      "ايبو"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "bapa",
+    "engine": "باڤ",
+    "prpm": [
+      "باڤ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "keluarga",
+    "engine": "کلوارݢ",
+    "prpm": [
+      "کلوارݢ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kata",
+    "engine": "کات",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "seorang",
+    "engine": "سأورڠ",
+    "prpm": [
+      "سأورڠ"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pelajar",
+    "engine": "ڤلاجر",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "pekerja",
+    "engine": "ڤکرجا",
+    "prpm": [
+      "ڤکرجا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "semua",
+    "engine": "سموا",
+    "prpm": [
+      "سموا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kaum",
+    "engine": "قوم",
+    "prpm": [
+      "قوم"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "bekerja",
+    "engine": "بکرجا",
+    "prpm": [
+      "بکرجا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "nama",
+    "engine": "نام",
+    "prpm": [
+      "نام"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mengambil",
+    "engine": "مڠمبيل",
+    "prpm": [
+      "مڠمبيل"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "berita",
+    "engine": "بريتا",
+    "prpm": [
+      "بريتا"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "keadaan",
+    "engine": "کأداءن",
+    "prpm": [],
+    "status": "NOENTRY"
+  },
+  {
+    "word": "faham",
+    "engine": "فهم",
+    "prpm": [
+      "فهم"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mengikuti",
+    "engine": "مڠيکوتي",
+    "prpm": [
+      "مڠيکوتي"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pembangunan",
+    "engine": "ڤمباڠونن",
+    "prpm": [
+      "ڤمباڠونن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sains",
+    "engine": "ساءينس",
+    "prpm": [
+      "ساءينس"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kesihatan",
+    "engine": "کصيحتن",
+    "prpm": [
+      "کصيحتن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "jika",
+    "engine": "جک",
+    "prpm": [
+      "جک"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "mata",
+    "engine": "مات",
+    "prpm": [
+      "مات"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "rendah",
+    "engine": "رنده",
+    "prpm": [
+      "رنده"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "penulis",
+    "engine": "ڤنوليس",
+    "prpm": [
+      "ڤنوليس"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sukar",
+    "engine": "سوکر",
+    "prpm": [
+      "سوکر"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "menulis",
+    "engine": "منوليس",
+    "prpm": [
+      "منوليس"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "lemah",
+    "engine": "لمه",
+    "prpm": [
+      "لمه"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sempit",
+    "engine": "سمڤيت",
+    "prpm": [
+      "سمڤيت"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "permainan",
+    "engine": "ڤرماءينن",
+    "prpm": [
+      "ڤرماءينن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kecil",
+    "engine": "کچيل",
+    "prpm": [
+      "کچيل"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "sekolah",
+    "engine": "سکوله",
+    "prpm": [
+      "سکوله"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "pembacaan",
+    "engine": "ڤمباچاءن",
+    "prpm": [
+      "ڤمباچاءن"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "rumah",
+    "engine": "رومه",
+    "prpm": [
+      "رومه"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "buku",
+    "engine": "بوکو",
+    "prpm": [
+      "بوکو"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "matematik",
+    "engine": "ماتماتيک",
+    "prpm": [
+      "ماتماتيک"
+    ],
+    "status": "SAME"
+  },
+  {
+    "word": "kita",
+    "engine": "کيت",
+    "prpm": [
+      "کيت"
+    ],
+    "status": "SAME"
+  }
+]

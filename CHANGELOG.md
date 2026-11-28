@@ -2,6 +2,14 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.4] - 2026-11-28
+
+### Changed
+
+- PRPM@DBP (`https://prpm.dbp.gov.my/`) kini rujukan utama untuk semakan jawi; `kamus.dbp.gov.my` menjadi data historikal.
+- `mempunyai` → `ممڤوڽاءي` mengikut PRPM.
+- `prpm-audit.js` mengabaikan aksara kawalan U+0081 daripada HTML PRPM semasa perbandingan.
+
 ## [1.0.3] - 2026-11-28
 
 ### Added
@@ -22,6 +30,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 - Folder `tools/audit/` dengan 35 skrip audit dan 30 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint DBP/MUIP dan cara guna.
 - `tools/audit-karangan.js` untuk audit karangan `.txt` melalui Playwright; hasil disimpan dalam `tools/visual/`.
+- `tools/audit/prpm-audit.js` — semakan langsung PRPM@DBP sebagai rujukan utama; `npm run audit:prpm`.
 - Skrip npm: `audit:verify`, `audit:local`, `audit:exceptions`.
 
 ### Changed
@@ -66,6 +75,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - UI smoke: 36/36.
 - Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
 
+[1.0.4]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.4
 [1.0.3]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.3
 [1.0.2]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.2
 [1.0.1]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.1
