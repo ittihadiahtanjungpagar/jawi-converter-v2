@@ -11,6 +11,11 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Added
+
+- Folder `tools/audit/` dengan 35 skrip audit dan 30 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint DBP/MUIP dan cara guna.
+- Skrip npm: `audit:verify`, `audit:local`, `audit:exceptions`.
+
 ### Changed
 
 - UI smoke CI ditukar daripada Puppeteer kepada `@playwright/test` + Chromium. `tools/ui-smoke.ci.js` dibuang; `tools/ui-smoke.spec.js`, `playwright.config.js`, dan `tools/serve.js` ditambah. Tiada perubahan pada deliverable. Butiran: `docs/PLAYWRIGHT-MIGRATION.md`.

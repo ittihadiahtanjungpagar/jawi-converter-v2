@@ -1,0 +1,502 @@
+[
+ {
+  "word": "semalam",
+  "engine": "سمالم",
+  "variants": [
+   "سمالم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "esok",
+  "engine": "ايسوق",
+  "variants": [
+   "ايسوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lusa",
+  "engine": "لوسا",
+  "variants": [
+   "لوسا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kelmarin",
+  "engine": "کلمارين",
+  "variants": [
+   "کلمارين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekarang",
+  "engine": "سکارڠ",
+  "variants": [
+   "سکارڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dahulu",
+  "engine": "دهولو",
+  "variants": [
+   "دهولو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "akhir",
+  "engine": "اخير",
+  "variants": [
+   "اخير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "zuhur",
+  "engine": "ظهر",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "senja",
+  "engine": "سنجا",
+  "variants": [
+   "سنجا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "fajar",
+  "engine": "فجر",
+  "variants": [
+   "فجر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "luar",
+  "engine": "لوار",
+  "variants": [
+   "لوار"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hadapan",
+  "engine": "هادڤن",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "tepi",
+  "engine": "تڤي",
+  "variants": [
+   "تڤي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tengah",
+  "engine": "تڠه",
+  "variants": [
+   "تڠه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebelah",
+  "engine": "سبله",
+  "variants": [
+   "سبله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tuan",
+  "engine": "توان",
+  "variants": [
+   "توان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "puan",
+  "engine": "ڤوان",
+  "variants": [
+   "ڤوان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "encik",
+  "engine": "انچيق",
+  "variants": [
+   "انچيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cik",
+  "engine": "چيق",
+  "variants": [
+   "چيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "saudara",
+  "engine": "ساودارا",
+  "variants": [
+   "ساودارا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rakan",
+  "engine": "راکن",
+  "variants": [
+   "راکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jiran",
+  "engine": "جيرن",
+  "variants": [
+   "جيرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tetamu",
+  "engine": "تتامو",
+  "variants": [
+   "تتامو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masyarakat",
+  "engine": "مشارکت",
+  "variants": [
+   "مشاركت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "imam",
+  "engine": "امام",
+  "variants": [
+   "امام"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "khatib",
+  "engine": "خطيب",
+  "variants": [
+   "خطيب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bilal",
+  "engine": "بلال",
+  "variants": [
+   "بلال"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "azan",
+  "engine": "اذان",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "wuduk",
+  "engine": "وضوء",
+  "variants": [
+   "وضوء",
+   "وودوق"
+  ],
+  "status": "MULTI_SAME"
+ },
+ {
+  "word": "solat",
+  "engine": "صلاة",
+  "variants": [
+   "صلاة"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rukuk",
+  "engine": "رکوع",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "sujud",
+  "engine": "سوجود",
+  "variants": [
+   "سوجود"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tahajud",
+  "engine": "تهجد",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "tarawih",
+  "engine": "تراويح",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "syawal",
+  "engine": "شوال",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "ramadan",
+  "engine": "رمضان",
+  "variants": [
+   "رمضان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "aidilfitri",
+  "engine": "عيد الفطري",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "aqiqah",
+  "engine": "عقيقة",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "kenduri",
+  "engine": "کندوري",
+  "variants": [
+   "کندوري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tahlil",
+  "engine": "تهليل",
+  "variants": [
+   "تهليل",
+   "تحليل"
+  ],
+  "status": "MULTI_SAME"
+ },
+ {
+  "word": "yasin",
+  "engine": "يس",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "surah",
+  "engine": "سورة",
+  "variants": [
+   "سورة"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "syariat",
+  "engine": "شريعة",
+  "variants": [
+   "شريعة"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "fatwa",
+  "engine": "فتوى",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "hadis",
+  "engine": "حديث",
+  "variants": [
+   "حديث"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sunnah",
+  "engine": "سنة",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "quran",
+  "engine": "قرءان",
+  "variants": [
+   "قرءان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kitab",
+  "engine": "کتاب",
+  "variants": [
+   "کتاب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "projek",
+  "engine": "ڤروجيک",
+  "variants": [
+   "ڤروجيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "elektrik",
+  "engine": "ايليکتريک",
+  "variants": [
+   "ايليکتريک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "atom",
+  "engine": "اتوم",
+  "variants": [
+   "اتوم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kimia",
+  "engine": "کيميا",
+  "variants": [
+   "کيميا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "fizik",
+  "engine": "فيزيک",
+  "variants": [
+   "فيزيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "biologi",
+  "engine": "بيولوݢي",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "matematik",
+  "engine": "ماتماتيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "geografi",
+  "engine": "ݢيوݢرافي",
+  "variants": [
+   "ݢيوݢرافي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seni",
+  "engine": "سني",
+  "variants": [
+   "سني"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "muzik",
+  "engine": "موزيک",
+  "variants": [
+   "موزيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "filem",
+  "engine": "فيلم",
+  "variants": [
+   "فيلم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "drama",
+  "engine": "دراما",
+  "variants": [
+   "دراما"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "teater",
+  "engine": "تياتر",
+  "variants": [
+   "تياتر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sains",
+  "engine": "ساءينس",
+  "variants": [
+   "ساءين‌س"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "teknologi",
+  "engine": "تيکنولوݢي",
+  "variants": [
+   "تيکنولوݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "komunikasi",
+  "engine": "کومونيکاسي",
+  "variants": [
+   "کومونيکاسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "informasi",
+  "engine": "اينفورماسي",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "digital",
+  "engine": "ديݢيتل",
+  "variants": [
+   "ديڬيتل"
+  ],
+  "status": "SAME"
+ }
+]

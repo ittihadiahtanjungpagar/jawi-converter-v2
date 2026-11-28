@@ -1,0 +1,2426 @@
+[
+  {
+    "word": "bapa",
+    "engine": "باڤ",
+    "dbp": "باڤ",
+    "first": {
+      "rumi": "bapa",
+      "jawi": "باڤ"
+    }
+  },
+  {
+    "word": "nama",
+    "engine": "نام",
+    "dbp": "نام",
+    "first": {
+      "rumi": "nama",
+      "jawi": "نام"
+    }
+  },
+  {
+    "word": "mata",
+    "engine": "مات",
+    "dbp": "مات",
+    "first": {
+      "rumi": "mata",
+      "jawi": "مات"
+    }
+  },
+  {
+    "word": "kata",
+    "engine": "کات",
+    "dbp": "كات",
+    "first": {
+      "rumi": "kata",
+      "jawi": "كات"
+    }
+  },
+  {
+    "word": "saya",
+    "engine": "ساي",
+    "dbp": "ساي",
+    "first": {
+      "rumi": "saya",
+      "jawi": "ساي"
+    }
+  },
+  {
+    "word": "cuba",
+    "engine": "چوبا",
+    "dbp": "کيوبا",
+    "first": {
+      "rumi": "Cuba",
+      "jawi": "کيوبا"
+    }
+  },
+  {
+    "word": "sekolah",
+    "engine": "سکوله",
+    "dbp": "سکوله",
+    "first": {
+      "rumi": "sekolah",
+      "jawi": "سکوله"
+    }
+  },
+  {
+    "word": "buku",
+    "engine": "بوکو",
+    "dbp": "بوكو",
+    "first": {
+      "rumi": "buku",
+      "jawi": "بوكو"
+    }
+  },
+  {
+    "word": "guru",
+    "engine": "ݢورو",
+    "dbp": "ݢورو",
+    "first": {
+      "rumi": "guru",
+      "jawi": "ݢورو"
+    }
+  },
+  {
+    "word": "rumah",
+    "engine": "رومه",
+    "dbp": "رومه",
+    "first": {
+      "rumi": "rumah",
+      "jawi": "رومه"
+    }
+  },
+  {
+    "word": "makan",
+    "engine": "ماکن",
+    "dbp": "ماكن",
+    "first": {
+      "rumi": "makan",
+      "jawi": "ماكن"
+    }
+  },
+  {
+    "word": "orang",
+    "engine": "اورڠ",
+    "dbp": "اورڠ",
+    "first": {
+      "rumi": "orang",
+      "jawi": "اورڠ"
+    }
+  },
+  {
+    "word": "datang",
+    "engine": "داتڠ",
+    "dbp": "داتڠ",
+    "first": {
+      "rumi": "datang",
+      "jawi": "داتڠ"
+    }
+  },
+  {
+    "word": "selamat",
+    "engine": "سلامت",
+    "dbp": "سلامت",
+    "first": {
+      "rumi": "selamat",
+      "jawi": "سلامت"
+    }
+  },
+  {
+    "word": "dunia",
+    "engine": "دنيا",
+    "dbp": "دنيا",
+    "first": {
+      "rumi": "dunia",
+      "jawi": "دنيا"
+    }
+  },
+  {
+    "word": "hanya",
+    "engine": "هاڽ",
+    "dbp": "هاڽ",
+    "first": {
+      "rumi": "hanya",
+      "jawi": "هاڽ"
+    }
+  },
+  {
+    "word": "raja",
+    "engine": "راج",
+    "dbp": "راج",
+    "first": {
+      "rumi": "raja",
+      "jawi": "راج"
+    }
+  },
+  {
+    "word": "raya",
+    "engine": "راي",
+    "dbp": "راي",
+    "first": {
+      "rumi": "raya",
+      "jawi": "راي"
+    }
+  },
+  {
+    "word": "baca",
+    "engine": "باچ",
+    "dbp": "باچ",
+    "first": {
+      "rumi": "baca",
+      "jawi": "باچ"
+    }
+  },
+  {
+    "word": "rasa",
+    "engine": "راس",
+    "dbp": "راس",
+    "first": {
+      "rumi": "rasa",
+      "jawi": "راس"
+    }
+  },
+  {
+    "word": "sapa",
+    "engine": "ساڤ",
+    "dbp": "ساڤ",
+    "first": {
+      "rumi": "sapa",
+      "jawi": "ساڤ"
+    }
+  },
+  {
+    "word": "raba",
+    "engine": "راب",
+    "dbp": "راب",
+    "first": {
+      "rumi": "raba",
+      "jawi": "راب"
+    }
+  },
+  {
+    "word": "mana",
+    "engine": "مان",
+    "dbp": "مان",
+    "first": {
+      "rumi": "mana",
+      "jawi": "مان"
+    }
+  },
+  {
+    "word": "sama",
+    "engine": "سام",
+    "dbp": "سام",
+    "first": {
+      "rumi": "sama",
+      "jawi": "سام"
+    }
+  },
+  {
+    "word": "baka",
+    "engine": "باک",
+    "dbp": "باک",
+    "first": {
+      "rumi": "baka",
+      "jawi": "باک"
+    }
+  },
+  {
+    "word": "raga",
+    "engine": "راݢ",
+    "dbp": "راݢ",
+    "first": {
+      "rumi": "raga",
+      "jawi": "راݢ"
+    }
+  },
+  {
+    "word": "neraka",
+    "engine": "نراک",
+    "dbp": "نراک",
+    "first": {
+      "rumi": "neraka",
+      "jawi": "نراک"
+    }
+  },
+  {
+    "word": "ramai",
+    "engine": "راماي",
+    "dbp": "راماي",
+    "first": {
+      "rumi": "ramai",
+      "jawi": "راماي"
+    }
+  },
+  {
+    "word": "pulau",
+    "engine": "ڤولاو",
+    "dbp": "ڤولاو",
+    "first": {
+      "rumi": "pulau",
+      "jawi": "ڤولاو"
+    }
+  },
+  {
+    "word": "ibu",
+    "engine": "ايبو",
+    "dbp": "ايبو",
+    "first": {
+      "rumi": "ibu",
+      "jawi": "ايبو"
+    }
+  },
+  {
+    "word": "ubi",
+    "engine": "اوبي",
+    "dbp": "اوبي",
+    "first": {
+      "rumi": "ubi",
+      "jawi": "اوبي"
+    }
+  },
+  {
+    "word": "ekor",
+    "engine": "ايکور",
+    "dbp": "ايکور",
+    "first": {
+      "rumi": "ekor",
+      "jawi": "ايکور"
+    }
+  },
+  {
+    "word": "obor",
+    "engine": "اوبور",
+    "dbp": "اوبور",
+    "first": {
+      "rumi": "obor",
+      "jawi": "اوبور"
+    }
+  },
+  {
+    "word": "sempit",
+    "engine": "سمڤيت",
+    "dbp": "سمڤيت",
+    "first": {
+      "rumi": "sempit",
+      "jawi": "سمڤيت"
+    }
+  },
+  {
+    "word": "hampir",
+    "engine": "همڤير",
+    "dbp": "همڤير",
+    "first": {
+      "rumi": "hampir",
+      "jawi": "همڤير"
+    }
+  },
+  {
+    "word": "kiri",
+    "engine": "کيري",
+    "dbp": "کيري",
+    "first": {
+      "rumi": "kiri",
+      "jawi": "کيري"
+    }
+  },
+  {
+    "word": "biru",
+    "engine": "بيرو",
+    "dbp": "بيرو",
+    "first": {
+      "rumi": "biru",
+      "jawi": "بيرو"
+    }
+  },
+  {
+    "word": "soto",
+    "engine": "سوتو",
+    "dbp": "سوتو",
+    "first": {
+      "rumi": "soto",
+      "jawi": "سوتو"
+    }
+  },
+  {
+    "word": "sate",
+    "engine": "ساتي",
+    "dbp": "ساتي",
+    "first": {
+      "rumi": "sate",
+      "jawi": "ساتي"
+    }
+  },
+  {
+    "word": "empat",
+    "engine": "امڤت",
+    "dbp": "امڤت",
+    "first": {
+      "rumi": "empat",
+      "jawi": "امڤت"
+    }
+  },
+  {
+    "word": "abu",
+    "engine": "ابو",
+    "dbp": "ابو",
+    "first": {
+      "rumi": "abu",
+      "jawi": "ابو"
+    }
+  },
+  {
+    "word": "sampan",
+    "engine": "سمڤن",
+    "dbp": "سمڤن",
+    "first": {
+      "rumi": "sampan",
+      "jawi": "سمڤن"
+    }
+  },
+  {
+    "word": "wang",
+    "engine": "واڠ",
+    "dbp": "واڠ",
+    "first": {
+      "rumi": "wang",
+      "jawi": "واڠ"
+    }
+  },
+  {
+    "word": "dewan",
+    "engine": "ديوان",
+    "dbp": "ديوان",
+    "first": {
+      "rumi": "dewan",
+      "jawi": "ديوان"
+    }
+  },
+  {
+    "word": "mewah",
+    "engine": "ميواه",
+    "dbp": "ميواه",
+    "first": {
+      "rumi": "mewah",
+      "jawi": "ميواه"
+    }
+  },
+  {
+    "word": "tewas",
+    "engine": "تيواس",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "tengok",
+    "engine": "تيڠوق",
+    "dbp": "تيڠوق",
+    "first": {
+      "rumi": "tengok",
+      "jawi": "تيڠوق"
+    }
+  },
+  {
+    "word": "tiga",
+    "engine": "تيݢ",
+    "dbp": "تيݢ",
+    "first": {
+      "rumi": "tiga",
+      "jawi": "تيݢ"
+    }
+  },
+  {
+    "word": "kita",
+    "engine": "کيت",
+    "dbp": "کيت",
+    "first": {
+      "rumi": "kita",
+      "jawi": "کيت"
+    }
+  },
+  {
+    "word": "mereka",
+    "engine": "مريک",
+    "dbp": "مريک",
+    "first": {
+      "rumi": "mereka",
+      "jawi": "مريک"
+    }
+  },
+  {
+    "word": "jika",
+    "engine": "جک",
+    "dbp": "جک",
+    "first": {
+      "rumi": "jika",
+      "jawi": "جک"
+    }
+  },
+  {
+    "word": "juga",
+    "engine": "جوݢ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "pada",
+    "engine": "ڤد",
+    "dbp": "ڤادا",
+    "first": {
+      "rumi": "Pada Kata Entri paladium Papar Entri // Function to show login alert for unauthenticated users function showLoginAlert() { Swal.fire({ title: 'Akses Terhad', text: 'Anda perlu log masuk untuk melihat maklumat kamus ini.', icon: 'warning', confirmButtonText: 'Log Masuk', cancelButtonText: 'Batal', showCancelButton: true, reverseButtons: true, customClass: { popup: 'swal-custom-popup', title: 'swal-custom-title', content: 'swal-custom-content', confirmButton: 'swal2-cancel', cancelButton: 'swal2-secondary' } }).then((result) => { if (result.isConfirmed) { window.location.href = 'https://kamus.dbp.gov.my/login'; } }); } pada",
+      "jawi": "ڤد"
+    }
+  },
+  {
+    "word": "suka",
+    "engine": "سوک",
+    "dbp": "سوک",
+    "first": {
+      "rumi": "suka",
+      "jawi": "سوک"
+    }
+  },
+  {
+    "word": "lima",
+    "engine": "ليم",
+    "dbp": "ليما",
+    "first": {
+      "rumi": "LIMA",
+      "jawi": "ليما"
+    }
+  },
+  {
+    "word": "ini",
+    "engine": "اين",
+    "dbp": "اين",
+    "first": {
+      "rumi": "ini",
+      "jawi": "اين"
+    }
+  },
+  {
+    "word": "itu",
+    "engine": "ايت",
+    "dbp": null,
+    "first": {
+      "rumi": "ITU Kata Entri International Telecommunication Union (Kesatuan Telekomunikasi Antarabangsa). ITU diasaskan pada tahun 1865 dan menjadi agensi PBB pada tahun 1947, yang bertanggungjawab dalam menetapkan piawaian dalam bidang telekomunikasi Papar Entri // Function to show login alert for unauthenticated users function showLoginAlert() { Swal.fire({ title: 'Akses Terhad', text: 'Anda perlu log masuk untuk melihat maklumat kamus ini.', icon: 'warning', confirmButtonText: 'Log Masuk', cancelButtonText: 'Batal', showCancelButton: true, reverseButtons: true, customClass: { popup: 'swal-custom-popup', title: 'swal-custom-title', content: 'swal-custom-content', confirmButton: 'swal2-cancel', cancelButton: 'swal2-secondary' } }).then((result) => { if (result.isConfirmed) { window.location.href = 'https://kamus.dbp.gov.my/login'; } }); } itu",
+      "jawi": "ايت"
+    }
+  },
+  {
+    "word": "dan",
+    "engine": "دان",
+    "dbp": "دان",
+    "first": {
+      "rumi": "dan",
+      "jawi": "دان"
+    }
+  },
+  {
+    "word": "ada",
+    "engine": "اد",
+    "dbp": "اد",
+    "first": {
+      "rumi": "ada",
+      "jawi": "اد"
+    }
+  },
+  {
+    "word": "membaca",
+    "engine": "ممباچ",
+    "dbp": "ممباچ",
+    "first": {
+      "rumi": "membaca",
+      "jawi": "ممباچ"
+    }
+  },
+  {
+    "word": "makanan",
+    "engine": "ماکنن",
+    "dbp": "ماكنن",
+    "first": {
+      "rumi": "makanan",
+      "jawi": "ماكنن"
+    }
+  },
+  {
+    "word": "keempat",
+    "engine": "کأمڤت",
+    "dbp": "کأمڤت",
+    "first": {
+      "rumi": "keempat",
+      "jawi": "کأمڤت"
+    }
+  },
+  {
+    "word": "nasi",
+    "engine": "ناسي",
+    "dbp": "ناسي",
+    "first": {
+      "rumi": "nasi",
+      "jawi": "ناسي"
+    }
+  },
+  {
+    "word": "teh",
+    "engine": "تيه",
+    "dbp": "تيه",
+    "first": {
+      "rumi": "teh",
+      "jawi": "تيه"
+    }
+  },
+  {
+    "word": "lemak",
+    "engine": "لمق",
+    "dbp": "لمق",
+    "first": {
+      "rumi": "lemak",
+      "jawi": "لمق"
+    }
+  },
+  {
+    "word": "minum",
+    "engine": "مينوم",
+    "dbp": "مينوم",
+    "first": {
+      "rumi": "minum",
+      "jawi": "مينوم"
+    }
+  },
+  {
+    "word": "tarik",
+    "engine": "تاريق",
+    "dbp": "تاريق",
+    "first": {
+      "rumi": "tarik",
+      "jawi": "تاريق"
+    }
+  },
+  {
+    "word": "banyak",
+    "engine": "باڽق",
+    "dbp": "باڽق",
+    "first": {
+      "rumi": "banyak",
+      "jawi": "باڽق"
+    }
+  },
+  {
+    "word": "tidak",
+    "engine": "تيدق",
+    "dbp": "تيدق",
+    "first": {
+      "rumi": "tidak",
+      "jawi": "تيدق"
+    }
+  },
+  {
+    "word": "rumahnya",
+    "engine": "رومهڽ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "membacakan",
+    "engine": "ممباچاکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "pelajar",
+    "engine": "ڤلاجر",
+    "dbp": "ڤلاجر",
+    "first": {
+      "rumi": "pelajar",
+      "jawi": "ڤلاجر"
+    }
+  },
+  {
+    "word": "seorang",
+    "engine": "سأورڠ",
+    "dbp": "سأورڠ",
+    "first": {
+      "rumi": "seorang",
+      "jawi": "سأورڠ"
+    }
+  },
+  {
+    "word": "keadaan",
+    "engine": "کأداءن",
+    "dbp": "کأداءن",
+    "first": {
+      "rumi": "keadaan",
+      "jawi": "کأداءن"
+    }
+  },
+  {
+    "word": "bermain",
+    "engine": "برماءين",
+    "dbp": "برماءين",
+    "first": {
+      "rumi": "bermain",
+      "jawi": "برماءين"
+    }
+  },
+  {
+    "word": "malaysia",
+    "engine": "مليسيا",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "melayu",
+    "engine": "ملايو",
+    "dbp": "ملايو",
+    "first": {
+      "rumi": "Melayu",
+      "jawi": "ملايو"
+    }
+  },
+  {
+    "word": "pergi",
+    "engine": "ڤرݢي",
+    "dbp": "ڤرڬي",
+    "first": {
+      "rumi": "pergi",
+      "jawi": "ڤرڬي"
+    }
+  },
+  {
+    "word": "belajar",
+    "engine": "بلاجر",
+    "dbp": "بلاجر",
+    "first": {
+      "rumi": "belajar",
+      "jawi": "بلاجر"
+    }
+  },
+  {
+    "word": "menulis",
+    "engine": "منوليس",
+    "dbp": "منوليس",
+    "first": {
+      "rumi": "menulis",
+      "jawi": "منوليس"
+    }
+  },
+  {
+    "word": "mengambil",
+    "engine": "مڠمبيل",
+    "dbp": "مڠمبيل",
+    "first": {
+      "rumi": "mengambil",
+      "jawi": "مڠمبيل"
+    }
+  },
+  {
+    "word": "bertanya",
+    "engine": "برتاڽ",
+    "dbp": "برتاڽ",
+    "first": {
+      "rumi": "bertanya",
+      "jawi": "برتاڽ"
+    }
+  },
+  {
+    "word": "kerajaan",
+    "engine": "کراجاءن",
+    "dbp": "کراجاءن",
+    "first": {
+      "rumi": "kerajaan",
+      "jawi": "کراجاءن"
+    }
+  },
+  {
+    "word": "pembacaan",
+    "engine": "ڤمباچاءن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "dibaca",
+    "engine": "دباچ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "terbaca",
+    "engine": "ترباچ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "bacaan",
+    "engine": "باچاءن",
+    "dbp": "باچاءن",
+    "first": {
+      "rumi": "bacaan",
+      "jawi": "باچاءن"
+    }
+  },
+  {
+    "word": "penulis",
+    "engine": "ڤنوليس",
+    "dbp": "ڤنوليس",
+    "first": {
+      "rumi": "penulis",
+      "jawi": "ڤنوليس"
+    }
+  },
+  {
+    "word": "penulisan",
+    "engine": "ڤناوليسن",
+    "dbp": "ڤنوليسن",
+    "first": {
+      "rumi": "penulisan",
+      "jawi": "ڤنوليسن"
+    }
+  },
+  {
+    "word": "tulisan",
+    "engine": "توليسن",
+    "dbp": "توليسن",
+    "first": {
+      "rumi": "tulisan",
+      "jawi": "توليسن"
+    }
+  },
+  {
+    "word": "ditulis",
+    "engine": "دتوليس",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "tertulis",
+    "engine": "ترتوليس",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mengajar",
+    "engine": "مڠجر",
+    "dbp": "مڠاجر",
+    "first": {
+      "rumi": "mengajar",
+      "jawi": "مڠاجر"
+    }
+  },
+  {
+    "word": "pengajaran",
+    "engine": "ڤڠاجرن",
+    "dbp": "ڤڠاجرن",
+    "first": {
+      "rumi": "pengajaran",
+      "jawi": "ڤڠاجرن"
+    }
+  },
+  {
+    "word": "sekolahnya",
+    "engine": "سکولهڽ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "pemerintah",
+    "engine": "ڤمرينته",
+    "dbp": "ڤمرينته",
+    "first": {
+      "rumi": "pemerintah",
+      "jawi": "ڤمرينته"
+    }
+  },
+  {
+    "word": "pemerintahan",
+    "engine": "ڤمرينتهن",
+    "dbp": "ڤمرينتهن",
+    "first": {
+      "rumi": "pemerintahan",
+      "jawi": "ڤمرينتهن"
+    }
+  },
+  {
+    "word": "memerintah",
+    "engine": "ممرينته",
+    "dbp": "ممرينته",
+    "first": {
+      "rumi": "memerintah",
+      "jawi": "ممرينته"
+    }
+  },
+  {
+    "word": "berita",
+    "engine": "برايتا",
+    "dbp": "بريتا",
+    "first": {
+      "rumi": "berita",
+      "jawi": "بريتا"
+    }
+  },
+  {
+    "word": "khabar",
+    "engine": "خابر",
+    "dbp": "خبر",
+    "first": {
+      "rumi": "khabar",
+      "jawi": "خبر"
+    }
+  },
+  {
+    "word": "akhbar",
+    "engine": "اخبر",
+    "dbp": "اخبار",
+    "first": {
+      "rumi": "akhbar",
+      "jawi": "اخبار"
+    }
+  },
+  {
+    "word": "masyarakat",
+    "engine": "ماشاراکت",
+    "dbp": "مشاركت",
+    "first": {
+      "rumi": "masyarakat",
+      "jawi": "مشاركت"
+    }
+  },
+  {
+    "word": "keadaannya",
+    "engine": "کأدانڽ",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "kewangan",
+    "engine": "کواڠن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "kemajuan",
+    "engine": "کماجوءن",
+    "dbp": "كماجوان",
+    "first": {
+      "rumi": "kemajuan",
+      "jawi": "كماجوان"
+    }
+  },
+  {
+    "word": "pembangunan",
+    "engine": "ڤمباڠونن",
+    "dbp": "ڤمباڠونن",
+    "first": {
+      "rumi": "pembangunan",
+      "jawi": "ڤمباڠونن"
+    }
+  },
+  {
+    "word": "membangun",
+    "engine": "ممباڠون",
+    "dbp": "ممباڠون",
+    "first": {
+      "rumi": "membangun",
+      "jawi": "ممباڠون"
+    }
+  },
+  {
+    "word": "bangunan",
+    "engine": "باڠونن",
+    "dbp": "باڠونن",
+    "first": {
+      "rumi": "bangunan",
+      "jawi": "باڠونن"
+    }
+  },
+  {
+    "word": "pekerja",
+    "engine": "ڤکرجا",
+    "dbp": "ڤکرجا",
+    "first": {
+      "rumi": "pekerja",
+      "jawi": "ڤکرجا"
+    }
+  },
+  {
+    "word": "pekerjaan",
+    "engine": "ڤکرجاءن",
+    "dbp": "ڤكرجاءن",
+    "first": {
+      "rumi": "pekerjaan",
+      "jawi": "ڤكرجاءن"
+    }
+  },
+  {
+    "word": "bekerja",
+    "engine": "بکرجا",
+    "dbp": "بکرجا",
+    "first": {
+      "rumi": "bekerja",
+      "jawi": "بکرجا"
+    }
+  },
+  {
+    "word": "permainan",
+    "engine": "ڤرماءينن",
+    "dbp": "ڤرماءينن",
+    "first": {
+      "rumi": "permainan",
+      "jawi": "ڤرماءينن"
+    }
+  },
+  {
+    "word": "mainan",
+    "engine": "ماءينن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "minuman",
+    "engine": "مينومن",
+    "dbp": "مينومن",
+    "first": {
+      "rumi": "minuman",
+      "jawi": "مينومن"
+    }
+  },
+  {
+    "word": "masakan",
+    "engine": "ماساکن",
+    "dbp": "ماساکن",
+    "first": {
+      "rumi": "masakan",
+      "jawi": "ماساکن"
+    }
+  },
+  {
+    "word": "memasak",
+    "engine": "مماسق",
+    "dbp": "مماسق",
+    "first": {
+      "rumi": "memasak",
+      "jawi": "مماسق"
+    }
+  },
+  {
+    "word": "jualan",
+    "engine": "جوالن",
+    "dbp": "جوالن",
+    "first": {
+      "rumi": "jualan",
+      "jawi": "جوالن"
+    }
+  },
+  {
+    "word": "menjual",
+    "engine": "منجوال",
+    "dbp": "منجوال",
+    "first": {
+      "rumi": "menjual",
+      "jawi": "منجوال"
+    }
+  },
+  {
+    "word": "penjual",
+    "engine": "ڤنجوال",
+    "dbp": "ڤنجوال",
+    "first": {
+      "rumi": "penjual",
+      "jawi": "ڤنجوال"
+    }
+  },
+  {
+    "word": "membeli",
+    "engine": "ممبلي",
+    "dbp": "ممبلي",
+    "first": {
+      "rumi": "membeli",
+      "jawi": "ممبلي"
+    }
+  },
+  {
+    "word": "pembeli",
+    "engine": "ڤمبلي",
+    "dbp": "ڤمبلي",
+    "first": {
+      "rumi": "pembeli",
+      "jawi": "ڤمبلي"
+    }
+  },
+  {
+    "word": "surat",
+    "engine": "سورت",
+    "dbp": "سورت",
+    "first": {
+      "rumi": "surat",
+      "jawi": "سورت"
+    }
+  },
+  {
+    "word": "suratkhabar",
+    "engine": "سورتخابر",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "komputer",
+    "engine": "کومڤوتر",
+    "dbp": "کومڤوتر",
+    "first": {
+      "rumi": "komputer",
+      "jawi": "کومڤوتر"
+    }
+  },
+  {
+    "word": "telefon",
+    "engine": "تيليفون",
+    "dbp": "تيليفون",
+    "first": {
+      "rumi": "telefon",
+      "jawi": "تيليفون"
+    }
+  },
+  {
+    "word": "televisyen",
+    "engine": "تيليۏيشين",
+    "dbp": "تيليۏيشن",
+    "first": {
+      "rumi": "televisyen",
+      "jawi": "تيليۏيشن"
+    }
+  },
+  {
+    "word": "radio",
+    "engine": "راديو",
+    "dbp": "راديو",
+    "first": {
+      "rumi": "radio",
+      "jawi": "راديو"
+    }
+  },
+  {
+    "word": "internet",
+    "engine": "اينترنت",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "bahasa",
+    "engine": "بهاس",
+    "dbp": "بهاس",
+    "first": {
+      "rumi": "bahasa",
+      "jawi": "بهاس"
+    }
+  },
+  {
+    "word": "budaya",
+    "engine": "بودايا",
+    "dbp": "بودايا",
+    "first": {
+      "rumi": "budaya",
+      "jawi": "بودايا"
+    }
+  },
+  {
+    "word": "sejarah",
+    "engine": "سيجاره",
+    "dbp": "سجاره",
+    "first": {
+      "rumi": "sejarah",
+      "jawi": "سجاره"
+    }
+  },
+  {
+    "word": "sains",
+    "engine": "ساءينس",
+    "dbp": "ساءين‌س",
+    "first": {
+      "rumi": "sains",
+      "jawi": "ساءين‌س"
+    }
+  },
+  {
+    "word": "matematik",
+    "engine": "ماتيماتيک",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "negara",
+    "engine": "نݢارا",
+    "dbp": "نڬارا",
+    "first": {
+      "rumi": "negara",
+      "jawi": "نڬارا"
+    }
+  },
+  {
+    "word": "indonesia",
+    "engine": "ايندونيسيا",
+    "dbp": "ايندونيسيا",
+    "first": {
+      "rumi": "Indonesia",
+      "jawi": "ايندونيسيا"
+    }
+  },
+  {
+    "word": "singapura",
+    "engine": "سيڠاڤورا",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "thailand",
+    "engine": "ثايلند",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "china",
+    "engine": "چينا",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "india",
+    "engine": "اينديا",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "arab",
+    "engine": "ارب",
+    "dbp": "عرب",
+    "first": {
+      "rumi": "Arab",
+      "jawi": "عرب"
+    }
+  },
+  {
+    "word": "inggeris",
+    "engine": "ايڠݢيريس",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "cina",
+    "engine": "چينا",
+    "dbp": "چينا",
+    "first": {
+      "rumi": "Cina",
+      "jawi": "چينا"
+    }
+  },
+  {
+    "word": "manusia",
+    "engine": "مانوسيا",
+    "dbp": "ماءنسي",
+    "first": {
+      "rumi": "manusia",
+      "jawi": "ماءنسي"
+    }
+  },
+  {
+    "word": "lelaki",
+    "engine": "للقي",
+    "dbp": "للاكي",
+    "first": {
+      "rumi": "lelaki",
+      "jawi": "للاكي"
+    }
+  },
+  {
+    "word": "perempuan",
+    "engine": "ڤرمڤوءن",
+    "dbp": "ڤرمڤوان",
+    "first": {
+      "rumi": "perempuan",
+      "jawi": "ڤرمڤوان"
+    }
+  },
+  {
+    "word": "kanak-kanak",
+    "engine": "kanak-kanak",
+    "dbp": "كانق ٢",
+    "first": {
+      "rumi": "kanak-kanak",
+      "jawi": "كانق ٢"
+    }
+  },
+  {
+    "word": "adik",
+    "engine": "اديق",
+    "dbp": "اديق",
+    "first": {
+      "rumi": "adik",
+      "jawi": "اديق"
+    }
+  },
+  {
+    "word": "abang",
+    "engine": "ابڠ",
+    "dbp": "ابڠ",
+    "first": {
+      "rumi": "abang",
+      "jawi": "ابڠ"
+    }
+  },
+  {
+    "word": "kakak",
+    "engine": "کاکق",
+    "dbp": "كاكق",
+    "first": {
+      "rumi": "kakak",
+      "jawi": "كاكق"
+    }
+  },
+  {
+    "word": "keluarga",
+    "engine": "کلورݢا",
+    "dbp": "کلوارݢ",
+    "first": {
+      "rumi": "keluarga",
+      "jawi": "کلوارݢ"
+    }
+  },
+  {
+    "word": "kampung",
+    "engine": "کمڤوڠ",
+    "dbp": "كامڤوڠ",
+    "first": {
+      "rumi": "kampung",
+      "jawi": "كامڤوڠ"
+    }
+  },
+  {
+    "word": "bandar",
+    "engine": "بندر",
+    "dbp": "باندر",
+    "first": {
+      "rumi": "bandar",
+      "jawi": "باندر"
+    }
+  },
+  {
+    "word": "jalan",
+    "engine": "جالن",
+    "dbp": "جالن",
+    "first": {
+      "rumi": "jalan",
+      "jawi": "جالن"
+    }
+  },
+  {
+    "word": "kereta",
+    "engine": "کرتا",
+    "dbp": "کريتا",
+    "first": {
+      "rumi": "kereta",
+      "jawi": "کريتا"
+    }
+  },
+  {
+    "word": "basikal",
+    "engine": "باسيکل",
+    "dbp": "باسيكل",
+    "first": {
+      "rumi": "basikal",
+      "jawi": "باسيكل"
+    }
+  },
+  {
+    "word": "kapal",
+    "engine": "کاڤل",
+    "dbp": "كاڤل",
+    "first": {
+      "rumi": "kapal",
+      "jawi": "كاڤل"
+    }
+  },
+  {
+    "word": "terbang",
+    "engine": "تربڠ",
+    "dbp": "تربڠ",
+    "first": {
+      "rumi": "terbang",
+      "jawi": "تربڠ"
+    }
+  },
+  {
+    "word": "pakaian",
+    "engine": "ڤاکايءن",
+    "dbp": "ڤاكاين",
+    "first": {
+      "rumi": "pakaian",
+      "jawi": "ڤاكاين"
+    }
+  },
+  {
+    "word": "baju",
+    "engine": "باجو",
+    "dbp": "باجو",
+    "first": {
+      "rumi": "baju",
+      "jawi": "باجو"
+    }
+  },
+  {
+    "word": "seluar",
+    "engine": "سلوار",
+    "dbp": "سلوار",
+    "first": {
+      "rumi": "seluar",
+      "jawi": "سلوار"
+    }
+  },
+  {
+    "word": "kasut",
+    "engine": "کاسوت",
+    "dbp": "كاسوت",
+    "first": {
+      "rumi": "kasut",
+      "jawi": "كاسوت"
+    }
+  },
+  {
+    "word": "warna",
+    "engine": "ورن",
+    "dbp": "ورنا",
+    "first": {
+      "rumi": "warna",
+      "jawi": "ورنا"
+    }
+  },
+  {
+    "word": "merah",
+    "engine": "مره",
+    "dbp": "مره",
+    "first": {
+      "rumi": "merah",
+      "jawi": "مره"
+    }
+  },
+  {
+    "word": "hijau",
+    "engine": "هيجاو",
+    "dbp": "هيجاو",
+    "first": {
+      "rumi": "hijau",
+      "jawi": "هيجاو"
+    }
+  },
+  {
+    "word": "kuning",
+    "engine": "کونيڠ",
+    "dbp": "کونيڠ",
+    "first": {
+      "rumi": "kuning",
+      "jawi": "کونيڠ"
+    }
+  },
+  {
+    "word": "hitam",
+    "engine": "هيتم",
+    "dbp": "هيتم",
+    "first": {
+      "rumi": "hitam",
+      "jawi": "هيتم"
+    }
+  },
+  {
+    "word": "putih",
+    "engine": "ڤوتيه",
+    "dbp": "ڤوتيه",
+    "first": {
+      "rumi": "putih",
+      "jawi": "ڤوتيه"
+    }
+  },
+  {
+    "word": "besar",
+    "engine": "بسر",
+    "dbp": "بسر",
+    "first": {
+      "rumi": "besar",
+      "jawi": "بسر"
+    }
+  },
+  {
+    "word": "kecil",
+    "engine": "کچيل",
+    "dbp": "کچيل",
+    "first": {
+      "rumi": "kecil",
+      "jawi": "کچيل"
+    }
+  },
+  {
+    "word": "tinggi",
+    "engine": "تيڠݢي",
+    "dbp": "تيڠݢي",
+    "first": {
+      "rumi": "tinggi",
+      "jawi": "تيڠݢي"
+    }
+  },
+  {
+    "word": "rendah",
+    "engine": "رنده",
+    "dbp": "رنده",
+    "first": {
+      "rumi": "rendah",
+      "jawi": "رنده"
+    }
+  },
+  {
+    "word": "panjang",
+    "engine": "ڤنجڠ",
+    "dbp": "ڤنجڠ",
+    "first": {
+      "rumi": "panjang",
+      "jawi": "ڤنجڠ"
+    }
+  },
+  {
+    "word": "pendek",
+    "engine": "ڤندق",
+    "dbp": "ڤينديق",
+    "first": {
+      "rumi": "pendek",
+      "jawi": "ڤينديق"
+    }
+  },
+  {
+    "word": "cepat",
+    "engine": "چڤت",
+    "dbp": "چڤت",
+    "first": {
+      "rumi": "cepat",
+      "jawi": "چڤت"
+    }
+  },
+  {
+    "word": "lambat",
+    "engine": "لمبت",
+    "dbp": "لمبت",
+    "first": {
+      "rumi": "lambat",
+      "jawi": "لمبت"
+    }
+  },
+  {
+    "word": "panas",
+    "engine": "ڤانس",
+    "dbp": "ڤانس",
+    "first": {
+      "rumi": "PANAS",
+      "jawi": "ڤانس"
+    }
+  },
+  {
+    "word": "sejuk",
+    "engine": "سجوق",
+    "dbp": "سجوق",
+    "first": {
+      "rumi": "sejuk",
+      "jawi": "سجوق"
+    }
+  },
+  {
+    "word": "baru",
+    "engine": "بارو",
+    "dbp": "بارو",
+    "first": {
+      "rumi": "baru",
+      "jawi": "بارو"
+    }
+  },
+  {
+    "word": "lama",
+    "engine": "لام",
+    "dbp": "لاما",
+    "first": {
+      "rumi": "lama",
+      "jawi": "لاما"
+    }
+  },
+  {
+    "word": "baik",
+    "engine": "باءيق",
+    "dbp": "باءيق",
+    "first": {
+      "rumi": "baik",
+      "jawi": "باءيق"
+    }
+  },
+  {
+    "word": "buruk",
+    "engine": "بوروق",
+    "dbp": "بوروق",
+    "first": {
+      "rumi": "buruk",
+      "jawi": "بوروق"
+    }
+  },
+  {
+    "word": "senang",
+    "engine": "سنڠ",
+    "dbp": "سنڠ",
+    "first": {
+      "rumi": "senang",
+      "jawi": "سنڠ"
+    }
+  },
+  {
+    "word": "susah",
+    "engine": "سوسه",
+    "dbp": "سوسه",
+    "first": {
+      "rumi": "susah",
+      "jawi": "سوسه"
+    }
+  },
+  {
+    "word": "mudah",
+    "engine": "موده",
+    "dbp": "موده",
+    "first": {
+      "rumi": "mudah",
+      "jawi": "موده"
+    }
+  },
+  {
+    "word": "sukar",
+    "engine": "سوکر",
+    "dbp": "سوکر",
+    "first": {
+      "rumi": "sukar",
+      "jawi": "سوکر"
+    }
+  },
+  {
+    "word": "penting",
+    "engine": "ڤنتيڠ",
+    "dbp": "ڤنتيڠ",
+    "first": {
+      "rumi": "penting",
+      "jawi": "ڤنتيڠ"
+    }
+  },
+  {
+    "word": "cantik",
+    "engine": "چنتيق",
+    "dbp": "چنتيق",
+    "first": {
+      "rumi": "cantik",
+      "jawi": "چنتيق"
+    }
+  },
+  {
+    "word": "bersih",
+    "engine": "برسيه",
+    "dbp": "برسيه",
+    "first": {
+      "rumi": "bersih",
+      "jawi": "برسيه"
+    }
+  },
+  {
+    "word": "kotor",
+    "engine": "کوتور",
+    "dbp": "کوتور",
+    "first": {
+      "rumi": "kotor",
+      "jawi": "کوتور"
+    }
+  },
+  {
+    "word": "kaya",
+    "engine": "کاي",
+    "dbp": "كاي",
+    "first": {
+      "rumi": "kaya",
+      "jawi": "كاي"
+    }
+  },
+  {
+    "word": "miskin",
+    "engine": "ميسکين",
+    "dbp": "ميسكين",
+    "first": {
+      "rumi": "miskin",
+      "jawi": "ميسكين"
+    }
+  },
+  {
+    "word": "kuat",
+    "engine": "کوات",
+    "dbp": "قوات",
+    "first": {
+      "rumi": "kuat",
+      "jawi": "قوات"
+    }
+  },
+  {
+    "word": "lemah",
+    "engine": "لمه",
+    "dbp": "لمه",
+    "first": {
+      "rumi": "lemah",
+      "jawi": "لمه"
+    }
+  },
+  {
+    "word": "sihat",
+    "engine": "سيهت",
+    "dbp": "صيحت",
+    "first": {
+      "rumi": "sihat",
+      "jawi": "صيحت"
+    }
+  },
+  {
+    "word": "sakit",
+    "engine": "ساکيت",
+    "dbp": "ساکيت",
+    "first": {
+      "rumi": "sakit",
+      "jawi": "ساکيت"
+    }
+  },
+  {
+    "word": "gembira",
+    "engine": "ݢمبيرا",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "sedih",
+    "engine": "سديه",
+    "dbp": "سديه",
+    "first": {
+      "rumi": "sedih",
+      "jawi": "سديه"
+    }
+  },
+  {
+    "word": "marah",
+    "engine": "ماره",
+    "dbp": "ماره",
+    "first": {
+      "rumi": "marah",
+      "jawi": "ماره"
+    }
+  },
+  {
+    "word": "takut",
+    "engine": "تاکوت",
+    "dbp": "تاکوت",
+    "first": {
+      "rumi": "takut",
+      "jawi": "تاکوت"
+    }
+  },
+  {
+    "word": "benci",
+    "engine": "بنچي",
+    "dbp": "بنچي",
+    "first": {
+      "rumi": "benci",
+      "jawi": "بنچي"
+    }
+  },
+  {
+    "word": "cinta",
+    "engine": "چينتا",
+    "dbp": "چينتا",
+    "first": {
+      "rumi": "cinta",
+      "jawi": "چينتا"
+    }
+  },
+  {
+    "word": "sayang",
+    "engine": "سايڠ",
+    "dbp": "سايڠ",
+    "first": {
+      "rumi": "sayang",
+      "jawi": "سايڠ"
+    }
+  },
+  {
+    "word": "harap",
+    "engine": "هارڤ",
+    "dbp": "هارڤ",
+    "first": {
+      "rumi": "harap",
+      "jawi": "هارڤ"
+    }
+  },
+  {
+    "word": "mahu",
+    "engine": "ماهو",
+    "dbp": "ماهو",
+    "first": {
+      "rumi": "mahu",
+      "jawi": "ماهو"
+    }
+  },
+  {
+    "word": "boleh",
+    "engine": "بوله",
+    "dbp": "بوليه",
+    "first": {
+      "rumi": "boleh",
+      "jawi": "بوليه"
+    }
+  },
+  {
+    "word": "perlu",
+    "engine": "ڤرلو",
+    "dbp": "ڤرلو",
+    "first": {
+      "rumi": "perlu",
+      "jawi": "ڤرلو"
+    }
+  },
+  {
+    "word": "mesti",
+    "engine": "مستي",
+    "dbp": "مستي",
+    "first": {
+      "rumi": "mesti",
+      "jawi": "مستي"
+    }
+  },
+  {
+    "word": "sudah",
+    "engine": "سوده",
+    "dbp": "سوده",
+    "first": {
+      "rumi": "sudah",
+      "jawi": "سوده"
+    }
+  },
+  {
+    "word": "belum",
+    "engine": "بلوم",
+    "dbp": "بلوم",
+    "first": {
+      "rumi": "belum",
+      "jawi": "بلوم"
+    }
+  },
+  {
+    "word": "sedang",
+    "engine": "سدڠ",
+    "dbp": "سدڠ",
+    "first": {
+      "rumi": "sedang",
+      "jawi": "سدڠ"
+    }
+  },
+  {
+    "word": "akan",
+    "engine": "اکن",
+    "dbp": "اکن",
+    "first": {
+      "rumi": "akan",
+      "jawi": "اکن"
+    }
+  },
+  {
+    "word": "pernah",
+    "engine": "ڤرنه",
+    "dbp": "ڤرنه",
+    "first": {
+      "rumi": "pernah",
+      "jawi": "ڤرنه"
+    }
+  },
+  {
+    "word": "bukan",
+    "engine": "بوکن",
+    "dbp": "بوكن",
+    "first": {
+      "rumi": "bukan",
+      "jawi": "بوكن"
+    }
+  },
+  {
+    "word": "jangan",
+    "engine": "جاڠن",
+    "dbp": "جاڠن",
+    "first": {
+      "rumi": "jangan",
+      "jawi": "جاڠن"
+    }
+  },
+  {
+    "word": "memberikan",
+    "engine": "ممبريکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mengadakan",
+    "engine": "مڠاداکن",
+    "dbp": "مڠاداکن",
+    "first": {
+      "rumi": "mengadakan",
+      "jawi": "مڠاداکن"
+    }
+  },
+  {
+    "word": "diadakan",
+    "engine": "دأداکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mengubah",
+    "engine": "مڠوبه",
+    "dbp": "مڠوبه",
+    "first": {
+      "rumi": "mengubah",
+      "jawi": "مڠوبه"
+    }
+  },
+  {
+    "word": "menggunakan",
+    "engine": "مڠݢوناکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mengikuti",
+    "engine": "مڠايکوتي",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mempunyai",
+    "engine": "ممڤوڽاي",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "mempelajari",
+    "engine": "ممڤلاجري",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "memerlukan",
+    "engine": "ممرلوکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "menyebabkan",
+    "engine": "مڽاببکن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "menyampaikan",
+    "engine": "مڽامڤايکن",
+    "dbp": "مڽمڤايکن",
+    "first": {
+      "rumi": "menyampaikan",
+      "jawi": "مڽمڤايکن"
+    }
+  },
+  {
+    "word": "pertandingan",
+    "engine": "ڤرتنديڠن",
+    "dbp": "ڤرتنديڠن",
+    "first": {
+      "rumi": "pertandingan",
+      "jawi": "ڤرتنديڠن"
+    }
+  },
+  {
+    "word": "perlawanan",
+    "engine": "ڤرلاونن",
+    "dbp": "ڤرلاونن",
+    "first": {
+      "rumi": "perlawanan",
+      "jawi": "ڤرلاونن"
+    }
+  },
+  {
+    "word": "peraturan",
+    "engine": "ڤراتورن",
+    "dbp": "ڤراتورن",
+    "first": {
+      "rumi": "peraturan",
+      "jawi": "ڤراتورن"
+    }
+  },
+  {
+    "word": "kebersihan",
+    "engine": "کبرسيهن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "kesihatan",
+    "engine": "کسيهتن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "keahlian",
+    "engine": "کأهليءن",
+    "dbp": "کأهلين",
+    "first": {
+      "rumi": "keahlian",
+      "jawi": "کأهلين"
+    }
+  },
+  {
+    "word": "kebangsaan",
+    "engine": "کبڠساءن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "ketua",
+    "engine": "کتوا",
+    "dbp": "کتوا",
+    "first": {
+      "rumi": "ketua",
+      "jawi": "کتوا"
+    }
+  },
+  {
+    "word": "menteri",
+    "engine": "منتري",
+    "dbp": "منتري",
+    "first": {
+      "rumi": "menteri",
+      "jawi": "منتري"
+    }
+  },
+  {
+    "word": "faham",
+    "engine": "فاهم",
+    "dbp": "فهم",
+    "first": {
+      "rumi": "faham",
+      "jawi": "فهم"
+    }
+  },
+  {
+    "word": "kafir",
+    "engine": "کافير",
+    "dbp": "كافير",
+    "first": {
+      "rumi": "kafir",
+      "jawi": "كافير"
+    }
+  },
+  {
+    "word": "filem",
+    "engine": "فيلم",
+    "dbp": "فيلم",
+    "first": {
+      "rumi": "filem",
+      "jawi": "فيلم"
+    }
+  },
+  {
+    "word": "visa",
+    "engine": "ۏيسا",
+    "dbp": "ۏيسا",
+    "first": {
+      "rumi": "visa",
+      "jawi": "ۏيسا"
+    }
+  },
+  {
+    "word": "van",
+    "engine": "ۏن",
+    "dbp": "ۏن",
+    "first": {
+      "rumi": "van",
+      "jawi": "ۏن"
+    }
+  },
+  {
+    "word": "zaman",
+    "engine": "زامن",
+    "dbp": "زمان",
+    "first": {
+      "rumi": "zaman",
+      "jawi": "زمان"
+    }
+  },
+  {
+    "word": "zakat",
+    "engine": "زاکت",
+    "dbp": "زکاة",
+    "first": {
+      "rumi": "zakat",
+      "jawi": "زکاة"
+    }
+  },
+  {
+    "word": "izin",
+    "engine": "ايزين",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "syarat",
+    "engine": "شارت",
+    "dbp": "شرط",
+    "first": {
+      "rumi": "syarat",
+      "jawi": "شرط"
+    }
+  },
+  {
+    "word": "syarikat",
+    "engine": "شاريکت",
+    "dbp": "شريکت",
+    "first": {
+      "rumi": "syarikat",
+      "jawi": "شريکت"
+    }
+  },
+  {
+    "word": "khas",
+    "engine": "خس",
+    "dbp": "خاص",
+    "first": {
+      "rumi": "khas",
+      "jawi": "خاص"
+    }
+  },
+  {
+    "word": "akhir",
+    "engine": "اخير",
+    "dbp": "اخير",
+    "first": {
+      "rumi": "akhir",
+      "jawi": "اخير"
+    }
+  },
+  {
+    "word": "ghaib",
+    "engine": "غايب",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "loghat",
+    "engine": "لوغت",
+    "dbp": "لوغت",
+    "first": {
+      "rumi": "loghat",
+      "jawi": "لوغت"
+    }
+  },
+  {
+    "word": "quran",
+    "engine": "قورن",
+    "dbp": "قرءان",
+    "first": {
+      "rumi": "Quran",
+      "jawi": "قرءان"
+    }
+  },
+  {
+    "word": "qari",
+    "engine": "قاري",
+    "dbp": "قاريء",
+    "first": {
+      "rumi": "qari",
+      "jawi": "قاريء"
+    }
+  },
+  {
+    "word": "wuduk",
+    "engine": "وودوق",
+    "dbp": "وضوء",
+    "first": {
+      "rumi": "wuduk",
+      "jawi": "وضوء"
+    }
+  },
+  {
+    "word": "zalim",
+    "engine": "زاليم",
+    "dbp": "ظاليم",
+    "first": {
+      "rumi": "zalim",
+      "jawi": "ظاليم"
+    }
+  },
+  {
+    "word": "pantai",
+    "engine": "ڤنتاي",
+    "dbp": "ڤنتاي",
+    "first": {
+      "rumi": "pantai",
+      "jawi": "ڤنتاي"
+    }
+  },
+  {
+    "word": "sungai",
+    "engine": "سوڠاي",
+    "dbp": "سوڠاي",
+    "first": {
+      "rumi": "Sungai",
+      "jawi": "سوڠاي"
+    }
+  },
+  {
+    "word": "pisau",
+    "engine": "ڤيساو",
+    "dbp": "ڤيساو",
+    "first": {
+      "rumi": "pisau",
+      "jawi": "ڤيساو"
+    }
+  },
+  {
+    "word": "harimau",
+    "engine": "هاريماو",
+    "dbp": "هريماو",
+    "first": {
+      "rumi": "harimau",
+      "jawi": "هريماو"
+    }
+  },
+  {
+    "word": "kerbau",
+    "engine": "کرباو",
+    "dbp": "کرباو",
+    "first": {
+      "rumi": "kerbau",
+      "jawi": "کرباو"
+    }
+  },
+  {
+    "word": "laut",
+    "engine": "لاءوت",
+    "dbp": "لاءوت",
+    "first": {
+      "rumi": "laut",
+      "jawi": "لاءوت"
+    }
+  },
+  {
+    "word": "daun",
+    "engine": "داءون",
+    "dbp": "داءون",
+    "first": {
+      "rumi": "daun",
+      "jawi": "داءون"
+    }
+  },
+  {
+    "word": "kaum",
+    "engine": "کاءوم",
+    "dbp": "قوم",
+    "first": {
+      "rumi": "kaum",
+      "jawi": "قوم"
+    }
+  },
+  {
+    "word": "maaf",
+    "engine": "مااف",
+    "dbp": "معاف",
+    "first": {
+      "rumi": "maaf",
+      "jawi": "معاف"
+    }
+  },
+  {
+    "word": "saat",
+    "engine": "ساات",
+    "dbp": "ساعت",
+    "first": {
+      "rumi": "saat",
+      "jawi": "ساعت"
+    }
+  },
+  {
+    "word": "sila",
+    "engine": "سيلا",
+    "dbp": "سيلا",
+    "first": {
+      "rumi": "sila",
+      "jawi": "سيلا"
+    }
+  },
+  {
+    "word": "bila",
+    "engine": "بيلا",
+    "dbp": "بيلا",
+    "first": {
+      "rumi": "bila",
+      "jawi": "بيلا"
+    }
+  },
+  {
+    "word": "dia",
+    "engine": "دي",
+    "dbp": "دي",
+    "first": {
+      "rumi": "dia",
+      "jawi": "دي"
+    }
+  },
+  {
+    "word": "semua",
+    "engine": "سموا",
+    "dbp": "سموا",
+    "first": {
+      "rumi": "semua",
+      "jawi": "سموا"
+    }
+  },
+  {
+    "word": "antara",
+    "engine": "انتارا",
+    "dbp": "انتارا",
+    "first": {
+      "rumi": "antara",
+      "jawi": "انتارا"
+    }
+  },
+  {
+    "word": "kepada",
+    "engine": "کڤادا",
+    "dbp": "کڤد",
+    "first": {
+      "rumi": "kepada",
+      "jawi": "کڤد"
+    }
+  },
+  {
+    "word": "daripada",
+    "engine": "داريڤادا",
+    "dbp": "درڤد",
+    "first": {
+      "rumi": "daripada",
+      "jawi": "درڤد"
+    }
+  },
+  {
+    "word": "kerana",
+    "engine": "کران",
+    "dbp": "کران",
+    "first": {
+      "rumi": "kerana",
+      "jawi": "کران"
+    }
+  },
+  {
+    "word": "tetapi",
+    "engine": "تتڤي",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "atau",
+    "engine": "اتاو",
+    "dbp": "اتاو",
+    "first": {
+      "rumi": "atau",
+      "jawi": "اتاو"
+    }
+  },
+  {
+    "word": "sahaja",
+    "engine": "ساهاج",
+    "dbp": "سهاج",
+    "first": {
+      "rumi": "sahaja",
+      "jawi": "سهاج"
+    }
+  },
+  {
+    "word": "sangat",
+    "engine": "ساڠت",
+    "dbp": "ساڠت",
+    "first": {
+      "rumi": "sangat",
+      "jawi": "ساڠت"
+    }
+  },
+  {
+    "word": "agak",
+    "engine": "اݢق",
+    "dbp": "اڬق",
+    "first": {
+      "rumi": "agak",
+      "jawi": "اڬق"
+    }
+  },
+  {
+    "word": "selalu",
+    "engine": "سلالو",
+    "dbp": "سلالو",
+    "first": {
+      "rumi": "selalu",
+      "jawi": "سلالو"
+    }
+  },
+  {
+    "word": "sering",
+    "engine": "سريڠ",
+    "dbp": "سريڠ",
+    "first": {
+      "rumi": "sering",
+      "jawi": "سريڠ"
+    }
+  },
+  {
+    "word": "kadang-kadang",
+    "engine": "kadang-kadang",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "memahami",
+    "engine": "مماهمي",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "pemahaman",
+    "engine": "ڤماهمن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "persahabatan",
+    "engine": "ڤرساهابتن",
+    "dbp": null,
+    "first": null
+  },
+  {
+    "word": "sahabat",
+    "engine": "ساهابت",
+    "dbp": "صحابت",
+    "first": {
+      "rumi": "sahabat",
+      "jawi": "صحابت"
+    }
+  },
+  {
+    "word": "kawan",
+    "engine": "کاون",
+    "dbp": "كاون",
+    "first": {
+      "rumi": "kawan",
+      "jawi": "كاون"
+    }
+  }
+]

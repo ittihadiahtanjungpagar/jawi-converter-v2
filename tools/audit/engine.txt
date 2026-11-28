@@ -1,0 +1,455 @@
+/* =========================================================================
+   1. JADUAL HURUF
+   ========================================================================= */
+
+const VOWELS = "aeiou";
+
+// Konsonan tunggal → Jawi
+const CONS = {
+  b:"ب", c:"چ", d:"د", f:"ف", g:"ݢ", h:"ه", j:"ج", l:"ل", m:"م",
+  n:"ن", p:"ڤ", q:"ق", r:"ر", s:"س", t:"ت", v:"ۏ", w:"و", y:"ي", z:"ز"
+};
+
+// Dwigraf konsonan → Jawi
+const DIGRAPH = {
+  ng:"ڠ", ny:"ڽ", sy:"ش", kh:"خ", gh:"غ", th:"ث", dh:"ذ", ch:"چ"
+};
+
+// 12 konsonan yang membolehkan alif akhir digugurkan dalam pola Ca.Ca
+const ALIF_12 = new Set(["ب","ت","ڤ","س","ݢ","ن","ڽ","چ","ک","ج","م","ي"]);
+
+// Gugusan konsonan yang boleh menjadi onset dalam kata pinjaman
+const ONSET2 = new Set([
+  "bl","br","dr","fl","fr","gl","gr","kl","kr","pl","pr","sl","sm","sn",
+  "sp","st","sw","tr","ps","sk","sf","dw","tw","kw","gw","zh","sv","zv","pn"
+]);
+
+/* =========================================================================
+   2. PENGECUALIAN BERGELAR (didokumenkan dalam rujukan PEJYD)
+   ========================================================================= */
+
+const EXCEPTIONS = {
+  ada:"اد", di:"د", dia:"دي", dan:"دان", ia:"اي", jika:"جک", juga:"جوݢ",
+  lima:"ليم", ke:"ک", kita:"کيت", mereka:"مريک", ini:"اين", itu:"ايت",
+  pada:"ڤد", suka:"سوک", tiga:"تيݢ", dunia:"دنيا", malaysia:"مليسيا",
+  bahasa:"بهاس", bahawa:"بهاوا", bahagia:"بهاݢيا", bahaya:"بهاي"
+};
+
+// Kata yang mengandungi "e" taling (bunyi /e/)
+const E_TALING = new Set([
+  "ekor","meja","sate","kereta","tengok","rendang","beca","teh","gelek",
+  "seng","kemeja","segera","petani","seteru","kekek","belok","serek","tempe",
+  "kote","sate","tauge","becak","telefon","televisyen","kolej","kredit",
+  "ekonomi","senarai","sejarah","tera","kera","sengketa","kerengga",
+  "tewas","mewah","dewan","lewah","rewang","sewat","gewang","kedewas",
+  "dewangga","kelewang","esok"
+]);
+
+// Kata yang mengandungi "e" pepet (bunyi /ə/) tetapi mudah tersalah
+const E_PEPET = new Set([
+  "empat","sempit","empat","berenang","kerana","sekolah","semua","kertas",
+  "kerja","kepala","kerusi","kelas","kecil","besar","besi","benang","berat",
+  "benar","belum","bentuk","tetapi","tetap","tentu","tengah","terang",
+  "tepung","tempat","terlalu","merah","mudah","penuh","putih","perempuan",
+  "permata","percuma","pertama","sedikit","selalu","seperti","serta","seronok",
+  "seribu","semalam","kenapa","kembali","kemudian","kerajaan","kebun","keluar",
+  "semangat","semua","senang","seterusnya","petang","pesan","gelap","gemuk",
+  "hendak","lekas","lepas","lebih","medan","melayu","memang","menang","mewah",
+  "negeri","pelan","pelajar","pemuda","penat","pendek","pengsan","rehat",
+  "sembilan","sempurna","sendiri","senjata","sepatu","seragam","sesak",
+  "setiap","sewaktu","telur","tempat","tenaga","tengah","tentang","terima",
+  "tetamu","petani","kerana","berani","selamat","semalam","selatan","utara"
+]);
+
+// Kata pinjaman yang mengelirukan (tidak guna qaf, tiada hamzah, dsb.)
+const LOAN = new Set([
+  "sauna","baiduri","aiskrim","teksi","taksi","klinik","politik","muzik",
+  "fizik","teknik","praktik","kritik","trafik","plastik","taktik","statistik",
+  "matematik","bank","teks","kompleks","konteks","seks","objek","subjek",
+  "projek","filem","universiti","zoo","zapin","syif","syukur","fakir",
+  "nasionalisme","sistem","stesen","program","komputer","telefon","radio",
+  "televisyen","doktor","profesor","kolej","kelas","grafik","fotografi",
+  "demokrasi","ekonomi","teknologi","kualiti","aktiviti","kreatif","global",
+  "kamera","katalog","klinikal","muzikal","normal","formal","kultur","kultur"
+]);
+
+// Kata yang tidak patut dipecahkan kepada akhiran
+const NO_SUFFIX = new Set([
+  "majalah","sekolah","allah","bismillah","masalah","akhlak","syariat"
+]);
+
+// Kata yang tidak patut dipecahkan kepada imbuhan
+const NO_PREFIX = new Set([
+  "dia","diri","dian","dunia","diam","dinding","dini","dinar",
+  "kelas","kecil","kertas","kerja","kerana","kepala","kerusi","kek","kekal",
+  "keluar","kenduri","kenal","kena","ketam","kita","kimia","kolej",
+  "semua","serta","seperti","selalu","sedikit","sekolah","sedang","sejuk",
+  "sepatu","sejarah","senarai","selamat","semalam","semangat","senang",
+  "seronok","seribu","seteru","segera","sengaja","senjata","setiap","sewaktu",
+  "putih","penuh","perempuan","permata","percuma","pertama","petang","pelan",
+  "pelajar","pemuda","penat","pendek","pengsan","pesan","petani",
+  "besar","besi","benang","berat","benar","belum","bentuk","berani","beca",
+  "tetapi","tetap","tentu","tengah","terang","tepung","tempat","terlalu",
+  "terima","tetamu","teh","telur","tenaga","tentang","televisyen","telefon",
+  "merah","mereka","meja","mudah","medan","melayu","memang","menang","mewah",
+  "negeri","rehat","lebih","lekas","lepas","gelap","gemuk","hendak","mewah"
+]);
+
+/* =========================================================================
+   3. PENUKAR PERKATAAN
+   ========================================================================= */
+
+function toUnits(w) {
+  const u = [];
+  let i = 0;
+  while (i < w.length) {
+    const two = w.substr(i, 2);
+    if (DIGRAPH[two]) { u.push({ t: "C", s: two }); i += 2; continue; }
+    const ch = w[i];
+    if (VOWELS.indexOf(ch) >= 0) { u.push({ t: "V", s: ch }); i++; continue; }
+    if (ch === "'") { u.push({ t: "C", s: "'" }); i++; continue; }
+    u.push({ t: "C", s: ch });
+    i++;
+  }
+  return u;
+}
+
+// Gabungkan diftong di hujung kata: ai, au, oi
+function mergeDiphthong(u) {
+  const out = [];
+  for (let i = 0; i < u.length; i++) {
+    const a = u[i], b = u[i + 1];
+    if (b && a.t === "V" && b.t === "V" && i + 1 === u.length - 1) {
+      const p = a.s + b.s;
+      if (p === "ai" || p === "au" || p === "oi") {
+        out.push({ t: "D", s: p });
+        i++;
+        continue;
+      }
+    }
+    out.push(a);
+  }
+  return out;
+}
+
+function syllabify(u) {
+  const vi = [];
+  for (let i = 0; i < u.length; i++) {
+    if (u[i].t === "V" || u[i].t === "D") vi.push(i);
+  }
+  if (!vi.length) return null;
+
+  const starts = new Array(vi.length);
+  starts[0] = 0;
+  for (let k = 0; k < vi.length - 1; k++) {
+    const v = vi[k], nv = vi[k + 1];
+    const gap = nv - v - 1;
+    if (gap <= 1) {
+      starts[k + 1] = nv - gap;
+    } else {
+      const c1 = u[nv - 2].s, c2 = u[nv - 1].s;
+      starts[k + 1] = ONSET2.has(c1 + c2) ? nv - 2 : nv - 1;
+    }
+  }
+
+  const syls = [];
+  for (let k = 0; k < vi.length; k++) {
+    const s = starts[k];
+    const e = (k + 1 < vi.length) ? starts[k + 1] : u.length;
+    const vIdx = vi[k];
+    syls.push({
+      onset: u.slice(s, vIdx),
+      vow: u[vIdx],
+      coda: u.slice(vIdx + 1, e)
+    });
+  }
+  return syls;
+}
+
+function isLoanWord(w) {
+  if (LOAN.has(w)) return true;
+  if (/[fvz]/.test(w)) return true;
+  if (/(sy|kh|gh|th|dh)/.test(w)) return true;
+  if (/(ks|kt|ps|bs|ds|ts|st|sk|sp|sf|gz)/.test(w)) return true;
+  return false;
+}
+
+function consOut(unit, isCoda, loan, useQaf) {
+  const s = unit.s;
+  if (s === "'") return "ء";
+  if (DIGRAPH[s]) return DIGRAPH[s];
+  if (s === "x") return "کس";
+  if (s === "k") {
+    return (isCoda && !loan && useQaf) ? "ق" : "ک";
+  }
+  return CONS[s] || "";
+}
+
+function isTaling(word, i, n, hasCoda) {
+  if (E_TALING.has(word)) return true;
+  if (E_PEPET.has(word)) return false;
+  if (i === n - 1 && !hasCoda) return true;  // suku kata akhir terbuka
+  if (i === 0) return false;                 // suku kata pertama → pepet
+  if (!hasCoda) return true;                 // suku kata terbuka di tengah
+  return false;                              // suku kata tertutup → pepet
+}
+
+function renderRoot(word, o, flags) {
+  flags = flags || {};
+  const u = mergeDiphthong(toUnits(word));
+  const syls = syllabify(u);
+  const dbg = { word: word, syls: [], notes: [] };
+  if (!syls) return { text: "", dbg: dbg };
+
+  const loan = isLoanWord(word);
+  const n = syls.length;
+  const keepAlif = !!flags.keepAlif;
+  let out = "";
+
+  for (let i = 0; i < n; i++) {
+    const s = syls[i];
+    const isFirst = (i === 0 && s.onset.length === 0);
+    const hasCoda = s.coda.length > 0;
+    const isLast = (i === n - 1);
+    let piece = "";
+
+    // Hamzah pada hiat, mis. baik → باءيق, daun → داءون
+    if (o.hamzah && i > 0 && s.onset.length === 0 && syls[i - 1].coda.length === 0 && !loan) {
+      const pv = syls[i - 1].vow.s, cv = s.vow.s;
+      if (pv === "a" && (cv === "i" || cv === "u")) {
+        piece += "ء";
+        dbg.notes.push("hamzah hiat " + pv + cv);
+      }
+    }
+
+    // Onset
+    for (const x of s.onset) piece += consOut(x, false, loan, o.qaf);
+
+    // Vokal
+    const vUnit = s.vow;
+    const v = vUnit.s;
+    if (vUnit.t === "D") {
+      if (v === "ai") piece += isLast ? "اي" : (hasCoda ? "اءي" : "اي");
+      else if (v === "au") piece += isLast ? "او" : (hasCoda ? "اءو" : "او");
+      else piece += "وي";
+    } else if (isFirst) {
+      if (v === "a") piece += "ا";
+      else if (v === "e") piece += isTaling(word, i, n, hasCoda) ? "اي" : "ا";
+      else if (v === "i") piece += "اي";
+      else piece += "او";
+    } else if (v === "a") {
+      if (hasCoda) {
+        // monosilab bermula dengan w: wang → واڠ
+        if (n === 1 && s.onset.length === 1 && s.onset[0].s === "w") {
+          piece += "ا";
+          dbg.notes.push("alif selepas wau (monosilab)");
+        } else if (n === 2 && syls[0].vow.s === "e" && s.onset.length === 1 && s.onset[0].s === "w") {
+          // pola Ce.waC: dewan → ديوان
+          piece += "ا";
+          dbg.notes.push("alif pola Ce.waC");
+        } else if (n === 2 && s.onset.length === 0) {
+          // suku kata tanpa onset: buah → بواه, kuat → کوات
+          piece += "ا";
+          dbg.notes.push("alif suku kata tanpa onset");
+        }
+        // selain itu: vokal a dalam suku kata tertutup tidak ditulis
+      } else if (isLast) {
+        const lastOnset = s.onset.length ? s.onset[s.onset.length - 1].s : "";
+        const lastJawi = consOut(s.onset[s.onset.length - 1] || { s: "" }, false, loan, o.qaf);
+        let drop = false;
+        if (!keepAlif) {
+          if (n === 2 && syls[0].vow.s === "a" && ALIF_12.has(lastJawi)) {
+            drop = true;
+            dbg.notes.push("alif digugurkan (Ca.Ca, " + lastOnset + ")");
+          } else if (n === 3 && /^[^aeiou][aeiou][^aeiou][aeiou][^aeiou][aeiou]$/.test(word)
+                     && ALIF_12.has(lastJawi) && lastJawi !== "ي") {
+            drop = true;
+            dbg.notes.push("alif digugurkan (CVCVCV)");
+          }
+        }
+        if (!drop) piece += "ا";
+      } else {
+        piece += "ا";
+      }
+    } else if (v === "i") {
+      piece += "ي";
+    } else if (v === "o" || v === "u") {
+      piece += "و";
+    } else if (v === "e") {
+      piece += isTaling(word, i, n, hasCoda) ? "ي" : "";
+    }
+
+    // Coda
+    for (const x of s.coda) piece += consOut(x, true, loan, o.qaf);
+
+    out += piece;
+    dbg.syls.push(piece);
+  }
+
+  return { text: out, dbg: dbg };
+}
+
+/* =========================================================================
+   4. IMBUHAN
+   ========================================================================= */
+
+const PREFIXES = [
+  ["menge", "مڠ", { nasal: true }],
+  ["penge", "ڤڠ", { nasal: true }],
+  ["meng",  "مڠ", { nasal: true }],
+  ["meny",  "مڽ", { nasal: true }],
+  ["mem",   "مم", { nasal: true }],
+  ["men",   "من", { nasal: true }],
+  ["peng",  "ڤڠ", { nasal: true }],
+  ["peny",  "ڤڽ", { nasal: true }],
+  ["pem",   "ڤم", { nasal: true }],
+  ["pen",   "ڤن", { nasal: true }],
+  ["ber",   "بر", {}],
+  ["ter",   "تر", {}],
+  ["per",   "ڤر", {}],
+  ["di",    "د",  {}],
+  ["ke",    "ک",  {}],
+  ["se",    "س",  {}],
+  ["me",    "م",  { nasal: true }],
+  ["pe",    "ڤ",  { nasal: true }],
+  ["be",    "ب",  {}]
+].sort(function (a, b) { return b[0].length - a[0].length; });
+
+const SUFFIXES = [
+  ["kan", "کن", true],
+  ["lah", "له", false],
+  ["kah", "که", false],
+  ["tah", "ته", false],
+  ["nya", "ڽ",  false],
+  ["an",  "ن",  true],
+  ["i",   "ي",  true],
+  ["ku",  "کو", false],
+  ["mu",  "مو", false]
+].sort(function (a, b) { return b[0].length - a[0].length; });
+
+const VOWEL_END_PREFIX = new Set(["د", "ک", "س", "ب", "م", "ڤ"]);
+
+function convertWord(raw, o) {
+  const w = raw.toLowerCase();
+
+  if (EXCEPTIONS[w]) {
+    return { text: EXCEPTIONS[w], dbg: { word: raw, syls: [EXCEPTIONS[w]], notes: ["pengecualian PEJYD"] } };
+  }
+  if (!/^[a-z']+$/.test(w)) {
+    return { text: raw, dbg: { word: raw, syls: [raw], notes: ["bukan perkataan"] } };
+  }
+
+  if (!o.affix) return renderRoot(w, o, { keepAlif: false });
+
+  // --- 1) imbuhan akhiran (diproses dahulu) ---
+  let sufJ = "";
+  let keepAlif = false;
+  let body = w;
+
+  for (const [sfx, j, restore] of SUFFIXES) {
+    if (body.length - sfx.length < 3) continue;
+    if (!body.endsWith(sfx)) continue;
+    if (NO_SUFFIX.has(w)) continue;
+    const stem = body.slice(0, body.length - sfx.length);
+    if (!stem) continue;
+    if (sfx === "i") {
+      if (stem.length < 4) continue;
+      if (!/[bcdfghjklmnpqrstvwxyz]$/.test(stem)) continue;
+    }
+    if (sfx === "an") {
+      const endsCons = /[bcdfghjklmnpqrstvwxyz]$/.test(stem);
+      if (endsCons && stem.length < 5) continue;
+      if (!endsCons && stem.length < 3) continue;
+    }
+    if (sfx === "kan" || sfx === "lah" || sfx === "kah" || sfx === "tah" ||
+        sfx === "nya" || sfx === "ku" || sfx === "mu") {
+      const endsCons = /[bcdfghjklmnpqrstvwxyz]$/.test(stem);
+      if (endsCons && stem.length < 4) continue;
+      if (!endsCons && stem.length < 3) continue;
+    }
+    sufJ = j;
+    keepAlif = restore;
+    body = stem;
+    break;
+  }
+
+  // --- 2) imbuhan awalan ---
+  let preJ = "";
+  let preStr = "";
+  let preInfo = null;
+  let rest = body;
+  const remaining = body;
+
+  if (!NO_PREFIX.has(w) && !NO_PREFIX.has(remaining)) {
+    for (const [p, j, opt] of PREFIXES) {
+      if (!rest.startsWith(p)) continue;
+      const rem = rest.slice(p.length);
+      if (rem.length < 3) continue;
+      preJ = j;
+      preStr = p;
+      preInfo = opt;
+      rest = rem;
+      break;
+    }
+  }
+
+  if (preInfo && preInfo.nasal) {
+    const isM = (preStr === "mem" || preStr === "pem");
+    const isNy = (preStr === "meny" || preStr === "peny");
+    if (isM && /^[aeiou]/.test(rest)) {
+      // mem + vokal: konsonan m akar bergabung — memartabat → ممرتبت
+      body = renderRoot("m" + rest, o, { keepAlif: keepAlif });
+      preJ = preJ.slice(0, -1); // elak m berganda
+      body.dbg.notes.push("m akar bergabung dengan awalan");
+    } else {
+      body = renderRoot(rest, o, { keepAlif: keepAlif });
+      // vokal awal akar digugurkan selepas nasal: mengambil → مڠمبيل
+      if (!isNy && !sufJ && body.text.charAt(0) === "ا") {
+        body.text = body.text.slice(1);
+        body.dbg.notes.push("alif awal akar digugurkan selepas nasal");
+      }
+    }
+  } else {
+    body = renderRoot(rest, o, { keepAlif: keepAlif });
+    // hamzah pembawa selepas awalan berakhir vokal: keempat → کأمڤت
+    if (preJ && VOWEL_END_PREFIX.has(preJ) && body.text.charAt(0) === "ا" && o.hamzah) {
+      body.text = "أ" + body.text.slice(1);
+      body.dbg.notes.push("hamzah pembawa selepas awalan");
+    }
+  }
+
+  const dbg = {
+    word: raw,
+    syls: (preJ ? [preJ] : []).concat(body.dbg.syls, sufJ ? [sufJ] : []),
+    notes: body.dbg.notes
+  };
+
+  // Hamzah antara vokal akar dan akhiran -an / -i: keadaan → کأداءن
+  if ((sufJ === "ن" || sufJ === "ي") && /[او]$|ي$/.test(body.text) && o.hamzah) {
+    dbg.syls = dbg.syls.slice(0, dbg.syls.length - 1);
+    dbg.syls.push("ء" + sufJ);
+    dbg.notes.push("hamzah sebelum akhiran");
+    return { text: preJ + body.text + "ء" + sufJ, dbg: dbg };
+  }
+
+  return { text: preJ + body.text + sufJ, dbg: dbg };
+}
+
+/* =========================================================================
+   5. PEMPROSESAN TEKS
+   ========================================================================= */
+
+let OPTIONS = { affix: true, hamzah: true, qaf: true };
+let LAST_DEBUG = [];
+
+function convert(text) {
+  const dbgList = [];
+  const out = text.replace(/[A-Za-z']+/g, function (m) {
+    const r = convertWord(m, OPTIONS);
+    dbgList.push(r.dbg);
+    return r.text;
+  });
+  LAST_DEBUG = dbgList;
+  return out;
+}
+

@@ -1,0 +1,622 @@
+[
+  {
+    "word": "ibadah",
+    "engine": "ايباده",
+    "muip": "عبادة"
+  },
+  {
+    "word": "ibarat",
+    "engine": "ايبارت",
+    "muip": "عبارت"
+  },
+  {
+    "word": "amal",
+    "engine": "امل",
+    "muip": "عمل"
+  },
+  {
+    "word": "amalan",
+    "engine": "امالن",
+    "muip": "عملن"
+  },
+  {
+    "word": "ahli",
+    "engine": "اهلي",
+    "muip": "اهلي"
+  },
+  {
+    "word": "akal",
+    "engine": "اکل",
+    "muip": "اکل/عقل"
+  },
+  {
+    "word": "akhir",
+    "engine": "اخير",
+    "muip": "اخير"
+  },
+  {
+    "word": "akidah",
+    "engine": "اکيده",
+    "muip": "عقيدة"
+  },
+  {
+    "word": "adat",
+    "engine": "ادت",
+    "muip": "عادت"
+  },
+  {
+    "word": "fikir",
+    "engine": "فيکير",
+    "muip": "فيکير"
+  },
+  {
+    "word": "fikiran",
+    "engine": "فيکيرن",
+    "muip": "فيکيرن"
+  },
+  {
+    "word": "fitnah",
+    "engine": "فيتنه",
+    "muip": "فتنه"
+  },
+  {
+    "word": "fasih",
+    "engine": "فاسيه",
+    "muip": "فصيح"
+  },
+  {
+    "word": "fardu",
+    "engine": "فردو",
+    "muip": "فرض"
+  },
+  {
+    "word": "fajar",
+    "engine": "فاجر",
+    "muip": "فجر"
+  },
+  {
+    "word": "hadiah",
+    "engine": "هاديه",
+    "muip": "هديه"
+  },
+  {
+    "word": "hadir",
+    "engine": "هادير",
+    "muip": "حاضير"
+  },
+  {
+    "word": "hak",
+    "engine": "هق",
+    "muip": "حق"
+  },
+  {
+    "word": "hakikat",
+    "engine": "هاکيکت",
+    "muip": "حقيقت"
+  },
+  {
+    "word": "hal",
+    "engine": "هل",
+    "muip": "حال"
+  },
+  {
+    "word": "hasrat",
+    "engine": "هسرت",
+    "muip": "حسرت"
+  },
+  {
+    "word": "hayat",
+    "engine": "هايت",
+    "muip": "حيات"
+  },
+  {
+    "word": "hidayah",
+    "engine": "هيدايه",
+    "muip": "هداية"
+  },
+  {
+    "word": "hijab",
+    "engine": "هيجب",
+    "muip": "حجاب"
+  },
+  {
+    "word": "hikayat",
+    "engine": "هيکايت",
+    "muip": "حکايت"
+  },
+  {
+    "word": "huruf",
+    "engine": "هوروف",
+    "muip": "حروف"
+  },
+  {
+    "word": "hukuman",
+    "engine": "هوکومن",
+    "muip": "حکومن"
+  },
+  {
+    "word": "insaf",
+    "engine": "اينسف",
+    "muip": "انصاف"
+  },
+  {
+    "word": "istiadat",
+    "engine": "ايستيادت",
+    "muip": "استعادت"
+  },
+  {
+    "word": "jemaah",
+    "engine": "جماه",
+    "muip": "جماعه"
+  },
+  {
+    "word": "jasad",
+    "engine": "جاسد",
+    "muip": "جسد"
+  },
+  {
+    "word": "jihad",
+    "engine": "جيهد",
+    "muip": "جهاد"
+  },
+  {
+    "word": "jubah",
+    "engine": "جوبه",
+    "muip": "جوبه"
+  },
+  {
+    "word": "jumlah",
+    "engine": "جومله",
+    "muip": "جومله"
+  },
+  {
+    "word": "junub",
+    "engine": "جونوب",
+    "muip": "جنب"
+  },
+  {
+    "word": "juzuk",
+    "engine": "جوزوک",
+    "muip": "جزوء"
+  },
+  {
+    "word": "kafan",
+    "engine": "کافن",
+    "muip": "کافن"
+  },
+  {
+    "word": "kaedah",
+    "engine": "کايده",
+    "muip": "قاعده"
+  },
+  {
+    "word": "kalimah",
+    "engine": "کاليمه",
+    "muip": "کلمة"
+  },
+  {
+    "word": "kamus",
+    "engine": "کاموس",
+    "muip": "قاموس"
+  },
+  {
+    "word": "keramat",
+    "engine": "کرامت",
+    "muip": "کرامت"
+  },
+  {
+    "word": "khalifah",
+    "engine": "خاليفه",
+    "muip": "خليفة"
+  },
+  {
+    "word": "khasiat",
+    "engine": "خاسيت",
+    "muip": "خاصيت"
+  },
+  {
+    "word": "khianat",
+    "engine": "خيانت",
+    "muip": "خيانة"
+  },
+  {
+    "word": "khidmat",
+    "engine": "خيدمت",
+    "muip": "خدمت"
+  },
+  {
+    "word": "khilaf",
+    "engine": "خيلف",
+    "muip": "خلاف"
+  },
+  {
+    "word": "khutbah",
+    "engine": "خوتبه",
+    "muip": "خطبة"
+  },
+  {
+    "word": "khusus",
+    "engine": "خوسوس",
+    "muip": "خصوص"
+  },
+  {
+    "word": "kiblat",
+    "engine": "کيبلت",
+    "muip": "قبلة"
+  },
+  {
+    "word": "kikir",
+    "engine": "کيکير",
+    "muip": "کيکير"
+  },
+  {
+    "word": "kufur",
+    "engine": "کوفور",
+    "muip": "کفور"
+  },
+  {
+    "word": "lafaz",
+    "engine": "لافز",
+    "muip": "لفظ"
+  },
+  {
+    "word": "lahir",
+    "engine": "لاهير",
+    "muip": "لاهير"
+  },
+  {
+    "word": "lazim",
+    "engine": "لازيم",
+    "muip": "لازيم"
+  },
+  {
+    "word": "majlis",
+    "engine": "مجليس",
+    "muip": "مجليس"
+  },
+  {
+    "word": "makam",
+    "engine": "ماکم",
+    "muip": "مقام"
+  },
+  {
+    "word": "makbul",
+    "engine": "مقبول",
+    "muip": "مقبول"
+  },
+  {
+    "word": "makmur",
+    "engine": "مقمور",
+    "muip": "معمور"
+  },
+  {
+    "word": "maksiat",
+    "engine": "مکسيت",
+    "muip": "معصية"
+  },
+  {
+    "word": "maksud",
+    "engine": "مکسود",
+    "muip": "مقصود"
+  },
+  {
+    "word": "manfaat",
+    "engine": "منفات",
+    "muip": "منفعت"
+  },
+  {
+    "word": "masyhur",
+    "engine": "مشهور",
+    "muip": "مشهور"
+  },
+  {
+    "word": "mayat",
+    "engine": "مايت",
+    "muip": "ميت"
+  },
+  {
+    "word": "mesyuarat",
+    "engine": "مشوارت",
+    "muip": "مشوارت"
+  },
+  {
+    "word": "miskin",
+    "engine": "ميسکين",
+    "muip": "ميسکين"
+  },
+  {
+    "word": "muafakat",
+    "engine": "موافاکت",
+    "muip": "موافقت"
+  },
+  {
+    "word": "mufti",
+    "engine": "موفتي",
+    "muip": "مفتي"
+  },
+  {
+    "word": "mukjizat",
+    "engine": "موکجيزت",
+    "muip": "معجزة"
+  },
+  {
+    "word": "mukmin",
+    "engine": "موقمين",
+    "muip": "مؤمن"
+  },
+  {
+    "word": "munafik",
+    "engine": "مونافيک",
+    "muip": "منافق"
+  },
+  {
+    "word": "mungkar",
+    "engine": "موڠکر",
+    "muip": "موڠکر"
+  },
+  {
+    "word": "murtad",
+    "engine": "مورتد",
+    "muip": "مرتد"
+  },
+  {
+    "word": "musafir",
+    "engine": "موسافير",
+    "muip": "مسافير"
+  },
+  {
+    "word": "musibat",
+    "engine": "موسيبت",
+    "muip": "مصيبة"
+  },
+  {
+    "word": "mutlak",
+    "engine": "موتلق",
+    "muip": "مطلق"
+  },
+  {
+    "word": "nafkah",
+    "engine": "نفکه",
+    "muip": "نفقه"
+  },
+  {
+    "word": "najis",
+    "engine": "ناجيس",
+    "muip": "نجيس"
+  },
+  {
+    "word": "nasib",
+    "engine": "ناسيب",
+    "muip": "نصيب"
+  },
+  {
+    "word": "nasyid",
+    "engine": "ناشيد",
+    "muip": "نشيد"
+  },
+  {
+    "word": "nikmat",
+    "engine": "نيقمت",
+    "muip": "نعمت"
+  },
+  {
+    "word": "niat",
+    "engine": "نيات",
+    "muip": "نية"
+  },
+  {
+    "word": "nifas",
+    "engine": "نيفس",
+    "muip": "نفاس"
+  },
+  {
+    "word": "nur",
+    "engine": "نور",
+    "muip": "نور"
+  },
+  {
+    "word": "nujum",
+    "engine": "نوجوم",
+    "muip": "نجوم"
+  },
+  {
+    "word": "pahala",
+    "engine": "ڤاهالا",
+    "muip": "ڤهالا"
+  },
+  {
+    "word": "rasuah",
+    "engine": "راسوه",
+    "muip": "رسواه"
+  },
+  {
+    "word": "ratib",
+    "engine": "راتيب",
+    "muip": "راتيب"
+  },
+  {
+    "word": "rezeki",
+    "engine": "رزيکي",
+    "muip": "رزقي"
+  },
+  {
+    "word": "reda",
+    "engine": "ردا",
+    "muip": "ردا/رضا"
+  },
+  {
+    "word": "riba",
+    "engine": "ريبا",
+    "muip": "ربا/ريبا"
+  },
+  {
+    "word": "rohani",
+    "engine": "روهاني",
+    "muip": "روحاني"
+  },
+  {
+    "word": "rukun",
+    "engine": "روکون",
+    "muip": "رکن/روکون"
+  },
+  {
+    "word": "sahur",
+    "engine": "ساهور",
+    "muip": "سحور"
+  },
+  {
+    "word": "salih",
+    "engine": "ساليه",
+    "muip": "صالح"
+  },
+  {
+    "word": "silsilah",
+    "engine": "سيلسيله",
+    "muip": "سلسلة"
+  },
+  {
+    "word": "syair",
+    "engine": "شاير",
+    "muip": "شعير"
+  },
+  {
+    "word": "tahajud",
+    "engine": "تاهاجود",
+    "muip": "تهجد"
+  },
+  {
+    "word": "tahniah",
+    "engine": "تهنيه",
+    "muip": "تهنيئه"
+  },
+  {
+    "word": "takbir",
+    "engine": "تقبير",
+    "muip": "تعبير/تکبير"
+  },
+  {
+    "word": "takdir",
+    "engine": "تقدير",
+    "muip": "تقدير"
+  },
+  {
+    "word": "tamadun",
+    "engine": "تامادون",
+    "muip": "تمدون"
+  },
+  {
+    "word": "tayamum",
+    "engine": "تاياموم",
+    "muip": "تيمم"
+  },
+  {
+    "word": "tazkirah",
+    "engine": "تزکيره",
+    "muip": "تذکرة"
+  },
+  {
+    "word": "umur",
+    "engine": "اومور",
+    "muip": "عمور"
+  },
+  {
+    "word": "unsur",
+    "engine": "اونسور",
+    "muip": "عنصور"
+  },
+  {
+    "word": "ustaz",
+    "engine": "اوستز",
+    "muip": "استاذ"
+  },
+  {
+    "word": "usul",
+    "engine": "اوسول",
+    "muip": "اصول"
+  },
+  {
+    "word": "wadah",
+    "engine": "واده",
+    "muip": "واده"
+  },
+  {
+    "word": "wahyu",
+    "engine": "وهيو",
+    "muip": "وحي"
+  },
+  {
+    "word": "wajah",
+    "engine": "واجه",
+    "muip": "واجه"
+  },
+  {
+    "word": "wakaf",
+    "engine": "واکف",
+    "muip": "وقف"
+  },
+  {
+    "word": "wakil",
+    "engine": "واکيل",
+    "muip": "واکيل"
+  },
+  {
+    "word": "waktu",
+    "engine": "وکتو",
+    "muip": "وقتو"
+  },
+  {
+    "word": "wali",
+    "engine": "والي",
+    "muip": "والي/ولي"
+  },
+  {
+    "word": "wasiat",
+    "engine": "واسيت",
+    "muip": "وصيت"
+  },
+  {
+    "word": "wujud",
+    "engine": "ووجود",
+    "muip": "وجود"
+  },
+  {
+    "word": "yakin",
+    "engine": "ياکين",
+    "muip": "يقين"
+  },
+  {
+    "word": "yatim",
+    "engine": "ياتيم",
+    "muip": "يتيم"
+  },
+  {
+    "word": "zahir",
+    "engine": "زاهير",
+    "muip": "ظاهير"
+  },
+  {
+    "word": "zaitun",
+    "engine": "زايتون",
+    "muip": "زيتون"
+  },
+  {
+    "word": "zikir",
+    "engine": "زيکير",
+    "muip": "ذيکير"
+  },
+  {
+    "word": "zinah",
+    "engine": "زينه",
+    "muip": "*زينه*"
+  },
+  {
+    "word": "zohor",
+    "engine": "زوهور",
+    "muip": "ظهر"
+  },
+  {
+    "word": "zuhud",
+    "engine": "زوهود",
+    "muip": "زهد"
+  }
+]

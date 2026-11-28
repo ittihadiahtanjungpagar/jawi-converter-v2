@@ -339,39 +339,41 @@ Beza berikut bukan pepijat; ia keputusan berasaskan sumber:
 
 ## 12. Arahan Semula (Rebuild dan Ujian)
 
-```powershell
-# Bina semula HTML
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\build.js"
+**Jangan jalankan `build.js`.** Ia menulis semula UI daripada `shell.html` lama dan akan memadam reka bentuk pelajar. Fail v2 disunting terus.
 
-# Ujian penuh Node
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\test-jawi.js"
+```powershell
+# Ujian penuh Node (enjin + songsang)
+npm test
+
+# Ujian UI Playwright
+npx playwright install chromium
+npm run test:ui
 
 # Semakan DBP 283 kata
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\verify-dbp.js"
+npm run audit:verify
 
 # Kebersihan pengecualian
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\check-exceptions.js"
+npm run audit:exceptions
 
 # Audit lokal (tanpa rangkaian)
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit1-local.js"
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit2-local.js"
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit3-local.js"
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit4-local.js"
+npm run audit:local
 
-# Audit langsung MUIP (AUDIT_FILE mesti laluan mutlak)
-$env:AUDIT_FILE="C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit4-words.txt"
+# Audit langsung MUIP (perlu internet)
+$env:AUDIT_FILE="tools/audit/audit4-words.txt"
 $env:AUDIT_TAG="audit4-muip"
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit-muip.js"
+node tools/audit/audit-muip.js
 
 # Audit langsung DBP (pecahkan kepada dua bahagian untuk 132 kata)
-$env:AUDIT_FILE="C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit4-words.txt"
+$env:AUDIT_FILE="tools/audit/audit4-words.txt"
 $env:AUDIT_START="0"
 $env:AUDIT_END="66"
 $env:AUDIT_TAG="audit4-dbp-a"
-node "C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\audit-dbp.js"
+node tools/audit/audit-dbp.js
 ```
 
-Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` jika `AUDIT_TAG` tidak ditetapkan. Untuk audit #4, fail sebenar ialah `audit4-dbp-a-0-66.json` dan `audit4-dbp-b-66-132.json`.
+Butiran penuh, endpoint, dan senarai data ada di `tools/audit/README.md`.
+
+Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/audit/` jika `AUDIT_TAG` tidak ditetapkan. Untuk audit #4, fail sebenar ialah `audit4-dbp-a-0-66.json` dan `audit4-dbp-b-66-132.json`.
 
 ## 13. Nota Teknikal Penting
 
@@ -401,3 +403,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` jika `AUDIT_TAG` tid
 13. Ujian songsang diperluas ke semua 691 pasangan `TESTS` (Node kini 1411/1411). UI smoke masuk CI melalui Playwright (`tools/ui-smoke.spec.js`). `CHANGELOG.md` dan `DEMO.md` ditambah.
 14. `v1.0.2`: fallback **Salin Jawi** apabila `navigator.clipboard` dan `execCommand` gagal pada `file://` iOS. Ujian UI 38/38; Node 1411/1411; halaman 709/709; saiz 261,302 bait.
 15. Runner UI CI ditukar daripada Puppeteer kepada Playwright/Chromium. Deliverable tidak berubah.
+16. Alat audit dipindahkan ke `tools/audit/` dengan laluan relatif repo; endpoint DBP/MUIP dan data sejarah didokumentasikan dalam `tools/audit/README.md`. Skrip `build.js` sengaja tidak disalin.

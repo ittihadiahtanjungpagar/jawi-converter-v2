@@ -84,6 +84,7 @@ Ayat contoh untuk dihantar:
 | `playwright.config.js` | Konfigurasi Playwright: Chromium, `baseURL`, web server automatik. |
 | `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
 | `tools/visual-check.html` | Pembantu screenshot: iframe 360px dengan panel latihan/songsang dibuka. |
+| `tools/audit/` | Skrip audit DBP/MUIP + data sejarah. `README.md` dalam folder ini menerangkan endpoint dan cara guna. |
 | `tools/visual/` | Tangkapan skrin, laporan Lighthouse, dan laporan ujian Chrome: `desktop.png`, `mobile-full.png`, `lighthouse.json`, `CHROME-CHECK-REPORT.md`. |
 | `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `@playwright/test` untuk CI sahaja. |
 | `CHANGELOG.md` | Rekod perubahan mengikut versi. |
@@ -116,6 +117,11 @@ npx playwright install chromium
 # Ujian UI automatik (Playwright)
 npm run test:ui
 # Jangkaan: 1 passed, log "38 / 38 lulus"
+
+# Audit ketepatan (offline)
+npm run audit:verify
+npm run audit:local
+npm run audit:exceptions
 
 # Ujian UI secara manual dalam pelayar
 npm run serve

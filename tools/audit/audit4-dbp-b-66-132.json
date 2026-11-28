@@ -1,0 +1,522 @@
+[
+ {
+  "word": "berkata",
+  "engine": "برکات",
+  "variants": [
+   "بركات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bertutur",
+  "engine": "برتوتور",
+  "variants": [
+   "برتوتور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mengira",
+  "engine": "مڠيرا",
+  "variants": [
+   "مڠيرا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berlatih",
+  "engine": "برلاتيه",
+  "variants": [
+   "برلاتيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pantai",
+  "engine": "ڤنتاي",
+  "variants": [
+   "ڤنتاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pulau",
+  "engine": "ڤولاو",
+  "variants": [
+   "ڤولاو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hutan",
+  "engine": "هوتن",
+  "variants": [
+   "هوتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bukit",
+  "engine": "بوکيت",
+  "variants": [
+   "بوكيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lembah",
+  "engine": "لمبه",
+  "variants": [
+   "لمبه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sawah",
+  "engine": "ساوه",
+  "variants": [
+   "ساوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ladang",
+  "engine": "لادڠ",
+  "variants": [
+   "لادڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kebun",
+  "engine": "کبون",
+  "variants": [
+   "كبون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "taman",
+  "engine": "تامن",
+  "variants": [
+   "تامن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "daun",
+  "engine": "داءون",
+  "variants": [
+   "داءون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "akar",
+  "engine": "اکر",
+  "variants": [
+   "اکر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "batang",
+  "engine": "باتڠ",
+  "variants": [
+   "باتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ranting",
+  "engine": "رنتيڠ",
+  "variants": [
+   "رنتيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kepala",
+  "engine": "کڤالا",
+  "variants": [
+   "کڤالا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tangan",
+  "engine": "تاڠن",
+  "variants": [
+   "تاڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kaki",
+  "engine": "کاکي",
+  "variants": [
+   "كاكي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mata",
+  "engine": "مات",
+  "variants": [
+   "مات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "telinga",
+  "engine": "تليڠا",
+  "variants": [
+   "تليڠا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hidung",
+  "engine": "هيدوڠ",
+  "variants": [
+   "هيدوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mulut",
+  "engine": "مولوت",
+  "variants": [
+   "مولوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gigi",
+  "engine": "ݢيݢي",
+  "variants": [
+   "ݢيݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perut",
+  "engine": "ڤروت",
+  "variants": [
+   "ڤروت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dada",
+  "engine": "دادا",
+  "variants": [
+   "دادا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bahu",
+  "engine": "باهو",
+  "variants": [
+   "باهو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "leher",
+  "engine": "ليهير",
+  "variants": [
+   "ليهير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jari",
+  "engine": "جاري",
+  "variants": [
+   "جاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rambut",
+  "engine": "رامبوت",
+  "variants": [
+   "رامبوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kulit",
+  "engine": "کوليت",
+  "variants": [
+   "کوليت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mangga",
+  "engine": "مڠݢ",
+  "variants": [
+   "مڠݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pisang",
+  "engine": "ڤيسڠ",
+  "variants": [
+   "ڤيسڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "betik",
+  "engine": "بتيق",
+  "variants": [
+   "بتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "durian",
+  "engine": "دورين",
+  "variants": [
+   "دورين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rambutan",
+  "engine": "رمبوتن",
+  "variants": [
+   "رمبوتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kelapa",
+  "engine": "کلاڤ",
+  "variants": [
+   "کلاڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lada",
+  "engine": "لادا",
+  "variants": [
+   "لادا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bawang",
+  "engine": "باوڠ",
+  "variants": [
+   "باوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kain",
+  "engine": "کاءين",
+  "variants": [
+   "كاءين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tudung",
+  "engine": "تودوڠ",
+  "variants": [
+   "تودوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sandal",
+  "engine": "ساندل",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "ruang",
+  "engine": "رواڠ",
+  "variants": [
+   "رواڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sampan",
+  "engine": "سمڤن",
+  "variants": [
+   "سمڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pensel",
+  "engine": "ڤينسيل",
+  "variants": [
+   "ڤينسيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kotak",
+  "engine": "کوتق",
+  "variants": [
+   "کوتق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "papan",
+  "engine": "ڤاڤن",
+  "variants": [
+   "ڤاڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kapur",
+  "engine": "کاڤور",
+  "variants": [
+   "كاڤور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "coklat",
+  "engine": "چوکلت",
+  "variants": [
+   "چوکلت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tebal",
+  "engine": "تبل",
+  "variants": [
+   "تبل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nipis",
+  "engine": "نيڤيس",
+  "variants": [
+   "نيڤيس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ringan",
+  "engine": "ريڠن",
+  "variants": [
+   "ريڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "serta",
+  "engine": "سرتا",
+  "variants": [
+   "سرتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sementara",
+  "engine": "سمنتارا",
+  "variants": [
+   "سمنتارا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "manakala",
+  "engine": "ماناکالا",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "bahawa",
+  "engine": "بهاوا",
+  "variants": [
+   "بهاوا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "agar",
+  "engine": "اݢر",
+  "variants": [
+   "اڬر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "supaya",
+  "engine": "سوڤايا",
+  "variants": [
+   "سوڤايا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sejak",
+  "engine": "سجق",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "hingga",
+  "engine": "هيڠݢ",
+  "variants": [
+   "هيڠݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sampai",
+  "engine": "سمڤاي",
+  "variants": [
+   "سمڤاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jumaat",
+  "engine": "جمعة",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "maaf",
+  "engine": "معاف",
+  "variants": [
+   "معاف"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kaum",
+  "engine": "قوم",
+  "variants": [
+   "قوم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dakwah",
+  "engine": "دعوه",
+  "variants": [
+   "دعوه"
+  ],
+  "status": "SAME"
+ }
+]

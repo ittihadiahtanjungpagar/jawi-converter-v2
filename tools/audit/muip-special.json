@@ -1,0 +1,446 @@
+[
+  {
+    "word": "malaikat",
+    "jawi": "ملائکة"
+  },
+  {
+    "word": "akhirat",
+    "jawi": "اخرة"
+  },
+  {
+    "word": "solat",
+    "jawi": "صلاة"
+  },
+  {
+    "word": "sembahyang",
+    "jawi": "سمبهيڠ"
+  },
+  {
+    "word": "masjid",
+    "jawi": "مسجد"
+  },
+  {
+    "word": "surau",
+    "jawi": "سوراو"
+  },
+  {
+    "word": "kitab",
+    "jawi": "کتاب"
+  },
+  {
+    "word": "allah",
+    "jawi": "الله"
+  },
+  {
+    "word": "muhammad",
+    "jawi": "محمد"
+  },
+  {
+    "word": "nabi",
+    "jawi": "نبي"
+  },
+  {
+    "word": "rasul",
+    "jawi": "رسول"
+  },
+  {
+    "word": "ijazah",
+    "jawi": "اجازه"
+  },
+  {
+    "word": "ilmiah",
+    "jawi": "علميه"
+  },
+  {
+    "word": "ulama",
+    "jawi": "علماء"
+  },
+  {
+    "word": "ulamak",
+    "jawi": "*اولامق*"
+  },
+  {
+    "word": "hikmat",
+    "jawi": "حکمت"
+  },
+  {
+    "word": "kalam",
+    "jawi": "قلم/کلام/کلم"
+  },
+  {
+    "word": "iman",
+    "jawi": "ايمان"
+  },
+  {
+    "word": "islam",
+    "jawi": "إسلام"
+  },
+  {
+    "word": "ihsan",
+    "jawi": "احسان"
+  },
+  {
+    "word": "takwa",
+    "jawi": "تقوى"
+  },
+  {
+    "word": "doa",
+    "jawi": "دعاء"
+  },
+  {
+    "word": "fitrah",
+    "jawi": "فطره"
+  },
+  {
+    "word": "umat",
+    "jawi": "اومت"
+  },
+  {
+    "word": "sedekah",
+    "jawi": "صدقه"
+  },
+  {
+    "word": "haji",
+    "jawi": "حج / حاج"
+  },
+  {
+    "word": "umrah",
+    "jawi": "عمرة"
+  },
+  {
+    "word": "puasa",
+    "jawi": "ڤواسا"
+  },
+  {
+    "word": "ramadan",
+    "jawi": "رمضان"
+  },
+  {
+    "word": "syawal",
+    "jawi": "شوال"
+  },
+  {
+    "word": "aidilfitri",
+    "jawi": "عيد الفطري"
+  },
+  {
+    "word": "aidiladha",
+    "jawi": "عيد الأضحى"
+  },
+  {
+    "word": "kurban",
+    "jawi": "*كوربن*"
+  },
+  {
+    "word": "korban",
+    "jawi": "قربان"
+  },
+  {
+    "word": "akikah",
+    "jawi": "عقيقه"
+  },
+  {
+    "word": "nikah",
+    "jawi": "نکاح"
+  },
+  {
+    "word": "talak",
+    "jawi": "طلاق"
+  },
+  {
+    "word": "rujuk",
+    "jawi": "رجوع"
+  },
+  {
+    "word": "wuduk",
+    "jawi": "وضوء/وودوق"
+  },
+  {
+    "word": "azan",
+    "jawi": "اذان"
+  },
+  {
+    "word": "imam",
+    "jawi": "امام"
+  },
+  {
+    "word": "khatib",
+    "jawi": "خطيب"
+  },
+  {
+    "word": "bilal",
+    "jawi": "بلال"
+  },
+  {
+    "word": "surah",
+    "jawi": "سورة"
+  },
+  {
+    "word": "ayat",
+    "jawi": "ايات"
+  },
+  {
+    "word": "hadis",
+    "jawi": "حديث"
+  },
+  {
+    "word": "sunnah",
+    "jawi": "سنة"
+  },
+  {
+    "word": "wajib",
+    "jawi": "واجب"
+  },
+  {
+    "word": "sunat",
+    "jawi": "سنة/سونت"
+  },
+  {
+    "word": "haram",
+    "jawi": "حرام"
+  },
+  {
+    "word": "halal",
+    "jawi": "حلال"
+  },
+  {
+    "word": "makruh",
+    "jawi": "مکروه"
+  },
+  {
+    "word": "syukur",
+    "jawi": "شکور"
+  },
+  {
+    "word": "sabar",
+    "jawi": "صبر"
+  },
+  {
+    "word": "tawakal",
+    "jawi": "توکل"
+  },
+  {
+    "word": "ikhlas",
+    "jawi": "اخلاص"
+  },
+  {
+    "word": "amanah",
+    "jawi": "امانه"
+  },
+  {
+    "word": "adab",
+    "jawi": "ادب"
+  },
+  {
+    "word": "akhlak",
+    "jawi": "اخلاق"
+  },
+  {
+    "word": "ilmu",
+    "jawi": "علمو"
+  },
+  {
+    "word": "hikmah",
+    "jawi": "حکمه"
+  },
+  {
+    "word": "falsafah",
+    "jawi": "فلسفه"
+  },
+  {
+    "word": "mantik",
+    "jawi": "منطق"
+  },
+  {
+    "word": "alam",
+    "jawi": "عالم"
+  },
+  {
+    "word": "insan",
+    "jawi": "انسان"
+  },
+  {
+    "word": "jin",
+    "jawi": "جين"
+  },
+  {
+    "word": "syaitan",
+    "jawi": "شيطان"
+  },
+  {
+    "word": "iblis",
+    "jawi": "ابليس"
+  },
+  {
+    "word": "nafsu",
+    "jawi": "نفسو"
+  },
+  {
+    "word": "roh",
+    "jawi": "روح"
+  },
+  {
+    "word": "nyawa",
+    "jawi": "پاوا"
+  },
+  {
+    "word": "kubur",
+    "jawi": "قبور"
+  },
+  {
+    "word": "syurga",
+    "jawi": "شرݢ"
+  },
+  {
+    "word": "neraka",
+    "jawi": "نراک"
+  },
+  {
+    "word": "hisab",
+    "jawi": "حساب"
+  },
+  {
+    "word": "sirat",
+    "jawi": "سيرت"
+  },
+  {
+    "word": "mahsyar",
+    "jawi": "محشر"
+  },
+  {
+    "word": "kiamat",
+    "jawi": "قيامة"
+  },
+  {
+    "word": "barzakh",
+    "jawi": "برزخ"
+  },
+  {
+    "word": "jibril",
+    "jawi": "جبريل"
+  },
+  {
+    "word": "mikail",
+    "jawi": "ميکائيل"
+  },
+  {
+    "word": "izrail",
+    "jawi": "عزرائيل"
+  },
+  {
+    "word": "israfil",
+    "jawi": "اسرافيل"
+  },
+  {
+    "word": "izin",
+    "jawi": "ايذين"
+  },
+  {
+    "word": "kafir",
+    "jawi": "کافر"
+  },
+  {
+    "word": "ghaib",
+    "jawi": "غاءيب"
+  },
+  {
+    "word": "loghat",
+    "jawi": "لوغت"
+  },
+  {
+    "word": "kiamat",
+    "jawi": "قيامة"
+  },
+  {
+    "word": "israk",
+    "jawi": "اسراء"
+  },
+  {
+    "word": "mikraj",
+    "jawi": "معراج"
+  },
+  {
+    "word": "hijrah",
+    "jawi": "هجرة/هجره"
+  },
+  {
+    "word": "syarak",
+    "jawi": "شرع"
+  },
+  {
+    "word": "syariat",
+    "jawi": "شريعة"
+  },
+  {
+    "word": "fatwa",
+    "jawi": "فتوى"
+  },
+  {
+    "word": "hukum",
+    "jawi": "حکوم"
+  },
+  {
+    "word": "hakim",
+    "jawi": "حاکيم"
+  },
+  {
+    "word": "adil",
+    "jawi": "عاديل"
+  },
+  {
+    "word": "zalim",
+    "jawi": "ظاليم"
+  },
+  {
+    "word": "sabar",
+    "jawi": "صبر"
+  },
+  {
+    "word": "syukur",
+    "jawi": "شکور"
+  },
+  {
+    "word": "taubat",
+    "jawi": "توبة"
+  },
+  {
+    "word": "istighfar",
+    "jawi": "استغفار"
+  },
+  {
+    "word": "selawat",
+    "jawi": "صلوات"
+  },
+  {
+    "word": "salam",
+    "jawi": "سلام"
+  },
+  {
+    "word": "assalamualaikum",
+    "jawi": "السلام عليکم"
+  },
+  {
+    "word": "bismillah",
+    "jawi": "بسم الله"
+  },
+  {
+    "word": "alhamdulillah",
+    "jawi": "الحمد لله"
+  },
+  {
+    "word": "insyaallah",
+    "jawi": "*اينسياالله*"
+  },
+  {
+    "word": "subhanallah",
+    "jawi": "سبحانه الله"
+  },
+  {
+    "word": "masyaallah",
+    "jawi": "*مسياالله*"
+  },
+  {
+    "word": "astaghfirullah",
+    "jawi": "استغفرالله"
+  }
+]

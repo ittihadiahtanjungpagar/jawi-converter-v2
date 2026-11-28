@@ -1,0 +1,5590 @@
+[
+ {
+  "word": "dan",
+  "engine": "دان",
+  "muip": "دان/دن",
+  "variants": [
+   "دان",
+   "دن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "atau",
+  "engine": "اتاو",
+  "muip": "اتاو",
+  "variants": [
+   "اتاو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tetapi",
+  "engine": "تتاڤي",
+  "muip": "تتاڤي",
+  "variants": [
+   "تتاڤي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kerana",
+  "engine": "کران",
+  "muip": "کران",
+  "variants": [
+   "کران"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jika",
+  "engine": "جک",
+  "muip": "جک",
+  "variants": [
+   "جک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kalau",
+  "engine": "کالاو",
+  "muip": "کالاو",
+  "variants": [
+   "کالاو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "apabila",
+  "engine": "اڤابيلا",
+  "muip": "اڤابيلا",
+  "variants": [
+   "اڤابيلا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ketika",
+  "engine": "کتيک",
+  "muip": "کتيک",
+  "variants": [
+   "کتيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sudah",
+  "engine": "سوده",
+  "muip": "سوده",
+  "variants": [
+   "سوده"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "telah",
+  "engine": "تله",
+  "muip": "تله",
+  "variants": [
+   "تله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "akan",
+  "engine": "اکن",
+  "muip": "اکن",
+  "variants": [
+   "اکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sedang",
+  "engine": "سدڠ",
+  "muip": "سدڠ",
+  "variants": [
+   "سدڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masih",
+  "engine": "ماسيه",
+  "muip": "ماسيه/مسيح",
+  "variants": [
+   "ماسيه",
+   "مسيح"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "belum",
+  "engine": "بلوم",
+  "muip": "بلوم",
+  "variants": [
+   "بلوم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tidak",
+  "engine": "تيدق",
+  "muip": "تيدق",
+  "variants": [
+   "تيدق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bukan",
+  "engine": "بوکن",
+  "muip": "بوکن",
+  "variants": [
+   "بوکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ada",
+  "engine": "اد",
+  "muip": "اد",
+  "variants": [
+   "اد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tiada",
+  "engine": "تياد",
+  "muip": "تياد",
+  "variants": [
+   "تياد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ini",
+  "engine": "اين",
+  "muip": "اين",
+  "variants": [
+   "اين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "itu",
+  "engine": "ايت",
+  "muip": "ايت",
+  "variants": [
+   "ايت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sini",
+  "engine": "سيني",
+  "muip": "سيني",
+  "variants": [
+   "سيني"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "situ",
+  "engine": "سيتو",
+  "muip": "سيتو",
+  "variants": [
+   "سيتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sana",
+  "engine": "سان",
+  "muip": "سان",
+  "variants": [
+   "سان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "saya",
+  "engine": "ساي",
+  "muip": "ساي",
+  "variants": [
+   "ساي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "aku",
+  "engine": "اکو",
+  "muip": "اکو",
+  "variants": [
+   "اکو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kamu",
+  "engine": "کامو",
+  "muip": "کامو",
+  "variants": [
+   "کامو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dia",
+  "engine": "دي",
+  "muip": "دي",
+  "variants": [
+   "دي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kami",
+  "engine": "کامي",
+  "muip": "کامي",
+  "variants": [
+   "کامي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kita",
+  "engine": "کيت",
+  "muip": "کيت",
+  "variants": [
+   "کيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mereka",
+  "engine": "مريک",
+  "muip": "مريک",
+  "variants": [
+   "مريک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "anda",
+  "engine": "اندا",
+  "muip": "اندا",
+  "variants": [
+   "اندا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "beliau",
+  "engine": "بلياو",
+  "muip": "بلياو",
+  "variants": [
+   "بلياو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "apa",
+  "engine": "اڤ",
+  "muip": "اڤ",
+  "variants": [
+   "اڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "siapa",
+  "engine": "سياڤا",
+  "muip": "سياڤا",
+  "variants": [
+   "سياڤا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mana",
+  "engine": "مان",
+  "muip": "مان",
+  "variants": [
+   "مان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bila",
+  "engine": "بيلا",
+  "muip": "بيلا",
+  "variants": [
+   "بيلا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bagaimana",
+  "engine": "باݢايمان",
+  "muip": "باݢايمان",
+  "variants": [
+   "باݢايمان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mengapa",
+  "engine": "مڠاڤ",
+  "muip": "مڠاڤ",
+  "variants": [
+   "مڠاڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berapa",
+  "engine": "براڤ",
+  "muip": "براڤ",
+  "variants": [
+   "براڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "yang",
+  "engine": "يڠ",
+  "muip": "يڠ",
+  "variants": [
+   "يڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dari",
+  "engine": "دري",
+  "muip": "دري",
+  "variants": [
+   "دري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "daripada",
+  "engine": "درڤد",
+  "muip": "درڤد",
+  "variants": [
+   "درڤد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pada",
+  "engine": "ڤد",
+  "muip": "ڤادا/ڤد",
+  "variants": [
+   "ڤادا",
+   "ڤد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "untuk",
+  "engine": "اونتوق",
+  "muip": "اونتوق",
+  "variants": [
+   "اونتوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "oleh",
+  "engine": "اوليه",
+  "muip": "اوليه",
+  "variants": [
+   "اوليه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dengan",
+  "engine": "دڠن",
+  "muip": "دڠن",
+  "variants": [
+   "دڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dalam",
+  "engine": "دالم",
+  "muip": "دالم",
+  "variants": [
+   "دالم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "atas",
+  "engine": "اتس",
+  "muip": "اتس",
+  "variants": [
+   "اتس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bawah",
+  "engine": "باوه",
+  "muip": "باوه",
+  "variants": [
+   "باوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "antara",
+  "engine": "انتارا",
+  "muip": "انتارا",
+  "variants": [
+   "انتارا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tentang",
+  "engine": "تنتڠ",
+  "muip": "تنتڠ",
+  "variants": [
+   "تنتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebagai",
+  "engine": "سباݢاي",
+  "muip": "سباڬاي",
+  "variants": [
+   "سباڬاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "secara",
+  "engine": "سچارا",
+  "muip": "سچارا",
+  "variants": [
+   "سچارا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "juga",
+  "engine": "جوݢ",
+  "muip": "جوݢ",
+  "variants": [
+   "جوݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lagi",
+  "engine": "لاݢي",
+  "muip": "لاݢي",
+  "variants": [
+   "لاݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sahaja",
+  "engine": "سهاج",
+  "muip": "سهاج",
+  "variants": [
+   "سهاج"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sangat",
+  "engine": "ساڠت",
+  "muip": "ساڠت",
+  "variants": [
+   "ساڠت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "amat",
+  "engine": "امت",
+  "muip": "امت",
+  "variants": [
+   "امت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lebih",
+  "engine": "لبيه",
+  "muip": "لبيه",
+  "variants": [
+   "لبيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "paling",
+  "engine": "ڤاليڠ",
+  "muip": "ڤاليڠ",
+  "variants": [
+   "ڤاليڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "agak",
+  "engine": "اݢق",
+  "muip": "اڬق",
+  "variants": [
+   "اڬق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hampir",
+  "engine": "همڤير",
+  "muip": "همڤير",
+  "variants": [
+   "همڤير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "selalu",
+  "engine": "سلالو",
+  "muip": "سلالو",
+  "variants": [
+   "سلالو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sering",
+  "engine": "سريڠ",
+  "muip": "سريڠ",
+  "variants": [
+   "سريڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pernah",
+  "engine": "ڤرنه",
+  "muip": "ڤرنه",
+  "variants": [
+   "ڤرنه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "orang",
+  "engine": "اورڠ",
+  "muip": "اورڠ",
+  "variants": [
+   "اورڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lelaki",
+  "engine": "للاکي",
+  "muip": "للاکي",
+  "variants": [
+   "للاکي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perempuan",
+  "engine": "ڤرمڤوان",
+  "muip": "ڤرمڤوان",
+  "variants": [
+   "ڤرمڤوان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kanak",
+  "engine": "کانق",
+  "muip": "کانق",
+  "variants": [
+   "کانق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ibu",
+  "engine": "ايبو",
+  "muip": "ايبو",
+  "variants": [
+   "ايبو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bapa",
+  "engine": "باڤ",
+  "muip": "باڤ",
+  "variants": [
+   "باڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ayah",
+  "engine": "ايه",
+  "muip": "ايه",
+  "variants": [
+   "ايه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "emak",
+  "engine": "امق",
+  "muip": "امق",
+  "variants": [
+   "امق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "anak",
+  "engine": "انق",
+  "muip": "انق",
+  "variants": [
+   "انق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "keluarga",
+  "engine": "کلوارݢ",
+  "muip": "کلوارݢ",
+  "variants": [
+   "کلوارݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kawan",
+  "engine": "کاون",
+  "muip": "کاون",
+  "variants": [
+   "کاون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "guru",
+  "engine": "ݢورو",
+  "muip": "ݢورو",
+  "variants": [
+   "ݢورو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "murid",
+  "engine": "موريد",
+  "muip": "موريد",
+  "variants": [
+   "موريد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pelajar",
+  "engine": "ڤلاجر",
+  "muip": "ڤلاجر",
+  "variants": [
+   "ڤلاجر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekolah",
+  "engine": "سکوله",
+  "muip": "سکوله",
+  "variants": [
+   "سکوله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "universiti",
+  "engine": "اونيۏرسيتي",
+  "muip": "اونيۏرسيتي",
+  "variants": [
+   "اونيۏرسيتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rumah",
+  "engine": "رومه",
+  "muip": "رومه",
+  "variants": [
+   "رومه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kampung",
+  "engine": "کامڤوڠ",
+  "muip": "کامڤوڠ",
+  "variants": [
+   "کامڤوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bandar",
+  "engine": "باندر",
+  "muip": "باندر",
+  "variants": [
+   "باندر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "negara",
+  "engine": "نݢارا",
+  "muip": "نݢارا",
+  "variants": [
+   "نݢارا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "negeri",
+  "engine": "نݢري",
+  "muip": "نڬري",
+  "variants": [
+   "نڬري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dunia",
+  "engine": "دنيا",
+  "muip": "دنيا",
+  "variants": [
+   "دنيا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bumi",
+  "engine": "بومي",
+  "muip": "بومي",
+  "variants": [
+   "بومي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "langit",
+  "engine": "لاڠيت",
+  "muip": "لاڠيت",
+  "variants": [
+   "لاڠيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "matahari",
+  "engine": "ماتاهاري",
+  "muip": "ماتاهاري",
+  "variants": [
+   "ماتاهاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bulan",
+  "engine": "بولن",
+  "muip": "بولن",
+  "variants": [
+   "بولن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bintang",
+  "engine": "بينتڠ",
+  "muip": "بينتڠ",
+  "variants": [
+   "بينتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "air",
+  "engine": "اءير",
+  "muip": "اءير",
+  "variants": [
+   "اءير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "api",
+  "engine": "اڤي",
+  "muip": "اڤي",
+  "variants": [
+   "اڤي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tanah",
+  "engine": "تانه",
+  "muip": "تانه",
+  "variants": [
+   "تانه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "angin",
+  "engine": "اڠين",
+  "muip": "اڠين",
+  "variants": [
+   "اڠين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hujan",
+  "engine": "هوجن",
+  "muip": "هوجن",
+  "variants": [
+   "هوجن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "laut",
+  "engine": "لاءوت",
+  "muip": "لاءوت",
+  "variants": [
+   "لاءوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sungai",
+  "engine": "سوڠاي",
+  "muip": "سوڠاي",
+  "variants": [
+   "سوڠاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gunung",
+  "engine": "ݢونوڠ",
+  "muip": "ݢونوڠ",
+  "variants": [
+   "ݢونوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pokok",
+  "engine": "ڤوکوق",
+  "muip": "ڤوکوق",
+  "variants": [
+   "ڤوکوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bunga",
+  "engine": "بوڠا",
+  "muip": "بوڠا",
+  "variants": [
+   "بوڠا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "buah",
+  "engine": "بواه",
+  "muip": "بواه",
+  "variants": [
+   "بواه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "makanan",
+  "engine": "ماکنن",
+  "muip": "ماکنن",
+  "variants": [
+   "ماکنن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nasi",
+  "engine": "ناسي",
+  "muip": "ناسي",
+  "variants": [
+   "ناسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sayur",
+  "engine": "سايور",
+  "muip": "سايور",
+  "variants": [
+   "سايور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ikan",
+  "engine": "ايکن",
+  "muip": "ايکن",
+  "variants": [
+   "ايکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ayam",
+  "engine": "ايم",
+  "muip": "ايم",
+  "variants": [
+   "ايم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "daging",
+  "engine": "داݢيڠ",
+  "muip": "داݢيڠ",
+  "variants": [
+   "داݢيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "telur",
+  "engine": "تلور",
+  "muip": "تلور",
+  "variants": [
+   "تلور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "susu",
+  "engine": "سوسو",
+  "muip": "سوسو",
+  "variants": [
+   "سوسو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gula",
+  "engine": "ݢولا",
+  "muip": "ݢولا",
+  "variants": [
+   "ݢولا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "garam",
+  "engine": "ݢارم",
+  "muip": "ݢارم",
+  "variants": [
+   "ݢارم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minyak",
+  "engine": "ميڽق",
+  "muip": "ميپق",
+  "variants": [
+   "ميپق"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "kopi",
+  "engine": "کوڤي",
+  "muip": "کوڤي",
+  "variants": [
+   "کوڤي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "teh",
+  "engine": "تيه",
+  "muip": "تيه",
+  "variants": [
+   "تيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "makan",
+  "engine": "ماکن",
+  "muip": "ماکن",
+  "variants": [
+   "ماکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minum",
+  "engine": "مينوم",
+  "muip": "مينوم",
+  "variants": [
+   "مينوم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tidur",
+  "engine": "تيدور",
+  "muip": "تيدور",
+  "variants": [
+   "تيدور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bangun",
+  "engine": "باڠون",
+  "muip": "باڠون",
+  "variants": [
+   "باڠون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "duduk",
+  "engine": "دودوق",
+  "muip": "دودوق",
+  "variants": [
+   "دودوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berdiri",
+  "engine": "برديري",
+  "muip": "برديري",
+  "variants": [
+   "برديري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berjalan",
+  "engine": "برجالن",
+  "muip": "برجالن",
+  "variants": [
+   "برجالن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berlari",
+  "engine": "برلاري",
+  "muip": "برلاري",
+  "variants": [
+   "برلاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pergi",
+  "engine": "ڤرݢي",
+  "muip": "ڤرݢي",
+  "variants": [
+   "ڤرݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "datang",
+  "engine": "داتڠ",
+  "muip": "داتڠ",
+  "variants": [
+   "داتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pulang",
+  "engine": "ڤولڠ",
+  "muip": "ڤولڠ",
+  "variants": [
+   "ڤولڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masuk",
+  "engine": "ماسوق",
+  "muip": "ماسوق",
+  "variants": [
+   "ماسوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "keluar",
+  "engine": "کلوار",
+  "muip": "کلوار",
+  "variants": [
+   "کلوار"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "naik",
+  "engine": "ناءيق",
+  "muip": "ناءيق",
+  "variants": [
+   "ناءيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "turun",
+  "engine": "تورون",
+  "muip": "تورون",
+  "variants": [
+   "تورون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "buka",
+  "engine": "بوک",
+  "muip": "بوک",
+  "variants": [
+   "بوک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tutup",
+  "engine": "توتوڤ",
+  "muip": "توتوڤ",
+  "variants": [
+   "توتوڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "baca",
+  "engine": "باچ",
+  "muip": "باچ",
+  "variants": [
+   "باچ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tulis",
+  "engine": "توليس",
+  "muip": "توليس",
+  "variants": [
+   "توليس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dengar",
+  "engine": "دڠر",
+  "muip": "دڠر",
+  "variants": [
+   "دڠر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lihat",
+  "engine": "ليهت",
+  "muip": "ليهت",
+  "variants": [
+   "ليهت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tengok",
+  "engine": "تيڠوق",
+  "muip": "تيڠوق",
+  "variants": [
+   "تيڠوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kata",
+  "engine": "کات",
+  "muip": "کات",
+  "variants": [
+   "کات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cakap",
+  "engine": "چاکڤ",
+  "muip": "چاکڤ",
+  "variants": [
+   "چاکڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "beritahu",
+  "engine": "بريتاهو",
+  "muip": "بريتاهو",
+  "variants": [
+   "بريتاهو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tanya",
+  "engine": "تاڽ",
+  "muip": "تاڽ",
+  "variants": [
+   "تاڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jawab",
+  "engine": "جواب",
+  "muip": "جواب",
+  "variants": [
+   "جواب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "fikir",
+  "engine": "فيکير",
+  "muip": "فيکير",
+  "variants": [
+   "فيکير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tahu",
+  "engine": "تاهو",
+  "muip": "تاهو",
+  "variants": [
+   "تاهو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "faham",
+  "engine": "فهم",
+  "muip": "فهم",
+  "variants": [
+   "فهم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mahu",
+  "engine": "ماهو",
+  "muip": "ماهو",
+  "variants": [
+   "ماهو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "suka",
+  "engine": "سوک",
+  "muip": "سوک",
+  "variants": [
+   "سوک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cinta",
+  "engine": "چينتا",
+  "muip": "چينتا",
+  "variants": [
+   "چينتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "benci",
+  "engine": "بنچي",
+  "muip": "بنچي",
+  "variants": [
+   "بنچي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "takut",
+  "engine": "تاکوت",
+  "muip": "تاکوت",
+  "variants": [
+   "تاکوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "marah",
+  "engine": "ماره",
+  "muip": "ماره",
+  "variants": [
+   "ماره"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sedih",
+  "engine": "سديه",
+  "muip": "سديه",
+  "variants": [
+   "سديه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gembira",
+  "engine": "ݢمبيرا",
+  "muip": "ݢمبيرا",
+  "variants": [
+   "ݢمبيرا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ketawa",
+  "engine": "کتاوا",
+  "muip": "کتاوا",
+  "variants": [
+   "کتاوا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menangis",
+  "engine": "مناڠيس",
+  "muip": "مناڠيس",
+  "variants": [
+   "مناڠيس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bermain",
+  "engine": "برماءين",
+  "muip": "برماءين",
+  "variants": [
+   "برماءين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bekerja",
+  "engine": "بکرجا",
+  "muip": "بکرجا",
+  "variants": [
+   "بکرجا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "belajar",
+  "engine": "بلاجر",
+  "muip": "بلاجر",
+  "variants": [
+   "بلاجر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mengajar",
+  "engine": "مڠاجر",
+  "muip": "مڠاجر",
+  "variants": [
+   "مڠاجر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "membantu",
+  "engine": "ممبنتو",
+  "muip": "ممبنتو",
+  "variants": [
+   "ممبنتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "membeli",
+  "engine": "ممبلي",
+  "muip": "ممبلي",
+  "variants": [
+   "ممبلي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menjual",
+  "engine": "منجوال",
+  "muip": "منجوال",
+  "variants": [
+   "منجوال"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "memberi",
+  "engine": "ممبري",
+  "muip": "ممبري",
+  "variants": [
+   "ممبري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mengambil",
+  "engine": "مڠمبيل",
+  "muip": "مڠمبيل",
+  "variants": [
+   "مڠمبيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "membuat",
+  "engine": "ممبوات",
+  "muip": "ممبوات",
+  "variants": [
+   "ممبوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "memakai",
+  "engine": "مماکاي",
+  "muip": "مماکاي",
+  "variants": [
+   "مماکاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mencuci",
+  "engine": "منچوچي",
+  "muip": "منچوچي",
+  "variants": [
+   "منچوچي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "memasak",
+  "engine": "مماسق",
+  "muip": "مماسق",
+  "variants": [
+   "مماسق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "besar",
+  "engine": "بسر",
+  "muip": "بسر",
+  "variants": [
+   "بسر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kecil",
+  "engine": "کچيل",
+  "muip": "کچيل",
+  "variants": [
+   "کچيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tinggi",
+  "engine": "تيڠݢي",
+  "muip": "تيڠݢي",
+  "variants": [
+   "تيڠݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rendah",
+  "engine": "رنده",
+  "muip": "رنده",
+  "variants": [
+   "رنده"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "panjang",
+  "engine": "ڤنجڠ",
+  "muip": "ڤنجڠ",
+  "variants": [
+   "ڤنجڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pendek",
+  "engine": "ڤينديق",
+  "muip": "ڤينديق",
+  "variants": [
+   "ڤينديق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jauh",
+  "engine": "جاءوه",
+  "muip": "جاءوه",
+  "variants": [
+   "جاءوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dekat",
+  "engine": "دکت",
+  "muip": "دکت",
+  "variants": [
+   "دکت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cepat",
+  "engine": "چڤت",
+  "muip": "چڤت",
+  "variants": [
+   "چڤت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lambat",
+  "engine": "لمبت",
+  "muip": "لمبت",
+  "variants": [
+   "لمبت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "panas",
+  "engine": "ڤانس",
+  "muip": "ڤانس",
+  "variants": [
+   "ڤانس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sejuk",
+  "engine": "سجوق",
+  "muip": "سجوق",
+  "variants": [
+   "سجوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "baru",
+  "engine": "بارو",
+  "muip": "بارو",
+  "variants": [
+   "بارو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lama",
+  "engine": "لاما",
+  "muip": "لام",
+  "variants": [
+   "لام"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "baik",
+  "engine": "باءيق",
+  "muip": "باءيق",
+  "variants": [
+   "باءيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "buruk",
+  "engine": "بوروق",
+  "muip": "بوروق",
+  "variants": [
+   "بوروق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cantik",
+  "engine": "چنتيق",
+  "muip": "چنتيق",
+  "variants": [
+   "چنتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kotor",
+  "engine": "کوتور",
+  "muip": "کوتور",
+  "variants": [
+   "کوتور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bersih",
+  "engine": "برسيه",
+  "muip": "برسيه",
+  "variants": [
+   "برسيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kaya",
+  "engine": "کاي",
+  "muip": "کاي",
+  "variants": [
+   "کاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "miskin",
+  "engine": "ميسکين",
+  "muip": "ميسکين",
+  "variants": [
+   "ميسکين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kuat",
+  "engine": "قوات",
+  "muip": "قوات",
+  "variants": [
+   "قوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lemah",
+  "engine": "لمه",
+  "muip": "لمه",
+  "variants": [
+   "لمه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "senang",
+  "engine": "سنڠ",
+  "muip": "سنڠ",
+  "variants": [
+   "سنڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "susah",
+  "engine": "سوسه",
+  "muip": "سوسه",
+  "variants": [
+   "سوسه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mudah",
+  "engine": "موده",
+  "muip": "موده",
+  "variants": [
+   "موده"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sukar",
+  "engine": "سوکر",
+  "muip": "سوکر",
+  "variants": [
+   "سوکر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "benar",
+  "engine": "بنر",
+  "muip": "بنر",
+  "variants": [
+   "بنر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "salah",
+  "engine": "ساله",
+  "muip": "ساله",
+  "variants": [
+   "ساله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "satu",
+  "engine": "ساتو",
+  "muip": "ساتو",
+  "variants": [
+   "ساتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dua",
+  "engine": "دوا",
+  "muip": "دوا",
+  "variants": [
+   "دوا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tiga",
+  "engine": "تيݢ",
+  "muip": "تيݢ",
+  "variants": [
+   "تيݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "empat",
+  "engine": "امڤت",
+  "muip": "امڤت",
+  "variants": [
+   "امڤت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lima",
+  "engine": "ليم",
+  "muip": "ليم",
+  "variants": [
+   "ليم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "enam",
+  "engine": "انم",
+  "muip": "انم",
+  "variants": [
+   "انم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tujuh",
+  "engine": "توجوه",
+  "muip": "توجوه",
+  "variants": [
+   "توجوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lapan",
+  "engine": "لاڤن",
+  "muip": "لاڤن",
+  "variants": [
+   "لاڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sembilan",
+  "engine": "سمبيلن",
+  "muip": "سمبيلن",
+  "variants": [
+   "سمبيلن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sepuluh",
+  "engine": "سڤولوه",
+  "muip": "سڤولوه",
+  "variants": [
+   "سڤولوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seratus",
+  "engine": "سراتوس",
+  "muip": "سراتوس",
+  "variants": [
+   "سراتوس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seribu",
+  "engine": "سريبو",
+  "muip": "سريبو",
+  "variants": [
+   "سريبو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "juta",
+  "engine": "جوتا",
+  "muip": "جوتا",
+  "variants": [
+   "جوتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minuman",
+  "engine": "مينومن",
+  "muip": "مينومن",
+  "variants": [
+   "مينومن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pakaian",
+  "engine": "ڤاکاين",
+  "muip": "ڤاکاين",
+  "variants": [
+   "ڤاکاين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "permainan",
+  "engine": "ڤرماءينن",
+  "muip": "ڤرماءينن",
+  "variants": [
+   "ڤرماءينن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pekerjaan",
+  "engine": "ڤکرجاءن",
+  "muip": "ڤکرجاءن",
+  "variants": [
+   "ڤکرجاءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pelajaran",
+  "engine": "ڤلاجرن",
+  "muip": "ڤلاجرن",
+  "variants": [
+   "ڤلاجرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pengajaran",
+  "engine": "ڤڠاجرن",
+  "muip": "ڤڠاجرن",
+  "variants": [
+   "ڤڠاجرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bantuan",
+  "engine": "بنتوان",
+  "muip": "بنتوان",
+  "variants": [
+   "بنتوان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bantahan",
+  "engine": "بنتهن",
+  "muip": "بنتهن",
+  "variants": [
+   "بنتهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kaitan",
+  "engine": "کاءيتن",
+  "muip": "کاءيتن",
+  "variants": [
+   "کاءيتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tarian",
+  "engine": "تارين",
+  "muip": "تارين",
+  "variants": [
+   "تارين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kejadian",
+  "engine": "کجادين",
+  "muip": "کجادين",
+  "variants": [
+   "کجادين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perasaan",
+  "engine": "ڤراساءن",
+  "muip": "ڤراساءن",
+  "variants": [
+   "ڤراساءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "peraturan",
+  "engine": "ڤراتورن",
+  "muip": "ڤراتورن",
+  "variants": [
+   "ڤراتورن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kerajaan",
+  "engine": "کراجاءن",
+  "muip": "کراجاءن",
+  "variants": [
+   "کراجاءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemenangan",
+  "engine": "کمنڠن",
+  "muip": "کمنڠن",
+  "variants": [
+   "کمنڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "peningkatan",
+  "engine": "ڤنيڠکتن",
+  "muip": "ڤنيڠکتن",
+  "variants": [
+   "ڤنيڠکتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pendaratan",
+  "engine": "ڤندارتن",
+  "muip": "ڤندارتن",
+  "variants": [
+   "ڤندارتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bimbingan",
+  "engine": "بيمبيڠن",
+  "muip": "بيمبيڠن",
+  "variants": [
+   "بيمبيڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembangunan",
+  "engine": "ڤمباڠونن",
+  "muip": "ڤمباڠونن",
+  "variants": [
+   "ڤمباڠونن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penggunaan",
+  "engine": "ڤڠݢوناءن",
+  "muip": "ڤڠݢوناءن",
+  "variants": [
+   "ڤڠݢوناءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pengetahuan",
+  "engine": "ڤڠتاهوان",
+  "muip": "ڤڠتاهوان",
+  "variants": [
+   "ڤڠتاهوان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pengalaman",
+  "engine": "ڤڠالمن",
+  "muip": "ڤڠالمن",
+  "variants": [
+   "ڤڠالمن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kenangan",
+  "engine": "کنڠن",
+  "muip": "کنڠن",
+  "variants": [
+   "کنڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "harapan",
+  "engine": "هارڤن",
+  "muip": "هارڤن",
+  "variants": [
+   "هارڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "membaca",
+  "engine": "ممباچ",
+  "muip": "ممباچ",
+  "variants": [
+   "ممباچ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menulis",
+  "engine": "منوليس",
+  "muip": "منوليس",
+  "variants": [
+   "منوليس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mendengar",
+  "engine": "مندڠر",
+  "muip": "مندڠر",
+  "variants": [
+   "مندڠر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "melihat",
+  "engine": "مليهت",
+  "muip": "مليهت",
+  "variants": [
+   "مليهت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembacaan",
+  "engine": "ڤمباچاءن",
+  "muip": "ڤمباچاءن",
+  "variants": [
+   "ڤمباچاءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penulisan",
+  "engine": "ڤنوليسن",
+  "muip": "ڤنوليسن",
+  "variants": [
+   "ڤنوليسن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pendengaran",
+  "engine": "ڤندڠرن",
+  "muip": "ڤندڠرن",
+  "variants": [
+   "ڤندڠرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penglihatan",
+  "engine": "ڤڠليهتن",
+  "muip": "ڤڠليهتن",
+  "variants": [
+   "ڤڠليهتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perjalanan",
+  "engine": "ڤرجالنن",
+  "muip": "ڤرجالنن",
+  "variants": [
+   "ڤرجالنن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perlarian",
+  "engine": "ڤرلارين",
+  "muip": "ڤرلارين",
+  "variants": [
+   "ڤرلارين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembelajaran",
+  "engine": "ڤمبلاجرن",
+  "muip": "ڤمبلاجرن",
+  "variants": [
+   "ڤمبلاجرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembelian",
+  "engine": "ڤمبلين",
+  "muip": "ڤمبلين",
+  "variants": [
+   "ڤمبلين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penjualan",
+  "engine": "ڤنجوالن",
+  "muip": "ڤنجوالن",
+  "variants": [
+   "ڤنجوالن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pemberian",
+  "engine": "ڤمبرين",
+  "muip": "ڤمبرين",
+  "variants": [
+   "ڤمبرين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pengambilan",
+  "engine": "ڤڠمبيلن",
+  "muip": "ڤڠمبيلن",
+  "variants": [
+   "ڤڠمبيلن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembuatan",
+  "engine": "ڤمبواتن",
+  "muip": "ڤمبواتن",
+  "variants": [
+   "ڤمبواتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pemakaian",
+  "engine": "ڤماکاين",
+  "muip": "ڤماکاين",
+  "variants": [
+   "ڤماکاين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pencucian",
+  "engine": "ڤنچوچين",
+  "muip": "ڤنچوچين",
+  "variants": [
+   "ڤنچوچين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pemasakan",
+  "engine": "ڤماسقن",
+  "muip": "ڤماسقن",
+  "variants": [
+   "ڤماسقن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kebersihan",
+  "engine": "کبرسيهن",
+  "muip": "کبرسيهن",
+  "variants": [
+   "کبرسيهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kebaikan",
+  "engine": "کباءيقن",
+  "muip": "کباءيقن",
+  "variants": [
+   "کباءيقن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "keburukan",
+  "engine": "کبوروقن",
+  "muip": "کبوروقن",
+  "variants": [
+   "کبوروقن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kecantikan",
+  "engine": "کچنتيقن",
+  "muip": "کچنتيقن",
+  "variants": [
+   "کچنتيقن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kekayaan",
+  "engine": "ککاياءن",
+  "muip": "ککاياءن",
+  "variants": [
+   "ککاياءن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemiskinan",
+  "engine": "کميسکينن",
+  "muip": "کميسکينن",
+  "variants": [
+   "کميسکينن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kekuatan",
+  "engine": "کقواتن",
+  "muip": "کقواتن",
+  "variants": [
+   "کقواتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kelemahan",
+  "engine": "کلمهن",
+  "muip": "کلمهن",
+  "variants": [
+   "کلمهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kesenangan",
+  "engine": "کسنڠن",
+  "muip": "کسنڠن",
+  "variants": [
+   "کسنڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kesusahan",
+  "engine": "کسوسهن",
+  "muip": "کسوسهن",
+  "variants": [
+   "کسوسهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemudahan",
+  "engine": "کمودهن",
+  "muip": "کمودهن",
+  "variants": [
+   "کمودهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kesukaran",
+  "engine": "کسوکرن",
+  "muip": "کسوکرن",
+  "variants": [
+   "کسوکرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kebenaran",
+  "engine": "کبنرن",
+  "muip": "کبنرن",
+  "variants": [
+   "کبنرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kesalahan",
+  "engine": "کسالهن",
+  "muip": "کسالهن",
+  "variants": [
+   "کسالهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bermainlah",
+  "engine": "برماءينله",
+  "muip": "برماءينله",
+  "variants": [
+   "برماءينله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dimainkan",
+  "engine": "دماءينکن",
+  "muip": "دماءينکن",
+  "variants": [
+   "دماءينکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pemain",
+  "engine": "ڤماءين",
+  "muip": "ڤماءين",
+  "variants": [
+   "ڤماءين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rumahnya",
+  "engine": "رومهڽ",
+  "muip": "رومهڽ",
+  "variants": [
+   "رومهڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rumahku",
+  "engine": "رومهکو",
+  "muip": "*رومهكو*",
+  "variants": [
+   "*رومهكو*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "rumahmu",
+  "engine": "رومهمو",
+  "muip": "رومهمو",
+  "variants": [
+   "رومهمو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekolahnya",
+  "engine": "سکولهڽ",
+  "muip": "سکولهڽ",
+  "variants": [
+   "سکولهڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bukunya",
+  "engine": "بوکوڽ",
+  "muip": "بوکوڽ",
+  "variants": [
+   "بوکوڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berhati",
+  "engine": "برهاتي",
+  "muip": "برهاتي",
+  "variants": [
+   "برهاتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hati",
+  "engine": "هاتي",
+  "muip": "هاتي",
+  "variants": [
+   "هاتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berkata",
+  "engine": "برکات",
+  "muip": "برکات",
+  "variants": [
+   "برکات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menari",
+  "engine": "مناري",
+  "muip": "مناري",
+  "variants": [
+   "مناري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nari",
+  "engine": "ناري",
+  "muip": "*ناري*",
+  "variants": [
+   "*ناري*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "bertubi",
+  "engine": "برتوبي",
+  "muip": "برتوبي",
+  "variants": [
+   "برتوبي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tubi",
+  "engine": "توبي",
+  "muip": "توبي",
+  "variants": [
+   "توبي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebaik",
+  "engine": "سباءيق",
+  "muip": "سباءيق",
+  "variants": [
+   "سباءيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "baiknya",
+  "engine": "باءيقڽ",
+  "muip": "باءيقڽ",
+  "variants": [
+   "باءيقڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "alamat",
+  "engine": "علامت",
+  "muip": "علامت",
+  "variants": [
+   "علامت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "surat",
+  "engine": "سورت",
+  "muip": "سورت",
+  "variants": [
+   "سورت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "khabar",
+  "engine": "خبر",
+  "muip": "خبر",
+  "variants": [
+   "خبر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "majalah",
+  "engine": "مجله",
+  "muip": "مجله",
+  "variants": [
+   "مجله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berita",
+  "engine": "بريتا",
+  "muip": "بريتا",
+  "variants": [
+   "بريتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cerita",
+  "engine": "چريتا",
+  "muip": "چريتا",
+  "variants": [
+   "چريتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sejarah",
+  "engine": "سجاره",
+  "muip": "سجاره",
+  "variants": [
+   "سجاره"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "budaya",
+  "engine": "بودايا",
+  "muip": "بودايا",
+  "variants": [
+   "بودايا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bahasa",
+  "engine": "بهاس",
+  "muip": "بهاس",
+  "variants": [
+   "بهاس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sastera",
+  "engine": "سسترا",
+  "muip": "سسترا",
+  "variants": [
+   "سسترا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "puisi",
+  "engine": "ڤوءيسي",
+  "muip": "ڤوءيسي",
+  "variants": [
+   "ڤوءيسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pantun",
+  "engine": "ڤنتون",
+  "muip": "ڤنتون",
+  "variants": [
+   "ڤنتون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "syair",
+  "engine": "شعير",
+  "muip": "شعير",
+  "variants": [
+   "شعير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "komputer",
+  "engine": "کومڤوتر",
+  "muip": "کومڤوتر",
+  "variants": [
+   "کومڤوتر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "telefon",
+  "engine": "تيليفون",
+  "muip": "تيليفون",
+  "variants": [
+   "تيليفون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "televisyen",
+  "engine": "تيليۏيشن",
+  "muip": "تيليۏيشن",
+  "variants": [
+   "تيليۏيشن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "radio",
+  "engine": "راديو",
+  "muip": "راديو",
+  "variants": [
+   "راديو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "internet",
+  "engine": "اينترنيت",
+  "muip": "اينترنيت",
+  "variants": [
+   "اينترنيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "laman",
+  "engine": "لامن",
+  "muip": "لامن",
+  "variants": [
+   "لامن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "web",
+  "engine": "ويب",
+  "muip": "ويب",
+  "variants": [
+   "ويب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "data",
+  "engine": "داتا",
+  "muip": "داتا",
+  "variants": [
+   "داتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sistem",
+  "engine": "سيستم",
+  "muip": "سيستم",
+  "variants": [
+   "سيستم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "program",
+  "engine": "ڤروݢرم",
+  "muip": "ڤروݢرم",
+  "variants": [
+   "ڤروݢرم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mesin",
+  "engine": "ميسين",
+  "muip": "ميسين",
+  "variants": [
+   "ميسين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "enjin",
+  "engine": "اينجين",
+  "muip": "اينجين",
+  "variants": [
+   "اينجين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kereta",
+  "engine": "کريتا",
+  "muip": "کريتا",
+  "variants": [
+   "کريتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bas",
+  "engine": "بس",
+  "muip": "بس",
+  "variants": [
+   "بس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "keretapi",
+  "engine": "کرتاڤي",
+  "muip": "*کريتاڤي*",
+  "variants": [
+   "*کريتاڤي*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "kapal",
+  "engine": "کاڤل",
+  "muip": "کاڤل",
+  "variants": [
+   "کاڤل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "terbang",
+  "engine": "تربڠ",
+  "muip": "تربڠ",
+  "variants": [
+   "تربڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "motosikal",
+  "engine": "موتوسيکل",
+  "muip": "موتوسيکل",
+  "variants": [
+   "موتوسيکل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "basikal",
+  "engine": "باسيکل",
+  "muip": "باسيکل",
+  "variants": [
+   "باسيکل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "doktor",
+  "engine": "دوکتور",
+  "muip": "دوکتور",
+  "variants": [
+   "دوکتور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jururawat",
+  "engine": "جوروراوت",
+  "muip": "جوروراوت",
+  "variants": [
+   "جوروراوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "polis",
+  "engine": "ڤوليس",
+  "muip": "ڤوليس",
+  "variants": [
+   "ڤوليس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tentera",
+  "engine": "تنترا",
+  "muip": "تنترا",
+  "variants": [
+   "تنترا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "peguam",
+  "engine": "ڤݢوام",
+  "muip": "ڤݢوام",
+  "variants": [
+   "ڤݢوام"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hakim",
+  "engine": "حاکيم",
+  "muip": "حاکيم",
+  "variants": [
+   "حاکيم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pensyarah",
+  "engine": "ڤنشرح",
+  "muip": "ڤنشرح",
+  "variants": [
+   "ڤنشرح"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penyanyi",
+  "engine": "ڤڽاڽي",
+  "muip": "ڤپاپي",
+  "variants": [
+   "ڤپاپي"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "penulis",
+  "engine": "ڤنوليس",
+  "muip": "ڤنوليس",
+  "variants": [
+   "ڤنوليس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pelukis",
+  "engine": "ڤلوکيس",
+  "muip": "ڤلوکيس",
+  "variants": [
+   "ڤلوکيس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "petani",
+  "engine": "ڤتاني",
+  "muip": "ڤتاني",
+  "variants": [
+   "ڤتاني"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nelayan",
+  "engine": "نلاين",
+  "muip": "نلاين",
+  "variants": [
+   "نلاين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "peniaga",
+  "engine": "ڤنياݢ",
+  "muip": "ڤنياݢ",
+  "variants": [
+   "ڤنياݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penjual",
+  "engine": "ڤنجوال",
+  "muip": "ڤنجوال",
+  "variants": [
+   "ڤنجوال"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pembeli",
+  "engine": "ڤمبلي",
+  "muip": "ڤمبلي",
+  "variants": [
+   "ڤمبلي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pagi",
+  "engine": "ڤاݢي",
+  "muip": "ڤاݢي",
+  "variants": [
+   "ڤاݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "petang",
+  "engine": "ڤتڠ",
+  "muip": "ڤتڠ",
+  "variants": [
+   "ڤتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "malam",
+  "engine": "مالم",
+  "muip": "مالم",
+  "variants": [
+   "مالم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "siang",
+  "engine": "سياڠ",
+  "muip": "سياڠ",
+  "variants": [
+   "سياڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "subuh",
+  "engine": "صبح",
+  "muip": "صبح",
+  "variants": [
+   "صبح"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "zohor",
+  "engine": "ظهر",
+  "muip": "ظهر",
+  "variants": [
+   "ظهر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "asar",
+  "engine": "عصر",
+  "muip": "اثار/عصر",
+  "variants": [
+   "اثار",
+   "عصر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "maghrib",
+  "engine": "مغرب",
+  "muip": "مغرب",
+  "variants": [
+   "مغرب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "isyak",
+  "engine": "عشاء",
+  "muip": "عشاء",
+  "variants": [
+   "عشاء"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hari",
+  "engine": "هاري",
+  "muip": "هاري",
+  "variants": [
+   "هاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minggu",
+  "engine": "ميڠݢو",
+  "muip": "ميڠݢو",
+  "variants": [
+   "ميڠݢو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tahun",
+  "engine": "تاهون",
+  "muip": "تاهون",
+  "variants": [
+   "تاهون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "abad",
+  "engine": "ابد",
+  "muip": "ابد",
+  "variants": [
+   "ابد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "zaman",
+  "engine": "زمان",
+  "muip": "زمان",
+  "variants": [
+   "زمان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masa",
+  "engine": "ماس",
+  "muip": "ماس",
+  "variants": [
+   "ماس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "waktu",
+  "engine": "وقتو",
+  "muip": "وقتو",
+  "variants": [
+   "وقتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jam",
+  "engine": "جم",
+  "muip": "جم",
+  "variants": [
+   "جم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minit",
+  "engine": "مينيت",
+  "muip": "مينيت",
+  "variants": [
+   "مينيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "saat",
+  "engine": "ساعت",
+  "muip": "ساعت",
+  "variants": [
+   "ساعت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "merah",
+  "engine": "مره",
+  "muip": "مره/ميره",
+  "variants": [
+   "مره",
+   "ميره"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "biru",
+  "engine": "بيرو",
+  "muip": "بيرو",
+  "variants": [
+   "بيرو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hijau",
+  "engine": "هيجاو",
+  "muip": "هيجاو",
+  "variants": [
+   "هيجاو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kuning",
+  "engine": "کونيڠ",
+  "muip": "کونيڠ",
+  "variants": [
+   "کونيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hitam",
+  "engine": "هيتم",
+  "muip": "هيتم",
+  "variants": [
+   "هيتم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "putih",
+  "engine": "ڤوتيه",
+  "muip": "ڤوتيه",
+  "variants": [
+   "ڤوتيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kelabu",
+  "engine": "کلابو",
+  "muip": "کلابو",
+  "variants": [
+   "کلابو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perang",
+  "engine": "ڤرڠ",
+  "muip": "ڤرڠ/ڤيرڠ",
+  "variants": [
+   "ڤرڠ",
+   "ڤيرڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ungu",
+  "engine": "اوڠو",
+  "muip": "اوڠو",
+  "variants": [
+   "اوڠو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jingga",
+  "engine": "جيڠݢ",
+  "muip": "جيڠݢ",
+  "variants": [
+   "جيڠݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sedap",
+  "engine": "سدڤ",
+  "muip": "سدڤ",
+  "variants": [
+   "سدڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "manis",
+  "engine": "مانيس",
+  "muip": "مانيس",
+  "variants": [
+   "مانيس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masin",
+  "engine": "ماسين",
+  "muip": "ماسين",
+  "variants": [
+   "ماسين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masam",
+  "engine": "ماسم",
+  "muip": "ماسم",
+  "variants": [
+   "ماسم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pahit",
+  "engine": "ڤاهيت",
+  "muip": "ڤاهيت",
+  "variants": [
+   "ڤاهيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pedas",
+  "engine": "ڤدس",
+  "muip": "ڤدس",
+  "variants": [
+   "ڤدس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tawar",
+  "engine": "تاور",
+  "muip": "تاور",
+  "variants": [
+   "تاور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hancing",
+  "engine": "هنچيڠ",
+  "muip": "هنچيڠ",
+  "variants": [
+   "هنچيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "wangi",
+  "engine": "واڠي",
+  "muip": "واڠي",
+  "variants": [
+   "واڠي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "busuk",
+  "engine": "بوسوق",
+  "muip": "بوسوق",
+  "variants": [
+   "بوسوق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pejabat",
+  "engine": "ڤجابت",
+  "muip": "ڤجابت",
+  "variants": [
+   "ڤجابت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kedai",
+  "engine": "کداي",
+  "muip": "کداي",
+  "variants": [
+   "کداي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pasar",
+  "engine": "ڤاسر",
+  "muip": "ڤاسر",
+  "variants": [
+   "ڤاسر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masjid",
+  "engine": "مسجد",
+  "muip": "مسجد",
+  "variants": [
+   "مسجد"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "surau",
+  "engine": "سوراو",
+  "muip": "سوراو",
+  "variants": [
+   "سوراو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gereja",
+  "engine": "ݢريجا",
+  "muip": "ݢريجا",
+  "variants": [
+   "ݢريجا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kuil",
+  "engine": "کوءيل",
+  "muip": "کوءيل",
+  "variants": [
+   "کوءيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hospital",
+  "engine": "هوسڤيتل",
+  "muip": "هوسڤيتل",
+  "variants": [
+   "هوسڤيتل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "klinik",
+  "engine": "کلينيک",
+  "muip": "کلينيک",
+  "variants": [
+   "کلينيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bank",
+  "engine": "بڠک",
+  "muip": "بڠک",
+  "variants": [
+   "بڠک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pos",
+  "engine": "ڤوس",
+  "muip": "ڤوس",
+  "variants": [
+   "ڤوس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "stesen",
+  "engine": "ستيسين",
+  "muip": "ستيسين",
+  "variants": [
+   "ستيسين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lapangan",
+  "engine": "لاڤڠن",
+  "muip": "لاڤڠن",
+  "variants": [
+   "لاڤڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rakyat",
+  "engine": "رعيت",
+  "muip": "رعيت",
+  "variants": [
+   "رعيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menteri",
+  "engine": "منتري",
+  "muip": "منتري",
+  "variants": [
+   "منتري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perdana",
+  "engine": "ڤردان",
+  "muip": "ڤردان",
+  "variants": [
+   "ڤردان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "presiden",
+  "engine": "ڤريسيدن",
+  "muip": "ڤريسيدن",
+  "variants": [
+   "ڤريسيدن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pegawai",
+  "engine": "ڤݢاواي",
+  "muip": "ڤݢاواي",
+  "variants": [
+   "ڤݢاواي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kakitangan",
+  "engine": "کاکيتاڠن",
+  "muip": "کاکيتاڠن",
+  "variants": [
+   "کاکيتاڠن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jabatan",
+  "engine": "جابتن",
+  "muip": "جابتن",
+  "variants": [
+   "جابتن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kementerian",
+  "engine": "کمنترين",
+  "muip": "کمنترين",
+  "variants": [
+   "کمنترين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "majlis",
+  "engine": "مجليس",
+  "muip": "مجليس",
+  "variants": [
+   "مجليس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "daerah",
+  "engine": "داءيره",
+  "muip": "داءيره",
+  "variants": [
+   "داءيره"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "buku",
+  "engine": "بوکو",
+  "muip": "بوکو",
+  "variants": [
+   "بوکو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pen",
+  "engine": "ڤين",
+  "muip": "ڤين",
+  "variants": [
+   "ڤين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kertas",
+  "engine": "کرتس",
+  "muip": "کرتس",
+  "variants": [
+   "کرتس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "meja",
+  "engine": "ميجا",
+  "muip": "ميجا",
+  "variants": [
+   "ميجا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kerusi",
+  "engine": "کروسي",
+  "muip": "کروسي",
+  "variants": [
+   "کروسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pintu",
+  "engine": "ڤينتو",
+  "muip": "ڤينتو",
+  "variants": [
+   "ڤينتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tingkap",
+  "engine": "تيڠکڤ",
+  "muip": "تيڠکڤ",
+  "variants": [
+   "تيڠکڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dinding",
+  "engine": "دينديڠ",
+  "muip": "دينديڠ",
+  "variants": [
+   "دينديڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lantai",
+  "engine": "لنتاي",
+  "muip": "لنتاي",
+  "variants": [
+   "لنتاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bumbung",
+  "engine": "بومبوڠ",
+  "muip": "بومبوڠ",
+  "variants": [
+   "بومبوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tangga",
+  "engine": "تڠݢ",
+  "muip": "تڠݢ",
+  "variants": [
+   "تڠݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bilik",
+  "engine": "بيليق",
+  "muip": "بيليق",
+  "variants": [
+   "بيليق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dapur",
+  "engine": "داڤور",
+  "muip": "داڤور",
+  "variants": [
+   "داڤور"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tandas",
+  "engine": "تاندس",
+  "muip": "تندس",
+  "variants": [
+   "تندس"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "baju",
+  "engine": "باجو",
+  "muip": "باجو",
+  "variants": [
+   "باجو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seluar",
+  "engine": "سلوار",
+  "muip": "سلوار",
+  "variants": [
+   "سلوار"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kasut",
+  "engine": "کاسوت",
+  "muip": "کاسوت",
+  "variants": [
+   "کاسوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "topi",
+  "engine": "توڤي",
+  "muip": "توڤي",
+  "variants": [
+   "توڤي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "beg",
+  "engine": "بيݢ",
+  "muip": "بيݢ",
+  "variants": [
+   "بيݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dompet",
+  "engine": "دومڤيت",
+  "muip": "دومڤيت",
+  "variants": [
+   "دومڤيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "wang",
+  "engine": "واڠ",
+  "muip": "واڠ",
+  "variants": [
+   "واڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "duit",
+  "engine": "دوءيت",
+  "muip": "دوءيت",
+  "variants": [
+   "دوءيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "harga",
+  "engine": "هرݢ",
+  "muip": "هرݢ",
+  "variants": [
+   "هرݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bayaran",
+  "engine": "بايرن",
+  "muip": "بايرن",
+  "variants": [
+   "بايرن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cukai",
+  "engine": "چوکاي",
+  "muip": "چوکاي",
+  "variants": [
+   "چوکاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sakit",
+  "engine": "ساکيت",
+  "muip": "ساکيت",
+  "variants": [
+   "ساکيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sihat",
+  "engine": "صيحت",
+  "muip": "صيحت",
+  "variants": [
+   "صيحت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "letih",
+  "engine": "لتيه",
+  "muip": "لتيه",
+  "variants": [
+   "لتيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penat",
+  "engine": "ڤنت",
+  "muip": "ڤنت",
+  "variants": [
+   "ڤنت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "segar",
+  "engine": "سݢر",
+  "muip": "سݢر",
+  "variants": [
+   "سݢر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cergas",
+  "engine": "چرݢس",
+  "muip": "چرݢس",
+  "variants": [
+   "چرݢس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "malu",
+  "engine": "مالو",
+  "muip": "مالو",
+  "variants": [
+   "مالو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bangga",
+  "engine": "بڠݢ",
+  "muip": "بڠݢ",
+  "variants": [
+   "بڠݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kecewa",
+  "engine": "کچيوا",
+  "muip": "کچيوا",
+  "variants": [
+   "کچيوا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "risau",
+  "engine": "ريساو",
+  "muip": "ريساو",
+  "variants": [
+   "ريساو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tenang",
+  "engine": "تنڠ",
+  "muip": "تنڠ/تينڠ",
+  "variants": [
+   "تنڠ",
+   "تينڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sabar",
+  "engine": "صبر",
+  "muip": "صبر",
+  "variants": [
+   "صبر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mula",
+  "engine": "مولا",
+  "muip": "مولا",
+  "variants": [
+   "مولا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tamat",
+  "engine": "تمت",
+  "muip": "تمت",
+  "variants": [
+   "تمت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "habis",
+  "engine": "هابيس",
+  "muip": "هابيس",
+  "variants": [
+   "هابيس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "selesai",
+  "engine": "سلساي",
+  "muip": "سلساي",
+  "variants": [
+   "سلساي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berjaya",
+  "engine": "برجاي",
+  "muip": "برجاي",
+  "variants": [
+   "برجاي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gagal",
+  "engine": "ݢاݢل",
+  "muip": "ڬاڬل",
+  "variants": [
+   "ڬاڬل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menang",
+  "engine": "منڠ",
+  "muip": "منڠ",
+  "variants": [
+   "منڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kalah",
+  "engine": "کاله",
+  "muip": "کاله",
+  "variants": [
+   "کاله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "depan",
+  "engine": "دڤن",
+  "muip": "دڤن",
+  "variants": [
+   "دڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "belakang",
+  "engine": "بلاکڠ",
+  "muip": "بلاکڠ",
+  "variants": [
+   "بلاکڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kiri",
+  "engine": "کيري",
+  "muip": "کيري",
+  "variants": [
+   "کيري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kanan",
+  "engine": "کانن",
+  "muip": "کانن",
+  "variants": [
+   "کانن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "awal",
+  "engine": "اول",
+  "muip": "اول",
+  "variants": [
+   "اول"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lewat",
+  "engine": "ليوات",
+  "muip": "ليوات",
+  "variants": [
+   "ليوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "segera",
+  "engine": "سݢرا",
+  "muip": "سݢرا",
+  "variants": [
+   "سݢرا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "banyak",
+  "engine": "باڽق",
+  "muip": "باپق",
+  "variants": [
+   "باپق"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "sedikit",
+  "engine": "سديکيت",
+  "muip": "سديکيت",
+  "variants": [
+   "سديکيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "semua",
+  "engine": "سموا",
+  "muip": "سموا",
+  "variants": [
+   "سموا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebahagian",
+  "engine": "سبهاݢين",
+  "muip": "سبهاݢين",
+  "variants": [
+   "سبهاݢين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "separuh",
+  "engine": "سڤاروه",
+  "muip": "سڤاروه",
+  "variants": [
+   "سڤاروه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seluruh",
+  "engine": "سلوروه",
+  "muip": "سلوروه",
+  "variants": [
+   "سلوروه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kerap",
+  "engine": "کرڤ",
+  "muip": "کرڤ",
+  "variants": [
+   "کرڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jarang",
+  "engine": "جارڠ",
+  "muip": "جارڠ",
+  "variants": [
+   "جارڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kadang",
+  "engine": "کادڠ",
+  "muip": "کادڠ",
+  "variants": [
+   "کادڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "boleh",
+  "engine": "بوليه",
+  "muip": "بوليه",
+  "variants": [
+   "بوليه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dapat",
+  "engine": "داڤت",
+  "muip": "داڤت",
+  "variants": [
+   "داڤت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "harus",
+  "engine": "هاروس",
+  "muip": "هاروس",
+  "variants": [
+   "هاروس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mesti",
+  "engine": "مستي",
+  "muip": "مستي",
+  "variants": [
+   "مستي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "perlu",
+  "engine": "ڤرلو",
+  "muip": "ڤرلو",
+  "variants": [
+   "ڤرلو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "patut",
+  "engine": "ڤاتوت",
+  "muip": "ڤاتوت",
+  "variants": [
+   "ڤاتوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mampu",
+  "engine": "ممڤو",
+  "muip": "ممڤو",
+  "variants": [
+   "ممڤو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ialah",
+  "engine": "اياله",
+  "muip": "اياله",
+  "variants": [
+   "اياله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "adalah",
+  "engine": "ادله",
+  "muip": "اداله",
+  "variants": [
+   "اداله"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "merupakan",
+  "engine": "مروڤاکن",
+  "muip": "مروڤاکن",
+  "variants": [
+   "مروڤاکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "menjadi",
+  "engine": "منجادي",
+  "muip": "منجادي",
+  "variants": [
+   "منجادي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebab",
+  "engine": "سبب",
+  "muip": "سبب",
+  "variants": [
+   "سبب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "akibat",
+  "engine": "عاقبة",
+  "muip": "عاقبت",
+  "variants": [
+   "عاقبت"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "kesan",
+  "engine": "کسن",
+  "muip": "کسن",
+  "variants": [
+   "کسن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "punca",
+  "engine": "ڤونچا",
+  "muip": "ڤونچا",
+  "variants": [
+   "ڤونچا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "namun",
+  "engine": "نامون",
+  "muip": "نامون",
+  "variants": [
+   "نامون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "walau",
+  "engine": "والاو",
+  "muip": "والاو",
+  "variants": [
+   "والاو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bagaimanapun",
+  "engine": "باݢايماناڤون",
+  "muip": "باݢايماناڤون",
+  "variants": [
+   "باݢايماناڤون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "begitu",
+  "engine": "بݢيتو",
+  "muip": "بݢيتو",
+  "variants": [
+   "بݢيتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekiranya",
+  "engine": "سکيراڽ",
+  "muip": "سکيراڽ",
+  "variants": [
+   "سکيراڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "andai",
+  "engine": "انداي",
+  "muip": "انداي",
+  "variants": [
+   "انداي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "walaupun",
+  "engine": "والاوڤون",
+  "muip": "والاوڤون",
+  "variants": [
+   "والاوڤون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "meskipun",
+  "engine": "مسکيڤون",
+  "muip": "مسکيڤون",
+  "variants": [
+   "مسکيڤون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "biarpun",
+  "engine": "بيارڤون",
+  "muip": "بيارڤون",
+  "variants": [
+   "بيارڤون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sungguhpun",
+  "engine": "سوڠݢوهڤون",
+  "muip": "سوڠݢوهڤون",
+  "variants": [
+   "سوڠݢوهڤون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sambil",
+  "engine": "سمبيل",
+  "muip": "سمبيل",
+  "variants": [
+   "سمبيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "seraya",
+  "engine": "سرايا",
+  "muip": "سرايا",
+  "variants": [
+   "سرايا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lalu",
+  "engine": "لالو",
+  "muip": "لالو",
+  "variants": [
+   "لالو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemudian",
+  "engine": "کمودين",
+  "muip": "کمودين",
+  "variants": [
+   "کمودين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "selepas",
+  "engine": "سلڤس",
+  "muip": "سلڤس",
+  "variants": [
+   "سلڤس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebelum",
+  "engine": "سبلوم",
+  "muip": "سبلوم",
+  "variants": [
+   "سبلوم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kurang",
+  "engine": "کورڠ",
+  "muip": "کورڠ",
+  "variants": [
+   "کورڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekitar",
+  "engine": "سکيتر",
+  "muip": "سکيتر",
+  "variants": [
+   "سکيتر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kira",
+  "engine": "کيرا",
+  "muip": "کيرا",
+  "variants": [
+   "کيرا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "terlalu",
+  "engine": "ترلالو",
+  "muip": "ترلالو",
+  "variants": [
+   "ترلالو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sekali",
+  "engine": "سکالي",
+  "muip": "سکالي",
+  "variants": [
+   "سکالي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nian",
+  "engine": "نيان",
+  "muip": "نيان",
+  "variants": [
+   "نيان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hanya",
+  "engine": "هاڽ",
+  "muip": "هاڽ",
+  "variants": [
+   "هاڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cuma",
+  "engine": "چوما",
+  "muip": "چوما",
+  "variants": [
+   "چوما"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "melainkan",
+  "engine": "ملاءينکن",
+  "muip": "ملاءينکن",
+  "variants": [
+   "ملاءينکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kecuali",
+  "engine": "کچوالي",
+  "muip": "کچوالي",
+  "variants": [
+   "کچوالي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pula",
+  "engine": "ڤولا",
+  "muip": "ڤولا",
+  "variants": [
+   "ڤولا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tambahan",
+  "engine": "تمبهن",
+  "muip": "تمبهن",
+  "variants": [
+   "تمبهن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "malah",
+  "engine": "ماله",
+  "muip": "ماله",
+  "variants": [
+   "ماله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bahkan",
+  "engine": "بهکن",
+  "muip": "بهکن",
+  "variants": [
+   "بهکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "apatah",
+  "engine": "اڤاته",
+  "muip": "اڤاته",
+  "variants": [
+   "اڤاته"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sesungguhnya",
+  "engine": "سسوڠݢوهڽ",
+  "muip": "سسوڠݢوهڽ",
+  "variants": [
+   "سسوڠݢوهڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebenarnya",
+  "engine": "سبنرڽ",
+  "muip": "سبنرڽ",
+  "variants": [
+   "سبنرڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebetulnya",
+  "engine": "سبتولڽ",
+  "muip": "سبتولڽ",
+  "variants": [
+   "سبتولڽ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mungkin",
+  "engine": "موڠکين",
+  "muip": "موڠکين",
+  "variants": [
+   "موڠکين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "barangkali",
+  "engine": "بارڠکالي",
+  "muip": "بارڠکالي",
+  "variants": [
+   "بارڠکالي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tentu",
+  "engine": "تنتو",
+  "muip": "تنتو",
+  "variants": [
+   "تنتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pasti",
+  "engine": "ڤستي",
+  "muip": "ڤستي",
+  "variants": [
+   "ڤستي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "yakin",
+  "engine": "يقين",
+  "muip": "يقين",
+  "variants": [
+   "يقين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ragu",
+  "engine": "راݢو",
+  "muip": "راݢو",
+  "variants": [
+   "راݢو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ingin",
+  "engine": "ايڠين",
+  "muip": "ايڠين",
+  "variants": [
+   "ايڠين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hendak",
+  "engine": "هندق",
+  "muip": "هندق",
+  "variants": [
+   "هندق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bercita",
+  "engine": "برچيتا",
+  "muip": "برچيتا",
+  "variants": [
+   "برچيتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cita",
+  "engine": "چيتا",
+  "muip": "چيتا",
+  "variants": [
+   "چيتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "minat",
+  "engine": "مينت",
+  "muip": "مينت",
+  "variants": [
+   "مينت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gemar",
+  "engine": "ݢمر",
+  "muip": "ݢمر",
+  "variants": [
+   "ݢمر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kasih",
+  "engine": "کاسيه",
+  "muip": "کاسيه",
+  "variants": [
+   "کاسيه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sayang",
+  "engine": "سايڠ",
+  "muip": "سايڠ",
+  "variants": [
+   "سايڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "geram",
+  "engine": "ݢرم",
+  "muip": "ݢرم",
+  "variants": [
+   "ݢرم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "meluat",
+  "engine": "ملوات",
+  "muip": "ملوات",
+  "variants": [
+   "ملوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jijik",
+  "engine": "جيجيق",
+  "muip": "جيجيق",
+  "variants": [
+   "جيجيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mengerti",
+  "engine": "مڠرتي",
+  "muip": "مڠرتي",
+  "variants": [
+   "مڠرتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "insaf",
+  "engine": "انصاف",
+  "muip": "انصاف",
+  "variants": [
+   "انصاف"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sedar",
+  "engine": "سدر",
+  "muip": "سدر",
+  "variants": [
+   "سدر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lupa",
+  "engine": "لوڤا",
+  "muip": "لوڤا",
+  "variants": [
+   "لوڤا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ingat",
+  "engine": "ايڠت",
+  "muip": "ايڠت",
+  "variants": [
+   "ايڠت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kenang",
+  "engine": "کنڠ",
+  "muip": "کنڠ",
+  "variants": [
+   "کنڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rindu",
+  "engine": "ريندو",
+  "muip": "ريندو",
+  "variants": [
+   "ريندو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cari",
+  "engine": "چاري",
+  "muip": "چاري",
+  "variants": [
+   "چاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jumpa",
+  "engine": "جومڤا",
+  "muip": "جومڤا",
+  "variants": [
+   "جومڤا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "temu",
+  "engine": "تمو",
+  "muip": "تمو",
+  "variants": [
+   "تمو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "beri",
+  "engine": "بري",
+  "muip": "بري/بيري",
+  "variants": [
+   "بري",
+   "بيري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ambil",
+  "engine": "امبيل",
+  "muip": "امبيل",
+  "variants": [
+   "امبيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hantar",
+  "engine": "هانتر",
+  "muip": "هنتر",
+  "variants": [
+   "هنتر"
+  ],
+  "status": "DIFF"
+ },
+ {
+  "word": "terima",
+  "engine": "تريما",
+  "muip": "تريما",
+  "variants": [
+   "تريما"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tolong",
+  "engine": "تولوڠ",
+  "muip": "تولوڠ",
+  "variants": [
+   "تولوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bantu",
+  "engine": "بنتو",
+  "muip": "بنتو",
+  "variants": [
+   "بنتو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sokong",
+  "engine": "سوکوڠ",
+  "muip": "سوکوڠ",
+  "variants": [
+   "سوکوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bimbing",
+  "engine": "بيمبيڠ",
+  "muip": "بيمبيڠ",
+  "variants": [
+   "بيمبيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ajar",
+  "engine": "اجر",
+  "muip": "اجر",
+  "variants": [
+   "اجر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pimpin",
+  "engine": "ڤيمڤين",
+  "muip": "ڤيمڤين",
+  "variants": [
+   "ڤيمڤين"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pimpinlah",
+  "engine": "ڤيمڤينله",
+  "muip": "ڤيمڤينله",
+  "variants": [
+   "ڤيمڤينله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bimbinglah",
+  "engine": "بيمبيڠله",
+  "muip": "بيمبيڠله",
+  "variants": [
+   "بيمبيڠله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ajarilah",
+  "engine": "اجاريله",
+  "muip": "*اجاريله*",
+  "variants": [
+   "*اجاريله*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "kabarkan",
+  "engine": "کابرکن",
+  "muip": "*كابركن*",
+  "variants": [
+   "*كابركن*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "pandang",
+  "engine": "ڤندڠ",
+  "muip": "ڤندڠ",
+  "variants": [
+   "ڤندڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tatap",
+  "engine": "تاتڤ",
+  "muip": "تاتڤ",
+  "variants": [
+   "تاتڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "renung",
+  "engine": "رنوڠ",
+  "muip": "رنوڠ",
+  "variants": [
+   "رنوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "eja",
+  "engine": "ايجا",
+  "muip": "ايجا",
+  "variants": [
+   "ايجا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sebut",
+  "engine": "سبوت",
+  "muip": "سبوت",
+  "variants": [
+   "سبوت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lafaz",
+  "engine": "لفظ",
+  "muip": "لفظ",
+  "variants": [
+   "لفظ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hitung",
+  "engine": "هيتوڠ",
+  "muip": "هيتوڠ",
+  "variants": [
+   "هيتوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jumlah",
+  "engine": "جومله",
+  "muip": "جومله",
+  "variants": [
+   "جومله"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tambah",
+  "engine": "تمبه",
+  "muip": "تمبه",
+  "variants": [
+   "تمبه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tolak",
+  "engine": "تولق",
+  "muip": "تولق",
+  "variants": [
+   "تولق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bahagi",
+  "engine": "بهاݢي",
+  "muip": "بهاݢي",
+  "variants": [
+   "بهاݢي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "darab",
+  "engine": "ضرب",
+  "muip": "ضرب",
+  "variants": [
+   "ضرب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "beli",
+  "engine": "بلي",
+  "muip": "بلي",
+  "variants": [
+   "بلي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jual",
+  "engine": "جوال",
+  "muip": "جوال",
+  "variants": [
+   "جوال"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bayar",
+  "engine": "باير",
+  "muip": "باير",
+  "variants": [
+   "باير"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hutang",
+  "engine": "هوتڠ",
+  "muip": "هوتڠ",
+  "variants": [
+   "هوتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pinjam",
+  "engine": "ڤينجم",
+  "muip": "ڤينجم",
+  "variants": [
+   "ڤينجم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "masak",
+  "engine": "ماسق",
+  "muip": "ماسق",
+  "variants": [
+   "ماسق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hidang",
+  "engine": "هيدڠ",
+  "muip": "هيدڠ",
+  "variants": [
+   "هيدڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "saji",
+  "engine": "ساجي",
+  "muip": "ساجي",
+  "variants": [
+   "ساجي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "basuh",
+  "engine": "باسوه",
+  "muip": "باسوه",
+  "variants": [
+   "باسوه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cuci",
+  "engine": "چوچي",
+  "muip": "چوچي",
+  "variants": [
+   "چوچي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sapu",
+  "engine": "ساڤو",
+  "muip": "ساڤو",
+  "variants": [
+   "ساڤو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemas",
+  "engine": "کمس",
+  "muip": "کمس",
+  "variants": [
+   "کمس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "susun",
+  "engine": "سوسون",
+  "muip": "سوسون",
+  "variants": [
+   "سوسون"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "potong",
+  "engine": "ڤوتوڠ",
+  "muip": "ڤوتوڠ",
+  "variants": [
+   "ڤوتوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "gunting",
+  "engine": "ݢونتيڠ",
+  "muip": "ݢونتيڠ",
+  "variants": [
+   "ݢونتيڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jahit",
+  "engine": "جاهيت",
+  "muip": "جاهيت",
+  "variants": [
+   "جاهيت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lipat",
+  "engine": "ليڤت",
+  "muip": "ليڤت",
+  "variants": [
+   "ليڤت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tanam",
+  "engine": "تانم",
+  "muip": "تانم",
+  "variants": [
+   "تانم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tuai",
+  "engine": "تواي",
+  "muip": "تواي",
+  "variants": [
+   "تواي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "petik",
+  "engine": "ڤتيق",
+  "muip": "ڤتيق",
+  "variants": [
+   "ڤتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kutip",
+  "engine": "کوتيڤ",
+  "muip": "کوتيڤ",
+  "variants": [
+   "کوتيڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bina",
+  "engine": "بينا",
+  "muip": "بينا",
+  "variants": [
+   "بينا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "buat",
+  "engine": "بوات",
+  "muip": "بوات",
+  "variants": [
+   "بوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hasil",
+  "engine": "حاصيل",
+  "muip": "حاصيل",
+  "variants": [
+   "حاصيل"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "cipta",
+  "engine": "چيڤتا",
+  "muip": "چيڤتا",
+  "variants": [
+   "چيڤتا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rosak",
+  "engine": "روسق",
+  "muip": "روسق",
+  "variants": [
+   "روسق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pulih",
+  "engine": "ڤوليه",
+  "muip": "ڤوليه",
+  "variants": [
+   "ڤوليه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "baiki",
+  "engine": "باءيقي",
+  "muip": "باءيقي",
+  "variants": [
+   "باءيقي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ubah",
+  "engine": "اوبه",
+  "muip": "اوبه",
+  "variants": [
+   "اوبه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tukar",
+  "engine": "توکر",
+  "muip": "توكر",
+  "variants": [
+   "توكر"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ganti",
+  "engine": "ݢنتي",
+  "muip": "ݢنتي",
+  "variants": [
+   "ݢنتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "pilih",
+  "engine": "ڤيليه",
+  "muip": "ڤيليه",
+  "variants": [
+   "ڤيليه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lantik",
+  "engine": "لانتيق",
+  "muip": "لانتيق",
+  "variants": [
+   "لانتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "angkat",
+  "engine": "اڠکت",
+  "muip": "اڠکت",
+  "variants": [
+   "اڠکت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "simpan",
+  "engine": "سيمڤن",
+  "muip": "سيمڤن",
+  "variants": [
+   "سيمڤن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "bawa",
+  "engine": "باوا",
+  "muip": "باوا",
+  "variants": [
+   "باوا"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tunggu",
+  "engine": "توڠݢو",
+  "muip": "توڠڬو",
+  "variants": [
+   "توڠڬو"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "nanti",
+  "engine": "ننتي",
+  "muip": "ننتي",
+  "variants": [
+   "ننتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "harap",
+  "engine": "هارڤ",
+  "muip": "هارڤ",
+  "variants": [
+   "هارڤ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "teruskan",
+  "engine": "تروسکن",
+  "muip": "تروسکن",
+  "variants": [
+   "تروسکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "sambung",
+  "engine": "سامبوڠ",
+  "muip": "سامبوڠ",
+  "variants": [
+   "سامبوڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "berhenti",
+  "engine": "برهنتي",
+  "muip": "برهنتي",
+  "variants": [
+   "برهنتي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rehat",
+  "engine": "ريحت",
+  "muip": "ريحت",
+  "variants": [
+   "ريحت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "terus",
+  "engine": "تروس",
+  "muip": "تروس",
+  "variants": [
+   "تروس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jaga",
+  "engine": "جاݢ",
+  "muip": "جاݢ",
+  "variants": [
+   "جاݢ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "baring",
+  "engine": "باريڠ",
+  "muip": "باريڠ",
+  "variants": [
+   "باريڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "jalan",
+  "engine": "جالن",
+  "muip": "جالن",
+  "variants": [
+   "جالن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lari",
+  "engine": "لاري",
+  "muip": "لاري",
+  "variants": [
+   "لاري"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lompat",
+  "engine": "لومڤت",
+  "muip": "لومڤت",
+  "variants": [
+   "لومڤت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "panjat",
+  "engine": "ڤنجت",
+  "muip": "ڤنجت",
+  "variants": [
+   "ڤنجت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "renang",
+  "engine": "رنڠ",
+  "muip": "رنڠ",
+  "variants": [
+   "رنڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "selam",
+  "engine": "سلم",
+  "muip": "سلم",
+  "variants": [
+   "سلم"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "hampiri",
+  "engine": "همڤيري",
+  "muip": "*همڤيري*",
+  "variants": [
+   "*همڤيري*"
+  ],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "jauhkan",
+  "engine": "جاءوهکن",
+  "muip": "جاءوهکن",
+  "variants": [
+   "جاءوهکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "dekatkan",
+  "engine": "دکتکن",
+  "muip": "دکتکن",
+  "variants": [
+   "دکتکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kunci",
+  "engine": "کونچي",
+  "muip": "کونچي",
+  "variants": [
+   "کونچي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ikat",
+  "engine": "ايکت",
+  "muip": "ايکت",
+  "variants": [
+   "ايکت"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "lepas",
+  "engine": "لڤس",
+  "muip": "لڤس",
+  "variants": [
+   "لڤس"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "isi",
+  "engine": "ايسي",
+  "muip": "ايسي",
+  "variants": [
+   "ايسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "penuhkan",
+  "engine": "ڤنوهکن",
+  "muip": "ڤنوهکن",
+  "variants": [
+   "ڤنوهکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kosongkan",
+  "engine": "کوسوڠکن",
+  "muip": "کوسوڠکن",
+  "variants": [
+   "کوسوڠکن"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tuang",
+  "engine": "تواڠ",
+  "muip": "تواڠ",
+  "variants": [
+   "تواڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "curah",
+  "engine": "چوره",
+  "muip": "چوره",
+  "variants": [
+   "چوره"
+  ],
+  "status": "SAME"
+ }
+]
