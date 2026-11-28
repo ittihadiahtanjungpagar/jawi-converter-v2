@@ -32,9 +32,15 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Removed
+
+- `tools/audit/check-models-in.json`, senarai model AI yang tidak berkaitan dengan projek.
+- `tools/audit/engine.txt`, salinan enjin lama yang sudah ada dalam checkpoint.
+- Folder `test-results/` yang dijana oleh Playwright.
+
 ### Added
 
-- Folder `tools/audit/` dengan 35 skrip audit dan 30 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint DBP/MUIP dan cara guna.
+- Folder `tools/audit/` dengan 35 skrip audit dan 28 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint dan cara guna.
 - `tools/audit-karangan.js` untuk audit karangan `.txt` melalui Playwright; hasil disimpan dalam `tools/visual/`.
 - `tools/audit/prpm-audit.js` — semakan langsung PRPM@DBP sebagai rujukan utama; `npm run audit:prpm`.
 - Skrip npm: `audit:verify`, `audit:local`, `audit:exceptions`.
