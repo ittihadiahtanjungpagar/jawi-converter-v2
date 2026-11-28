@@ -81,7 +81,7 @@ Ayat contoh untuk dihantar:
 | `tools/ui-smoke.ci.js` | Penjalankan UI smoke dalam CI guna Puppeteer dan pelayan statik tempatan. |
 | `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
 | `tools/visual-check.html` | Pembantu screenshot: iframe 360px dengan panel latihan/songsang dibuka. |
-| `tools/visual/` | Tangkapan skrin dan laporan Lighthouse: `desktop.png`, `mobile-full.png`, `lighthouse.json`. |
+| `tools/visual/` | Tangkapan skrin, laporan Lighthouse, dan laporan ujian Chrome: `desktop.png`, `mobile-full.png`, `lighthouse.json`, `CHROME-CHECK-REPORT.md`. |
 | `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `puppeteer-core` untuk CI sahaja. |
 | `CHANGELOG.md` | Rekod perubahan mengikut versi. |
 | `DEMO.md` | Demo ringkas, contoh input/output, dan ayat WhatsApp. |
