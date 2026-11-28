@@ -1,0 +1,38 @@
+name: Tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Engine tests
+        run: node tools/test-jawi.js
+
+      - name: DOM id check
+        run: node tools/check-ids.js
+
+      - name: Offline check
+        run: |
+          if grep -E 'src="http|href="http|@import|url\(http' jawi-converter.html; then
+            echo "Network reference found in deliverable"
+            exit 1
+          fi
+
+      - name: Size check
+        run: |
+          size=$(wc -c < jawi-converter.html)
+          echo "Deliverable size: $size bytes"
+          test "$size" -lt 307200

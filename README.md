@@ -23,6 +23,20 @@ Deliverable: **`jawi-converter.html`** (259,682 bait).
 
 Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
 
+### Panduan guru — hantar melalui WhatsApp
+
+1. Muat turun `jawi-converter.html` daripada release GitHub (atau guna fail dalam repo ini).
+2. Hantar fail itu ke kumpulan WhatsApp pelajar sebagai **document**, bukan teks.
+3. Kekalkan nama fail berakhir `.html`. Jangan tukar kepada `.txt`.
+4. Beritahu pelajar: **buka dengan Chrome**, bukan paparan dalaman WhatsApp.
+   - Android: tekan fail → `⋮` → **Open in Chrome** / **Open with Chrome**.
+   - Jika terus terbuka dalam WhatsApp, tekan `⋮` → **Open in browser**.
+5. Selepas dibuka, aplikasi berfungsi tanpa internet.
+
+Ayat contoh untuk dihantar:
+
+> Assalamualaikum. Ini fail Penukar Jawi. Buka dengan Chrome, bukan preview WhatsApp. Taip Rumi di kiri, Jawi di kanan. Tekan kata Jawi untuk lihat suku kata. Ada latihan 10 kata dan papan kekunci Jawi. Tak perlu internet.
+
 ## 3. Ciri lengkap
 
 ### Penukaran
@@ -99,6 +113,8 @@ Status semasa:
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
 | Saiz fail | 260,136 bait |
+
+CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin, semakan ID, semakan luar talian, dan semakan saiz.
 
 ## 6. Seni bina ringkas
 
