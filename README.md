@@ -92,6 +92,7 @@ Ayat contoh untuk dihantar:
 | `tools/style.css`, `tools/body.html` | Sumber reka bentuk yang telah diserap ke dalam deliverable. **Jangan guna untuk build semula.** |
 | `tools/checkpoints/` | Salinan fail pada setiap checkpoint (01–10) sebagai ganti commit sebelum repo git wujud. |
 | `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |
+| `docs/PLAYWRIGHT-MIGRATION.md` | Nota terperinci migrasi runner UI daripada Puppeteer kepada Playwright. |
 | `docs/superpowers/plans/` | Tiga pelan pelaksanaan task-by-task. |
 | `.superpowers/sdd/` | Ledger keputusan (rulings) dan rekod siap untuk setiap pelan. |
 
