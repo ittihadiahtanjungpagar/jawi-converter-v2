@@ -8,7 +8,7 @@ Tarikh kemas kini terakhir: 28 November 2026
 
 Objektif utama:
 
-- Ejaan mengikut **PEJYD/DBP**. **PRPM@DBP** (`https://prpm.dbp.gov.my/`) kini menjadi rujukan utama untuk semakan langsung; `kamus.dbp.gov.my` kekal sebagai data audit historikal dan **eJawiMakmur (MUIP)** sebagai sumber kedua.
+- Ejaan mengikut **PEJYD/DBP**. **Kamus Dewan Perdana / Kamus DBP** (`https://kamus.dbp.gov.my/`) menjadi rujukan utama audit; PRPM@DBP sebagai semakan silang, **eJawiMakmur (MUIP)** sebagai rujukan kedua.
 - Tiada baris/harakat dalam output.
 - Glyph Jawi dipaparkan dengan betul menggunakan fon Noto Naskh yang tertanam.
 - Setiap pembaikan disemak terhadap sumber sebelum dianggap selesai.
@@ -181,7 +181,7 @@ Contoh hasil:
 
 Bentuk eksplisit diutamakan daripada derivasi rapuh, contohnya `berusahawan`, `mempercayai`, `dipercayai`, `berilmu`.
 
-Jumlah entri `EXCEPTIONS` pada akhir pusingan keenam: **424**, tiada kunci berganda.
+Jumlah entri `EXCEPTIONS` pada akhir pusingan ketujuh: **432**, tiada kunci berganda.
 
 ## 5. Sejarah Audit
 
@@ -285,19 +285,20 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node (`test-jawi.js`) | **1415/1415** — 720 ujian enjin + 691 ujian songsang + 4 khas (SWT, SAW, al-'Alaq, mempunyai) |
-| Semakan PRPM (utama) | **92 sama · 0 beza · 12 tiada entri** (104 kata karangan) |
+| Ujian Node (`test-jawi.js`) | **1442/1442** — 720 ujian enjin + 691 songsang + 31 kes khas |
+| Semakan DBP (utama) | **16 sama · 0 beza · 14 tiada entri** (30 kata bug) |
+| Semakan PRPM (silang) | **92 sama · 0 beza · 12 tiada entri** (104 kata karangan) |
 | Ujian dalam halaman | **709/709** |
 | Semakan DBP 283 kata (`verify-dbp.js`) | **237 sama · 0 beza · 46 diabaikan** |
 | Audit #1 lokal | MUIP 609 sama / 5 beza diketahui; DBP 517 sama / 1 artifak |
 | Audit #2 lokal | MUIP 386 sama / 12 beza dijelaskan; DBP 164 sama / **0 beza** |
 | Audit #3 lokal | MUIP 204 sama / 1 beza (DBP menang); DBP 82 sama / **0 beza** |
 | Audit #4 lokal | MUIP 129 sama / 3 beza (DBP menang); DBP 111 sama / **0 beza** |
-| Kebersihan enjin | 0 U+0643, 0 U+06AC, 0 ZWNJ/ZWJ, 420 entri, tiada kunci berganda |
+| Kebersihan enjin | 0 U+0643, 0 U+06AC, 0 ZWNJ/ZWJ, 432 entri, tiada kunci berganda |
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
-| Saiz fail | 261,476 bait (~255 KB) |
+| Saiz fail | 262,174 bait (~256 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
-| Ujian UI (`ui-smoke.html`) | **39/39** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual |
+| Ujian UI (`ui-smoke.html`) | **40/40** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
 Contoh output halaman:
@@ -409,3 +410,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 18. `v1.0.3`: tiga entri `EXCEPTIONS` baharu — `swt`, `saw`, `alalaq`. Ujian Node 1414/1414; UI 39/39; halaman 709/709; saiz 261,476 bait.
 19. `v1.0.4`: PRPM dijadikan rujukan utama. `prpm-audit.js` semak 104 kata karangan: 92 sama, 0 beza, 12 tiada entri. Entri `mempunyai` diselaraskan dengan PRPM. Ujian Node 1415/1415.
 20. `v1.0.5`: ayat panel Nota ditulis semula. Tiada perubahan enjin; Node 1415/1415, UI 39/39, halaman 709/709.
+21. `v1.0.6`: Kamus DBP kembali jadi rujukan utama; PRPM semakan silang. Apostrof lengkung, kata pinjaman `-ik`, diftong `ea`, `per- + r-`, `senarai`, `mewah`, dan entri RBT dibaiki. DBP bug audit: 16 sama / 0 beza / 14 tiada entri. Node 1442/1442, UI 40/40.

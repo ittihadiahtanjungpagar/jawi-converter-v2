@@ -320,7 +320,17 @@ const SPECIAL = [
   ["SWT", "سبحانه وتعالى"],
   ["SAW", "صلى الله عليه وسلم"],
   ["al-'Alaq", "العلق"],
-  ["mempunyai", "ممڤوڽاءي"]
+  ["mempunyai", "ممڤوڽاءي"],
+  ["Qur’an", "قرءان"],
+  ["mekanik", "ميکانيک"], ["organik", "اورݢانيک"], ["dinamik", "ديناميک"],
+  ["analitik", "اناليتيک"], ["genetik", "ݢينيتيک"], ["magnetik", "مݢنيتيک"],
+  ["automatik", "اءوتوماتيک"], ["klasik", "کلاسيک"], ["kosmetik", "کوسميتيک"],
+  ["ergonomik", "ارݢونوميک"], ["teknik", "تيکنيک"], ["elastik", "ايلستيک"],
+  ["cantik", "چنتيق"], ["titik", "تيتيق"],
+  ["kreatif", "کرياتيف"], ["kreativiti", "کرياتيۏيتي"], ["gear", "ݢيار"], ["ear", "يار"],
+  ["perintang", "ڤرينتڠ"], ["tanggungjawab", "تڠݢوڠجواب"], ["senarai", "سناراي"],
+  ["mewah", "ميواه"], ["keusahawanan", "کأوسهاونن"], ["kemanusiaan", "کماءنسياءن"],
+  ["kuat", "قوات"], ["teater", "تياتر"]
 ];
 let spass = 0;
 for (const [rumi, jangka] of SPECIAL) {

@@ -2,6 +2,48 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [Unreleased]
+
+Tiada.
+
+## [1.0.6] - 2026-11-29
+
+### Fixed
+
+- Apostrof lengkung `’`, `‘` dan `ʼ` dinormalisasi kepada `'` di awal `convert()`, jadi `Qur’an` menjadi `قرءان`.
+- Kata pinjaman berakhir `-matik`, `-netik`, `-litik`, `-metik`, `-anik`, `-onik`, `-inik`, `-amik`, `-asik`, `-stik`, `-logik` dan `-mik` tidak lagi ditulis dengan qaf. `cantik` dan `titik` kekal dengan kaf natif.
+- Diftong `ea` ditulis `يا`, membetulkan `kreatif`, `kreativiti`, `gear` dan `ear`.
+- `perintang` kini dipecahkan sebagai `pe- + rintang`, hasilnya `ڤرينتڠ`.
+- `senarai` dipindah daripada `E_TALING` ke `E_PEPET`, hasilnya `سناراي`.
+- `mewah` dibuang daripada `E_PEPET` supaya tidak lagi wujud dalam dua senarai serentak.
+- Entri khas ditambah untuk kata RBT dan `tanggungjawab`. Komentar `kuat` diselaraskan dengan `قوات`.
+
+### Changed
+
+- `https://kamus.dbp.gov.my/` kembali menjadi rujukan utama audit enjin. PRPM@DBP kini semakan silang.
+- `npm run audit:dbp` menjalankan semakan utama Kamus DBP.
+
+### Removed
+
+- `tools/audit/check-models-in.json`, senarai model AI yang tidak berkaitan dengan projek.
+- `tools/audit/engine.txt`, salinan enjin lama yang sudah ada dalam checkpoint.
+- Folder `test-results/` yang dijana oleh Playwright.
+
+### Added
+
+- Folder `tools/audit/` dengan 35 skrip audit dan 28 fail data. Laluan ditukar kepada relatif repo dan didokumentasikan dalam `tools/audit/README.md`.
+- `tools/audit-karangan.js` untuk audit karangan `.txt` melalui Playwright.
+- `tools/audit/prpm-audit.js` untuk semakan silang PRPM@DBP.
+- Skrip npm: `audit:dbp`, `audit:verify`, `audit:local`, `audit:exceptions`, `audit:prpm`.
+- Runner UI CI ditukar daripada Puppeteer kepada `@playwright/test` dan Chromium. Butiran: `docs/PLAYWRIGHT-MIGRATION.md`.
+
+### Tests
+
+- Node: 1442/1442 (720 enjin, 691 songsang, 31 kes khas).
+- Halaman: 709/709.
+- UI smoke: 40/40.
+- Semakan DBP ke atas 30 kata bug: 16 sama, 0 beza, 14 tiada entri.
+
 ## [1.0.5] - 2026-11-28
 
 ### Changed
@@ -12,7 +54,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Changed
 
-- PRPM@DBP (`https://prpm.dbp.gov.my/`) kini rujukan utama untuk semakan jawi; `kamus.dbp.gov.my` menjadi data historikal.
+- PRPM@DBP (`https://prpm.dbp.gov.my/`) menjadi rujukan utama untuk semakan jawi; `kamus.dbp.gov.my` menjadi data historikal.
 - `mempunyai` → `ممڤوڽاءي` mengikut PRPM.
 - `prpm-audit.js` mengabaikan aksara kawalan U+0081 daripada HTML PRPM semasa perbandingan.
 
@@ -27,27 +69,8 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Added
 
-- Dialog **Salin Jawi** sebagai fallback apabila `navigator.clipboard` dan `document.execCommand` gagal — keadaan biasa untuk fail `file://` pada iOS Safari. Teks dipaparkan dalam textarea sedia dipilih.
+- Dialog **Salin Jawi** sebagai fallback apabila `navigator.clipboard` dan `document.execCommand` gagal pada fail `file://` iOS. Teks dipaparkan dalam textarea sedia dipilih.
 - Dua ujian UI baharu: salin manual bila clipboard gagal, dan salin biasa tidak terjejas bila clipboard berjaya.
-
-## [Unreleased]
-
-### Removed
-
-- `tools/audit/check-models-in.json`, senarai model AI yang tidak berkaitan dengan projek.
-- `tools/audit/engine.txt`, salinan enjin lama yang sudah ada dalam checkpoint.
-- Folder `test-results/` yang dijana oleh Playwright.
-
-### Added
-
-- Folder `tools/audit/` dengan 35 skrip audit dan 28 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint dan cara guna.
-- `tools/audit-karangan.js` untuk audit karangan `.txt` melalui Playwright; hasil disimpan dalam `tools/visual/`.
-- `tools/audit/prpm-audit.js` — semakan langsung PRPM@DBP sebagai rujukan utama; `npm run audit:prpm`.
-- Skrip npm: `audit:verify`, `audit:local`, `audit:exceptions`.
-
-### Changed
-
-- UI smoke CI ditukar daripada Puppeteer kepada `@playwright/test` + Chromium. `tools/ui-smoke.ci.js` dibuang; `tools/ui-smoke.spec.js`, `playwright.config.js`, dan `tools/serve.js` ditambah. Tiada perubahan pada deliverable. Butiran: `docs/PLAYWRIGHT-MIGRATION.md`.
 
 ## [1.0.1] - 2026-11-28
 
@@ -56,7 +79,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Mod latihan tidak lagi memfokuskan kotak jawapan secara automatik pada peranti sentuh, supaya papan kekunci asli tidak menutup papan kekunci Jawi.
 - Jawapan salah kini memaparkan sebab ringkas daripada nota enjin.
 - 46 kekunci Jawi kini berada dalam bekas 150px boleh skrol, bukan satu `flex-wrap` panjang.
-- Songsang Jawi→Rumi membuang tanda baca daripada hujung frasa sebelum padanan: `بسم الله،` → `bismillah,`.
+- Songsang Jawi ke Rumi membuang tanda baca daripada hujung frasa sebelum padanan: `بسم الله،` → `bismillah,`.
 - Harness ujian Node dan semakan ID guna laluan relatif `__dirname`, supaya CI boleh dijalankan di Linux.
 
 ### Added
@@ -69,7 +92,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Added
 
-- Penukar Rumi→Jawi satu fail, luar talian, untuk fail WhatsApp/telefon.
+- Penukar Rumi ke Jawi satu fail, luar talian, untuk fail WhatsApp dan telefon.
 - Kad kata: Rumi, Jawi, suku kata, cara ejaan, butiran teknikal.
 - Isyarat "perlu semak" dengan lencana dan senarai tertapis.
 - Had 200 kata dengan nota teks panjang.
@@ -77,16 +100,17 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Chip contoh dan panel ujian di footer.
 - Mod latihan 10 kata dengan skor terbaik.
 - Papan kekunci Jawi 46 kekunci untuk telefon.
-- Panel Jawi→Rumi dengan padanan frasa dan label anggaran.
+- Panel Jawi ke Rumi dengan padanan frasa dan label anggaran.
 - Repo GitHub, README, dan GitHub Actions.
 
 ### Tests
 
-- Node: 720/720 (then 1411/1411 dengan ujian songsang).
+- Node: 720/720, kemudian 1411/1411 dengan ujian songsang.
 - Halaman: 709/709.
 - UI smoke: 36/36.
 - Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
 
+[1.0.6]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.6
 [1.0.5]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.5
 [1.0.4]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.4
 [1.0.3]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.3

@@ -10,7 +10,8 @@
     "audit:verify": "node tools/audit/verify-dbp.js",
     "audit:local": "node tools/audit/audit1-local.js && node tools/audit/audit2-local.js && node tools/audit/audit3-local.js && node tools/audit/audit4-local.js",
     "audit:exceptions": "node tools/audit/check-exceptions.js",
-    "audit:prpm": "node tools/audit/prpm-audit.js"
+    "audit:prpm": "node tools/audit/prpm-audit.js",
+    "audit:dbp": "node tools/audit/audit-dbp.js"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.0"

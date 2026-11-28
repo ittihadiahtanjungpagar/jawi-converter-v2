@@ -578,6 +578,19 @@
       return out;
     });
 
+    check('pepijat ejaan RBT ditetapkan', function () {
+      set("Qur’an mekanik kreatif gear perintang tanggungjawab senarai.");
+      var out = d.getElementById('jawi').textContent;
+      assert(out.indexOf('قرءان') >= 0, 'Qur’an = ' + out);
+      assert(out.indexOf('ميکانيک') >= 0, 'mekanik = ' + out);
+      assert(out.indexOf('کرياتيف') >= 0, 'kreatif = ' + out);
+      assert(out.indexOf('ݢيار') >= 0, 'gear = ' + out);
+      assert(out.indexOf('ڤرينتڠ') >= 0, 'perintang = ' + out);
+      assert(out.indexOf('تڠݢوڠجواب') >= 0, 'tanggungjawab = ' + out);
+      assert(out.indexOf('سناراي') >= 0, 'senarai = ' + out);
+      return out;
+    });
+
     var pass = rows.filter(function (r) { return r.ok; }).length;
     var html = '<p class="' + (pass === rows.length ? 'pass' : 'fail') + '">' +
       pass + ' / ' + rows.length + ' lulus</p><ul>' +

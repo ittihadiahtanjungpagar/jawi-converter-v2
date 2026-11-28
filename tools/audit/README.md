@@ -4,27 +4,32 @@ Folder ini menyimpan alat dan data audit yang sebelum ini berada di folder semen
 
 ## 1. Sumber rujukan
 
-### PRPM — rujukan utama (main)
+### Kamus DBP — rujukan utama (main)
+
+- `GET https://kamus.dbp.gov.my/` — ambil token CSRF `_token` dan cookie sesi.
+- `POST https://kamus.dbp.gov.my/carian`
+  - Content-Type: `application/x-www-form-urlencoded`
+  - Body: `_token=<token>&query=<rumi>`
+  - Header: cookie daripada `GET /`
+- Jawi dibaca daripada kad hasil carian (`<h3>` untuk Rumi, `<p>` untuk Jawi).
+- Satu carian boleh memberi beberapa variasi; semua variasi diterima sebagai padanan sah.
+- Digunakan untuk data audit 283 kata (`dbp-results.json`) dan semakan langsung `audit-dbp.js`.
+- `npm run audit:dbp` menjalankan semakan utama ini.
+
+### PRPM — rujukan silang
 
 - `GET https://prpm.dbp.gov.my/cari1?keyword=<rumi-url-encoded>`
 - Balasan HTML ASP.NET. Jawi diekstrak daripada `<font class="cadr">…</font>` dalam panel **Kamus Bahasa Melayu**.
-- Satu carian boleh memberi beberapa variasi; semua variasi diterima sebagai padanan sah.
-- Tiada token CSRF diperlukan untuk `cari1` — berbeza dengan `kamus.dbp.gov.my` lama.
-- Jika PRPM tiada entri, status `NOENTRY`; bukan bermaksud ejaan enjin salah.
-
-### DBP lama — rujukan historikal
-
-- `GET https://kamus.dbp.gov.my/` — ambil token CSRF `_token` dan cookie sesi.
-- `POST https://kamus.dbp.gov.my/carian` — `_token`, `query`, cookie.
-- Digunakan untuk data audit 283 kata (`dbp-results.json`). Kini **bukan sumber utama**; PRPM menggantikannya untuk semakan langsung.
+- Berguna untuk variasi Kamus Dewan Edisi Keempat, Kampus Pelajar dan Kamus Dewan Perdana, tetapi **bukan sumber utama**.
 
 ### MUIP — rujukan kedua
 
 - `GET https://ebayt.muip.gov.my/jawi/libjawi.php?rumi=<rumi-url-encoded>`
 - Balasan JSON: `{ "jawi": "..." }`
 - Variasi ejaan dipisahkan dengan `/`.
+- Pepijat sistematiknya (`ny → p`, jarak `sains`) sudah didokumentasikan.
 
-Apabila sumber berbeza, **PRPM/DBP diutamakan**. MUIP digunakan sebagai semakan silang, dan pepijat sistematiknya (`ny → p`, jarak `sains`) sudah didokumentasikan.
+Apabila sumber berbeza, **Kamus DBP diutamakan**. PRPM digunakan sebagai semakan silang dan MUIP sebagai rujukan kedua.
 
 ## 2. Kategori skrip
 
@@ -46,8 +51,8 @@ Apabila sumber berbeza, **PRPM/DBP diutamakan**. MUIP digunakan sebagai semakan 
 
 | Skrip | Tujuan | Env |
 |---|---|---|
-| `audit-dbp.js` | Pertanyaan langsung ke DBP lama. | `AUDIT_FILE`, `AUDIT_TAG`, `AUDIT_START`, `AUDIT_END` |
-| `prpm-audit.js` | **Utama.** Pertanyaan langsung ke PRPM, tulis `prpm-results.json`. | `AUDIT_FILE` atau senarai kata sebagai argumen |
+| `audit-dbp.js` | **Utama.** Semakan langsung ke Kamus DBP, tulis `audit-dbp-*.json`. | `AUDIT_FILE`, `AUDIT_TAG`, `AUDIT_START`, `AUDIT_END` |
+| `prpm-audit.js` | Semakan silang PRPM@DBP; `npm run audit:prpm`. | `AUDIT_FILE` atau senarai kata sebagai argumen |
 | `audit-muip.js` | Pertanyaan langsung ke MUIP. | `AUDIT_FILE`, `AUDIT_TAG` |
 | `dbp-lookup.js <kata...>` | Carian DBP satu atau beberapa kata. | — |
 | `muip-lookup.js <kata...>` | Carian MUIP satu atau beberapa kata. | — |
@@ -77,6 +82,7 @@ Atau guna skrip npm:
 npm run audit:local
 npm run audit:verify
 npm run audit:exceptions
+npm run audit:dbp
 npm run audit:prpm
 ```
 
@@ -98,6 +104,7 @@ node tools/audit/audit-muip.js
 | `audit-gabung.csv`, `audit2-gabung.csv` | Gabungan DBP + MUIP. |
 | `dbp-results.json`, `muip-results.json` | Hasil perbandingan 283/282 kata (historikal). |
 | `prpm-results.json` | Hasil semakan PRPM terhadap 104 kata daripada karangan pengguna. |
+| `dbp-bug-words.txt`, `bugcheck-0-30.json` | 30 kata bug dan hasil semakan DBP selepas pembetulan: 0 beza. |
 | `prpm-words.txt` | 104 kata daripada karangan yang ada dalam data audit 283 kata. |
 | `muip-special.json`, `muip-batch2.json`, `batch2.json` | Kes khas dan batch tambahan. |
 | `verify.json`, `retest.json`, `mismatch.txt` | Hasil pengesahan dan senarai beza. |

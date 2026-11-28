@@ -991,6 +991,11 @@ const EXCEPTIONS = {
   drama:"دراما", teater:"تياتر", digital:"ديݢيتل", rambut:"رامبوت",
   sandal:"ساندل", hingga:"هيڠݢ", jumaat:"جمعة", zuhur:"ظهر",
   pensel:"ڤينسيل", rambutan:"رمبوتن",
+
+  // Kata pinjaman RBT/teknikal yang disemak dengan PRPM
+  mekanik:"ميکانيک", dinamik:"ديناميک", genetik:"ݢينيتيک",
+  automatik:"اءوتوماتيک", ergonomik:"ارݢونوميک",
+  teknik:"تيکنيک", elastik:"ايلستيک", tanggungjawab:"تڠݢوڠجواب",
 };
 
 // Kata ganda berimbuhan yang mempunyai entri kamus tersendiri (DBP),
@@ -1005,7 +1010,7 @@ const E_TALING = new Set([
   "ekor","meja","sate","elak","tengok","rendang","beca","teh","gelek",
   "seng","kemeja","seteru","kekek","belok","serek","tempe",
   "kote","sate","tauge","becak","telefon","televisyen","kolej","kredit",
-  "ekonomi","senarai","tera","kera","sengketa","kerengga",
+  "ekonomi","tera","kera","sengketa","kerengga",
   "tewas","mewah","dewan","lewah","rewang","sewat","gewang","kedewas",
   "dewangga","kelewang","esok","boleh","pendek","cetak","tempoh","ember",
   "oleh","web","mesin","enjin","stesen","dompet","beg","pen","lewat","eja",
@@ -1022,7 +1027,7 @@ const E_PEPET = new Set([
   "permata","percuma","pertama","sedikit","selalu","seperti","serta","seronok",
   "seribu","semalam","kenapa","kembali","kemudian","kerajaan","kebun","keluar",
   "semangat","semua","senang","seterusnya","petang","pesan","gelap","gemuk",
-  "hendak","lekas","lepas","lebih","medan","melayu","memang","menang","mewah",
+  "hendak","lekas","lepas","lebih","medan","melayu","memang","menang","senarai",
   "negeri","pelan","pelajar","pemuda","penat","pengsan",
   "sembilan","sempurna","sendiri","senjata","sepatu","seragam","sesak",
   "setiap","sewaktu","telur","tempat","tenaga","tengah","tentang","terima",
@@ -1085,14 +1090,15 @@ function toUnits(w) {
   return u;
 }
 
-// Gabungkan diftong di hujung kata: ai, au, oi
+// Gabungkan diftong: ai, au, oi di hujung kata; ea di mana-mana kedudukan
 function mergeDiphthong(u) {
   const out = [];
   for (let i = 0; i < u.length; i++) {
     const a = u[i], b = u[i + 1];
-    if (b && a.t === "V" && b.t === "V" && i + 1 === u.length - 1) {
+    if (b && a.t === "V" && b.t === "V") {
       const p = a.s + b.s;
-      if (p === "ai" || p === "au" || p === "oi") {
+      const atEnd = i + 1 === u.length - 1;
+      if (p === "ea" || (atEnd && (p === "ai" || p === "au" || p === "oi"))) {
         out.push({ t: "D", s: p });
         i++;
         continue;
@@ -1142,6 +1148,7 @@ function isLoanWord(w) {
   if (/[fvz]/.test(w)) return true;
   if (/(sy|kh|gh|th|dh)/.test(w)) return true;
   if (/(ks|kt|ps|bs|ds|ts|st|sk|sp|sf|gz)/.test(w)) return true;
+  if (/(matik|netik|litik|metik|anik|onik|inik|amik|asik|stik|logik|mik)$/.test(w)) return true;
   return false;
 }
 
@@ -1210,7 +1217,8 @@ function renderRoot(word, o, flags) {
     const vUnit = s.vow;
     const v = vUnit.s;
     if (vUnit.t === "D") {
-      if (v === "ai") piece += isLast ? "اي" : (hasCoda ? "اءي" : "اي");
+      if (v === "ea") piece += "يا";
+      else if (v === "ai") piece += isLast ? "اي" : (hasCoda ? "اءي" : "اي");
       else if (v === "au") piece += isLast ? "او" : (hasCoda ? "اءو" : "او");
       else piece += "وي";
     } else if (isFirst) {
@@ -1229,7 +1237,7 @@ function renderRoot(word, o, flags) {
           piece += "ا";
           dbg.notes.push("alif pola Ce.waC");
         } else if (n === 2 && s.onset.length === 0) {
-          // suku kata tanpa onset: buah → بواه, kuat → کوات
+          // suku kata tanpa onset: buah → بواه, kuat → قوات
           piece += "ا";
           dbg.notes.push("alif suku kata tanpa onset");
         }
@@ -1584,6 +1592,8 @@ function convertWord(raw, o) {
       if ((p === "memper" || p === "diper") && EXCEPTIONS[rest.slice(2)]) continue;
       const rem = rest.slice(p.length);
       if (rem.length < 3) continue;
+      // perintang = pe- + rintang, bukan per- + intang
+      if (p === "per" && /^[aeiou]/.test(rem) && rest.charAt(2) === "r") continue;
       preJ = j;
       preStr = p;
       preInfo = opt;
@@ -1765,6 +1775,7 @@ function suffixJawi(sfx) {
 }
 
 function convert(text, opts) {
+  text = String(text).replace(/[\u2018\u2019\u02BC]/g, "'");
   const marked = !!(opts && opts.marked);
   const dbgList = [];
   let markCount = 0;

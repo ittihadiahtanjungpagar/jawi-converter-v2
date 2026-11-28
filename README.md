@@ -41,7 +41,7 @@ Ayat contoh untuk dihantar:
 
 ### Penukaran
 - Rumi → Jawi dengan imbuhan, hamzah, qaf akhir, angka Arab (pilihan).
-- Ejaan disemak terhadap **PRPM@DBP** (rujukan utama), **Kamus Dewan Perdana DBP** (data audit) dan **eJawiMakmur MUIP** (rujukan kedua).
+- Ejaan disemak terhadap **Kamus Dewan Perdana / Kamus DBP** (rujukan utama), **PRPM@DBP** (semakan silang) dan **eJawiMakmur MUIP** (rujukan kedua).
 - Entri khas untuk singkatan dan frasa Arab: `SWT`, `SAW`, `al-'Alaq`.
 - Kata ganda penuh guna angka `٢`; tanda baca Jawi `، ؛ ؟`.
 - 691 ujian kata + 18 ujian ayat + 1 ujian digit + 8 ujian semak + 2 ujian penanda.
@@ -107,7 +107,7 @@ npm ci
 
 # Ujian enjin + songsang
 npm test
-# Jangkaan: "jumlah 1415/1415", "Songsang: 691/691"
+# Jangkaan: "jumlah 1442/1442", "Songsang: 691/691"
 
 # Semakan ID DOM
 node tools/check-ids.js
@@ -138,14 +138,15 @@ Status semasa:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node | 1415/1415 (720 enjin + 691 songsang) |
+| Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 39/39 |
+| Ujian UI | 40/40 |
+| Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata bug) |
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 261,476 bait |
+| Saiz fail | 262,174 bait |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz.
 
@@ -191,6 +192,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 9. `v1.0.3`: entri khas `SWT`, `SAW`, `al-'Alaq` ditambah hasil audit karangan. Ujian Node 1414/1414; UI 39/39.
 10. `v1.0.4`: PRPM@DBP jadi rujukan utama. Semakan 104 kata: 92 sama, 0 beza. Entri `mempunyai` diselaraskan dengan PRPM. Node 1415/1415.
 11. `v1.0.5`: ayat panel Nota dikemas kini dengan gaya yang lebih jelas dan profesional.
+12. `v1.0.6`: Kamus DBP kembali jadi rujukan utama. 9 pepijat ejaan RBT/apostrof/diftong/imbuhan dibetulkan. Node 1442/1442, UI 40/40.
 
 ---
 

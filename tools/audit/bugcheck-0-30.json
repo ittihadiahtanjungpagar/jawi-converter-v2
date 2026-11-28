@@ -1,0 +1,214 @@
+[
+ {
+  "word": "quran",
+  "engine": "قرءان",
+  "variants": [
+   "قرءان"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "qur",
+  "engine": "قور",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "mekanik",
+  "engine": "ميکانيک",
+  "variants": [
+   "ميكانيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "organik",
+  "engine": "اورݢانيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "dinamik",
+  "engine": "ديناميک",
+  "variants": [
+   "ديناميک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "analitik",
+  "engine": "اناليتيک",
+  "variants": [
+   "اناليتيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "genetik",
+  "engine": "ݢينيتيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "magnetik",
+  "engine": "مݢنيتيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "automatik",
+  "engine": "اءوتوماتيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "klasik",
+  "engine": "کلاسيک",
+  "variants": [
+   "کلاسيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kosmetik",
+  "engine": "کوسميتيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "ergonomik",
+  "engine": "ارݢونوميک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "teknik",
+  "engine": "تيکنيک",
+  "variants": [
+   "تيکنيک"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "elastik",
+  "engine": "ايلستيک",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "cantik",
+  "engine": "چنتيق",
+  "variants": [
+   "چنتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "titik",
+  "engine": "تيتيق",
+  "variants": [
+   "تيتيق"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kreatif",
+  "engine": "کرياتيف",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "kreativiti",
+  "engine": "کرياتيۏيتي",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "gear",
+  "engine": "ݢيار",
+  "variants": [
+   "ݢيار"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "ear",
+  "engine": "يار",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "perintang",
+  "engine": "ڤرينتڠ",
+  "variants": [
+   "ڤرينتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "rintang",
+  "engine": "رينتڠ",
+  "variants": [
+   "رينتڠ"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "keusahawanan",
+  "engine": "کأوسهاونن",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "manusia",
+  "engine": "ماءنسي",
+  "variants": [
+   "ماءنسي"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "kemanusiaan",
+  "engine": "کماءنسياءن",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "kuat",
+  "engine": "قوات",
+  "variants": [
+   "قوات"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "tanggungjawab",
+  "engine": "تڠݢوڠجواب",
+  "variants": [],
+  "status": "NOENTRY"
+ },
+ {
+  "word": "jawab",
+  "engine": "جواب",
+  "variants": [
+   "جواب"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "mewah",
+  "engine": "ميواه",
+  "variants": [
+   "ميواه"
+  ],
+  "status": "SAME"
+ },
+ {
+  "word": "senarai",
+  "engine": "سناراي",
+  "variants": [
+   "سناراي"
+  ],
+  "status": "SAME"
+ }
+]
