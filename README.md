@@ -85,6 +85,7 @@ Ayat contoh untuk dihantar:
 | `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `puppeteer-core` untuk CI sahaja. |
 | `CHANGELOG.md` | Rekod perubahan mengikut versi. |
 | `DEMO.md` | Demo ringkas, contoh input/output, dan ayat WhatsApp. |
+| `DEVICE-CHECKLIST.md` | Senarai semak ujian WhatsApp/telefon + panduan suara Melayu Android/iOS/Windows. |
 | `tools/style.css`, `tools/body.html` | Sumber reka bentuk yang telah diserap ke dalam deliverable. **Jangan guna untuk build semula.** |
 | `tools/checkpoints/` | Salinan fail pada setiap checkpoint (01–10) sebagai ganti commit sebelum repo git wujud. |
 | `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |

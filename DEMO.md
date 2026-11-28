@@ -52,3 +52,5 @@ Buka panel **Latihan ejaan**, tekan **Mula semula**, taip Jawi untuk 10 soalan, 
 ## 8. Ayat untuk dihantar via WhatsApp
 
 > Assalamualaikum. Ini fail Penukar Jawi. Buka dengan Chrome, bukan preview WhatsApp. Taip Rumi di kiri, Jawi di kanan. Tekan kata Jawi untuk lihat suku kata. Ada latihan 10 kata dan papan kekunci Jawi. Tak perlu internet.
+
+Untuk ujian peranti sebenar, guna `DEVICE-CHECKLIST.md`.
