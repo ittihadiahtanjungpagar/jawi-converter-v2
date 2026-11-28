@@ -78,12 +78,14 @@ Ayat contoh untuk dihantar:
 | `jawiconverter.md` | Rekod projek: sejarah audit, peraturan ejaan, keputusan reka bentuk, log versi. |
 | `jawi-converter.backup.html` | Salinan asal lama; menyimpan senarai `TESTS` untuk aliran build lama. |
 | `tools/test-jawi.js` | Harness ujian Node. Menyalin enjin dari `jawi-converter.html`; menjalankan 720 ujian enjin + 691 ujian songsang = 1411. |
-| `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 36 semakan (kad, audio, latihan, papan kekunci, songsang, dll.). |
-| `tools/ui-smoke.ci.js` | Penjalankan UI smoke dalam CI guna Puppeteer dan pelayan statik tempatan. |
+| `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 38 semakan (kad, audio, latihan, papan kekunci, songsang, salin manual, dll.). |
+| `tools/ui-smoke.spec.js` | Ujian Playwright yang membuka harness UI smoke dalam Chromium. |
+| `tools/serve.js` | Pelayan statik tempatan untuk Playwright (`npm run serve`). |
+| `playwright.config.js` | Konfigurasi Playwright: Chromium, `baseURL`, web server automatik. |
 | `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
 | `tools/visual-check.html` | Pembantu screenshot: iframe 360px dengan panel latihan/songsang dibuka. |
 | `tools/visual/` | Tangkapan skrin, laporan Lighthouse, dan laporan ujian Chrome: `desktop.png`, `mobile-full.png`, `lighthouse.json`, `CHROME-CHECK-REPORT.md`. |
-| `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `puppeteer-core` untuk CI sahaja. |
+| `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `@playwright/test` untuk CI sahaja. |
 | `CHANGELOG.md` | Rekod perubahan mengikut versi. |
 | `DEMO.md` | Demo ringkas, contoh input/output, dan ayat WhatsApp. |
 | `DEVICE-CHECKLIST.md` | Senarai semak ujian WhatsApp/telefon + panduan suara Melayu Android/iOS/Windows. |
@@ -107,12 +109,15 @@ npm test
 node tools/check-ids.js
 # Jangkaan: "missing: (none)"
 
-# Ujian UI automatik (Puppeteer, Chrome tempatan)
+# Pasang Chromium untuk Playwright (sekali)
+npx playwright install chromium
+
+# Ujian UI automatik (Playwright)
 npm run test:ui
-# Jangkaan: "UI smoke: 38/38 lulus"
+# Jangkaan: 1 passed, log "38 / 38 lulus"
 
 # Ujian UI secara manual dalam pelayar
-python -m http.server 8765 --bind 127.0.0.1
+npm run serve
 # Buka http://127.0.0.1:8765/tools/ui-smoke.html
 # Jangkaan: 38 / 38 lulus
 ```
@@ -129,7 +134,7 @@ Status semasa:
 | Rujukan rangkaian | 0 |
 | Saiz fail | 261,302 bait |
 
-CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, ujian UI Puppeteer, semakan luar talian, dan semakan saiz.
+CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz.
 
 Pengesahan rupa telah dibuat dengan headless Chrome pada 1000px dan 360px. Tiada limpahan mendatar; papan kekunci kelihatan dalam tiga baris boleh skrol. Tangkapan skrin disimpan dalam `tools/visual/`.
 

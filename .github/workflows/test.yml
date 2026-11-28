@@ -27,8 +27,11 @@ jobs:
       - name: Install UI test dependencies
         run: npm ci
 
+      - name: Install Chromium for Playwright
+        run: npx playwright install --with-deps chromium
+
       - name: UI smoke test
-        run: node tools/ui-smoke.ci.js
+        run: npm run test:ui
 
       - name: Offline check
         run: |

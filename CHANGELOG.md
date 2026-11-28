@@ -11,7 +11,9 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
-- Tiada.
+### Changed
+
+- UI smoke CI ditukar daripada Puppeteer kepada `@playwright/test` + Chromium. `tools/ui-smoke.ci.js` dibuang; `tools/ui-smoke.spec.js`, `playwright.config.js`, dan `tools/serve.js` ditambah. Tiada perubahan pada deliverable.
 
 ## [1.0.1] - 2026-11-28
 
