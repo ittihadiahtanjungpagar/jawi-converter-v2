@@ -404,3 +404,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 14. `v1.0.2`: fallback **Salin Jawi** apabila `navigator.clipboard` dan `execCommand` gagal pada `file://` iOS. Ujian UI 38/38; Node 1411/1411; halaman 709/709; saiz 261,302 bait.
 15. Runner UI CI ditukar daripada Puppeteer kepada Playwright/Chromium. Deliverable tidak berubah.
 16. Alat audit dipindahkan ke `tools/audit/` dengan laluan relatif repo; endpoint DBP/MUIP dan data sejarah didokumentasikan dalam `tools/audit/README.md`. Skrip `build.js` sengaja tidak disalin.
+17. Audit karangan 4,575 token: DBP 87 sama / 1 beza / 16 tiada entri; MUIP 98 sama / 6 beza. Output penuh dan laporan di `tools/visual/`. Isu khas: `SWT`, `SAW`, `al-'Alaq`.

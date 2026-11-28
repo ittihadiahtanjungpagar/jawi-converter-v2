@@ -14,6 +14,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 ### Added
 
 - Folder `tools/audit/` dengan 35 skrip audit dan 30 fail data daripada folder sementara OpenCode. Laluan ditukar kepada relatif repo. `tools/audit/README.md` mendokumentasikan endpoint DBP/MUIP dan cara guna.
+- `tools/audit-karangan.js` untuk audit karangan `.txt` melalui Playwright; hasil disimpan dalam `tools/visual/`.
 - Skrip npm: `audit:verify`, `audit:local`, `audit:exceptions`.
 
 ### Changed
