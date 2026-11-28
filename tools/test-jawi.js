@@ -1,6 +1,7 @@
 const fs = require('fs');
-const path = 'C:/Users/SufiGamerZ/Desktop/Webapps/jawiconverterv2/jawi-converter.html';
-const html = fs.readFileSync(path, 'utf8');
+const path = require('path');
+const htmlPath = path.join(__dirname, '..', 'jawi-converter.html');
+const html = fs.readFileSync(htmlPath, 'utf8');
 
 const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);

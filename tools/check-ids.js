@@ -1,5 +1,6 @@
 const fs = require('fs');
-const h = fs.readFileSync('jawi-converter.html', 'utf8');
+const path = require('path');
+const h = fs.readFileSync(path.join(__dirname, '..', 'jawi-converter.html'), 'utf8');
 const ids = new Set([...h.matchAll(/\sid="([^"]+)"/g)].map(m => m[1]));
 const refs = new Set([
   ...[...h.matchAll(/getElementById\(['"]([^'"]+)['"]\)/g)].map(m => m[1]),
