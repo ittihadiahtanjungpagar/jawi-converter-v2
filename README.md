@@ -94,11 +94,11 @@ Status semasa:
 |---|---|
 | Ujian Node | 720/720 |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 32/32 |
+| Ujian UI | 36/36 |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 259,682 bait |
+| Saiz fail | 260,136 bait |
 
 ## 6. Seni bina ringkas
 
@@ -134,8 +134,9 @@ Status semasa:
 2. Reka bentuk semula pelajar: kad kata, isyarat semak, had 200 kata, chip, audio, footer.
 3. Semakan kod bebas: pembetulan `d.jawi`, `LAST_DEBUG`, tab order, audio selamat.
 4. Penalaan audio: auto-suara, pemilih suara, slider laju, storan selamat.
-5. Fasa 2 untuk WhatsApp/telefon: latihan, papan kekunci Jawi, Jawi→Rumi, semakan akhir.
+5. Fasa 2 untuk WhatsApp/telefon: latihan, papan kekunci Jawi, Jawi→Rumi, semakan akhir (`v1.0.0`).
 6. Repo git dicipta dan commit awal dibuat dengan semua konteks ini.
+7. `v1.0.1`: empat pembetulan telefon/UI — tiada auto-focus pada peranti sentuh, sebab ringkas pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang. Ujian UI 36/36.
 
 ---
 

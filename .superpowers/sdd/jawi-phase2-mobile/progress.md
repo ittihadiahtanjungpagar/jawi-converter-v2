@@ -43,3 +43,10 @@ Final: minor (deferred): frasa dengan tanda baca di hujung (`بسم الله،`)
 Final: Ruling: 14 tingkah laku reviewer set aside diterima — PWA, perfect reverse, tiada perubahan enjin, grading REF_OPTIONS, varian `ك/ڬ`, kursor, `سنة`/`بسم الله`, token `?`, ruang diabaikan dalam `normalizeJawi`, digit Arab, `localStorage` disekat, bias `Math.random`, dedupe `REVERSE`, checkpoint/docs — semuanya sama ada dikehendaki spec, di luar skop, atau kesan kecil kepada pengguna; kos jika salah: satu kes tepi tidak dikawal.
 
 Task 4: complete (checkpoint 10-fasa2.html, tests: Node 720/720; halaman 709/709; UI 32/32; 0 ralat konsol; 360px tiada limpahan; 259,682 bait; 0 rujukan rangkaian)
+
+Susulan v1.0.1 (4 minor dibaiki):
+
+- Ruling: ujian `telefon tidak auto-focus` perlu membuka `<details id="latih">` — elemen tersembunyi tidak boleh menjadi `activeElement`, jadi ujian asal lulus palsu — kos jika salah: auto-focus kekal di telefon.
+- Ruling: ujian `skor terbaik` dan `sebab ringkas` guna fixture literal (`alif digugurkan`), dan storage best dipadam sebelum iframe muat — kos jika salah: ujian bergantung pada keadaan sebelumnya.
+- `tiada auto-focus pada coarse pointer`, `sebab ringkas dipaparkan`, `papan kekunci tiga baris boleh skrol`, `songsang tanda baca frasa` — semua RED→GREEN.
+- Final susulan: `tools/ui-smoke.html` → 36/36; Node 720/720; halaman 709/709; 360px kekunci 150px boleh skrol, tiada limpahan; saiz 260,136 bait.

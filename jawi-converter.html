@@ -469,7 +469,10 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .songsang-label{display:inline-block;font-size:.72rem;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:2px 9px;margin:0 0 6px}
 .songsang-alt{margin-top:8px;font-size:.8rem;color:var(--muted)}
 .latih-maklum{min-height:1.4em;margin:8px 0;font-size:.85rem;color:var(--ink-2)}
-.latih-papan{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0}
+.latih-papan{
+  display:flex;flex-wrap:wrap;align-content:flex-start;
+  max-height:150px;overflow-y:auto;gap:6px;margin:10px 0;
+}
 .latih-papan .btn{min-width:44px;font-family:var(--jawi);font-size:1.15rem;padding:0 10px}
 .latih-actions{display:flex;gap:8px;flex-wrap:wrap}
 @media (pointer:coarse){
@@ -2802,7 +2805,9 @@ function paparSoalan(keepMaklum) {
   var rumi = TESTS[PRACTICE.order[PRACTICE.index]][0];
   $("latihSoal").textContent = "Soalan " + (PRACTICE.index + 1) + " / 10 · " + rumi;
   $("latihSkor").textContent = PRACTICE.correct + " / 10";
-  $("latihJawab").focus();
+  if (!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches)) {
+    $("latihJawab").focus();
+  }
 }
 
 function selesaiLatihan() {
@@ -2841,11 +2846,14 @@ function semakJawapan() {
     return;
   }
   var rumi = TESTS[PRACTICE.order[PRACTICE.index]][0];
-  var jawi = convertWord(rumi, REF_OPTIONS).text;
+  var r = convertWord(rumi, REF_OPTIONS);
+  var jawi = r.text;
+  var notis = (r.dbg && r.dbg.notes) || [];
+  var sebab = notis.length ? " Sebab: " + notis.join(" · ") : "";
   var betul = normalizeJawi($("latihJawab").value) === normalizeJawi(jawi);
   if (betul) PRACTICE.correct++;
 
-  var maklum = betul ? "Betul!" : "Salah. Jawi betul: " + jawi;
+  var maklum = betul ? "Betul!" : "Salah. Jawi betul: " + jawi + sebab;
   PRACTICE.index++;
 
   if (PRACTICE.index >= PRACTICE.order.length) {
@@ -2981,9 +2989,13 @@ function tukarSongsang(text) {
   while (i < tokens.length) {
     var jump = 0;
     for (var n = Math.min(4, tokens.length - i); n >= 2; n--) {
-      var k = normalizeJawi(tokens.slice(i, i + n).join(" "));
+      var phrase = tokens.slice(i, i + n).join(" ");
+      var pm = phrase.match(/^(.*?)([،؛؟])$/);
+      var core = pm ? pm[1] : phrase;
+      var pun = pm ? (AJ_PUNCT[pm[2]] || "") : "";
+      var k = normalizeJawi(core);
       if (REVERSE[k]) {
-        hasil.push(REVERSE[k][0]);
+        hasil.push(REVERSE[k][0] + pun);
         alternatif = alternatif.concat(REVERSE[k].slice(1));
         if (REVERSE[k].length > 1) anggaran = true;
         jump = n;

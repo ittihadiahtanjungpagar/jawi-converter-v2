@@ -23,6 +23,10 @@
 (function () {
   var frame = document.getElementById('frame');
   var box = document.getElementById('results');
+  try {
+    localStorage.removeItem('jawi-practice-best');
+    localStorage.removeItem('jawi-opts');
+  } catch (e) {}
   frame.src = '../jawi-converter.html?v=' + Date.now();
   var rows = [];
   var errors = [];
@@ -465,12 +469,13 @@
       answerAndCheck('باڤ');
       answerAndCheck('نام');
       answerAndCheck('مات');
+      answerAndCheck('کات');
       var langkau = d.getElementById('latihLangkau');
-      for (var i = 0; i < 7; i++) langkau.click();
+      for (var i = 0; i < 6; i++) langkau.click();
       assert(d.getElementById('latihSoal').textContent === 'Tamat.', 'soalan = ' + d.getElementById('latihSoal').textContent);
-      assert(w.localStorage.getItem('jawi-practice-best') === '3',
+      assert(w.localStorage.getItem('jawi-practice-best') === '4',
         'storan = ' + w.localStorage.getItem('jawi-practice-best'));
-      return '3 disimpan';
+      return '4 disimpan';
     });
 
     check('soalan diumumkan', function () {
@@ -485,6 +490,44 @@
       assert(keys.indexOf(' ') >= 0, 'kekunci ruang tiada');
       assert(keys.indexOf('ؤ') >= 0, 'kekunci ؤ tiada');
       return 'ruang + ؤ';
+    });
+
+    check('telefon tidak auto-focus jawapan', function () {
+      var orig = w.matchMedia;
+      var panel = d.getElementById('latih');
+      panel.open = true;
+      w.matchMedia = function (q) {
+        return { matches: /coarse/.test(q), media: q, addListener: function () {}, removeListener: function () {} };
+      };
+      try { startDeterministicPractice(); }
+      finally { w.matchMedia = orig; panel.open = false; }
+      var active = d.activeElement;
+      assert(active !== d.getElementById('latihJawab'),
+        'fokus = ' + (active && active.id));
+      return 'tiada auto-focus';
+    });
+
+    check('sebab ringkas dipaparkan', function () {
+      startDeterministicPractice();
+      answerAndCheck('salah');
+      var maklum = d.getElementById('latihMaklum').textContent;
+      assert(maklum.indexOf('alif digugurkan') >= 0, 'maklum = ' + maklum);
+      return maklum;
+    });
+
+    check('papan kekunci tiga baris boleh skrol', function () {
+      var p = d.getElementById('latihPapan');
+      var cs = w.getComputedStyle(p);
+      var max = parseFloat(cs.maxHeight);
+      assert(isFinite(max) && max > 0 && max <= 180, 'maxHeight = ' + cs.maxHeight);
+      assert(cs.overflowY === 'auto', 'overflowY = ' + cs.overflowY);
+      return cs.maxHeight + ' / ' + cs.overflowY;
+    });
+
+    check('songsang tanda baca frasa', function () {
+      var out = songsang('بسم الله،');
+      assert(out.indexOf('bismillah,') >= 0, 'output = ' + out);
+      return out;
     });
 
     var pass = rows.filter(function (r) { return r.ok; }).length;

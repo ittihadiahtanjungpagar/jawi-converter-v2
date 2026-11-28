@@ -294,9 +294,9 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Audit #4 lokal | MUIP 129 sama / 3 beza (DBP menang); DBP 111 sama / **0 beza** |
 | Kebersihan enjin | 0 U+0643, 0 U+06AC, 0 ZWNJ/ZWJ, 420 entri, tiada kunci berganda |
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
-| Saiz fail | 259,682 bait (~254 KB) |
+| Saiz fail | 260,136 bait (~254 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
-| Ujian UI (`ui-smoke.html`) | **32/32** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live |
+| Ujian UI (`ui-smoke.html`) | **36/36** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
 Contoh output halaman:
@@ -397,3 +397,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` jika `AUDIT_TAG` tid
 9. Ujian regresi UI `tools/ui-smoke.html`: 8/8 lulus. `tools/apply-ui.js` (script sekali pakai) dipadam. Hasil dipaparkan dalam Review pane melalui `browser.preview`.
 10. Penalaan audio: auto-pilih suara `ms-MY` bila ada, fallback suara lalai, pemilih suara + slider laju dalam kad, storan `jawi-voice`/`jawi-rate`. Ujian UI 21/21; Node 720/720; halaman 709/709; saiz 247,798 bait. Semakan akhir membaiki tetapan yang terpadam apabila storan disekat.
 11. Fasa 2 untuk pengedaran WhatsApp/telefon: mod latihan 10 kata + skor, papan kekunci Jawi 46 kekunci, panel Jawi→Rumi dengan padanan frasa dan label anggaran. PWA kekal digugurkan kerana service worker tidak boleh didaftarkan daripada lampiran WhatsApp. Ujian UI 32/32; Node 720/720; halaman 709/709; saiz 259,682 bait. Semakan akhir membaiki maklum balas tertinggal, skor terbaik ketika langkau, aria-live soalan, dan kekunci ruang/ؤ.
+12. `v1.0.1`: tiada auto-focus pada peranti sentuh, sebab ringkas daripada nota enjin pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang dibuang sebelum padanan. Ujian UI 36/36; Node 720/720; halaman 709/709; saiz 260,136 bait.
