@@ -295,7 +295,7 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Audit #4 lokal | MUIP 129 sama / 3 beza (DBP menang); DBP 111 sama / **0 beza** |
 | Kebersihan enjin | 0 U+0643, 0 U+06AC, 0 ZWNJ/ZWJ, 420 entri, tiada kunci berganda |
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
-| Saiz fail | 261,475 bait (~255 KB) |
+| Saiz fail | 261,476 bait (~255 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
 | Ujian UI (`ui-smoke.html`) | **39/39** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
@@ -402,9 +402,10 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 11. Fasa 2 untuk pengedaran WhatsApp/telefon: mod latihan 10 kata + skor, papan kekunci Jawi 46 kekunci, panel Jawi→Rumi dengan padanan frasa dan label anggaran. PWA kekal digugurkan kerana service worker tidak boleh didaftarkan daripada lampiran WhatsApp. Ujian UI 32/32; Node 720/720; halaman 709/709; saiz 259,682 bait. Semakan akhir membaiki maklum balas tertinggal, skor terbaik ketika langkau, aria-live soalan, dan kekunci ruang/ؤ.
 12. `v1.0.1`: tiada auto-focus pada peranti sentuh, sebab ringkas daripada nota enjin pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang dibuang sebelum padanan. Ujian UI 36/36; Node 720/720; halaman 709/709; saiz 260,136 bait.
 13. Ujian songsang diperluas ke semua 691 pasangan `TESTS` (Node kini 1415/1415). UI smoke masuk CI melalui Playwright (`tools/ui-smoke.spec.js`). `CHANGELOG.md` dan `DEMO.md` ditambah.
-14. `v1.0.2`: fallback **Salin Jawi** apabila `navigator.clipboard` dan `execCommand` gagal pada `file://` iOS. Ujian UI 39/39; Node 1415/1415; halaman 709/709; saiz 261,475 bait.
+14. `v1.0.2`: fallback **Salin Jawi** apabila `navigator.clipboard` dan `execCommand` gagal pada `file://` iOS. Ujian UI 39/39; Node 1415/1415; halaman 709/709; saiz 261,476 bait.
 15. Runner UI CI ditukar daripada Puppeteer kepada Playwright/Chromium. Deliverable tidak berubah.
 16. Alat audit dipindahkan ke `tools/audit/` dengan laluan relatif repo; endpoint DBP/MUIP dan data sejarah didokumentasikan dalam `tools/audit/README.md`. Skrip `build.js` sengaja tidak disalin.
 17. Audit karangan 4,575 token: DBP 87 sama / 1 beza / 16 tiada entri; MUIP 98 sama / 6 beza. Output penuh dan laporan di `tools/visual/`. Isu khas: `SWT`, `SAW`, `al-'Alaq`.
-18. `v1.0.3`: tiga entri `EXCEPTIONS` baharu — `swt`, `saw`, `alalaq`. Ujian Node 1414/1414; UI 39/39; halaman 709/709; saiz 261,475 bait.
+18. `v1.0.3`: tiga entri `EXCEPTIONS` baharu — `swt`, `saw`, `alalaq`. Ujian Node 1414/1414; UI 39/39; halaman 709/709; saiz 261,476 bait.
 19. `v1.0.4`: PRPM dijadikan rujukan utama. `prpm-audit.js` semak 104 kata karangan: 92 sama, 0 beza, 12 tiada entri. Entri `mempunyai` diselaraskan dengan PRPM. Ujian Node 1415/1415.
+20. `v1.0.5`: ayat panel Nota ditulis semula. Tiada perubahan enjin; Node 1415/1415, UI 39/39, halaman 709/709.

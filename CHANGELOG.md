@@ -2,6 +2,12 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.5] - 2026-11-28
+
+### Changed
+
+- Ayat panel Nota ditulis semula dengan gaya yang lebih terus dan profesional. Tiada perubahan pada enjin atau ujian.
+
 ## [1.0.4] - 2026-11-28
 
 ### Changed
@@ -75,6 +81,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - UI smoke: 36/36.
 - Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
 
+[1.0.5]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.5
 [1.0.4]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.4
 [1.0.3]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.3
 [1.0.2]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.2
