@@ -4,7 +4,7 @@ const path = require('path');
 const puppeteer = require('puppeteer-core');
 
 const ROOT = path.resolve(__dirname, '..');
-const EXPECTED = '36/36';
+const EXPECTED = '38/38';
 
 const TYPES = {
   '.html': 'text/html; charset=utf-8',

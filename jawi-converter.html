@@ -468,6 +468,12 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .songsang-teks{font-size:1rem;color:var(--ink);margin:0 0 4px;overflow-wrap:anywhere}
 .songsang-label{display:inline-block;font-size:.72rem;font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:2px 9px;margin:0 0 6px}
 .songsang-alt{margin-top:8px;font-size:.8rem;color:var(--muted)}
+#salinManualTeks{
+  width:100%;min-height:140px;padding:12px 14px;border-radius:12px;
+  border:1px solid var(--line);background:var(--surface-2);color:var(--ink);
+  font-family:var(--jawi);font-size:1.5rem;line-height:1.7;
+  direction:rtl;text-align:right;resize:vertical;
+}
 .latih-maklum{min-height:1.4em;margin:8px 0;font-size:.85rem;color:var(--ink-2)}
 .latih-papan{
   display:flex;flex-wrap:wrap;align-content:flex-start;
@@ -805,6 +811,7 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 
 <dialog id="kadKata" class="sheet" aria-labelledby="kadTajuk"></dialog>
 <dialog id="senaraiKataDialog" class="sheet" aria-labelledby="senaraiTajuk"></dialog>
+<dialog id="salinManual" class="sheet" aria-labelledby="salinManualTajuk"></dialog>
 
 <script>
 "use strict";
@@ -2352,11 +2359,36 @@ function speakRumi(word) {
   return true;
 }
 
-function copyText(txt, done, fail) {
+function salinManual(txt) {
+  var dlg = $("salinManual");
+  dlg.innerHTML =
+    '<div class="sheet-head"><h2 id="salinManualTajuk">Salin Jawi</h2>' +
+    '<button class="icon-btn" type="button" data-tutup aria-label="Tutup">' +
+    '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg>' +
+    "</button></div>" +
+    '<div class="sheet-body">' +
+    '<p class="kad-label">Pilih teks ini, kemudian tekan Copy / Salin.</p>' +
+    '<textarea id="salinManualTeks" dir="rtl" readonly>' + esc(txt) + "</textarea>" +
+    '<div class="kad-actions"><button class="btn" type="button" data-tutup>Tutup</button></div>' +
+    "</div>";
+
+  kadFocus = document.activeElement;
+  dlg.showModal();
+  var ta = dlg.querySelector("#salinManualTeks");
+  if (ta) { ta.focus(); ta.select(); }
+  Array.prototype.forEach.call(dlg.querySelectorAll("[data-tutup]"), function (b) {
+    b.addEventListener("click", function () { dlg.close(); });
+  });
+}
+
+function copyText(txt, done) {
+  var fallback = function () {
+    legacyCopy(txt, done, function () { salinManual(txt); });
+  };
   if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(txt).then(done, function () { legacyCopy(txt, done, fail); });
+    navigator.clipboard.writeText(txt).then(done, fallback);
   } else {
-    legacyCopy(txt, done, fail);
+    fallback();
   }
 }
 
@@ -2453,8 +2485,7 @@ function openKata(i) {
   var salin = dlg.querySelector("[data-salin]");
   if (salin) {
     salin.addEventListener("click", function () {
-      copyText(jawi, function () { toast("Jawi disalin ke papan klip"); },
-        function () { toast("Gagal menyalin"); });
+      copyText(jawi, function () { toast("Jawi disalin ke papan klip"); });
     });
   }
 
@@ -2585,13 +2616,7 @@ function copyJawi() {
   var txt = LAST;
   if (!txt) { toast("Tiada teks untuk disalin"); return; }
   var done = function () { setCopyState(true); toast("Jawi disalin ke papan klip"); setTimeout(function () { setCopyState(false); }, 2000); };
-  var fail = function () { toast("Gagal menyalin"); };
-
-  if (navigator.clipboard && navigator.clipboard.writeText) {
-    navigator.clipboard.writeText(txt).then(done, function () { legacyCopy(txt, done, fail); });
-  } else {
-    legacyCopy(txt, done, fail);
-  }
+  copyText(txt, done);
 }
 
 function legacyCopy(txt, done, fail) {
@@ -2644,7 +2669,7 @@ output.addEventListener("keydown", function (e) {
 $("senaraiKata").addEventListener("click", function () { openSenarai("semua"); });
 $("semakBadge").addEventListener("click", function () { openSenarai("semak"); });
 
-["kadKata", "senaraiKataDialog"].forEach(function (id) {
+["kadKata", "senaraiKataDialog", "salinManual"].forEach(function (id) {
   var dlg = $(id);
   dlg.addEventListener("click", function (e) {
     if (e.target === dlg) dlg.close();

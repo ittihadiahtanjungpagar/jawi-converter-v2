@@ -35,7 +35,7 @@ Ini ialah sebahagian senarai semak yang boleh dijalankan dalam Chrome desktop. I
 | `Zebra dan pensel.` | PASS | Lencana `1 perlu semak`, 1 perkataan bertanda |
 | Kad kata `Zebra` | PASS | Tajuk `Zebra`, Jawi `زبرا`, suku kata `ز`, `برا` |
 | Senarai kata | PASS | 3 item; klik item membuka kad `Zebra` |
-| Salin | PASS | Toast `Jawi disalin ke papan klip` |
+| Salin | PASS | Toast `Jawi disalin ke papan klip`; fallback dialog diuji oleh UI smoke (`38/38`) |
 | Muat turun | PASS | `jawi.txt`, 20 bait, kandungan `سلامت ڤاݢي.` |
 | Esc / fokus | PASS | Diuji oleh UI smoke (`36/36`) |
 

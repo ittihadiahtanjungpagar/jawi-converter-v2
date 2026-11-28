@@ -530,6 +530,42 @@
       return out;
     });
 
+    check('salin manual bila clipboard gagal', function () {
+      var n = w.navigator;
+      set('Selamat pagi.');
+      var expected = d.getElementById('jawi').textContent;
+      try {
+        Object.defineProperty(n, 'clipboard', { configurable: true, value: undefined });
+        d.execCommand = function () { return false; };
+        d.getElementById('btnCopy').click();
+      } catch (e) {
+        throw new Error('stub gagal: ' + e);
+      }
+      var dlg = d.getElementById('salinManual');
+      assert(dlg && dlg.open, 'dialog manual tidak terbuka');
+      var ta = dlg.querySelector('textarea');
+      assert(ta && ta.value === expected, 'teks = ' + (ta && ta.value));
+      dlg.close();
+      return 'dialog manual';
+    });
+
+    check('salin biasa kekal bila clipboard berjaya', function () {
+      var n = w.navigator;
+      var origNav = Object.getOwnPropertyDescriptor(n, 'clipboard');
+      try {
+        Object.defineProperty(n, 'clipboard', {
+          configurable: true,
+          value: { writeText: function () { return Promise.resolve(); } }
+        });
+        d.getElementById('btnCopy').click();
+      } finally {
+        if (origNav) Object.defineProperty(n, 'clipboard', origNav);
+        else delete n.clipboard;
+      }
+      assert(!d.getElementById('salinManual').open, 'dialog manual terbuka');
+      return 'tiada dialog manual';
+    });
+
     var pass = rows.filter(function (r) { return r.ok; }).length;
     var html = '<p class="' + (pass === rows.length ? 'pass' : 'fail') + '">' +
       pass + ' / ' + rows.length + ' lulus</p><ul>' +

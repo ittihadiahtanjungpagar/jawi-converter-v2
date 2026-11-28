@@ -2,6 +2,13 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.0.2] - 2026-11-28
+
+### Added
+
+- Dialog **Salin Jawi** sebagai fallback apabila `navigator.clipboard` dan `document.execCommand` gagal — keadaan biasa untuk fail `file://` pada iOS Safari. Teks dipaparkan dalam textarea sedia dipilih.
+- Dua ujian UI baharu: salin manual bila clipboard gagal, dan salin biasa tidak terjejas bila clipboard berjaya.
+
 ## [Unreleased]
 
 - Tiada.
@@ -44,5 +51,6 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - UI smoke: 36/36.
 - Lighthouse: Accessibility 100, Best Practices 100, SEO 100.
 
+[1.0.2]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.2
 [1.0.1]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.1
 [1.0.0]: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.0.0

@@ -50,6 +50,7 @@ Ayat contoh untuk dihantar:
 - **Isyarat "perlu semak"** untuk `e` yang tidak diketahui atau kata tanpa vokal; lencana membuka senarai tertapis.
 - **Had 200 kata**: hanya 200 unit pertama ditanda/boleh diketuk; teks lebih panjang tetap ditukar penuh dengan nota.
 - **Chip contoh** dalam keadaan kosong.
+- **Salin pada telefon**: jika `navigator.clipboard` dan `execCommand` gagal (biasa pada `file://` iOS), aplikasi membuka dialog **Salin Jawi** dengan teks sedia dipilih — pelajar hanya tekan Copy / Salin.
 - **Mod latihan**: 10 kata dari `TESTS`, penilaian guna `REF_OPTIONS` tetap (skor tidak berubah bila suis utama ditogol), skor terbaik dalam `localStorage`.
 - **Papan kekunci Jawi**: 46 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam.
 
@@ -108,12 +109,12 @@ node tools/check-ids.js
 
 # Ujian UI automatik (Puppeteer, Chrome tempatan)
 npm run test:ui
-# Jangkaan: "UI smoke: 36/36 lulus"
+# Jangkaan: "UI smoke: 38/38 lulus"
 
 # Ujian UI secara manual dalam pelayar
 python -m http.server 8765 --bind 127.0.0.1
 # Buka http://127.0.0.1:8765/tools/ui-smoke.html
-# Jangkaan: 36 / 36 lulus
+# Jangkaan: 38 / 38 lulus
 ```
 
 Status semasa:
@@ -122,11 +123,11 @@ Status semasa:
 |---|---|
 | Ujian Node | 1411/1411 (720 enjin + 691 songsang) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 36/36 |
+| Ujian UI | 38/38 |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 260,136 bait |
+| Saiz fail | 261,302 bait |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, ujian UI Puppeteer, semakan luar talian, dan semakan saiz.
 
@@ -156,10 +157,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 ## 8. Batasan dan kerja tertangguh
 
 - Audio bergantung pada suara yang dipasang pada peranti; tanpa suara Melayu, sebutan kekal Inggeris.
-- Mod latihan: `focus()` pada setiap soalan boleh membuka papan kekunci asli telefon dan menutup kekunci Jawi.
-- Nota enjin ringkas belum dipaparkan pada jawapan salah.
-- 46 kekunci menggunakan `flex-wrap`, bukan tiga baris boleh skrol.
-- Frasa dengan tanda baca di hujung (`بسم الله،`) masih menghasilkan `? ?`.
+- Ujian peranti sebenar (WhatsApp → Chrome/Safari) belum dijalankan; guna `DEVICE-CHECKLIST.md`.
 - PWA, papan kekunci sistem, dan transliterasi songsang sempurna tidak termasuk.
 
 ## 9. Sejarah ringkas
@@ -171,6 +169,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 5. Fasa 2 untuk WhatsApp/telefon: latihan, papan kekunci Jawi, Jawi→Rumi, semakan akhir (`v1.0.0`).
 6. Repo git dicipta dan commit awal dibuat dengan semua konteks ini.
 7. `v1.0.1`: empat pembetulan telefon/UI — tiada auto-focus pada peranti sentuh, sebab ringkas pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang. Ujian UI 36/36.
+8. `v1.0.2`: dialog **Salin Jawi** sebagai fallback apabila clipboard gagal pada `file://` iOS. Ujian UI 38/38.
 
 ---
 

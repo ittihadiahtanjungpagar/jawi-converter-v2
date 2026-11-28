@@ -38,7 +38,8 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 - [ ] `Esc` dan butang Tutup menutup kad; fokus kembali.
 - [ ] `Zebra dan pensel.` → lencana **1 perlu semak**, dan `زبرا` bertanda.
 - [ ] `Senarai kata` membuka senarai; klik item membuka kad yang betul.
-- [ ] `Salin` menghasilkan Jawi bersih, tanpa penanda.
+- [ ] `Salin` menghasilkan Jawi bersih, tanpa penanda. Jika clipboard gagal, dialog **Salin Jawi** muncul dengan teks sedia dipilih.
+- [ ] Dialog manual boleh ditutup dengan `Tutup`, `Esc`, atau klik backdrop.
 - [ ] `Muat turun` menghasilkan `jawi.txt`.
 
 ## D. Audio
