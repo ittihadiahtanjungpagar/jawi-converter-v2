@@ -79,6 +79,8 @@ Ayat contoh untuk dihantar:
 | `tools/test-jawi.js` | Harness ujian Node. Menyalin enjin dari `jawi-converter.html` dan menjalankan 720 ujian. |
 | `tools/ui-smoke.html` | Ujian regresi UI dalam pelayar: 32 semakan (kad, audio, latihan, papan kekunci, songsang, dll.). |
 | `tools/check-ids.js` | Semakan setiap ID yang dirujuk JS wujud dalam HTML. |
+| `tools/visual-check.html` | Pembantu screenshot: iframe 360px dengan panel latihan/songsang dibuka. |
+| `tools/visual/` | Tangkapan skrin headless Chrome: `desktop.png`, `mobile-full.png`. |
 | `tools/style.css`, `tools/body.html` | Sumber reka bentuk yang telah diserap ke dalam deliverable. **Jangan guna untuk build semula.** |
 | `tools/checkpoints/` | Salinan fail pada setiap checkpoint (01–10) sebagai ganti commit sebelum repo git wujud. |
 | `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |
@@ -115,6 +117,8 @@ Status semasa:
 | Saiz fail | 260,136 bait |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin, semakan ID, semakan luar talian, dan semakan saiz.
+
+Pengesahan rupa telah dibuat dengan headless Chrome pada 1000px dan 360px. Tiada limpahan mendatar; papan kekunci kelihatan dalam tiga baris boleh skrol. Tangkapan skrin disimpan dalam `tools/visual/`.
 
 ## 6. Seni bina ringkas
 

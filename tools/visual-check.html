@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<title>Visual check — 360px</title>
+<style>
+  html,body{margin:0;padding:0;background:#ddd}
+  iframe{display:block;width:360px;height:2600px;border:0}
+</style>
+</head>
+<body>
+<iframe id="app" src="../jawi-converter.html?visual=1"></iframe>
+<script>
+  document.getElementById('app').addEventListener('load', function () {
+    var w = this.contentWindow;
+    var d = this.contentDocument;
+    if (!d || !d.getElementById('rumi')) return;
+    var i = d.getElementById('rumi');
+    i.value = 'Selamat pagi. Saya suka nasi lemak.';
+    i.dispatchEvent(new w.Event('input', { bubbles: true }));
+    d.getElementById('latih').open = true;
+    d.getElementById('songsang').open = true;
+    d.getElementById('latihPapan').hidden = false;
+  });
+</script>
+</body>
+</html>
