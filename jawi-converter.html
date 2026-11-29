@@ -710,43 +710,6 @@ details.panel > summary:active{background:var(--surface-2)}
 
       <p class="hint">Ejaan mengikut rujukan DBP; tiada pilihan ejaan alternatif.</p>
 
-      <section class="panel controls" aria-label="Pilihan penukaran">
-        <label class="switch">
-          <input type="checkbox" id="optAffix" checked hidden>
-          <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-          <span class="switch-text">
-            <b>Kenal imbuhan</b>
-            <span>meN-, ber-, di-, -kan, -an, -nya</span>
-          </span>
-        </label>
-
-        <label class="switch">
-          <input type="checkbox" id="optHamzah" checked hidden>
-          <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-          <span class="switch-text">
-            <b>Hamzah</b>
-            <span>baik → باءيق</span>
-          </span>
-        </label>
-
-        <label class="switch">
-          <input type="checkbox" id="optQaf" checked hidden>
-          <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-          <span class="switch-text">
-            <b>Kaf akhir jadi qaf</b>
-            <span>tengok → تيڠوق</span>
-          </span>
-        </label>
-
-        <label class="switch">
-          <input type="checkbox" id="optDigits" hidden>
-          <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-          <span class="switch-text">
-            <b>Angka Arab</b>
-            <span>2026 → ٢٠٢٦</span>
-          </span>
-        </label>
-      </section>
       <p class="sr" id="liveOut" role="status" aria-live="polite"></p>
     </section>
 
@@ -1811,6 +1774,7 @@ function convertWord(raw, o) {
    5. PEMPROSESAN TEKS
    ========================================================================= */
 
+/* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
 let OPTIONS = { affix: true, hamzah: true, qaf: true, digits: false };
 let LAST_DEBUG = [];
 
@@ -2180,38 +2144,31 @@ function needsReview(word) {
    ========================================================================= */
 
 var $ = function (id) { return document.getElementById(id); };
+
+function show(tab, focusPanel) {
+  document.querySelectorAll(".tab-panel").forEach(function (p) {
+    p.hidden = p.getAttribute("data-panel") !== tab;
+  });
+  document.querySelectorAll(".nav-btn").forEach(function (b) {
+    if (b.getAttribute("data-tab") === tab) {
+      b.setAttribute("aria-current", "page");
+    } else {
+      b.removeAttribute("aria-current");
+    }
+  });
+  var panel = document.getElementById("panel-" + tab);
+  if (focusPanel) {
+    panel.querySelector("h2[tabindex="-1"]").focus();
+  }
+}
 var input = $("rumi");
 var output = $("jawi");
 var EMPTY_HTML = output.innerHTML;
 var LAST = "";
 
+/* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
+
 /* ── Pilihan yang disimpan ──────────────────────────────────────────── */
-
-function loadOpts() {
-  try {
-    var o = JSON.parse(localStorage.getItem("jawi-opts") || "null");
-    if (!o) return;
-    if (typeof o.affix === "boolean") OPTIONS.affix = o.affix;
-    if (typeof o.hamzah === "boolean") OPTIONS.hamzah = o.hamzah;
-    if (typeof o.qaf === "boolean") OPTIONS.qaf = o.qaf;
-    if (typeof o.digits === "boolean") OPTIONS.digits = o.digits;
-  } catch (e) {}
-}
-
-function saveOpts() {
-  try {
-    localStorage.setItem("jawi-opts", JSON.stringify({
-      affix: OPTIONS.affix, hamzah: OPTIONS.hamzah,
-      qaf: OPTIONS.qaf, digits: OPTIONS.digits
-    }));
-  } catch (e) {}
-}
-
-loadOpts();
-$("optAffix").checked = OPTIONS.affix;
-$("optHamzah").checked = OPTIONS.hamzah;
-$("optQaf").checked = OPTIONS.qaf;
-$("optDigits").checked = OPTIONS.digits;
 
 var savedSize = 30;
 try {
@@ -2772,11 +2729,6 @@ $("btnDownload").addEventListener("click", function () {
   toast("Fail jawi.txt dimuat turun");
 });
 
-$("optAffix").addEventListener("change", function () { OPTIONS.affix = this.checked; saveOpts(); render(); });
-$("optHamzah").addEventListener("change", function () { OPTIONS.hamzah = this.checked; saveOpts(); render(); });
-$("optQaf").addEventListener("change", function () { OPTIONS.qaf = this.checked; saveOpts(); render(); });
-$("optDigits").addEventListener("change", function () { OPTIONS.digits = this.checked; saveOpts(); render(); });
-
 $("optSize").addEventListener("input", function () {
   output.style.fontSize = this.value + "px";
   $("sizeOut").textContent = this.value;
@@ -2791,6 +2743,10 @@ $("btnTheme").addEventListener("click", function () {
   root.setAttribute("data-theme", next);
   try { localStorage.setItem("jawi-theme", next); } catch (e) {}
   syncThemeIcon();
+});
+
+document.querySelectorAll(".nav-btn").forEach(function (b) {
+  b.addEventListener("click", function () { show(b.getAttribute("data-tab"), true); });
 });
 
 function syncThemeIcon() {
