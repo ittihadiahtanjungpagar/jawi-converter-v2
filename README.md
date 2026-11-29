@@ -8,18 +8,20 @@ Aplikasi HTML **satu fail** untuk menukar teks Rumi kepada tulisan Jawi mengikut
 
 Kegunaan utama: fail ini dihantar melalui **WhatsApp** kepada pelajar, kemudian pelajar membukanya dengan Chrome di telefon (dari WhatsApp atau folder Downloads). Tidak perlu hosting, tidak perlu pemasangan.
 
-Deliverable: **`jawi-converter.html`** (259,682 bait).
+Deliverable: **`jawi-converter.html`**.
 
 ## 2. Cara guna (untuk pelajar)
 
 1. Terima fail `jawi-converter.html` through WhatsApp.
 2. Pilih **Open with Chrome** / buka dari Downloads using Chrome.
-3. Taip Rumi di panel kiri; Jawi muncul di panel kanan.
+3. Taip Rumi dalam tab **Tukar**; Jawi muncul di panel kanan.
 4. Ketik mana-mana kata Jawi untuk membuka **kad kata** (Rumi, Jawi, suku kata, cara ejaan).
 5. Butang **Senarai kata** atau lencana **perlu semak** membuka senarai kata.
-6. Panel **Latihan ejaan**: 10 kata rawak, taip Jawi, tekan **Semak**, skor dipaparkan.
+6. Tab **Latihan**: 10 kata rawak, taip Jawi, tekan **Semak**, skor dipaparkan.
 7. Papan kekunci Jawi tersedia dalam latihan (boleh ditogol); sesuai untuk telefon.
-8. Panel **Jawi → Rumi**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
+8. Tab **Songsang**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
+
+Guna bar bawah (telefon) atau rail tepi (desktop) untuk bertukar antara Tukar, Latihan, Songsang dan Nota.
 
 Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
 
@@ -40,7 +42,7 @@ Ayat contoh untuk dihantar:
 ## 3. Ciri lengkap
 
 ### Penukaran
-- Rumi → Jawi dengan imbuhan, hamzah, qaf akhir, angka Arab (pilihan).
+- Enjin mengikut tetapan rujukan DBP (imbuhan, hamzah, qaf akhir; angka kekal Rumi). Tiada suis pilihan ejaan.
 - Ejaan disemak terhadap **Kamus Dewan Perdana / Kamus DBP** (rujukan utama), **PRPM@DBP** (semakan silang) dan **eJawiMakmur MUIP** (rujukan kedua).
 - Entri khas untuk singkatan dan frasa Arab: `SWT`, `SAW`, `al-'Alaq`.
 - Kata ganda penuh guna angka `٢`; tanda baca Jawi `، ؛ ؟`.
@@ -140,13 +142,12 @@ Status semasa:
 |---|---|
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 40/40 |
+| Ujian UI | 42/42 |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata bug) |
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 262,174 bait |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz.
 

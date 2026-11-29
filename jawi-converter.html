@@ -89,7 +89,7 @@ html{
 }
 [data-theme="dark"]{color-scheme:dark}
 
-button, a, [role="button"], summary, .switch{
+button, a, [role="button"], summary{
   touch-action:manipulation;
   -webkit-user-select:none;user-select:none;
   -webkit-touch-callout:none;
@@ -115,10 +115,65 @@ body{
 
 .app{
   max-width:1120px;margin:0 auto;
-  padding:calc(22px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(56px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px));
+  padding:calc(22px + env(safe-area-inset-top, 0px)) calc(20px + env(safe-area-inset-right, 0px)) calc(88px + env(safe-area-inset-bottom, 0px)) calc(20px + env(safe-area-inset-left, 0px));
 }
 
-/* ── Bar atas ──────────────────────────────────────────────────────── */
+/* ── Navigasi bar ──────────────────────────────────────────────────── */
+.nav-btn{
+  border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.15;
+  padding:0 6px;cursor:pointer;border-radius:10px;min-width:0;
+}
+.nav-btn svg{width:18px;height:18px;flex:none;stroke-width:1.6}
+.nav-btn:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+
+.bottom{
+  position:fixed;
+  bottom:0;
+  left:0;
+  right:0;
+  padding-bottom:env(safe-area-inset-bottom, 0px);
+  display:flex;
+  flex-direction:row;
+  background:var(--surface);
+  border-top:1px solid var(--line);
+  z-index:20;
+}
+.bottom .nav-btn{
+  flex:1;
+  min-height:52px;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+.rail{
+  width:88px;
+  position:fixed;
+  left:0;
+  top:0;
+  bottom:0;
+  flex-direction:column;
+  display:none;
+  z-index:10;
+}
+.rail .nav-btn{
+  min-height:56px;
+  width:100%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+}
+
+.bottom .nav-btn[aria-current="page"],
+.rail .nav-btn[aria-current="page"]{
+  color:var(--navy);
+  background:var(--navy-soft);
+}
+
+/* ── Footer ────────────────────────────────────────────────────────── */
 .topbar{
   display:flex;align-items:center;justify-content:space-between;gap:18px;
   padding-bottom:16px;
@@ -293,34 +348,6 @@ textarea#rumi:focus-visible{outline:2px solid var(--navy);outline-offset:-4px}
   border-radius:var(--radius);
   box-shadow:var(--shadow-1);
 }
-.controls{
-  display:grid;grid-template-columns:repeat(auto-fit,minmax(196px,1fr));
-  gap:2px 6px;padding:6px;
-}
-.switch{
-  display:flex;align-items:flex-start;gap:11px;
-  padding:10px 11px;border-radius:var(--radius-sm);cursor:pointer;
-  transition:background .16s;
-}
-.switch input{position:absolute;opacity:0;width:0;height:0}
-.track{
-  position:relative;flex:none;width:36px;height:21px;margin-top:1px;
-  border-radius:999px;background:var(--line);
-  border:1px solid color-mix(in srgb,var(--ink) 8%,var(--line));
-  transition:background .18s,border-color .18s;
-}
-.thumb{
-  position:absolute;top:2px;left:2px;width:15px;height:15px;border-radius:50%;
-  background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.28);
-  transition:transform .18s cubic-bezier(.3,.8,.3,1);
-}
-.switch input:checked + .track{background:var(--navy);border-color:var(--navy)}
-.switch input:checked + .track .thumb{transform:translateX(15px)}
-.switch input:focus-visible + .track{outline:2px solid var(--navy);outline-offset:2px}
-.switch-text{display:flex;flex-direction:column;gap:1px;min-width:0}
-.switch-text b{font-size:.83rem;font-weight:600;color:var(--ink);line-height:1.3}
-.switch-text span{font-size:.72rem;color:var(--muted);line-height:1.35}
-
 .sizer{display:flex;align-items:center;gap:10px;padding:0 4px 0 0;border-radius:var(--radius-sm)}
 .sizer label{font-size:.8rem;font-weight:600;color:var(--ink);white-space:nowrap}
 .sizer output{font-family:var(--mono);font-size:.7rem;color:var(--muted);min-width:30px;text-align:right}
@@ -395,7 +422,6 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .colophon .body{max-width:76ch}
 .colophon .body p{margin:0 0 10px}
 .colophon .body p:last-child{margin-bottom:0}
-.note-ico{width:16px;height:16px;flex:none;stroke-width:1.8;color:var(--muted)}
 .colophon b{color:var(--ink-2);font-weight:600}
 .colophon code{
   font-family:var(--jawi);font-size:1.15rem;vertical-align:-1px;
@@ -517,18 +543,23 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .toast svg{width:15px;height:15px;stroke-width:2}
 
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+h2[tabindex="-1"]:focus{
+  position:static;width:auto;height:auto;padding:8px 10px;margin:0;
+  overflow:visible;clip:auto;white-space:normal;
+  font-size:.8rem;font-weight:600;color:var(--navy);background:var(--navy-soft);
+  border-radius:8px;outline:2px solid var(--navy);outline-offset:2px;
+}
 
 @media (hover: hover) and (pointer: fine){
   .icon-btn:hover{color:var(--navy);border-color:color-mix(in srgb, var(--navy) 40%, var(--line))}
   .btn:hover{background:var(--surface-2);color:var(--ink);border-color:color-mix(in srgb,var(--ink) 18%,var(--line))}
   .btn-primary:hover{background:color-mix(in srgb,var(--navy) 88%,#000);color:#fff;border-color:var(--navy)}
   [data-theme="dark"] .btn-primary:hover{background:#B4D2F0;color:#0D1116}
-  .switch:hover{background:var(--surface-2)}
   details.panel > summary:hover{background:var(--surface-2)}
   .chip:hover{background:var(--gold-soft);border-color:color-mix(in srgb,var(--gold) 30%,var(--line));color:var(--ink)}
   .kata:hover{background:var(--gold-soft)}
 }
-.switch:active, details.panel > summary:active{background:var(--surface-2)}
+details.panel > summary:active{background:var(--surface-2)}
 @media (pointer: coarse){
   textarea#rumi{font-size:16px;resize:none}
   .btn{height:44px;padding:0 15px}
@@ -548,9 +579,14 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
   .pane + .pane .pane-head{border-top:1px solid var(--line)}
   .jawi-out{min-height:250px}
 }
+@media (min-width: 881px){
+  .bottom{display:none}
+  .rail{display:flex}
+  .app{padding-left:calc(108px + env(safe-area-inset-left, 0px))}
+}
 @media (max-width:620px){
   .app{
-    padding:calc(16px + env(safe-area-inset-top, 0px)) calc(13px + env(safe-area-inset-right, 0px)) calc(48px + env(safe-area-inset-bottom, 0px)) calc(13px + env(safe-area-inset-left, 0px));
+    padding:calc(16px + env(safe-area-inset-top, 0px)) calc(13px + env(safe-area-inset-right, 0px)) calc(88px + env(safe-area-inset-bottom, 0px)) calc(13px + env(safe-area-inset-left, 0px));
   }
   .pane-head{padding:10px 14px;flex-wrap:wrap}
   .pane-tools{gap:6px;flex-wrap:wrap}
@@ -599,208 +635,190 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
     </div>
   </header>
 
+  <nav id="navBawah" class="bottom" aria-label="Navigasi bawah">
+    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Tukar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="latih">Latih <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="songsang">Songsang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
+  </nav>
+
   <main>
-    <p class="lead">Tukar, faham, salin. <span>Ketik mana-mana kata Jawi untuk lihat pecahannya.</span></p>
+    <!-- Panel Tukar -->
+    <section class="tab-panel" data-panel="tukar" aria-label="Penukar teks" id="panel-tukar">
+      <h2 class="sr" tabindex="-1">Tukar</h2>
+      <section class="workspace" aria-label="Penukar teks">
 
-    <section class="workspace" aria-label="Penukar teks">
-
-      <article class="pane">
-        <div class="pane-head">
-          <h2 id="lblRumi">Tulis Rumi</h2>
-          <div class="pane-tools"><span class="count" id="countRumi">0 aksara</span></div>
-        </div>
-        <textarea id="rumi" spellcheck="false" aria-labelledby="lblRumi"
-          placeholder="Taip atau tampal teks Rumi di sini…"></textarea>
-        <div class="pane-foot">
-          <button class="btn" id="btnSample" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
-            Contoh
-          </button>
-          <button class="btn" id="btnClear" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"></path></svg>
-            Kosongkan
-          </button>
-        </div>
-      </article>
-
-      <div class="swap" aria-hidden="true">
-        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
-      </div>
-
-      <article class="pane">
-        <div class="pane-head">
-          <h2 id="lblJawi">Tulisan Jawi</h2>
-          <div class="pane-tools">
-            <span class="count" id="countJawi">0 aksara</span>
-            <button class="badge-semak" id="semakBadge" type="button" hidden></button>
-            <button class="btn btn-ghost" id="senaraiKata" type="button" aria-label="Senarai kata dalam hasil">
-              Senarai kata
+        <article class="pane">
+          <div class="pane-head">
+            <h2 id="lblRumi">Tulis Rumi</h2>
+            <div class="pane-tools"><span class="count" id="countRumi">0 aksara</span></div>
+          </div>
+          <textarea id="rumi" spellcheck="false" aria-labelledby="lblRumi"
+            placeholder="Taip atau tampal teks Rumi di sini…"></textarea>
+          <div class="pane-foot">
+            <button class="btn" id="btnSample" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"></rect><path d="M8 8h8M8 12h8M8 16h5"></path></svg>
+              Contoh
             </button>
-            <button class="icon-btn" id="btnCopyIcon" type="button" aria-label="Salin tulisan Jawi">
+            <button class="btn" id="btnClear" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"></path></svg>
+              Kosongkan
+            </button>
+          </div>
+        </article>
+
+        <div class="swap" aria-hidden="true">
+          <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg></span>
+        </div>
+
+        <article class="pane">
+          <div class="pane-head">
+            <h2 id="lblJawi">Tulisan Jawi</h2>
+            <div class="pane-tools">
+              <span class="count" id="countJawi">0 aksara</span>
+              <button class="badge-semak" id="semakBadge" type="button" hidden></button>
+              <button class="btn btn-ghost" id="senaraiKata" type="button" aria-label="Senarai kata dalam hasil">
+                Senarai kata
+              </button>
+              <button class="icon-btn" id="btnCopyIcon" type="button" aria-label="Salin tulisan Jawi">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+                  <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+
+          <div id="jawi" class="jawi-out" dir="rtl" tabindex="0" aria-labelledby="lblJawi"><div class="empty"><span class="empty-mark" aria-hidden="true">ج</span><p>Hasil Jawi muncul di sini</p><div class="chips" id="contoh"><button class="chip" type="button" data-contoh="Selamat pagi.">Selamat pagi.</button><button class="chip" type="button" data-contoh="Saya suka nasi lemak.">Saya suka nasi lemak.</button><button class="chip" type="button" data-contoh="Alhamdulillah.">Alhamdulillah.</button></div></div></div>
+
+          <p id="notaPanjang" class="hint" hidden style="margin:0;padding:8px 16px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.76rem">Teks panjang: kad kata dimatikan selepas 200 kata.</p>
+
+          <div class="pane-foot">
+            <div class="sizer" style="flex:1">
+              <label for="optSize">Saiz</label>
+              <input type="range" id="optSize" min="22" max="64" value="30" aria-label="Saiz teks Jawi">
+              <output id="sizeOut" for="optSize">30</output>
+            </div>
+            <button class="btn btn-primary" id="btnCopy" type="button">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                 <rect x="9" y="9" width="12" height="12" rx="2"></rect>
                 <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
               </svg>
+              <span>Salin</span>
+            </button>
+            <button class="btn" id="btnDownload" type="button">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M12 3v12M7 11l5 5 5-5M4 21h16"></path>
+              </svg>
+              <span class="sr">Muat turun fail teks</span>
             </button>
           </div>
-        </div>
+        </article>
+      </section>
 
-        <div id="jawi" class="jawi-out" dir="rtl" tabindex="0" aria-labelledby="lblJawi"><div class="empty"><span class="empty-mark" aria-hidden="true">ج</span><p>Hasil Jawi muncul di sini</p><div class="chips" id="contoh"><button class="chip" type="button" data-contoh="Selamat pagi.">Selamat pagi.</button><button class="chip" type="button" data-contoh="Saya suka nasi lemak.">Saya suka nasi lemak.</button><button class="chip" type="button" data-contoh="Alhamdulillah.">Alhamdulillah.</button></div></div></div>
+      <p class="hint">Ejaan mengikut rujukan DBP; tiada pilihan ejaan alternatif.</p>
 
-        <p id="notaPanjang" class="hint" hidden style="margin:0;padding:8px 16px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.76rem">Teks panjang: kad kata dimatikan selepas 200 kata.</p>
+      <p class="sr" id="liveOut" role="status" aria-live="polite"></p>
+    </section>
 
-        <div class="pane-foot">
-          <div class="sizer" style="flex:1">
-            <label for="optSize">Saiz</label>
-            <input type="range" id="optSize" min="22" max="64" value="30" aria-label="Saiz teks Jawi">
-            <output id="sizeOut" for="optSize">30</output>
+    <!-- Panel Latih -->
+    <section class="tab-panel" data-panel="latih" aria-label="Latihan ejaan" hidden id="panel-latih">
+      <h2 class="sr" tabindex="-1">Latih</h2>
+      <div class="panel" id="latih">
+        <div class="body latih-body">
+          <div class="latih-top"><b id="latihSkor">0 / 10</b><span id="latihBest">Terbaik: 0 / 10</span></div>
+          <p class="latih-soal" id="latihSoal" aria-live="polite">Tekan Mula untuk mula.</p>
+          <textarea id="latihJawab" dir="rtl" spellcheck="false" aria-label="Jawapan Jawi"
+            placeholder="Tulis Jawi di sini…"></textarea>
+          <div id="latihPapan" class="latih-papan" hidden></div>
+          <p class="latih-maklum" id="latihMaklum" role="status" aria-live="polite"></p>
+          <div class="latih-actions">
+            <button class="btn btn-primary" id="latihSemak" type="button">Semak</button>
+            <button class="btn" id="latihLangkau" type="button">Langkau</button>
+            <button class="btn" id="latihMula" type="button">Mula semula</button>
+            <button class="btn" id="latihTogal" type="button">Papan kekunci Jawi</button>
           </div>
-          <button class="btn btn-primary" id="btnCopy" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="9" y="9" width="12" height="12" rx="2"></rect>
-              <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
-            </svg>
-            <span>Salin</span>
-          </button>
-          <button class="btn" id="btnDownload" type="button">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 3v12M7 11l5 5 5-5M4 21h16"></path>
-            </svg>
-            <span class="sr">Muat turun fail teks</span>
-          </button>
         </div>
-      </article>
-
+      </div>
     </section>
 
-    <section class="panel controls" aria-label="Pilihan penukaran">
-      <label class="switch">
-        <input type="checkbox" id="optAffix" checked>
-        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-        <span class="switch-text">
-          <b>Kenal imbuhan</b>
-          <span>meN-, ber-, di-, -kan, -an, -nya</span>
-        </span>
-      </label>
-
-      <label class="switch">
-        <input type="checkbox" id="optHamzah" checked>
-        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-        <span class="switch-text">
-          <b>Hamzah</b>
-          <span>baik → باءيق</span>
-        </span>
-      </label>
-
-      <label class="switch">
-        <input type="checkbox" id="optQaf" checked>
-        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-        <span class="switch-text">
-          <b>Kaf akhir jadi qaf</b>
-          <span>tengok → تيڠوق</span>
-        </span>
-      </label>
-
-      <label class="switch">
-        <input type="checkbox" id="optDigits">
-        <span class="track" aria-hidden="true"><span class="thumb"></span></span>
-        <span class="switch-text">
-          <b>Angka Arab</b>
-          <span>2026 → ٢٠٢٦</span>
-        </span>
-      </label>
+    <!-- Panel Songsang -->
+    <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
+      <h2 class="sr" tabindex="-1">Songsang</h2>
+      <div class="panel" id="songsang">
+        <div class="body">
+          <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
+            placeholder="Taip Jawi di sini…"></textarea>
+          <div class="latih-actions" style="margin-top:10px">
+            <button class="btn btn-primary" id="songsangButang" type="button">Tukar</button>
+          </div>
+          <div id="songsangOut" class="songsang-out" role="status" aria-live="polite"></div>
+        </div>
+      </div>
     </section>
 
-    <details class="panel" id="latih">
-      <summary>
-        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-        Latihan ejaan
-        <span class="hint">10 kata · taip Jawi · skor disimpan</span>
-      </summary>
-      <div class="body latih-body">
-        <div class="latih-top"><b id="latihSkor">0 / 10</b><span id="latihBest">Terbaik: 0 / 10</span></div>
-        <p class="latih-soal" id="latihSoal" aria-live="polite">Tekan Mula untuk mula.</p>
-        <textarea id="latihJawab" dir="rtl" spellcheck="false" aria-label="Jawapan Jawi"
-          placeholder="Tulis Jawi di sini…"></textarea>
-        <div id="latihPapan" class="latih-papan" hidden></div>
-        <p class="latih-maklum" id="latihMaklum" role="status" aria-live="polite"></p>
-        <div class="latih-actions">
-          <button class="btn btn-primary" id="latihSemak" type="button">Semak</button>
-          <button class="btn" id="latihLangkau" type="button">Langkau</button>
-          <button class="btn" id="latihMula" type="button">Mula semula</button>
-          <button class="btn" id="latihTogal" type="button">Papan kekunci Jawi</button>
-        </div>
-      </div>
-    </details>
+    <!-- Panel Nota -->
+    <section class="tab-panel" data-panel="nota" aria-label="Nota" hidden id="panel-nota">
+      <h2 class="sr" tabindex="-1">Nota</h2>
+      <div class="panel">
+        <details class="panel" id="dbg">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Analisis perkataan
+            <span class="hint">lihat bagaimana setiap kata dipecahkan</span>
+          </summary>
+          <div class="body">
+            <div id="dbgOut"></div>
+          </div>
+        </details>
 
-    <details class="panel" id="songsang">
-      <summary>
-        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-        Jawi → Rumi
-        <span class="hint">rujukan songsang · anggaran bila tidak unik</span>
-      </summary>
-      <div class="body">
-        <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
-          placeholder="Taip Jawi di sini…"></textarea>
-        <div class="latih-actions" style="margin-top:10px">
-          <button class="btn btn-primary" id="songsangButang" type="button">Tukar</button>
-        </div>
-        <div id="songsangOut" class="songsang-out" role="status" aria-live="polite"></div>
-      </div>
-    </details>
+        <details class="panel" id="tests">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Tentang enjin
+            <span class="hint">709 ujian · 1,271 kata diaudit</span>
+          </summary>
+          <div class="body">
+            <p>Enjin diuji terhadap ejaan DBP dan MUIP. Jadual penuh dimuatkan hanya apabila diminta.</p>
+            <div class="summary-row" style="margin-top:10px">
+              <button class="btn" id="btnRunTests" type="button">Jalankan ujian</button>
+              <p class="stat" id="testLine" style="margin:0">709 ujian sedia ada</p>
+            </div>
+            <div id="testOut" hidden></div>
+          </div>
+        </details>
 
-    <details class="panel" id="dbg">
-      <summary>
-        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-        Analisis perkataan
-        <span class="hint">lihat bagaimana setiap kata dipecahkan</span>
-      </summary>
-      <div class="body">
-        <div id="dbgOut"></div>
-      </div>
-    </details>
+        <details class="panel" id="nota">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Nota
+            <span class="hint">sumber rujukan dan had enjin</span>
+          </summary>
+          <div class="body">
+            <p>Ejaan di sini berdasarkan 1,271 kata yang diaudit dengan rujukan <i>Kamus Dewan Perdana</i>
+            (DBP) dan <i>eJawiMakmur</i> (MUIP). Enjin mengikut PEJYD untuk alif suku kata terbuka, dua belas
+            konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan
+            <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>. Tanda baca Jawi
+            ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
+            <p>Enjin memilih <i>e</i> pepet atau <i>e</i> taling secara heuristik kerana Rumi tidak
+            membezakan kedua-duanya. Tanda "perlu semak" bermaksud ejaan itu patut disemak semula.
+            Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
+          </div>
+        </details>
 
-    <p class="sr" id="liveOut" role="status" aria-live="polite"></p>
+        <p class="engine-line"><b>709 ujian lulus</b> · 1,271 kata diaudit DBP &amp; MUIP</p>
+      </div>
+    </section>
   </main>
 
-  <footer class="colophon">
-    <details class="panel" id="tests">
-      <summary>
-        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-        Tentang enjin
-        <span class="hint">709 ujian · 1,271 kata diaudit</span>
-      </summary>
-      <div class="body">
-        <p>Enjin diuji terhadap ejaan DBP dan MUIP. Jadual penuh dimuatkan hanya apabila diminta.</p>
-        <div class="summary-row" style="margin-top:10px">
-          <button class="btn" id="btnRunTests" type="button">Jalankan ujian</button>
-          <p class="stat" id="testLine" style="margin:0">709 ujian sedia ada</p>
-        </div>
-        <div id="testOut" hidden></div>
-      </div>
-    </details>
+  <nav id="navRail" class="rail" aria-label="Navigasi tepi">
+    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Tukar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="latih">Latih <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="songsang">Songsang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
+  </nav>
 
-    <details class="panel" id="nota">
-      <summary>
-        <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-        <svg class="note-ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 11v5M12 8h.01"></path></svg>
-        Nota
-        <span class="hint">sumber rujukan dan had enjin</span>
-      </summary>
-      <div class="body">
-        <p>Ejaan di sini berdasarkan 1,271 kata yang diaudit dengan rujukan <i>Kamus Dewan Perdana</i>
-        (DBP) dan <i>eJawiMakmur</i> (MUIP). Enjin mengikut PEJYD untuk alif suku kata terbuka, dua belas
-        konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan
-        <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>. Tanda baca Jawi
-        ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
-        <p>Enjin memilih <i>e</i> pepet atau <i>e</i> taling secara heuristik kerana Rumi tidak
-        membezakan kedua-duanya. Tanda "perlu semak" bermaksud ejaan itu patut disemak semula.
-        Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
-      </div>
-    </details>
 
-    <p class="engine-line"><b>709 ujian lulus</b> · 1,271 kata diaudit DBP &amp; MUIP</p>
-  </footer>
 </div>
 
 <div class="toast" id="toast" role="status" aria-live="polite">
@@ -1764,6 +1782,7 @@ function convertWord(raw, o) {
    5. PEMPROSESAN TEKS
    ========================================================================= */
 
+/* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
 let OPTIONS = { affix: true, hamzah: true, qaf: true, digits: false };
 let LAST_DEBUG = [];
 
@@ -2133,38 +2152,31 @@ function needsReview(word) {
    ========================================================================= */
 
 var $ = function (id) { return document.getElementById(id); };
+
+function show(tab, focusPanel) {
+  document.querySelectorAll(".tab-panel").forEach(function (p) {
+    p.hidden = p.getAttribute("data-panel") !== tab;
+  });
+  document.querySelectorAll(".nav-btn").forEach(function (b) {
+    if (b.getAttribute("data-tab") === tab) {
+      b.setAttribute("aria-current", "page");
+    } else {
+      b.removeAttribute("aria-current");
+    }
+  });
+  var panel = document.getElementById("panel-" + tab);
+  if (focusPanel) {
+    panel.querySelector('h2[tabindex="-1"]').focus();
+  }
+}
 var input = $("rumi");
 var output = $("jawi");
 var EMPTY_HTML = output.innerHTML;
 var LAST = "";
 
-/* ── Pilihan yang disimpan ──────────────────────────────────────────── */
+/* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
 
-function loadOpts() {
-  try {
-    var o = JSON.parse(localStorage.getItem("jawi-opts") || "null");
-    if (!o) return;
-    if (typeof o.affix === "boolean") OPTIONS.affix = o.affix;
-    if (typeof o.hamzah === "boolean") OPTIONS.hamzah = o.hamzah;
-    if (typeof o.qaf === "boolean") OPTIONS.qaf = o.qaf;
-    if (typeof o.digits === "boolean") OPTIONS.digits = o.digits;
-  } catch (e) {}
-}
-
-function saveOpts() {
-  try {
-    localStorage.setItem("jawi-opts", JSON.stringify({
-      affix: OPTIONS.affix, hamzah: OPTIONS.hamzah,
-      qaf: OPTIONS.qaf, digits: OPTIONS.digits
-    }));
-  } catch (e) {}
-}
-
-loadOpts();
-$("optAffix").checked = OPTIONS.affix;
-$("optHamzah").checked = OPTIONS.hamzah;
-$("optQaf").checked = OPTIONS.qaf;
-$("optDigits").checked = OPTIONS.digits;
+/* ── Saiz dan tema ────────────────────────────────────────────────────── */
 
 var savedSize = 30;
 try {
@@ -2725,11 +2737,6 @@ $("btnDownload").addEventListener("click", function () {
   toast("Fail jawi.txt dimuat turun");
 });
 
-$("optAffix").addEventListener("change", function () { OPTIONS.affix = this.checked; saveOpts(); render(); });
-$("optHamzah").addEventListener("change", function () { OPTIONS.hamzah = this.checked; saveOpts(); render(); });
-$("optQaf").addEventListener("change", function () { OPTIONS.qaf = this.checked; saveOpts(); render(); });
-$("optDigits").addEventListener("change", function () { OPTIONS.digits = this.checked; saveOpts(); render(); });
-
 $("optSize").addEventListener("input", function () {
   output.style.fontSize = this.value + "px";
   $("sizeOut").textContent = this.value;
@@ -2744,6 +2751,10 @@ $("btnTheme").addEventListener("click", function () {
   root.setAttribute("data-theme", next);
   try { localStorage.setItem("jawi-theme", next); } catch (e) {}
   syncThemeIcon();
+});
+
+document.querySelectorAll(".nav-btn").forEach(function (b) {
+  b.addEventListener("click", function () { show(b.getAttribute("data-tab"), true); });
 });
 
 function syncThemeIcon() {

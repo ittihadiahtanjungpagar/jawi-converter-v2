@@ -4,7 +4,13 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
-Tiada.
+### Changed
+
+- Menambah empat tab: Tukar, Latihan, Songsang dan Nota.
+
+### Removed
+
+- Menyingkirkan empat pilihan ejaan dan simpanan localStorage mereka.
 
 ## [1.0.6] - 2026-11-29
 

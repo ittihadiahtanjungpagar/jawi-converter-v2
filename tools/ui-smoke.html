@@ -26,6 +26,7 @@
   try {
     localStorage.removeItem('jawi-practice-best');
     localStorage.removeItem('jawi-opts');
+    localStorage.setItem('jawi-opts', JSON.stringify({affix:false,hamzah:false,qaf:false,digits:true}));
   } catch (e) {}
   frame.src = '../jawi-converter.html?v=' + Date.now();
   var rows = [];
@@ -101,6 +102,14 @@
       return c.title + ' → ' + c.jawi;
     });
 
+    check('ujian tetap jalan bila panel Nota tersembunyi', function () {
+      assert(d.getElementById('panel-nota').hidden === true, 'panel nota tidak tersembunyi');
+      d.getElementById('btnRunTests').click();
+      assert(/lulus|Pass|1442/i.test(d.getElementById('testLine').textContent),
+        'testLine = ' + d.getElementById('testLine').textContent);
+      return d.getElementById('testLine').textContent;
+    });
+
     check('span kata tidak masuk urutan Tab', function () {
       var bad = d.querySelectorAll('#jawi .kata[tabindex="0"]').length;
       var good = d.querySelectorAll('#jawi .kata[tabindex="-1"]').length;
@@ -147,6 +156,9 @@
       assert(d.documentElement.getAttribute('data-theme') === 'dark', 'gelap gagal');
       d.getElementById('btnTheme').click();
       assert(d.documentElement.getAttribute('data-theme') === 'light', 'terang gagal');
+      var navRail = d.querySelector('#navRail [data-tab="tukar"]');
+      navRail.click();
+      assert(navRail.getAttribute('aria-current') === 'page', 'aria-current = ' + navRail.getAttribute('aria-current'));
       return 'gelap → terang';
     });
 
@@ -311,6 +323,17 @@
       return 'rate kekal ' + u.rate;
     });
 
+    check('storan lama tidak menjejaskan output', function () {
+      try {
+        set('bapa 2026');
+        assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0, 'output mengandung PAV');
+        assert(d.getElementById('jawi').textContent.indexOf('٢٠٢٦') < 0, 'output tidak mengandung ٢٠٢٦');
+        return 'stale ops tidak berpengaruh';
+      } finally {
+        w.localStorage.removeItem('jawi-opts');
+      }
+    });
+
     check('laju storan rosak jadi 1.0', function () {
       var r = rateFromStorage('abc');
       assert(r === 1, 'rate = ' + r);
@@ -366,19 +389,16 @@
       d.getElementById('latihSemak').click();
     }
 
-    check('skor kekal walaupun suis ditogol', function () {
-      var opt = d.getElementById('optAffix');
-      assert(opt, 'suis imbuhan tiada');
-      opt.checked = false;
-      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
+    check('skor guna tetapan rujukan DBP', function () {
+      set('bapa');
+      assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0,
+        'output bukan rujukan');
       startDeterministicPractice();
       assert(d.getElementById('latihSoal').textContent.indexOf('bapa') >= 0,
         'soalan = ' + d.getElementById('latihSoal').textContent);
       answerAndCheck('باڤ');
       var skor = d.getElementById('latihSkor').textContent;
       assert(skor.indexOf('1 / 10') >= 0, 'skor = ' + skor);
-      opt.checked = true;
-      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
       return skor;
     });
 
@@ -494,13 +514,12 @@
 
     check('telefon tidak auto-focus jawapan', function () {
       var orig = w.matchMedia;
-      var panel = d.getElementById('latih');
-      panel.open = true;
+      var nav = d.querySelector('.nav-btn[data-tab="latih"]'); assert(nav, 'tab latihan tiada'); nav.click();
       w.matchMedia = function (q) {
         return { matches: /coarse/.test(q), media: q, addListener: function () {}, removeListener: function () {} };
       };
       try { startDeterministicPractice(); }
-      finally { w.matchMedia = orig; panel.open = false; }
+      finally { w.matchMedia = orig; }
       var active = d.activeElement;
       assert(active !== d.getElementById('latihJawab'),
         'fokus = ' + (active && active.id));
