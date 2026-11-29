@@ -103,6 +103,7 @@
 
     check('ujian tetap jalan bila panel Nota tersembunyi', function () {
       d.getElementById('panel-nota').hidden = true;
+      assert(d.getElementById('panel-nota').hidden === true, 'panel nota tidak tersembunyi');
       d.getElementById('btnRunTests').click();
       assert(/lulus|Pass|1442/i.test(d.getElementById('testLine').textContent),
         'testLine = ' + d.getElementById('testLine').textContent);
@@ -155,7 +156,7 @@
       assert(d.documentElement.getAttribute('data-theme') === 'dark', 'gelap gagal');
       d.getElementById('btnTheme').click();
       assert(d.documentElement.getAttribute('data-theme') === 'light', 'terang gagal');
-      var navRail = d.querySelector('#navRail [data-tab="tukar"]'); assert(navRail.getAttribute('aria-current') === 'page', 'aria-current = ' + navRail.getAttribute('aria-current'));
+      var navRail = d.querySelector('#navRail [data-tab="tukar"]'); navRail.click(); assert(navRail.getAttribute('aria-current') === 'page', 'aria-current = ' + navRail.getAttribute('aria-current'));
       return 'gelap → terang';
     });
 
@@ -322,11 +323,14 @@
 
     check('storan lama tidak menjejaskan output', function () {
       w.localStorage.setItem('jawi-opts', JSON.stringify({affix:false,hamzah:false,qaf:false,digits:true}));
-      set('bapa 2026');
-      assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0, 'output mengandung PAV');
-      assert(d.getElementById('jawi').textContent.indexOf('٢٠٢٦') < 0, 'output tidak mengandung ٢٠٢٦');
-      w.localStorage.removeItem('jawi-opts');
-      return 'stale ops tidak berpengaruh';
+      try {
+        set('bapa 2026');
+        assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0, 'output mengandung PAV');
+        assert(d.getElementById('jawi').textContent.indexOf('٢٠٢٦') < 0, 'output tidak mengandung ٢٠٢٦');
+        return 'stale ops tidak berpengaruh';
+      } finally {
+        w.localStorage.removeItem('jawi-opts');
+      }
     });
 
     check('laju storan rosak jadi 1.0', function () {
