@@ -508,8 +508,8 @@
       var keys = [].slice.call(d.querySelectorAll('#latihPapan [data-jawi]'))
         .map(function (b) { return b.getAttribute('data-jawi'); });
       assert(keys.indexOf(' ') >= 0, 'kekunci ruang tiada');
-      assert(keys.indexOf('ؤ') >= 0, 'kekunci ؤ tiada');
-      return 'ruang + ؤ';
+      assert(keys.indexOf('ء') >= 0, 'kekunci hamzah tiada');
+      return 'ruang + hamzah';
     });
 
     check('telefon tidak auto-focus jawapan', function () {

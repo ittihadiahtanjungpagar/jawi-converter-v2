@@ -16,6 +16,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 ### Removed
 
 - Menyingkirkan empat pilihan ejaan dan simpanan localStorage mereka.
+- Kekunci `ؤ` pada papan kekunci Jawi. DBP menulis hamzah dengan `ء`, contohnya `mukmin` → `موءمن`.
 
 ## [1.0.6] - 2026-11-29
 

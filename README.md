@@ -55,7 +55,7 @@ Ayat contoh untuk dihantar:
 - **Chip contoh** dalam keadaan kosong.
 - **Salin pada telefon**: jika `navigator.clipboard` dan `execCommand` gagal (biasa pada `file://` iOS), aplikasi membuka dialog **Salin Jawi** dengan teks sedia dipilih — pelajar hanya tekan Copy / Salin.
 - **Mod latihan**: 10 kata dari `TESTS`, penilaian guna `REF_OPTIONS` tetap (skor tidak berubah bila suis utama ditogol), skor terbaik dalam `localStorage`.
-- **Papan kekunci Jawi**: 46 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam. Tersedia dalam latihan dan dalam Jawi > Rumi.
+- **Papan kekunci Jawi**: 45 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam. Tersedia dalam latihan dan dalam Jawi > Rumi.
 
 ### Audio
 - Butang **Dengar** guna Web Speech API.
