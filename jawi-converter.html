@@ -6,7 +6,7 @@
 <meta name="description" content="Penukar teks Rumi kepada tulisan Jawi mengikut peraturan PEJYD/DBP. Berfungsi sepenuhnya di luar talian dalam pelayar anda.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" id="metaTheme" content="#F4F0E7">
-<title>Penukar Jawi: Rumi kepada Jawi (PEJYD)</title>
+<title>Kamus Jawi: Rumi kepada Jawi (PEJYD)</title>
 <script>
   (function () {
     try {
@@ -143,9 +143,14 @@ body{
   flex:1;
   min-height:52px;
   display:flex;
+  flex-direction:column;
   align-items:center;
   justify-content:center;
-  gap:8px;
+  gap:3px;
+  padding:4px 2px;
+  font-size:.66rem;
+  line-height:1.1;
+  text-align:center;
 }
 
 .rail{
@@ -162,9 +167,14 @@ body{
   min-height:56px;
   width:100%;
   display:flex;
+  flex-direction:column;
   align-items:center;
   justify-content:center;
-  gap:8px;
+  gap:3px;
+  padding:6px 2px;
+  font-size:.66rem;
+  line-height:1.1;
+  text-align:center;
 }
 
 .bottom .nav-btn[aria-current="page"],
@@ -617,7 +627,7 @@ details.panel > summary:active{background:var(--surface-2)}
     <div class="brand">
       <span class="brand-mark" aria-hidden="true">ج</span>
       <div>
-        <h1>Penukar Jawi</h1>
+        <h1>Kamus Jawi</h1>
         <p>Rumi kepada Jawi · PEJYD / DBP</p>
       </div>
     </div>
@@ -636,16 +646,16 @@ details.panel > summary:active{background:var(--surface-2)}
   </header>
 
   <nav id="navBawah" class="bottom" aria-label="Navigasi bawah">
-    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Tukar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
-    <button type="button" class="nav-btn" data-tab="latih">Latih <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
-    <button type="button" class="nav-btn" data-tab="songsang">Songsang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Rumi &gt; Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="latih">Latihan Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="songsang">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
     <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
   </nav>
 
   <main>
     <!-- Panel Tukar -->
     <section class="tab-panel" data-panel="tukar" aria-label="Penukar teks" id="panel-tukar">
-      <h2 class="sr" tabindex="-1">Tukar</h2>
+      <h2 class="sr" tabindex="-1">Rumi &gt; Jawi</h2>
       <section class="workspace" aria-label="Penukar teks">
 
         <article class="pane">
@@ -723,7 +733,7 @@ details.panel > summary:active{background:var(--surface-2)}
 
     <!-- Panel Latih -->
     <section class="tab-panel" data-panel="latih" aria-label="Latihan ejaan" hidden id="panel-latih">
-      <h2 class="sr" tabindex="-1">Latih</h2>
+      <h2 class="sr" tabindex="-1">Latihan Jawi</h2>
       <div class="panel" id="latih">
         <div class="body latih-body">
           <div class="latih-top"><b id="latihSkor">0 / 10</b><span id="latihBest">Terbaik: 0 / 10</span></div>
@@ -744,11 +754,21 @@ details.panel > summary:active{background:var(--surface-2)}
 
     <!-- Panel Songsang -->
     <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
-      <h2 class="sr" tabindex="-1">Songsang</h2>
+      <h2 class="sr" tabindex="-1">Jawi &gt; Rumi</h2>
       <div class="panel" id="songsang">
         <div class="body">
           <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
             placeholder="Taip Jawi di sini…"></textarea>
+          <details class="panel" id="songsangPapanBuka">
+            <summary>
+              <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+              Papan kekunci Jawi
+              <span class="hint">untuk telefon tanpa papan kekunci Jawi</span>
+            </summary>
+            <div class="body">
+              <div id="songsangPapan" class="latih-papan" hidden></div>
+            </div>
+          </details>
           <div class="latih-actions" style="margin-top:10px">
             <button class="btn btn-primary" id="songsangButang" type="button">Tukar</button>
           </div>
@@ -812,9 +832,9 @@ details.panel > summary:active{background:var(--surface-2)}
   </main>
 
   <nav id="navRail" class="rail" aria-label="Navigasi tepi">
-    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Tukar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
-    <button type="button" class="nav-btn" data-tab="latih">Latih <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
-    <button type="button" class="nav-btn" data-tab="songsang">Songsang <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Rumi &gt; Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2L12 8l-4-4-5 5"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="latih">Latihan Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 19V5l7-3-3-4L12 3l3 4-3 3-7-3z"></path></svg></button>
+    <button type="button" class="nav-btn" data-tab="songsang">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 14l8-8m0 0l8 8M8 12l8 8"></path></svg></button>
     <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
   </nav>
 
@@ -2935,7 +2955,7 @@ var JAWI_KEYS = (function () {
   return Object.keys(set);
 })();
 
-function binaPapan() {
+function isiPapan(id) {
   var html = "";
   JAWI_KEYS.forEach(function (ch) {
     var label = ch === " " ? "␣" : ch;
@@ -2944,14 +2964,21 @@ function binaPapan() {
       '" aria-label="Sisip ' + esc(name) + '">' + esc(label) + "</button>";
   });
   html += '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button>';
-  $("latihPapan").innerHTML = html;
+  $(id).innerHTML = html;
+}
+
+function binaPapan() {
+  isiPapan("latihPapan");
   var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
   $("latihPapan").hidden = !coarse;
   $("latihTogal").textContent = coarse ? "Sembunyikan papan kekunci" : "Papan kekunci Jawi";
+  isiPapan("songsangPapan");
+  $("songsangPapan").hidden = false;
+  $("songsangPapanBuka").open = coarse;
 }
 
-function tulisJawi(ch) {
-  var box = $("latihJawab");
+function tulisJawi(ch, inputId) {
+  var box = $(inputId || "latihJawab");
   var s = box.selectionStart;
   var e = box.selectionEnd;
   if (s === null) { s = box.value.length; e = s; }
@@ -2984,6 +3011,13 @@ $("latihTogal").addEventListener("click", function () {
   this.textContent = p.hidden ? "Papan kekunci Jawi" : "Sembunyikan papan kekunci";
 });
 binaPapan();
+
+$("songsangPapan").addEventListener("click", function (e) {
+  var b = e.target.closest("button");
+  if (!b) return;
+  if (b.hasAttribute("data-backspace")) tulisJawi(null, "songsangIn");
+  else if (b.hasAttribute("data-jawi")) tulisJawi(b.getAttribute("data-jawi"), "songsangIn");
+});
 
 /* ── Jawi → Rumi ───────────────────────────────────────────────────── */
 

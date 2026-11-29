@@ -6,7 +6,12 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Changed
 
-- Menambah empat tab: Tukar, Latihan, Songsang dan Nota.
+- Menambah empat tab: Rumi > Jawi, Latihan Jawi, Jawi > Rumi dan Nota.
+- Menamakan semula aplikasi kepada Kamus Jawi.
+
+### Added
+
+- Papan kekunci Jawi dalam tab Jawi > Rumi untuk telefon tanpa papan kekunci Jawi.
 
 ### Removed
 

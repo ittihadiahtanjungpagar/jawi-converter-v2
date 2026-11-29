@@ -1,4 +1,4 @@
-# Penukar Jawi v2 — repo projek
+# Kamus Jawi v2 — repo projek
 
 Tarikh: 28 November 2026
 
@@ -18,10 +18,10 @@ Deliverable: **`jawi-converter.html`**.
 4. Ketik mana-mana kata Jawi untuk membuka **kad kata** (Rumi, Jawi, suku kata, cara ejaan).
 5. Butang **Senarai kata** atau lencana **perlu semak** membuka senarai kata.
 6. Tab **Latihan**: 10 kata rawak, taip Jawi, tekan **Semak**, skor dipaparkan.
-7. Papan kekunci Jawi tersedia dalam latihan (boleh ditogol); sesuai untuk telefon.
+7. Papan kekunci Jawi tersedia dalam latihan dan dalam Jawi > Rumi (boleh dibuka); sesuai untuk telefon tanpa papan kekunci Jawi.
 8. Tab **Songsang**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
 
-Guna bar bawah (telefon) atau rail tepi (desktop) untuk bertukar antara Tukar, Latihan, Songsang dan Nota.
+Guna bar bawah (telefon) atau rail tepi (desktop) untuk bertukar antara Rumi > Jawi, Latihan Jawi, Jawi > Rumi dan Nota.
 
 Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
 
@@ -37,7 +37,7 @@ Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
 
 Ayat contoh untuk dihantar:
 
-> Assalamualaikum. Ini fail Penukar Jawi. Buka dengan Chrome, bukan preview WhatsApp. Taip Rumi di kiri, Jawi di kanan. Tekan kata Jawi untuk lihat suku kata. Ada latihan 10 kata dan papan kekunci Jawi. Tak perlu internet.
+> Assalamualaikum. Ini fail Kamus Jawi. Buka dengan Chrome, bukan preview WhatsApp. Taip Rumi di kiri, Jawi di kanan. Tekan kata Jawi untuk lihat suku kata. Ada latihan 10 kata dan papan kekunci Jawi. Tak perlu internet.
 
 ## 3. Ciri lengkap
 
@@ -55,7 +55,7 @@ Ayat contoh untuk dihantar:
 - **Chip contoh** dalam keadaan kosong.
 - **Salin pada telefon**: jika `navigator.clipboard` dan `execCommand` gagal (biasa pada `file://` iOS), aplikasi membuka dialog **Salin Jawi** dengan teks sedia dipilih — pelajar hanya tekan Copy / Salin.
 - **Mod latihan**: 10 kata dari `TESTS`, penilaian guna `REF_OPTIONS` tetap (skor tidak berubah bila suis utama ditogol), skor terbaik dalam `localStorage`.
-- **Papan kekunci Jawi**: 46 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam.
+- **Papan kekunci Jawi**: 46 kekunci dikira dari semua aksara dalam `TESTS`/`EXCEPTIONS`, sisip pada kursor, ada padam. Tersedia dalam latihan dan dalam Jawi > Rumi.
 
 ### Audio
 - Butang **Dengar** guna Web Speech API.
