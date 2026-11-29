@@ -89,7 +89,7 @@ html{
 }
 [data-theme="dark"]{color-scheme:dark}
 
-button, a, [role="button"], summary, .switch{
+button, a, [role="button"], summary{
   touch-action:manipulation;
   -webkit-user-select:none;user-select:none;
   -webkit-touch-callout:none;
@@ -119,6 +119,14 @@ body{
 }
 
 /* ── Navigasi bar ──────────────────────────────────────────────────── */
+.nav-btn{
+  border:0;background:transparent;color:var(--muted);
+  font-family:var(--sans);font-size:.74rem;font-weight:600;line-height:1.15;
+  padding:0 6px;cursor:pointer;border-radius:10px;min-width:0;
+}
+.nav-btn svg{width:18px;height:18px;flex:none;stroke-width:1.6}
+.nav-btn:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+
 .bottom{
   position:fixed;
   bottom:0;
@@ -138,14 +146,6 @@ body{
   align-items:center;
   justify-content:center;
   gap:8px;
-}
-.bottom .nav-btn[aria-current="page"]{
-  color:var(--navy);
-  background:var(--navy-soft);
-}
-.rail .nav-btn[aria-current="page"]{
-  color:var(--navy);
-  background:var(--navy-soft);
 }
 
 .rail{
@@ -167,8 +167,11 @@ body{
   gap:8px;
 }
 
-/* ── Panel ─────────────────────────────────────────────────────────── */
-.tab-panel{}
+.bottom .nav-btn[aria-current="page"],
+.rail .nav-btn[aria-current="page"]{
+  color:var(--navy);
+  background:var(--navy-soft);
+}
 
 /* ── Footer ────────────────────────────────────────────────────────── */
 .topbar{
@@ -419,7 +422,6 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .colophon .body{max-width:76ch}
 .colophon .body p{margin:0 0 10px}
 .colophon .body p:last-child{margin-bottom:0}
-.note-ico{width:16px;height:16px;flex:none;stroke-width:1.8;color:var(--muted)}
 .colophon b{color:var(--ink-2);font-weight:600}
 .colophon code{
   font-family:var(--jawi);font-size:1.15rem;vertical-align:-1px;
@@ -541,6 +543,7 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .toast svg{width:15px;height:15px;stroke-width:2}
 
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+h2[tabindex="-1"]:focus{outline:2px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 5px var(--gold-soft)}
 
 @media (hover: hover) and (pointer: fine){
   .icon-btn:hover{color:var(--navy);border-color:color-mix(in srgb, var(--navy) 40%, var(--line))}
@@ -636,7 +639,7 @@ details.panel > summary:active{background:var(--surface-2)}
 
   <main>
     <!-- Panel Tukar -->
-    <section class="tab-panel" data-panel="tukar" role="tabpanel" aria-label="Penukar teks" id="panel-tukar">
+    <section class="tab-panel" data-panel="tukar" aria-label="Penukar teks" id="panel-tukar">
       <h2 class="sr" tabindex="-1">Tukar</h2>
       <section class="workspace" aria-label="Penukar teks">
 
@@ -714,7 +717,7 @@ details.panel > summary:active{background:var(--surface-2)}
     </section>
 
     <!-- Panel Latih -->
-    <section class="tab-panel" data-panel="latih" role="tabpanel" aria-label="Latihan ejaan" hidden id="panel-latih">
+    <section class="tab-panel" data-panel="latih" aria-label="Latihan ejaan" hidden id="panel-latih">
       <h2 class="sr" tabindex="-1">Latih</h2>
       <div class="panel" id="latih">
         <div class="body latih-body">
@@ -735,7 +738,7 @@ details.panel > summary:active{background:var(--surface-2)}
     </section>
 
     <!-- Panel Songsang -->
-    <section class="tab-panel" data-panel="songsang" role="tabpanel" aria-label="Jawi → Rumi" hidden id="panel-songsang">
+    <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
       <h2 class="sr" tabindex="-1">Songsang</h2>
       <div class="panel" id="songsang">
         <div class="body">
@@ -750,7 +753,7 @@ details.panel > summary:active{background:var(--surface-2)}
     </section>
 
     <!-- Panel Nota -->
-    <section class="tab-panel" data-panel="nota" role="tabpanel" aria-label="Nota" hidden id="panel-nota">
+    <section class="tab-panel" data-panel="nota" aria-label="Nota" hidden id="panel-nota">
       <h2 class="sr" tabindex="-1">Nota</h2>
       <div class="panel">
         <details class="panel" id="dbg">
@@ -2168,7 +2171,7 @@ var LAST = "";
 
 /* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
 
-/* ── Pilihan yang disimpan ──────────────────────────────────────────── */
+/* ── Saiz dan tema ────────────────────────────────────────────────────── */
 
 var savedSize = 30;
 try {
