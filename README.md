@@ -21,6 +21,8 @@ Deliverable: **`jawi-converter.html`** (259,682 bait).
 7. Papan kekunci Jawi tersedia dalam latihan (boleh ditogol); sesuai untuk telefon.
 8. Panel **Jawi → Rumi**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
 
+Guna bar bawah (telefon) atau rail tepi (desktop) untuk bertukar antara Tukar, Latihan, Songsang dan Nota.
+
 Tukar tema terang/gelap dengan ikon bulan/matahari di penjuru kanan atas.
 
 ### Panduan guru — hantar melalui WhatsApp
@@ -40,7 +42,7 @@ Ayat contoh untuk dihantar:
 ## 3. Ciri lengkap
 
 ### Penukaran
-- Rumi → Jawi dengan imbuhan, hamzah, qaf akhir, angka Arab (pilihan).
+- Enjin mengikut tetapan rujukan DBP (imbuhan, hamzah, qaf akhir; angka kekal Rumi). Tiada suis pilihan ejaan.
 - Ejaan disemak terhadap **Kamus Dewan Perdana / Kamus DBP** (rujukan utama), **PRPM@DBP** (semakan silang) dan **eJawiMakmur MUIP** (rujukan kedua).
 - Entri khas untuk singkatan dan frasa Arab: `SWT`, `SAW`, `al-'Alaq`.
 - Kata ganda penuh guna angka `٢`; tanda baca Jawi `، ؛ ؟`.
