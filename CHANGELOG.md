@@ -6,8 +6,9 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Changed
 
-- Logo `ج` pada header ditukar kepada wordmark Jawi yang disimpan sebagai data URI. Fail kekal satu fail luar talian.
+- Logo `ج` pada header dan dalam keadaan kosong ditukar kepada wordmark Jawi yang disimpan sebagai data URI. Fail kekal satu fail luar talian.
 - Header mendapat garis bawah dan bayang halus pada logo.
+- Data URI logo disimpan sekali dalam pembolehubah CSS `--jawi-logo` dan dikongsi kedua-dua logo.
 
 ## [1.0.7] - 2026-11-30
 
