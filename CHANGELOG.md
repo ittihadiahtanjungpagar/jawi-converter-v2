@@ -4,10 +4,16 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+Tiada.
+
+## [1.0.7] - 2026-11-30
+
 ### Changed
 
-- Menambah empat tab: Rumi > Jawi, Latihan Jawi, Jawi > Rumi dan Nota.
-- Menamakan semula aplikasi kepada Kamus Jawi.
+- Skrol panjang ditukar kepada empat tab: Rumi > Jawi, Latihan Jawi, Jawi > Rumi dan Nota.
+- Aplikasi dinamakan semula kepada Kamus Jawi.
+- Papan kekunci Jawi kini 45 kekunci selepas semakan terhadap abjad 37 huruf DBP.
+- Fokus keyboard pada heading tab kini kelihatan.
 
 ### Added
 
@@ -15,8 +21,14 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Removed
 
-- Menyingkirkan empat pilihan ejaan dan simpanan localStorage mereka.
-- Kekunci `ؤ` pada papan kekunci Jawi. DBP menulis hamzah dengan `ء`, contohnya `mukmin` → `موءمن`.
+- Empat pilihan ejaan dan simpanan localStorage mereka.
+- Kekunci `ؤ`. DBP menulis hamzah dengan `ء`, contohnya `mukmin` → `موءمن`.
+
+### Tests
+
+- Node: 1442/1442, songsang 691/691.
+- UI Playwright: 42/42.
+- Peranti sebenar: WhatsApp → Chrome lulus.
 
 ## [1.0.6] - 2026-11-29
 

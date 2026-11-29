@@ -177,7 +177,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 ## 8. Batasan dan kerja tertangguh
 
 - Audio bergantung pada suara yang dipasang pada peranti; tanpa suara Melayu, sebutan kekal Inggeris.
-- Ujian peranti sebenar (WhatsApp → Chrome/Safari) belum dijalankan; guna `DEVICE-CHECKLIST.md`.
+- Ujian peranti sebenar WhatsApp → Chrome lulus pada 30 November 2026; Safari belum diuji.
 - PWA, papan kekunci sistem, dan transliterasi songsang sempurna tidak termasuk.
 
 ## 9. Sejarah ringkas
@@ -194,6 +194,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 10. `v1.0.4`: PRPM@DBP jadi rujukan utama. Semakan 104 kata: 92 sama, 0 beza. Entri `mempunyai` diselaraskan dengan PRPM. Node 1415/1415.
 11. `v1.0.5`: ayat panel Nota dikemas kini dengan gaya yang lebih jelas dan profesional.
 12. `v1.0.6`: Kamus DBP kembali jadi rujukan utama. 9 pepijat ejaan RBT/apostrof/diftong/imbuhan dibetulkan. Node 1442/1442, UI 40/40.
+13. `v1.0.7`: Navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam Jawi > Rumi, dan semakan kekunci terhadap abjad DBP. Node 1442/1442, UI 42/42, ujian telefon lulus.
 
 ---
 
