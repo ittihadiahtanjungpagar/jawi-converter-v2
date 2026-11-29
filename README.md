@@ -142,7 +142,7 @@ Status semasa:
 |---|---|
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 40/40 |
+| Ujian UI | 42/42 |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata bug) |
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |

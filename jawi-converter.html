@@ -543,7 +543,12 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 .toast svg{width:15px;height:15px;stroke-width:2}
 
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-h2[tabindex="-1"]:focus{outline:2px solid var(--navy);outline-offset:3px;box-shadow:0 0 0 5px var(--gold-soft)}
+h2[tabindex="-1"]:focus{
+  position:static;width:auto;height:auto;padding:8px 10px;margin:0;
+  overflow:visible;clip:auto;white-space:normal;
+  font-size:.8rem;font-weight:600;color:var(--navy);background:var(--navy-soft);
+  border-radius:8px;outline:2px solid var(--navy);outline-offset:2px;
+}
 
 @media (hover: hover) and (pointer: fine){
   .icon-btn:hover{color:var(--navy);border-color:color-mix(in srgb, var(--navy) 40%, var(--line))}
