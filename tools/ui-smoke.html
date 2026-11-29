@@ -101,6 +101,14 @@
       return c.title + ' → ' + c.jawi;
     });
 
+    check('ujian tetap jalan bila panel Nota tersembunyi', function () {
+      d.getElementById('panel-nota').hidden = true;
+      d.getElementById('btnRunTests').click();
+      assert(/lulus|Pass|1442/i.test(d.getElementById('testLine').textContent),
+        'testLine = ' + d.getElementById('testLine').textContent);
+      return d.getElementById('testLine').textContent;
+    });
+
     check('span kata tidak masuk urutan Tab', function () {
       var bad = d.querySelectorAll('#jawi .kata[tabindex="0"]').length;
       var good = d.querySelectorAll('#jawi .kata[tabindex="-1"]').length;
@@ -310,6 +318,15 @@
       assert(u, 'tiada utterance');
       assert(Math.abs(u.rate - 1.2) < 0.001, 'rate = ' + u.rate);
       return 'rate kekal ' + u.rate;
+    });
+
+    check('storan lama tidak menjejaskan output', function () {
+      w.localStorage.setItem('jawi-opts', JSON.stringify({affix:false,hamzah:false,qaf:false,digits:true}));
+      set('bapa 2026');
+      assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0, 'output mengandung PAV');
+      assert(d.getElementById('jawi').textContent.indexOf('٢٠٢٦') < 0, 'output tidak mengandung ٢٠٢٦');
+      w.localStorage.removeItem('jawi-opts');
+      return 'stale ops tidak berpengaruh';
     });
 
     check('laju storan rosak jadi 1.0', function () {
