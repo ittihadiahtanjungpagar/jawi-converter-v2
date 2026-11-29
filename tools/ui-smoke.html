@@ -147,6 +147,7 @@
       assert(d.documentElement.getAttribute('data-theme') === 'dark', 'gelap gagal');
       d.getElementById('btnTheme').click();
       assert(d.documentElement.getAttribute('data-theme') === 'light', 'terang gagal');
+      var navRail = d.querySelector('#navRail [data-tab="tukar"]'); assert(navRail.getAttribute('aria-current') === 'page', 'aria-current = ' + navRail.getAttribute('aria-current'));
       return 'gelap → terang';
     });
 
@@ -366,19 +367,16 @@
       d.getElementById('latihSemak').click();
     }
 
-    check('skor kekal walaupun suis ditogol', function () {
-      var opt = d.getElementById('optAffix');
-      assert(opt, 'suis imbuhan tiada');
-      opt.checked = false;
-      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
+    check('skor guna tetapan rujukan DBP', function () {
+      set('bapa');
+      assert(d.getElementById('jawi').textContent.indexOf('باڤ') >= 0,
+        'output bukan rujukan');
       startDeterministicPractice();
       assert(d.getElementById('latihSoal').textContent.indexOf('bapa') >= 0,
         'soalan = ' + d.getElementById('latihSoal').textContent);
       answerAndCheck('باڤ');
       var skor = d.getElementById('latihSkor').textContent;
       assert(skor.indexOf('1 / 10') >= 0, 'skor = ' + skor);
-      opt.checked = true;
-      opt.dispatchEvent(new w.Event('change', { bubbles: true }));
       return skor;
     });
 
@@ -494,13 +492,12 @@
 
     check('telefon tidak auto-focus jawapan', function () {
       var orig = w.matchMedia;
-      var panel = d.getElementById('latih');
-      panel.open = true;
+      var nav = d.querySelector('.nav-btn[data-tab="latih"]'); assert(nav, 'tab latihan tiada'); nav.click();
       w.matchMedia = function (q) {
         return { matches: /coarse/.test(q), media: q, addListener: function () {}, removeListener: function () {} };
       };
       try { startDeterministicPractice(); }
-      finally { w.matchMedia = orig; panel.open = false; }
+      finally { w.matchMedia = orig; }
       var active = d.activeElement;
       assert(active !== d.getElementById('latihJawab'),
         'fokus = ' + (active && active.id));
