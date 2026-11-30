@@ -748,7 +748,7 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
             <rect x="9" y="9" width="12" height="12" rx="2"></rect>
             <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
           </svg>
-          <span>Salin untuk WhatsApp</span>
+          <span>Salin</span>
         </button>
         <p class="save-note" id="saveNote">Teks kekal dalam pelayar anda.</p>
       </div>
@@ -2725,7 +2725,7 @@ function setCopyState(done) {
   var b = $("btnCopy");
   if (!b) return;
   b.classList.toggle("is-done", !!done);
-  b.querySelector("span").textContent = done ? "Disalin" : "Salin untuk WhatsApp";
+  b.querySelector("span").textContent = done ? "Disalin" : "Salin";
 }
 
 function copyJawi() {

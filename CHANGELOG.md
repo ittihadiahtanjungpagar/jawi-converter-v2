@@ -14,7 +14,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Nota di panel Tukar dipendekkan kepada "Ejaan Jawi di sini mengikut piawaian PEJYD DBP."
 - Label `PEJYD` dibuang dari header kerana maklumat itu sudah ada pada subtitle.
 - Papan kekunci Jawi kini bottom sheet dengan ruang dan padam dipin, kekunci kerap di baris atas, dan petunjuk Rumi di bawah setiap glif.
-- Tindakan `Salin untuk WhatsApp` melekat di atas nav bawah. Saiz, salin ikon dan muat turun dipindah ke "Pilihan hasil".
+- Tindakan `Salin` melekat di atas nav bawah. Saiz, salin ikon dan muat turun dipindah ke "Pilihan hasil".
 - `Kosongkan` ditukar ke `Padam semua teks` dengan toast undo tujuh saat. Draft teks disimpan dalam localStorage.
 - Teks lencana semak dipanjangkan dan disertakan petunjuk "Tekan untuk sebab".
 - Penamat latihan menyatakan skor, skor terbaik dan tindakan seterusnya.
