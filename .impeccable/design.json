@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "title": "Design System: Kamus Jawi",
+  "extensions": {
+    "colorMeta": {
+      "navy": {
+        "role": "primary",
+        "displayName": "Navy Tinta",
+        "canonical": "#1B3A5C",
+        "tonalRamp": ["#0B1C30", "#122B47", "#1B3A5C", "#2C5075", "#436A8D", "#6489A6", "#93AFC3", "#CBDCE7"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Kertas Suam",
+        "canonical": "#F3EEE4",
+        "tonalRamp": ["#2A2722", "#4A453C", "#6B6457", "#8C8475", "#ACA492", "#C9C2B2", "#DED8CB", "#F3EEE4"]
+      },
+      "gold": {
+        "role": "tertiary",
+        "displayName": "Emas Pengajar",
+        "canonical": "#8A5E0A",
+        "tonalRamp": ["#2B1D04", "#4A3207", "#6B4709", "#8A5E0A", "#AA7D1C", "#C89A3C", "#DDba6c", "#F3E3BC"]
+      },
+      "warn": {
+        "role": "tertiary",
+        "displayName": "Amaran Kertas",
+        "canonical": "#7A5308",
+        "tonalRamp": ["#261904", "#423006", "#5E4107", "#7A5308", "#9A7116", "#B99132", "#D6B362", "#F5E7C4"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Nama aplikasi dan soalan latihan." },
+      "body": { "displayName": "Body", "purpose": "Teks antara muka dan nota." },
+      "label": { "displayName": "Label", "purpose": "Kiraan aksara, skor, dan output angka." },
+      "jawi": { "displayName": "Jawi", "purpose": "Hasil penukaran dan kekunci papan kekunci." }
+    },
+    "shadows": [
+      { "name": "ambient-panel", "value": "0 1px 2px rgba(38,32,20,.05)", "purpose": "Cards at rest." },
+      { "name": "workspace-lift", "value": "0 24px 48px -34px rgba(38,32,20,.55)", "purpose": "Main workspace only." },
+      { "name": "sticky-action", "value": "0 14px 30px -24px rgba(38,32,20,.6)", "purpose": "Salin bar and toast." },
+      { "name": "sheet-edge", "value": "0 -12px 32px -24px rgba(38,32,20,.7)", "purpose": "Jawi keyboard bottom sheet." }
+    ],
+    "motion": [
+      { "name": "state-fast", "value": "0.16s", "purpose": "Button, chip, and hover state changes." },
+      { "name": "state-slow", "value": "0.18s", "purpose": "Track, chevron, and toggle state changes." }
+    ],
+    "breakpoints": [
+      { "name": "phone-narrow", "value": "620px" },
+      { "name": "phone-tablet", "value": "880px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "The single primary action in the save bar.",
+      "html": "<button class=\"ds-btn-primary\"><span>Salin</span></button>",
+      "css": ".ds-btn-primary{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 13px;border:0;border-radius:10px;background:#1B3A5C;color:#FFFCF7;font:500 13px 'Segoe UI',system-ui,sans-serif;cursor:pointer;transition:background .16s;}.ds-btn-primary:hover{background:#2C5075}.ds-btn-primary:focus-visible{outline:2px solid #1B3A5C;outline-offset:2px}"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Every non-primary action.",
+      "html": "<button class=\"ds-btn-secondary\">Contoh</button>",
+      "css": ".ds-btn-secondary{display:inline-flex;align-items:center;justify-content:center;height:34px;padding:0 13px;border:1px solid #DED5C3;border-radius:10px;background:#FFFCF7;color:#38404A;font:500 13px 'Segoe UI',system-ui,sans-serif;cursor:pointer;transition:background .16s;}.ds-btn-secondary:hover{background:#F8F2E7}.ds-btn-secondary:focus-visible{outline:2px solid #1B3A5C;outline-offset:2px}"
+    },
+    {
+      "name": "Navigation Button",
+      "kind": "nav",
+      "refersTo": "nav-btn",
+      "description": "Bottom bar and left rail destination.",
+      "html": "<button class=\"ds-nav-btn\" aria-current=\"page\">Rumi &gt; Jawi</button>",
+      "css": ".ds-nav-btn{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:52px;padding:4px 6px;border:0;border-radius:10px;background:transparent;color:#5E584D;font:600 .72rem/1.1 'Segoe UI',system-ui,sans-serif;text-align:center;cursor:pointer}.ds-nav-btn[aria-current=page]{background:#E8EEF5;color:#1B3A5C}.ds-nav-btn:focus-visible{outline:2px solid #1B3A5C;outline-offset:2px}"
+    },
+    {
+      "name": "Pane",
+      "kind": "card",
+      "refersTo": "pane",
+      "description": "Workspace pane and reference panel.",
+      "html": "<div class=\"ds-pane\"><h2>Tulis Rumi</h2></div>",
+      "css": ".ds-pane{background:#FFFCF7;border:1px solid #DED5C3;border-radius:18px;box-shadow:0 1px 2px rgba(38,32,20,.05);padding:12px 18px;color:#14181D;font:15px/1.55 'Segoe UI',system-ui,sans-serif}.ds-pane h2{margin:0;font-size:.71rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#5E584D}"
+    },
+    {
+      "name": "Text Input",
+      "kind": "input",
+      "refersTo": "input",
+      "description": "Rumi, Jawi, and practice answer fields.",
+      "html": "<textarea class=\"ds-input\" placeholder=\"Taip di sini…\"></textarea>",
+      "css": ".ds-input{width:100%;min-height:84px;padding:12px 14px;border:1px solid #DED5C3;border-radius:12px;background:#FFFCF7;color:#14181D;font:16px/1.55 'Segoe UI',system-ui,sans-serif;resize:vertical}.ds-input::placeholder{color:#5E584D}.ds-input:focus-visible{outline:2px solid #1B3A5C;outline-offset:-2px}"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Example prompts in the empty state.",
+      "html": "<button class=\"ds-chip\">Selamat pagi.</button>",
+      "css": ".ds-chip{height:32px;padding:0 12px;border:1px solid #DED5C3;border-radius:999px;background:#FFFCF7;color:#38404A;font:13px 'Segoe UI',system-ui,sans-serif;cursor:pointer}.ds-chip:hover{background:#F6EACF}.ds-chip:focus-visible{outline:2px solid #1B3A5C;outline-offset:2px}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Ruled Jawi Notebook",
+    "overview": "Between an exercise book and a reference desk. Warm paper, ruled Jawi output, navy authority labels, and gold teaching cues. The interface is quiet on purpose: the spelling is the event, not the chrome around it. Density is moderate on desktop and thumb-first on phones. Dark mode is a tonal inversion of the same paper model, not a separate identity. The embedded Jawi wordmark is the only brand image. It appears in the header and empty state and is never redrawn as a glyph.",
+    "keyCharacteristics": [
+      "Warm, low-saturation surfaces with one navy primary.",
+      "Ruled RTL output panel as the visual anchor.",
+      "Compact sticky actions above the bottom nav on phones.",
+      "Teaching cues appear next to the decision, not in a distant help page.",
+      "Motion is short and functional: 160–180ms state changes only."
+    ],
+    "rules": [
+      { "name": "The One Navy Rule", "body": "Navy is the only saturated primary. Gold and warn never compete with it for primary actions.", "section": "colors" },
+      { "name": "The No Faded Placeholder Rule", "body": "Placeholder text uses var(--muted) at full opacity. Opacity is not used to soften body text.", "section": "colors" },
+      { "name": "The Ruled Line Rule", "body": "Jawi output always sits on the ruled background. Copying strips the rule; reading keeps it.", "section": "typography" },
+      { "name": "The Border First Rule", "body": "A surface gets a border before it gets a shadow. Shadow is reserved for lift over content.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do keep the Jawi output ruled and right-to-left.",
+      "Do use var(--muted) at full opacity for placeholders.",
+      "Do keep Salin above the bottom nav on phones.",
+      "Do pair every warning colour with Malay text."
+    ],
+    "donts": [
+      "Don't add a second saturated primary colour.",
+      "Don't fade body copy with opacity to create hierarchy.",
+      "Don't nest cards inside cards; use .stack and dividers.",
+      "Don't use emoji or generic icons in place of the authored 18px SVG set."
+    ]
+  }
+}

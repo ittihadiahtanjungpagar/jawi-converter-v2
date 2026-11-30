@@ -12,7 +12,7 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 | Peranti 2 | |
 | OS / versi | |
 | Pelayar | |
-| Versi fail | `v1.0.1` |
+| Versi fail | `v1.0.8` |
 | Tarikh ujian | |
 | Penguji | |
 
@@ -21,14 +21,15 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 - [ ] Fail diterima sebagai dokumen `.html`, bukan `.txt`.
 - [ ] WhatsApp membenarkan **Open with Chrome** (Android) atau **Open in Safari** (iOS).
 - [ ] Jika terbuka dalam paparan WhatsApp, butang `⋮ → Open in browser` berfungsi.
-- [ ] Tajuk halaman: **Penukar Jawi: Rumi kepada Jawi (PEJYD)**.
+- [ ] Tajuk halaman: **Kamus Jawi: Rumi kepada Jawi (PEJYD)**.
+- [ ] Subtitle: **Tukar Rumi ke Jawi mengikut PEJYD DBP.**
 - [ ] Ujian dalam halaman tersembunyi; tiada jadual besar muncul.
 
 ## B. Penukaran
 
 - [ ] Taip `Selamat pagi.` → `سلامت ڤاݢي.`
 - [ ] `Kanak-kanak bermain di halaman.` → `کانق٢ برماءين د هالمن.`
-- [ ] Suis **Kenal imbuhan / Hamzah / Kaf akhir / Angka Arab** bertukar hasil dengan betul.
+- [ ] Tiada suis ejaan. Hasil konsisten mengikut PEJYD DBP.
 - [ ] Teks 250 kata masih ditukar penuh; nota "Teks panjang" muncul.
 - [ ] Tiada skrol mendatar.
 
@@ -36,9 +37,13 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 
 - [ ] Ketik kata Jawi → kad terbuka dengan Rumi, Jawi besar, suku kata, "cara ejaan".
 - [ ] `Esc` dan butang Tutup menutup kad; fokus kembali.
-- [ ] `Zebra dan pensel.` → lencana **1 perlu semak**, dan `زبرا` bertanda.
+- [ ] `Zebra dan pensel.` → lencana **1 kata perlu semak** dengan petunjuk "Tekan untuk sebab", dan `زبرا` bertanda.
 - [ ] `Senarai kata` membuka senarai; klik item membuka kad yang betul.
-- [ ] `Salin` menghasilkan Jawi bersih, tanpa penanda. Jika clipboard gagal, dialog **Salin Jawi** muncul dengan teks sedia dipilih.
+- [ ] Butang `Salin` melekat di atas nav bawah. Hasil salinan Jawi bersih, tanpa penanda.
+- [ ] Notis `Sudah disalin. Teks ada pada papan klip.` muncul selepas salin berjaya.
+- [ ] Jika clipboard gagal, dialog **Salin Jawi** muncul dengan teks sedia dipilih.
+- [ ] `Padam semua teks` kosongkan input, dan toast **Undo** pulihkan teks dalam tujuh saat.
+- [ ] Taip teks, tutup fail, buka semula: draft teks masih ada.
 - [ ] Dialog manual boleh ditutup dengan `Tutup`, `Esc`, atau klik backdrop.
 - [ ] `Muat turun` menghasilkan `jawi.txt`.
 
@@ -53,11 +58,13 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 
 ## E. Latihan dan papan kekunci
 
-- [ ] Panel **Latihan ejaan** terbuka; tekan **Mula semula**.
+- [ ] Tab **Latihan Jawi** terbuka; tekan **Mula semula**.
 - [ ] Soalan 1/10 muncul.
-- [ ] Papan kekunci Jawi kelihatan pada telefon (atau togol melalui butang).
-- [ ] Tekan kekunci → aksara masuk pada kedudukan kursor.
-- [ ] `⌫` memadam satu aksara.
+- [ ] Papan kekunci Jawi terbuka sebagai bottom sheet di atas nav bawah (atau togol melalui butang).
+- [ ] Baris kekunci kerap guna glif terakhir dan paling kerap.
+- [ ] Petunjuk Rumi kecil kelihatan di bawah setiap glif.
+- [ ] Tekan kekunci → aksara masuk pada kedudukan kursor; kekunci itu naik ke baris kerap.
+- [ ] Ruang dan `⌫` kekal nampak walaupun senarai kekunci diskrol.
 - [ ] `Semak` menunjukkan betul/salah + Jawi betul + sebab ringkas.
 - [ ] `Langkau` tidak meninggalkan maklum balas lama.
 - [ ] Selepas 10 soalan, skor akhir dan skor terbaik dipaparkan.
@@ -74,16 +81,29 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 ## G. Persistensi, tema, luar talian
 
 - [ ] Tukar tema gelap/terang; teks masih jelas.
-- [ ] Pilihan suis dan laju audio kekal selepas muat semula.
+- [ ] Saiz teks, laju audio, draft, dan kekunci terakhir kekal selepas muat semula.
 - [ ] Aktifkan **Airplane mode**; semua fungsi di atas masih berfungsi.
 - [ ] Tiada mesej ralat rangkaian.
+
+## G2. Safari iOS khusus
+
+- [ ] Fail dibuka dari WhatsApp melalui **Share → Open in Safari**, atau dari **Files**.
+- [ ] Bar bawah dan bar `Salin` tidak bertindih dengan home indicator.
+- [ ] Mengetik kekunci Jawi tidak mengezoom halaman (input berada pada 16px atau lebih).
+- [ ] Papan kekunci sistem iOS tidak muncul secara automatik menimpa bottom sheet.
+- [ ] `Salin` pada `file://` sama ada berjaya, atau dialog **Salin Jawi** muncul dengan teks boleh dipilih.
+- [ ] Dalam dialog manual, tekan lama teks → **Copy** berfungsi.
+- [ ] Kad kata, senarai kata, dan dialog manual boleh ditutup dengan butang Tutup. Safari versi lama tanpa `<dialog>` perlu dilaporkan sebagai FAIL.
+- [ ] Butang **Dengar** hanya berbunyi selepas tekanan pengguna. Jika senarai suara tiada `ms-MY`, sebutan Inggeris adalah batasan peranti.
+- [ ] Tukar tema gelap; teks, garisan dan ikon masih jelas.
+- [ ] Airplane mode dihidupkan; tiada permintaan rangkaian dan tiada ralat konsol.
 
 ## H. Laporan ringkas
 
 ```
 Peranti:
 OS/Pelayar:
-Versi fail: v1.0.1
+Versi fail: v1.0.8
 
 PASS:
 FAIL:

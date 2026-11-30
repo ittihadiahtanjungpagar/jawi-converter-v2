@@ -195,6 +195,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 11. `v1.0.5`: ayat panel Nota dikemas kini dengan gaya yang lebih jelas dan profesional.
 12. `v1.0.6`: Kamus DBP kembali jadi rujukan utama. 9 pepijat ejaan RBT/apostrof/diftong/imbuhan dibetulkan. Node 1442/1442, UI 40/40.
 13. `v1.0.7`: Navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam Jawi > Rumi, dan semakan kekunci terhadap abjad DBP. Node 1442/1442, UI 42/42, ujian telefon lulus.
+14. `v1.0.8`: Papan kekunci bottom sheet, `Salin` melekat, undo padam, draft recovery, kekunci terakhir, dan notis salin. Node 1442/1442, UI 46/46.
 
 ---
 

@@ -4,6 +4,10 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+Tiada.
+
+## [1.0.8] - 2026-12-01
+
 ### Changed
 
 - Logo `ج` pada header dan dalam keadaan kosong ditukar kepada wordmark Jawi yang disimpan sebagai data URI. Fail kekal satu fail luar talian.
