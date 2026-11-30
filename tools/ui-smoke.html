@@ -153,6 +153,23 @@
       return d.getElementById('jawi').textContent;
     });
 
+    check('draft teks disimpan semasa taip', function () {
+      set('Simpan ini.');
+      assert(w.localStorage.getItem('jawi-draft') === 'Simpan ini.', 'draft = ' + w.localStorage.getItem('jawi-draft'));
+      return 'jawi-draft';
+    });
+
+    check('padam semua teks boleh undo', function () {
+      set('Zebra.');
+      d.getElementById('btnClear').click();
+      assert(d.getElementById('rumi').value === '', 'input tidak kosong');
+      var undo = d.getElementById('toastUndo');
+      assert(undo && !undo.hidden, 'undo tiada');
+      undo.click();
+      assert(d.getElementById('rumi').value === 'Zebra.', 'teks tidak dikembalikan');
+      return 'undo';
+    });
+
     check('tema bertukar', function () {
       d.getElementById('btnTheme').click();
       assert(d.documentElement.getAttribute('data-theme') === 'dark', 'gelap gagal');
@@ -548,6 +565,21 @@
       return '12 kerap / 45 semua / ruang+padam';
     });
 
+    check('kekunci terakhir disimpan dan dipapar', function () {
+      var p = d.getElementById('latihPapan');
+      var key = p.querySelector('.papan-kerap [data-jawi]') || p.querySelector('.papan-scroll [data-jawi]');
+      assert(key, 'tiada kekunci');
+      var ch = key.getAttribute('data-jawi');
+      var box = d.getElementById('latihJawab');
+      box.value = '';
+      key.click();
+      assert(box.value.indexOf(ch) >= 0, 'aksara tidak disisip');
+      var recent = JSON.parse(w.localStorage.getItem('jawi-recent') || '[]');
+      assert(recent.indexOf(ch) === 0, 'recent = ' + JSON.stringify(recent));
+      assert(p.querySelector('.papan-kerap [data-jawi]').getAttribute('data-jawi') === ch, 'baris kerap tidak dikemaskini');
+      return ch + ' → recent';
+    });
+
     check('songsang tanda baca frasa', function () {
       var out = songsang('بسم الله،');
       assert(out.indexOf('bismillah,') >= 0, 'output = ' + out);
@@ -588,6 +620,28 @@
       }
       assert(!d.getElementById('salinManual').open, 'dialog manual terbuka');
       return 'tiada dialog manual';
+    });
+
+    check('notis salin mengesahkan teks pada papan klip', function () {
+      var n = w.navigator;
+      var origNav = Object.getOwnPropertyDescriptor(n, 'clipboard');
+      var note = d.getElementById('saveNote');
+      assert(note.textContent === 'Teks kekal dalam pelayar anda.', 'notis awal = ' + note.textContent);
+      try {
+        Object.defineProperty(n, 'clipboard', {
+          configurable: true,
+          value: { writeText: function () {
+            return { then: function (done) { done(); return { catch: function () {} }; } };
+          } }
+        });
+        set('Selamat pagi.');
+        d.getElementById('btnCopy').click();
+      } finally {
+        if (origNav) Object.defineProperty(n, 'clipboard', origNav);
+        else delete n.clipboard;
+      }
+      assert(note.textContent === 'Sudah disalin. Teks ada pada papan klip.', 'notis = ' + note.textContent);
+      return 'Sudah disalin';
     });
 
     check('singkatan khas ditukar', function () {

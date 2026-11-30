@@ -25,6 +25,10 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 - `jawi-recent` menyimpan sehingga lapan glif yang paling kerap digunakan.
 
+### Tests
+
+- Ujian UI 46/46. Tambahan semakan untuk draft, undo padam, kekunci terakhir, dan notis salin.
+
 ## [1.0.7] - 2026-11-30
 
 ### Changed
