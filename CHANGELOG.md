@@ -9,6 +9,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Logo `ج` pada header dan dalam keadaan kosong ditukar kepada wordmark Jawi yang disimpan sebagai data URI. Fail kekal satu fail luar talian.
 - Header mendapat garis bawah dan bayang halus pada logo.
 - Data URI logo disimpan sekali dalam pembolehubah CSS `--jawi-logo` dan dikongsi kedua-dua logo.
+- Ikon nav ditukar kepada arrow kanan, topi graduasi, dan arrow kiri. Semua ikon SVG 18px dengan ketebalan garis 1.6px yang sama.
 
 ## [1.0.7] - 2026-11-30
 
