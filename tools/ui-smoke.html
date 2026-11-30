@@ -534,13 +534,16 @@
       return maklum;
     });
 
-    check('papan kekunci tiga baris boleh skrol', function () {
+    check('papan kekunci tiga kumpulan tanpa skrol', function () {
       var p = d.getElementById('latihPapan');
-      var cs = w.getComputedStyle(p);
-      var max = parseFloat(cs.maxHeight);
-      assert(isFinite(max) && max > 0 && max <= 180, 'maxHeight = ' + cs.maxHeight);
-      assert(cs.overflowY === 'auto', 'overflowY = ' + cs.overflowY);
-      return cs.maxHeight + ' / ' + cs.overflowY;
+      var tabs = p.querySelectorAll('.papan-tab .btn');
+      assert(tabs.length === 3, 'bilangan kumpulan = ' + tabs.length);
+      var labels = [].slice.call(tabs).map(function (b) { return b.textContent; });
+      assert(labels.join(',') === 'Asas,Arab,Lain', 'label = ' + labels.join(','));
+      var shown = p.querySelector('.papan-keys:not([hidden])');
+      assert(shown && shown.querySelectorAll('.btn').length === 16, 'kekunci nampak = ' + (shown && shown.querySelectorAll('.btn').length));
+      assert(p.scrollHeight <= p.clientHeight + 1, 'papan masih perlu skrol');
+      return labels.join(',') + ' / 16 kekunci nampak';
     });
 
     check('songsang tanda baca frasa', function () {
