@@ -502,16 +502,10 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
   direction:rtl;text-align:right;resize:vertical;
 }
 .latih-maklum{min-height:1.4em;margin:8px 0;font-size:.85rem;color:var(--ink-2)}
-.latih-papan{margin:10px 0}
-.papan-tab{display:flex;gap:6px;margin-bottom:8px}
-.papan-tab .btn{
-  flex:1;min-width:0;height:32px;padding:0 6px;
-  font-family:var(--sans);font-size:.72rem;
+.latih-papan{
+  display:flex;flex-wrap:wrap;align-content:flex-start;
+  max-height:150px;overflow-y:auto;gap:6px;margin:10px 0;
 }
-.papan-tab .btn[aria-pressed="true"]{
-  background:var(--navy-soft);border-color:color-mix(in srgb,var(--navy) 35%,var(--line));color:var(--navy);
-}
-.papan-keys{display:flex;flex-wrap:wrap;gap:6px}
 .latih-papan .btn{min-width:44px;font-family:var(--jawi);font-size:1.15rem;padding:0 10px}
 .latih-actions{display:flex;gap:8px;flex-wrap:wrap}
 @media (pointer:coarse){
@@ -2951,38 +2945,15 @@ var JAWI_KEYS = (function () {
   return Object.keys(set);
 })();
 
-var JAWI_GROUPS = [
-  { label: "Asas", keys: ["ا","ب","ت","ج","چ","د","ر","س","ڠ","ڤ","ک","ڽ","و","ي","ه"] },
-  { label: "Arab", keys: ["ن","م","ل","ق","ف","ز","ش","خ","ع","ص","ح","ط","ض","ظ","غ"] },
-  { label: "Lain", keys: ["ݢ","أ","ء","ۏ","ئ","إ","ى","ذ","ث","ة","٢","،","؛","؟"," "] }
-];
-
-function tukarKumpulan(papan, group) {
-  papan.querySelectorAll(".papan-tab .btn").forEach(function (b) {
-    b.setAttribute("aria-pressed", b.getAttribute("data-group") === group ? "true" : "false");
-  });
-  papan.querySelectorAll(".papan-keys").forEach(function (k) {
-    k.hidden = k.getAttribute("data-group") !== group;
-  });
-}
-
 function isiPapan(id) {
-  var html = '<div class="papan-tab" role="group" aria-label="Kumpulan papan kekunci">';
-  JAWI_GROUPS.forEach(function (g, i) {
-    html += '<button class="btn" type="button" data-group="' + i +
-      '" aria-pressed="' + (i === 0 ? "true" : "false") + '">' + esc(g.label) + "</button>";
+  var html = "";
+  JAWI_KEYS.forEach(function (ch) {
+    var label = ch === " " ? "␣" : ch;
+    var name = ch === " " ? "ruang" : ch;
+    html += '<button class="btn" type="button" data-jawi="' + esc(ch) +
+      '" aria-label="Sisip ' + esc(name) + '">' + esc(label) + "</button>";
   });
-  html += "</div>";
-  JAWI_GROUPS.forEach(function (g, i) {
-    html += '<div class="papan-keys" data-group="' + i + '"' + (i === 0 ? "" : " hidden") + ">";
-    g.keys.forEach(function (ch) {
-      var label = ch === " " ? "␣" : ch;
-      var name = ch === " " ? "ruang" : ch;
-      html += '<button class="btn" type="button" data-jawi="' + esc(ch) +
-        '" aria-label="Sisip ' + esc(name) + '">' + esc(label) + "</button>";
-    });
-    html += '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button></div>';
-  });
+  html += '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button>';
   $(id).innerHTML = html;
 }
 
@@ -3021,7 +2992,6 @@ $("latihLangkau").addEventListener("click", langkauSoalan);
 $("latihPapan").addEventListener("click", function (e) {
   var b = e.target.closest("button");
   if (!b) return;
-  if (b.hasAttribute("data-group")) { tukarKumpulan(this, b.getAttribute("data-group")); return; }
   if (b.hasAttribute("data-backspace")) tulisJawi(null);
   else if (b.hasAttribute("data-jawi")) tulisJawi(b.getAttribute("data-jawi"));
 });
@@ -3035,7 +3005,6 @@ binaPapan();
 $("songsangPapan").addEventListener("click", function (e) {
   var b = e.target.closest("button");
   if (!b) return;
-  if (b.hasAttribute("data-group")) { tukarKumpulan(this, b.getAttribute("data-group")); return; }
   if (b.hasAttribute("data-backspace")) tulisJawi(null, "songsangIn");
   else if (b.hasAttribute("data-jawi")) tulisJawi(b.getAttribute("data-jawi"), "songsangIn");
 });

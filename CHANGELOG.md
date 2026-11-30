@@ -13,8 +13,6 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Subtitle header ditulis semula sebagai ayat penuh: "Tukar Rumi ke Jawi mengikut PEJYD DBP."
 - Nota di panel Tukar dipendekkan kepada "Ejaan Jawi di sini mengikut piawaian PEJYD DBP."
 - Label `PEJYD` dibuang dari header kerana maklumat itu sudah ada pada subtitle.
-- Papan kekunci Jawi dalam Latihan Jawi dan Jawi > Rumi dibahagikan kepada tiga kumpulan: Asas, Arab dan Lain. Semua kekunci nampak tanpa skrol dalaman.
-- Semakan UI dikemas kini untuk susunan tiga kumpulan papan kekunci.
 
 ## [1.0.7] - 2026-11-30
 
