@@ -149,7 +149,7 @@ body{
   justify-content:center;
   gap:3px;
   padding:4px 2px;
-  font-size:.66rem;
+  font-size:.72rem;
   line-height:1.1;
   text-align:center;
 }
@@ -173,7 +173,7 @@ body{
   justify-content:center;
   gap:3px;
   padding:6px 2px;
-  font-size:.66rem;
+  font-size:.72rem;
   line-height:1.1;
   text-align:center;
 }
@@ -248,7 +248,7 @@ textarea#rumi{
   border:0;outline:0;background:transparent;color:var(--ink);
   padding:20px;font-family:var(--sans);font-size:1.02rem;line-height:1.75;
 }
-textarea#rumi::placeholder{color:var(--muted);opacity:.8}
+textarea#rumi::placeholder{color:var(--muted)}
 textarea#rumi:focus-visible{outline:2px solid var(--navy);outline-offset:-4px}
 
 .jawi-out{
@@ -313,6 +313,17 @@ textarea#rumi:focus-visible{outline:2px solid var(--navy);outline-offset:-4px}
   background:var(--surface-2);
 }
 .pane-foot .spacer{flex:1}
+.save-bar{
+  position:sticky;bottom:calc(88px + env(safe-area-inset-bottom, 0px));z-index:15;
+  display:flex;align-items:center;gap:10px;flex-wrap:wrap;
+  margin-top:12px;padding:10px 12px;
+  background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  box-shadow:0 14px 30px -24px rgba(38,32,20,.6);
+}
+.save-bar .btn{flex:1;min-height:44px}
+.save-note{margin:0;font-size:.76rem;color:var(--muted);font-family:var(--sans)}
+.save-note.is-ready{color:var(--ok);font-weight:600}
+.secondary-actions .sizer{padding:0 0 4px}
 
 /* ── Butang ────────────────────────────────────────────────────────── */
 .btn{
@@ -340,6 +351,10 @@ textarea#rumi:focus-visible{outline:2px solid var(--navy);outline-offset:-4px}
   cursor:pointer;white-space:nowrap;
 }
 .badge-semak:focus-visible{outline:2px solid var(--navy);outline-offset:2px}
+.semak-cue{font-size:.72rem;color:var(--warn);font-family:var(--sans);white-space:nowrap}
+
+.stack{margin-top:14px;display:flex;flex-direction:column;gap:12px}
+.stack > .panel{margin-top:0}
 
 /* ── Panel kawalan ─────────────────────────────────────────────────── */
 .panel{
@@ -503,14 +518,41 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 }
 .latih-maklum{min-height:1.4em;margin:8px 0;font-size:.85rem;color:var(--ink-2)}
 .latih-papan{
+  position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom, 0px));z-index:40;
+  display:none;flex-direction:column;
+  padding:12px 12px calc(12px + env(safe-area-inset-bottom, 0px));
+  background:var(--surface);border-top:1px solid var(--line);
+  box-shadow:0 -12px 32px -24px rgba(38,32,20,.7);
+  border-radius:16px 16px 0 0;
+}
+.latih-papan:not([hidden]){display:flex}
+.papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.papan-head b{font-family:var(--sans);font-size:.78rem;color:var(--muted)}
+.papan-kerap{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:8px;border-bottom:1px solid var(--line-2)}
+.papan-scroll{
   display:flex;flex-wrap:wrap;align-content:flex-start;
-  max-height:150px;overflow-y:auto;gap:6px;margin:10px 0;
+  max-height:26vh;overflow-y:auto;overscroll-behavior:contain;
+  gap:6px;margin:6px 0;
+}
+.papan-pinned{
+  display:flex;gap:6px;padding-top:8px;border-top:1px solid var(--line-2);
+}
+.papan-pinned .btn{flex:1;min-width:0}
+.papan-key{
+  position:relative;min-width:44px;height:44px;padding:0 10px;
+  display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
+  font-family:var(--jawi);font-size:1.15rem;line-height:1;
+}
+.papan-key small{
+  position:absolute;bottom:1px;right:3px;
+  font-family:var(--mono);font-size:.55rem;color:var(--muted);line-height:1;
 }
 .latih-papan .btn{min-width:44px;font-family:var(--jawi);font-size:1.15rem;padding:0 10px}
 .latih-actions{display:flex;gap:8px;flex-wrap:wrap}
 @media (pointer:coarse){
   .latih-actions .btn{height:44px}
   .latih-papan .btn{height:44px}
+  .papan-scroll{max-height:22vh}
   #latihJawab{font-size:24px}
 }
 .kad-tech{margin-top:14px;font-size:.75rem;color:var(--muted)}
@@ -530,7 +572,7 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 
 /* ── Toast ─────────────────────────────────────────────────────────── */
 .toast{
-  position:fixed;left:50%;bottom:calc(26px + env(safe-area-inset-bottom, 0px));z-index:99;
+  position:fixed;left:50%;bottom:calc(94px + env(safe-area-inset-bottom, 0px));z-index:99;
   display:flex;align-items:center;gap:8px;
   padding:10px 16px;border-radius:11px;
   background:var(--ink);color:var(--surface);
@@ -540,8 +582,14 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
   transition:opacity .2s,transform .2s;
   pointer-events:none;
 }
-.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast.show{opacity:1;transform:translate(-50%,0);pointer-events:auto}
 .toast svg{width:15px;height:15px;stroke-width:2}
+.toast-undo{
+  border:0;background:transparent;color:var(--gold-soft);
+  font-family:var(--sans);font-size:.78rem;font-weight:700;
+  text-decoration:underline;text-underline-offset:3px;cursor:pointer;padding:2px 4px;
+}
+.toast-undo:focus-visible{outline:2px solid var(--gold-soft);outline-offset:2px}
 
 .sr{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
 h2[tabindex="-1"]:focus{
@@ -580,10 +628,13 @@ details.panel > summary:active{background:var(--surface-2)}
   .pane + .pane .pane-head{border-top:1px solid var(--line)}
   .jawi-out{min-height:250px}
 }
+body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 0px))}
 @media (min-width: 881px){
   .bottom{display:none}
   .rail{display:flex}
   .app{padding-left:calc(108px + env(safe-area-inset-left, 0px))}
+  .latih-papan{left:88px;bottom:0;max-width:640px;border-radius:16px 16px 16px 0}
+  body.keyboard-open .app{padding-bottom:calc(300px + env(safe-area-inset-bottom, 0px))}
 }
 @media (max-width:620px){
   .app{
@@ -662,7 +713,7 @@ details.panel > summary:active{background:var(--surface-2)}
             </button>
             <button class="btn" id="btnClear" type="button">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6h18M8 6V4h8v2M19 6l-1 14H6L5 6"></path></svg>
-              Kosongkan
+              Padam semua teks
             </button>
           </div>
         </article>
@@ -677,14 +728,9 @@ details.panel > summary:active{background:var(--surface-2)}
             <div class="pane-tools">
               <span class="count" id="countJawi">0 aksara</span>
               <button class="badge-semak" id="semakBadge" type="button" hidden></button>
+              <span class="semak-cue" id="semakCue" hidden>Tekan untuk sebab</span>
               <button class="btn btn-ghost" id="senaraiKata" type="button" aria-label="Senarai kata dalam hasil">
                 Senarai kata
-              </button>
-              <button class="icon-btn" id="btnCopyIcon" type="button" aria-label="Salin tulisan Jawi">
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="9" y="9" width="12" height="12" rx="2"></rect>
-                  <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
-                </svg>
               </button>
             </div>
           </div>
@@ -693,28 +739,38 @@ details.panel > summary:active{background:var(--surface-2)}
 
           <p id="notaPanjang" class="hint" hidden style="margin:0;padding:8px 16px;border-top:1px solid var(--line-2);color:var(--muted);font-size:.76rem">Teks panjang: kad kata dimatikan selepas 200 kata.</p>
 
-          <div class="pane-foot">
-            <div class="sizer" style="flex:1">
-              <label for="optSize">Saiz</label>
-              <input type="range" id="optSize" min="22" max="64" value="30" aria-label="Saiz teks Jawi">
-              <output id="sizeOut" for="optSize">30</output>
-            </div>
-            <button class="btn btn-primary" id="btnCopy" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <rect x="9" y="9" width="12" height="12" rx="2"></rect>
-                <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
-              </svg>
-              <span>Salin</span>
-            </button>
-            <button class="btn" id="btnDownload" type="button">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 3v12M7 11l5 5 5-5M4 21h16"></path>
-              </svg>
-              <span class="sr">Muat turun fail teks</span>
-            </button>
-          </div>
         </article>
       </section>
+
+      <div class="save-bar" role="group" aria-label="Tindakan hasil Jawi">
+        <button class="btn btn-primary" id="btnCopy" type="button">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="12" height="12" rx="2"></rect>
+            <path d="M5 15H4a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h10a1 1 0 0 1 1 1v1"></path>
+          </svg>
+          <span>Salin untuk WhatsApp</span>
+        </button>
+        <p class="save-note" id="saveNote">Teks kekal dalam pelayar anda.</p>
+      </div>
+
+      <details class="panel secondary-actions" id="pilihanHasil">
+        <summary>
+          <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+          Pilihan hasil
+          <span class="hint">saiz, salin ikon, muat turun</span>
+        </summary>
+        <div class="body">
+          <div class="sizer">
+            <label for="optSize">Saiz</label>
+            <input type="range" id="optSize" min="22" max="64" value="30" aria-label="Saiz teks Jawi">
+            <output id="sizeOut" for="optSize">30</output>
+          </div>
+          <div class="latih-actions" style="margin-top:10px">
+            <button class="btn" id="btnCopyIcon" type="button">Salin ikon</button>
+            <button class="btn" id="btnDownload" type="button">Muat turun fail teks</button>
+          </div>
+        </div>
+      </details>
 
       <p class="hint">Ejaan Jawi di sini mengikut piawaian PEJYD DBP.</p>
 
@@ -724,7 +780,7 @@ details.panel > summary:active{background:var(--surface-2)}
     <!-- Panel Latih -->
     <section class="tab-panel" data-panel="latih" aria-label="Latihan ejaan" hidden id="panel-latih">
       <h2 class="sr" tabindex="-1">Latihan Jawi</h2>
-      <div class="panel" id="latih">
+      <div class="stack" id="latih">
         <div class="body latih-body">
           <div class="latih-top"><b id="latihSkor">0 / 10</b><span id="latihBest">Terbaik: 0 / 10</span></div>
           <p class="latih-soal" id="latihSoal" aria-live="polite">Tekan Mula untuk mula.</p>
@@ -745,7 +801,7 @@ details.panel > summary:active{background:var(--surface-2)}
     <!-- Panel Songsang -->
     <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
       <h2 class="sr" tabindex="-1">Jawi &gt; Rumi</h2>
-      <div class="panel" id="songsang">
+      <div class="stack" id="songsang">
         <div class="body">
           <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
             placeholder="Taip Jawi di sini…"></textarea>
@@ -756,7 +812,7 @@ details.panel > summary:active{background:var(--surface-2)}
               <span class="hint">untuk telefon tanpa papan kekunci Jawi</span>
             </summary>
             <div class="body">
-              <div id="songsangPapan" class="latih-papan" hidden></div>
+              <div id="songsangPapan" class="latih-papan"></div>
             </div>
           </details>
           <div class="latih-actions" style="margin-top:10px">
@@ -770,7 +826,7 @@ details.panel > summary:active{background:var(--surface-2)}
     <!-- Panel Nota -->
     <section class="tab-panel" data-panel="nota" aria-label="Nota" hidden id="panel-nota">
       <h2 class="sr" tabindex="-1">Nota</h2>
-      <div class="panel">
+      <div class="stack">
         <details class="panel" id="dbg">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
@@ -834,6 +890,7 @@ details.panel > summary:active{background:var(--surface-2)}
 <div class="toast" id="toast" role="status" aria-live="polite">
   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"></path></svg>
   <span id="toastText"></span>
+  <button class="toast-undo" id="toastUndo" type="button" hidden>Undo</button>
 </div>
 
 <dialog id="kadKata" class="sheet" aria-labelledby="kadTajuk"></dialog>
@@ -2175,6 +2232,7 @@ function show(tab, focusPanel) {
     }
   });
   var panel = document.getElementById("panel-" + tab);
+  setKeyboardOpen();
   if (focusPanel) {
     panel.querySelector('h2[tabindex="-1"]').focus();
   }
@@ -2183,6 +2241,10 @@ var input = $("rumi");
 var output = $("jawi");
 var EMPTY_HTML = output.innerHTML;
 var LAST = "";
+try {
+  var savedDraft = localStorage.getItem("jawi-draft");
+  if (savedDraft) input.value = savedDraft;
+} catch (e) {}
 
 /* Ejaan rujukan DBP — OPTIONS tidak diubah oleh UI. */
 
@@ -2249,12 +2311,15 @@ function updateSemak() {
     }
   }
 
+  var cue = $("semakCue");
   if (n > 0) {
-    badge.textContent = n + " perlu semak";
+    badge.textContent = n + " kata perlu semak";
     badge.hidden = false;
+    cue.hidden = false;
   } else {
     badge.hidden = true;
     badge.textContent = "";
+    cue.hidden = true;
   }
 }
 
@@ -2633,25 +2698,51 @@ function renderDebug() {
     rows + "</tbody></table></div>";
 }
 
-function toast(msg, ok) {
+var undoAction = null;
+function tutupToast() {
+  var t = $("toast");
+  t.classList.remove("show");
+  $("toastUndo").hidden = true;
+  undoAction = null;
+  clearTimeout(t._t);
+}
+function toast(msg, ok, undo) {
   var t = $("toast");
   $("toastText").textContent = msg;
+  $("toastUndo").hidden = !undo;
+  undoAction = undo || null;
   t.classList.add("show");
   clearTimeout(t._t);
-  t._t = setTimeout(function () { t.classList.remove("show"); }, 1800);
+  t._t = setTimeout(tutupToast, undo ? 7000 : 1800);
 }
+$("toastUndo").addEventListener("click", function () {
+  var fn = undoAction;
+  tutupToast();
+  if (fn) fn();
+});
 
 function setCopyState(done) {
   var b = $("btnCopy");
   if (!b) return;
   b.classList.toggle("is-done", !!done);
-  b.querySelector("span").textContent = done ? "Disalin" : "Salin";
+  b.querySelector("span").textContent = done ? "Disalin" : "Salin untuk WhatsApp";
 }
 
 function copyJawi() {
   var txt = LAST;
   if (!txt) { toast("Tiada teks untuk disalin"); return; }
-  var done = function () { setCopyState(true); toast("Jawi disalin ke papan klip"); setTimeout(function () { setCopyState(false); }, 2000); };
+  var done = function () {
+    setCopyState(true);
+    var note = $("saveNote");
+    note.textContent = "Sedia untuk WhatsApp. Teks ada pada papan klip.";
+    note.classList.add("is-ready");
+    toast("Jawi disalin ke papan klip");
+    setTimeout(function () {
+      setCopyState(false);
+      note.textContent = "Teks kekal dalam pelayar anda.";
+      note.classList.remove("is-ready");
+    }, 2500);
+  };
   copyText(txt, done);
 }
 
@@ -2669,12 +2760,23 @@ function legacyCopy(txt, done, fail) {
 
 /* ── Peristiwa ─────────────────────────────────────────────────────── */
 
-input.addEventListener("input", render);
+input.addEventListener("input", function () {
+  render();
+  try { localStorage.setItem("jawi-draft", input.value); } catch (e) {}
+});
 
 $("btnClear").addEventListener("click", function () {
+  var previous = input.value;
+  if (!previous) { toast("Tiada teks untuk dipadam"); return; }
   input.value = "";
   render();
   input.focus();
+  toast("Teks dipadam", false, function () {
+    input.value = previous;
+    render();
+    input.focus();
+    toast("Teks dikembalikan");
+  });
 });
 
 $("btnSample").addEventListener("click", function () {
@@ -2879,7 +2981,8 @@ function selesaiLatihan() {
   $("latihSkor").textContent = PRACTICE.correct + " / 10";
   $("latihSoal").textContent = "Tamat.";
   $("latihJawab").value = "";
-  $("latihMaklum").textContent = "Selesai. Skor " + PRACTICE.correct + " / 10.";
+  $("latihMaklum").textContent = "Selesai. Skor " + PRACTICE.correct + " / 10. Terbaik " +
+    PRACTICE.best + " / 10. Tekan Mula semula untuk cuba lagi.";
 }
 
 function mulakanLatihan() {
@@ -2930,31 +3033,89 @@ function langkauSoalan() {
   paparSoalan();
 }
 
-var JAWI_KEYS = (function () {
-  var set = Object.create(null);
+var JAWI_DATA = (function () {
+  var count = Object.create(null);
   function add(s) {
     for (var i = 0; i < s.length; i++) {
       var ch = s.charAt(i);
-      if (/\S/.test(ch)) set[ch] = 1;
+      if (/\S/.test(ch)) count[ch] = (count[ch] || 0) + 1;
     }
   }
   for (var i = 0; i < TESTS.length; i++) add(TESTS[i][1]);
   Object.keys(EXCEPTIONS).forEach(function (k) { add(EXCEPTIONS[k]); });
   add("٢،؛؟");
-  set[" "] = 1;
-  return Object.keys(set);
+  count[" "] = 0;
+  var keys = Object.keys(count);
+  var top = keys.filter(function (ch) { return ch !== " "; })
+    .sort(function (a, b) { return count[b] - count[a]; }).slice(0, 12);
+  return { keys: keys, count: count, top: top };
+})();
+var JAWI_KEYS = JAWI_DATA.keys;
+
+var JAWI_CUE = (function () {
+  var m = Object.create(null);
+  Object.keys(CONS).forEach(function (k) { m[CONS[k]] = k; });
+  Object.keys(DIGRAPH).forEach(function (k) { m[DIGRAPH[k]] = k; });
+  var extra = {
+    "ا":"a", "ى":"e", "ء":"'", "أ":"a'", "إ":"i'", "ئ":"e'", "ؤ":"u'",
+    "ة":"t", "ک":"k", "٢":"2", "،":",", "؛":";", "؟":"?", " ":"␣"
+  };
+  Object.keys(extra).forEach(function (k) { m[k] = extra[k]; });
+  return m;
 })();
 
-function isiPapan(id) {
-  var html = "";
-  JAWI_KEYS.forEach(function (ch) {
-    var label = ch === " " ? "␣" : ch;
-    var name = ch === " " ? "ruang" : ch;
-    html += '<button class="btn" type="button" data-jawi="' + esc(ch) +
-      '" aria-label="Sisip ' + esc(name) + '">' + esc(label) + "</button>";
+var JAWI_RECENT = (function () {
+  try {
+    var a = JSON.parse(localStorage.getItem("jawi-recent") || "[]");
+    return Array.isArray(a) ? a.filter(function (ch) {
+      return ch !== " " && JAWI_KEYS.indexOf(ch) >= 0;
+    }).slice(0, 8) : [];
+  } catch (e) { return []; }
+})();
+
+function kerapKeys() {
+  var out = [];
+  JAWI_RECENT.concat(JAWI_DATA.top).forEach(function (ch) {
+    if (ch !== " " && out.indexOf(ch) < 0) out.push(ch);
   });
-  html += '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button>';
-  $(id).innerHTML = html;
+  return out.slice(0, 12);
+}
+
+function papanKey(ch) {
+  var label = ch === " " ? "␣" : ch;
+  var cue = JAWI_CUE[ch] || "";
+  var name = ch === " " ? "ruang" : ch;
+  return '<button class="btn papan-key" type="button" data-jawi="' + esc(ch) +
+    '" aria-label="Sisip ' + esc(name) + '">' + esc(label) +
+    (cue ? '<small aria-hidden="true">' + esc(cue) + '</small>' : '') + '</button>';
+}
+
+function isiPapan(id) {
+  var kerap = kerapKeys().map(function (ch) { return papanKey(ch); }).join("");
+  var semua = JAWI_KEYS.map(function (ch) { return papanKey(ch); }).join("");
+  $(id).innerHTML =
+    '<div class="papan-head"><b>Kekunci Jawi</b>' +
+    '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button></div>' +
+    '<div class="papan-kerap" aria-label="Kekunci kerap">' + kerap + '</div>' +
+    '<div class="papan-scroll" aria-label="Semua kekunci">' + semua + '</div>' +
+    '<div class="papan-pinned">' + papanKey(" ") +
+    '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button></div>';
+}
+
+function simpanRecent(ch) {
+  if (ch === " " || JAWI_KEYS.indexOf(ch) < 0) return;
+  JAWI_RECENT = [ch].concat(JAWI_RECENT.filter(function (x) { return x !== ch; })).slice(0, 8);
+  try { localStorage.setItem("jawi-recent", JSON.stringify(JAWI_RECENT)); } catch (e) {}
+  ["latihPapan", "songsangPapan"].forEach(function (id) {
+    var row = $(id).querySelector(".papan-kerap");
+    if (row) row.innerHTML = kerapKeys().map(function (k) { return papanKey(k); }).join("");
+  });
+}
+
+function setKeyboardOpen() {
+  var latih = !$("latihPapan").hidden && !$("panel-latih").hidden;
+  var songsang = $("songsangPapanBuka").open && !$("panel-songsang").hidden;
+  document.body.classList.toggle("keyboard-open", latih || songsang);
 }
 
 function binaPapan() {
@@ -2963,8 +3124,8 @@ function binaPapan() {
   $("latihPapan").hidden = !coarse;
   $("latihTogal").textContent = coarse ? "Sembunyikan papan kekunci" : "Papan kekunci Jawi";
   isiPapan("songsangPapan");
-  $("songsangPapan").hidden = false;
   $("songsangPapanBuka").open = coarse;
+  setKeyboardOpen();
 }
 
 function tulisJawi(ch, inputId) {
@@ -2989,25 +3150,40 @@ $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / 10";
 $("latihMula").addEventListener("click", mulakanLatihan);
 $("latihSemak").addEventListener("click", semakJawapan);
 $("latihLangkau").addEventListener("click", langkauSoalan);
-$("latihPapan").addEventListener("click", function (e) {
+function klikPapan(e, inputId, tutup) {
   var b = e.target.closest("button");
   if (!b) return;
-  if (b.hasAttribute("data-backspace")) tulisJawi(null);
-  else if (b.hasAttribute("data-jawi")) tulisJawi(b.getAttribute("data-jawi"));
+  if (b.hasAttribute("data-tutup")) { tutup(); return; }
+  if (b.hasAttribute("data-backspace")) tulisJawi(null, inputId);
+  else if (b.hasAttribute("data-jawi")) {
+    var ch = b.getAttribute("data-jawi");
+    tulisJawi(ch, inputId);
+    simpanRecent(ch);
+  }
+}
+
+$("latihPapan").addEventListener("click", function (e) {
+  klikPapan(e, "latihJawab", function () {
+    $("latihPapan").hidden = true;
+    $("latihTogal").textContent = "Papan kekunci Jawi";
+    setKeyboardOpen();
+  });
 });
 $("latihTogal").addEventListener("click", function () {
   var p = $("latihPapan");
   p.hidden = !p.hidden;
   this.textContent = p.hidden ? "Papan kekunci Jawi" : "Sembunyikan papan kekunci";
+  setKeyboardOpen();
 });
 binaPapan();
 
 $("songsangPapan").addEventListener("click", function (e) {
-  var b = e.target.closest("button");
-  if (!b) return;
-  if (b.hasAttribute("data-backspace")) tulisJawi(null, "songsangIn");
-  else if (b.hasAttribute("data-jawi")) tulisJawi(b.getAttribute("data-jawi"), "songsangIn");
+  klikPapan(e, "songsangIn", function () {
+    $("songsangPapanBuka").open = false;
+    setKeyboardOpen();
+  });
 });
+$("songsangPapanBuka").addEventListener("toggle", setKeyboardOpen);
 
 /* ── Jawi → Rumi ───────────────────────────────────────────────────── */
 

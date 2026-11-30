@@ -13,6 +13,17 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Subtitle header ditulis semula sebagai ayat penuh: "Tukar Rumi ke Jawi mengikut PEJYD DBP."
 - Nota di panel Tukar dipendekkan kepada "Ejaan Jawi di sini mengikut piawaian PEJYD DBP."
 - Label `PEJYD` dibuang dari header kerana maklumat itu sudah ada pada subtitle.
+- Papan kekunci Jawi kini bottom sheet dengan ruang dan padam dipin, kekunci kerap di baris atas, dan petunjuk Rumi di bawah setiap glif.
+- Tindakan `Salin untuk WhatsApp` melekat di atas nav bawah. Saiz, salin ikon dan muat turun dipindah ke "Pilihan hasil".
+- `Kosongkan` ditukar ke `Padam semua teks` dengan toast undo tujuh saat. Draft teks disimpan dalam localStorage.
+- Teks lencana semak dipanjangkan dan disertakan petunjuk "Tekan untuk sebab".
+- Penamat latihan menyatakan skor, skor terbaik dan tindakan seterusnya.
+- Label nav dinaikkan dari 10.56px ke 11.52px. Placeholder tidak lagi digunakan untuk mengurangkan kontras teks.
+- Kad `panel` bersarang ditukar ke `stack` untuk mengurangkan kedalaman visual.
+
+### Added
+
+- `jawi-recent` menyimpan sehingga lapan glif yang paling kerap digunakan.
 
 ## [1.0.7] - 2026-11-30
 

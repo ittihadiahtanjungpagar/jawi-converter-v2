@@ -26,6 +26,8 @@
   try {
     localStorage.removeItem('jawi-practice-best');
     localStorage.removeItem('jawi-opts');
+    localStorage.removeItem('jawi-draft');
+    localStorage.removeItem('jawi-recent');
     localStorage.setItem('jawi-opts', JSON.stringify({affix:false,hamzah:false,qaf:false,digits:true}));
   } catch (e) {}
   frame.src = '../jawi-converter.html?v=' + Date.now();
@@ -122,7 +124,7 @@
       set('Zebra dan pensel.');
       var badge = d.getElementById('semakBadge');
       assert(!badge.hidden, 'lencana disembunyikan');
-      assert(badge.textContent === '1 perlu semak', 'teks = ' + badge.textContent);
+      assert(badge.textContent === '1 kata perlu semak', 'teks = ' + badge.textContent);
       assert(d.querySelectorAll('#jawi .kata.semak').length === 1, 'bilangan tanda semak');
       badge.click();
       var sd = d.getElementById('senaraiKataDialog');
@@ -534,13 +536,16 @@
       return maklum;
     });
 
-    check('papan kekunci tiga baris boleh skrol', function () {
+    check('papan kekunci sheet dengan kekunci dipin', function () {
       var p = d.getElementById('latihPapan');
-      var cs = w.getComputedStyle(p);
-      var max = parseFloat(cs.maxHeight);
-      assert(isFinite(max) && max > 0 && max <= 180, 'maxHeight = ' + cs.maxHeight);
-      assert(cs.overflowY === 'auto', 'overflowY = ' + cs.overflowY);
-      return cs.maxHeight + ' / ' + cs.overflowY;
+      var kerap = p.querySelector('.papan-kerap');
+      var scroll = p.querySelector('.papan-scroll');
+      var pin = p.querySelector('.papan-pinned');
+      assert(kerap && scroll && pin, 'struktur sheet tidak lengkap');
+      assert(kerap.querySelectorAll('[data-jawi]').length === 12, 'kekunci kerap = ' + kerap.querySelectorAll('[data-jawi]').length);
+      assert(scroll.querySelectorAll('[data-jawi]').length === 45, 'semua kekunci = ' + scroll.querySelectorAll('[data-jawi]').length);
+      assert(pin.querySelector('[data-jawi=" "]') && pin.querySelector('[data-backspace]'), 'ruang atau padam tiada');
+      return '12 kerap / 45 semua / ruang+padam';
     });
 
     check('songsang tanda baca frasa', function () {
