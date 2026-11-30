@@ -11,6 +11,8 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Data URI logo disimpan sekali dalam pembolehubah CSS `--jawi-logo` dan dikongsi kedua-dua logo.
 - Ikon nav ditukar kepada arrow kanan, topi graduasi, dan arrow kiri. Semua ikon SVG 18px dengan ketebalan garis 1.6px yang sama.
 - Subtitle header ditulis semula sebagai ayat penuh: "Tukar Rumi ke Jawi mengikut PEJYD DBP."
+- Nota di panel Tukar dipendekkan kepada "Ejaan Jawi di sini mengikut piawaian PEJYD DBP."
+- Label `PEJYD` dibuang dari header kerana maklumat itu sudah ada pada subtitle.
 
 ## [1.0.7] - 2026-11-30
 
