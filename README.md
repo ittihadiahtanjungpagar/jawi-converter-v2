@@ -142,14 +142,14 @@ Status semasa:
 |---|---|
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI | 42/42 |
+| Ujian UI | 46/46 |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata bug) |
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
-| Rujukan rangkaian | 0 |
+| Rujukan rangkaian | 0 |\n| Saiz fail | 411,916 bait (~402 KB) |
 
-CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz.
+CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz (had 512 KB).
 
 Pengesahan rupa telah dibuat dengan headless Chrome pada 1000px dan 360px. Tiada limpahan mendatar; papan kekunci kelihatan dalam tiga baris boleh skrol. Tangkapan skrin disimpan dalam `tools/visual/`.
 
@@ -196,6 +196,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 12. `v1.0.6`: Kamus DBP kembali jadi rujukan utama. 9 pepijat ejaan RBT/apostrof/diftong/imbuhan dibetulkan. Node 1442/1442, UI 40/40.
 13. `v1.0.7`: Navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam Jawi > Rumi, dan semakan kekunci terhadap abjad DBP. Node 1442/1442, UI 42/42, ujian telefon lulus.
 14. `v1.0.8`: Papan kekunci bottom sheet, `Salin` melekat, undo padam, draft recovery, kekunci terakhir, dan notis salin. Node 1442/1442, UI 46/46.
+15. Had saiz CI dinaikkan daripada 300 KB kepada 512 KB selepas wordmark Jawi ditanam sebagai data URI. Deliverable kekal satu fail luar talian.
 
 ---
 

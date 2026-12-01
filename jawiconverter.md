@@ -296,9 +296,9 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Audit #4 lokal | MUIP 129 sama / 3 beza (DBP menang); DBP 111 sama / **0 beza** |
 | Kebersihan enjin | 0 U+0643, 0 U+06AC, 0 ZWNJ/ZWJ, 432 entri, tiada kunci berganda |
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
-| Saiz fail | 262,174 bait (~256 KB) |
+| Saiz fail | 411,916 bait (~402 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
-| Ujian UI (`ui-smoke.html`) | **40/40** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
+| Ujian UI (`ui-smoke.html`) | **46/46** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
 Contoh output halaman:
@@ -411,3 +411,5 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 19. `v1.0.4`: PRPM dijadikan rujukan utama. `prpm-audit.js` semak 104 kata karangan: 92 sama, 0 beza, 12 tiada entri. Entri `mempunyai` diselaraskan dengan PRPM. Ujian Node 1415/1415.
 20. `v1.0.5`: ayat panel Nota ditulis semula. Tiada perubahan enjin; Node 1415/1415, UI 39/39, halaman 709/709.
 21. `v1.0.6`: Kamus DBP kembali jadi rujukan utama; PRPM semakan silang. Apostrof lengkung, kata pinjaman `-ik`, diftong `ea`, `per- + r-`, `senarai`, `mewah`, dan entri RBT dibaiki. DBP bug audit: 16 sama / 0 beza / 14 tiada entri. Node 1442/1442, UI 40/40.
+22. `v1.0.7`: navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam panel songsang, semakan abjad DBP. Node 1442/1442, UI 42/42.
+23. `v1.0.8`: wordmark Jawi, papan kekunci bottom sheet, Salin melekat, undo padam, draft dan kekunci terakhir. Node 1442/1442, UI 46/46, saiz 411,916 bait. Had saiz CI dinaikkan ke 512 KB.

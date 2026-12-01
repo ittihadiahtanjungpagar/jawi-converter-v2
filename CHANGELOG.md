@@ -4,7 +4,9 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
-Tiada.
+### Fixed
+
+- CI size limit raised from 300 KB to 512 KB after the v1.0.8 Jawi wordmark was embedded as a data URI. The deliverable stays one offline HTML file; the new limit still guards against accidental bloat.
 
 ## [1.0.8] - 2026-12-01
 
