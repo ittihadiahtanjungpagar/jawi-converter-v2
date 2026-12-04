@@ -19,3 +19,27 @@ test('UI smoke melalui Chromium', async ({ page }) => {
   expect(result).toBe(EXPECTED);
   expect(errors).toEqual([]);
 });
+
+test('kawasan sentuh slider saiz mencukupi', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  const h = await page.locator('#optSize').evaluate(el => el.getBoundingClientRect().height);
+  expect(h).toBeGreaterThanOrEqual(20);
+});
+
+test.describe('telefon', () => {
+  test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
+
+  test('papan kekunci tidak menutup butang latihan', async ({ page }) => {
+    await page.goto('/jawi-converter.html');
+    await page.locator('[data-tab="latih"]').first().click();
+    await page.locator('#latihMula').click();
+    const papan = await page.locator('#latihPapan').boundingBox();
+    const semak = await page.locator('#latihPapan [data-semak]').boundingBox();
+    expect(papan).not.toBeNull();
+    expect(semak).not.toBeNull();
+    expect(semak.y).toBeGreaterThan(papan.y);
+    expect(semak.y + semak.height).toBeLessThanOrEqual(844);
+    await page.locator('#latihPapan [data-semak]').click();
+    await expect(page.locator('#latihMaklum')).toContainText('Salah');
+  });
+});

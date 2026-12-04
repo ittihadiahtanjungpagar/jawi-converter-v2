@@ -7,6 +7,12 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 ### Fixed
 
 - CI size limit raised from 300 KB to 512 KB after the v1.0.8 Jawi wordmark was embedded as a data URI. The deliverable stays one offline HTML file; the new limit still guards against accidental bloat.
+- Papan kekunci latihan tidak lagi terbuka sebelum latihan bermula, jadi butang `Mula` boleh ditekan pada telefon.
+- Butang `Semak` dan `Langkau` ditambah pada kepala papan kekunci supaya tindakan utama kekal boleh dicapai walaupun papan kekunci menutup baris butang di bawah.
+- Papan kekunci latihan dihadkan kepada `30dvh`, dan senarai kekunci `8dvh` pada peranti sentuh, supaya soalan dan medan jawapan tidak tertutup.
+- Fokus pada tajuk panel kini hanya berlaku untuk pengguna papan kekunci. Ketikan tetikus atau sentuh tidak lagi menyebabkan panel melompat kira-kira 36px dan menelan ketikan pertama.
+- Kawasan sentuh slider saiz dinaikkan kepada 24px, dan 44px pada peranti sentuh, tanpa mengubah rupa trek.
+- Ujian Playwright menambah semakan slider dan papan kekunci latihan pada telefon, termasuk tekanan `Semak` dalam papan kekunci.
 
 ## [1.0.8] - 2026-12-01
 

@@ -368,12 +368,18 @@ textarea#rumi:focus-visible{outline:2px solid var(--navy);outline-offset:-4px}
 .sizer label{font-size:.8rem;font-weight:600;color:var(--ink);white-space:nowrap}
 .sizer output{font-family:var(--mono);font-size:.7rem;color:var(--muted);min-width:30px;text-align:right}
 input[type="range"]{
-  -webkit-appearance:none;appearance:none;flex:1;height:3px;border-radius:999px;
-  background:var(--line);outline:none;cursor:pointer;min-width:60px;
+  -webkit-appearance:none;appearance:none;flex:1;height:24px;
+  background:transparent;outline:none;cursor:pointer;min-width:60px;
+}
+input[type="range"]::-webkit-slider-runnable-track{
+  height:6px;border-radius:999px;background:var(--line);
+}
+input[type="range"]::-moz-range-track{
+  height:6px;border-radius:999px;background:var(--line);
 }
 input[type="range"]::-webkit-slider-thumb{
-  -webkit-appearance:none;width:15px;height:15px;border-radius:50%;
-  background:var(--navy);border:2px solid var(--surface);
+  -webkit-appearance:none;width:20px;height:20px;border-radius:50%;
+  margin-top:-7px;background:var(--navy);border:2px solid var(--surface);
   box-shadow:0 0 0 1px var(--navy);cursor:pointer;
 }
 input[type="range"]:focus-visible::-webkit-slider-thumb{box-shadow:0 0 0 3px color-mix(in srgb,var(--navy) 35%,transparent)}
@@ -524,9 +530,12 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
   background:var(--surface);border-top:1px solid var(--line);
   box-shadow:0 -12px 32px -24px rgba(38,32,20,.7);
   border-radius:16px 16px 0 0;
+  max-height:30dvh;overflow:hidden;
 }
 .latih-papan:not([hidden]){display:flex}
 .papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.papan-head-akses{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.papan-head-akses .btn{height:36px;min-width:44px;padding:0 8px;font-family:var(--sans);font-size:.76rem}
 .papan-head b{font-family:var(--sans);font-size:.78rem;color:var(--muted)}
 .papan-kerap{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:8px;border-bottom:1px solid var(--line-2)}
 .papan-scroll{
@@ -552,7 +561,7 @@ span.j{font-family:var(--jawi);font-size:1.15rem;direction:rtl;unicode-bidi:isol
 @media (pointer:coarse){
   .latih-actions .btn{height:44px}
   .latih-papan .btn{height:44px}
-  .papan-scroll{max-height:22vh}
+  .papan-scroll{max-height:8dvh}
   #latihJawab{font-size:24px}
 }
 .kad-tech{margin-top:14px;font-size:.75rem;color:var(--muted)}
@@ -615,9 +624,9 @@ details.panel > summary:active{background:var(--surface-2)}
   .icon-btn{width:44px;height:44px}
   .chip{height:38px;padding:0 14px}
   .badge-semak{height:32px}
-  input[type="range"]{height:5px;box-sizing:content-box;padding:20px 0;background-clip:content-box}
-  input[type="range"]::-webkit-slider-thumb{width:22px;height:22px}
-  input[type="range"]::-moz-range-thumb{width:20px;height:20px}
+  input[type="range"]{height:44px}
+  input[type="range"]::-webkit-slider-thumb{width:22px;height:22px;margin-top:-8px}
+  input[type="range"]::-moz-range-thumb{width:22px;height:22px}
 }
 @media (prefers-reduced-motion: reduce){
   *{transition-duration:.01ms !important;animation-duration:.01ms !important}
@@ -2866,7 +2875,7 @@ $("btnTheme").addEventListener("click", function () {
 });
 
 document.querySelectorAll(".nav-btn").forEach(function (b) {
-  b.addEventListener("click", function () { show(b.getAttribute("data-tab"), true); });
+  b.addEventListener("click", function (e) { show(b.getAttribute("data-tab"), e.detail === 0); });
 });
 
 function syncThemeIcon() {
@@ -3001,6 +3010,13 @@ function mulakanLatihan() {
   PRACTICE.correct = 0;
   $("latihMaklum").textContent = "";
   paparSoalan();
+  if (window.matchMedia && window.matchMedia("(pointer: coarse)").matches) bukaPapan();
+}
+
+function bukaPapan() {
+  $("latihPapan").hidden = false;
+  $("latihTogal").textContent = "Sembunyikan papan kekunci";
+  setKeyboardOpen();
 }
 
 function semakJawapan() {
@@ -3095,7 +3111,13 @@ function isiPapan(id) {
   var semua = JAWI_KEYS.map(function (ch) { return papanKey(ch); }).join("");
   $(id).innerHTML =
     '<div class="papan-head"><b>Kekunci Jawi</b>' +
-    '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button></div>' +
+    (id === "latihPapan"
+      ? '<div class="papan-head-akses">' +
+        '<button class="btn btn-primary" type="button" data-semak>Semak</button>' +
+        '<button class="btn" type="button" data-langkau>Langkau</button>' +
+        '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button></div>'
+      : '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button>') +
+    '</div>' +
     '<div class="papan-kerap" aria-label="Kekunci kerap">' + kerap + '</div>' +
     '<div class="papan-scroll" aria-label="Semua kekunci">' + semua + '</div>' +
     '<div class="papan-pinned">' + papanKey(" ") +
@@ -3121,8 +3143,8 @@ function setKeyboardOpen() {
 function binaPapan() {
   isiPapan("latihPapan");
   var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
-  $("latihPapan").hidden = !coarse;
-  $("latihTogal").textContent = coarse ? "Sembunyikan papan kekunci" : "Papan kekunci Jawi";
+  $("latihPapan").hidden = true;
+  $("latihTogal").textContent = "Papan kekunci Jawi";
   isiPapan("songsangPapan");
   $("songsangPapanBuka").open = coarse;
   setKeyboardOpen();
@@ -3154,6 +3176,9 @@ function klikPapan(e, inputId, tutup) {
   var b = e.target.closest("button");
   if (!b) return;
   if (b.hasAttribute("data-tutup")) { tutup(); return; }
+  if (b.hasAttribute("data-semak")) { semakJawapan(); return; }
+  if (b.hasAttribute("data-langkau")) { langkauSoalan(); return; }
+  if (b.hasAttribute("data-mula")) { mulakanLatihan(); return; }
   if (b.hasAttribute("data-backspace")) tulisJawi(null, inputId);
   else if (b.hasAttribute("data-jawi")) {
     var ch = b.getAttribute("data-jawi");
