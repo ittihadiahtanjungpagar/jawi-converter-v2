@@ -18,6 +18,9 @@ colors:
   warn-soft: "#F8EBCB"
   ok: "#15803D"
   danger: "#B42318"
+  ink-light: "#FFFFFF"
+  surface-dark: "#0D1116"
+  accent-soft: "#B4D2F0"
 typography:
   display:
     fontFamily: "Iowan Old Style, Palatino Linotype, Book Antiqua, Palatino, Georgia, serif"
@@ -36,6 +39,14 @@ typography:
     fontFamily: "JawiEmbed, Scheherazade New, Sakkal Majalla, Traditional Arabic, Segoe UI, serif"
     fontSize: "2rem"
     lineHeight: 2.1
+  typeScale:
+    xs: "0.7rem"
+    sm: "0.75rem"
+    base: "0.8rem"
+    md: "0.85rem"
+    lg: "1rem"
+    xl: "1.15rem"
+    2xl: "1.5rem"
 rounded:
   sm: "10px"
   md: "12px"
