@@ -147,7 +147,8 @@ Status semasa:
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
-| Rujukan rangkaian | 0 |\n| Saiz fail | 411,916 bait (~402 KB) |
+| Rujukan rangkaian | 0 |
+| Saiz fail | 411,916 bait (~402 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz (had 512 KB).
 
