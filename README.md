@@ -148,7 +148,7 @@ Status semasa:
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 411,916 bait (~402 KB) |
+| Saiz fail | 414,057 bait (~404 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz (had 512 KB).
 
@@ -198,6 +198,7 @@ Lighthouse: **Accessibility 100 · Best Practices 100 · SEO 100**, tiada failur
 13. `v1.0.7`: Navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam Jawi > Rumi, dan semakan kekunci terhadap abjad DBP. Node 1442/1442, UI 42/42, ujian telefon lulus.
 14. `v1.0.8`: Papan kekunci bottom sheet, `Salin` melekat, undo padam, draft recovery, kekunci terakhir, dan notis salin. Node 1442/1442, UI 46/46.
 15. Had saiz CI dinaikkan daripada 300 KB kepada 512 KB selepas wordmark Jawi ditanam sebagai data URI. Deliverable kekal satu fail luar talian.
+16. `v1.0.9`: pembetulan latihan telefon, token reka bentuk disatukan, dan ujian sentuh tambahan. Node 1442/1442, UI 46/46, saiz 414,057 bait.
 
 ---
 
