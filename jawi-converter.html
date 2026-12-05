@@ -3277,11 +3277,14 @@ function paparSoalan(keepMaklum) {
     $("latihSemak").hidden = true;
     $("latihLangkau").hidden = true;
     $("latihMula").textContent = "Mula semula";
+    $("latihTogal").hidden = true;
+    setKeyboardOpen();
     bacaSoalan();
     return;
   }
   $("latihJawab").hidden = false;
   $("latihBaca").hidden = true;
+  $("latihTogal").hidden = false;
   $("latihSemak").hidden = false;
   $("latihLangkau").hidden = false;
   $("latihJawab").value = "";
@@ -3395,6 +3398,8 @@ function bacaSoalan() {
   $("latihSemak").hidden = true;
   $("latihLangkau").hidden = true;
   $("latihMula").textContent = "Mula semula";
+  $("latihTogal").hidden = true;
+  setKeyboardOpen();
   var w = BACA_WORDS[BACA.words[BACA.index]];
   $("bacaWord").textContent = w[0];
   $("bacaMaklum").textContent = "";
@@ -3450,6 +3455,7 @@ function bacaSelesai() {
   $("latihSemak").hidden = true;
   $("latihLangkau").hidden = true;
   $("latihMula").textContent = "Mula semula";
+  $("latihTogal").hidden = true;
   $("bacaWord").textContent = "";
   $("bacaOpts").innerHTML = "";
   $("bacaNext").hidden = true;
