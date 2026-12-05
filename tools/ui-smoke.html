@@ -396,7 +396,7 @@
 
     function startDeterministicPractice() {
       var orig = w.Math.random;
-      w.Math.random = function () { return 0; };
+      w.Math.random = function () { return 0.999999; };
       try { d.getElementById('latihMula').click(); }
       finally { w.Math.random = orig; }
     }

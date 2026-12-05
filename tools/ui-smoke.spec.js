@@ -42,6 +42,25 @@ test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   expect(hits).toEqual([]);
 });
 
+test('kawalan latihan: kategori, bilangan dan mod ejaan', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="latih"]').click();
+
+  await expect(page.locator('#latihKategori option')).toHaveCount(9);
+  await expect(page.locator('#latihBilangan option')).toHaveText(['5', '10', '20']);
+  await expect(page.locator('.btn-mode[data-mode="ejaan"]')).toBeVisible();
+
+  await page.locator('#latihBilangan').selectOption('5');
+  await page.locator('#latihKategori').selectOption('kvk');
+  await page.locator('.btn-mode[data-mode="baca"]').click();
+  await page.locator('#latihMula').click();
+
+  await expect(page.locator('#latihSoal')).toContainText('/ 5');
+  await page.locator('#bacaOpts .btn').first().click();
+  await expect(page.locator('#bacaMaklum')).toContainText('KVK');
+  await expect(page.locator('#bacaDengar')).toBeVisible();
+});
+
 test.describe('telefon', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
 
