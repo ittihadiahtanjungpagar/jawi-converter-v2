@@ -47,6 +47,9 @@ typography:
     lg: "1rem"
     xl: "1.15rem"
     2xl: "1.5rem"
+    jl: "1.3rem"
+    jw: "1.75rem"
+    mark: "2.5rem"
 rounded:
   sm: "10px"
   md: "12px"
@@ -182,6 +185,7 @@ Depth is soft and ambient. Surfaces are mostly defined by borders; shadows appea
 - **Workspace lift** (`0 24px 48px -34px rgba(38,32,20,.55)`):The main workspace only.
 - **Sticky action** (`0 14px 30px -24px rgba(38,32,20,.6)`):`Salin` bar and toast.
 - **Sheet edge** (`0 -12px 32px -24px rgba(38,32,20,.7)`):Jawi keyboard bottom sheet.
+- **Toast** (`0 14px 30px -12px rgba(0,0,0,.5)`):Undo toast above bottom nav.
 
 ### Named Rules
 

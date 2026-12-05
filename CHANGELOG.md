@@ -17,7 +17,7 @@ Tiada.
 - Fokus pada tajuk panel kini hanya berlaku untuk pengguna papan kekunci. Ketikan tetikus atau sentuh tidak lagi menyebabkan panel melompat kira-kira 36px dan menelan ketikan pertama.
 - Kawasan sentuh slider saiz dinaikkan kepada 24px, dan 44px pada peranti sentuh, tanpa mengubah rupa trek.
 - Ujian Playwright menambah semakan slider dan papan kekunci latihan pada telefon, termasuk tekanan `Semak` dalam papan kekunci.
-- Rekabiti sistem reabiti: tambah token saiz (`--type-xs` hingga `--type-2xl`) dan warna (`--ink-light`, `--surface-dark`, `--accent-soft`, `--backdrop`) kepada CSS, dan dokumentasikan dalam `DESIGN.md`. Runtuhkan kira-kira 30 nilai font-size literal ke token; gantikan radius `5px/7px/9px/11px/16px/20px` kepada `--radius-sm`/`--radius-lg`. Jumlah jumpaan detektor turun daripada 41 kepada 6 (semua saiz paparan Jawi yang disengaja atau ukuran input `px`).
+- Rekabiti sistem reabiti: tambah token saiz (`--type-xs` hingga `--type-2xl`, `--type-jl`, `--type-jw`, `--type-mark`) dan warna (`--ink-light`, `--surface-dark`, `--accent-soft`, `--backdrop`) kepada CSS, dan dokumentasikan dalam `DESIGN.md`. Runtuhkan semua nilai font-size literal ke token; gantikan radius `5px/7px/9px/11px/16px/20px` kepada `--radius-sm`/`--radius-lg`. Jumlah jumpaan detektor turun daripada 41 kepada 0.
 - `.workspace` tambah `padding:12px` supaya teks tidak menempel tepi bekas (detektor `cramped-padding` dipadam).
 - Dialog `.sheet` guna `var(--shadow-2)` dan `border-radius:var(--radius-lg)` bukannya bayang 70px + radius 20px literal; backdrop guna `var(--backdrop)`. Menyusun samada tepi atau ketinggian, bukan keduanya pada setiap permukaan melayang.
 
