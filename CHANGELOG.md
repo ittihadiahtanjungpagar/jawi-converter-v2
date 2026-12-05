@@ -7,6 +7,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 ### Added
 
 - Mod `Baca` dalam panel Latihan: baca ayat Jawi yang dipaparkan besar, pilih ejaan Rumi betul daripada 4 pilihan, maklum balas dengan sebab (dari data eja PEJYD), skor 10 soalan. Tukar antara mod `Tulis` (tulis jawapan) dan `Baca` (pilihan ganda) tanpa keluar panel. Tiada pautan luaran; fail kekal satu fail luar talian.
+- Tambah lebih 200 contoh soalan bagi kedua-dua mod latihan: `Tulis` (TESTS: 497 entri) dan `Baca` (BACA_WORDS: 269 entri), dijana melalui enjin convertWord supaya ejaan PEJYD betul.
 
 ## [1.0.9] - 2026-12-05
 
