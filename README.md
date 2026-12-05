@@ -1,6 +1,6 @@
 # Kamus Jawi v2
 
-Kemas kini: 5 Disember 2026. Versi pakej `1.0.9`, dengan beberapa perubahan belum dikeluarkan di bawah `Unreleased` dalam `CHANGELOG.md`.
+Kemas kini: 5 Disember 2026. Versi pakej dan penerbitan semasa: `1.1.0`. Rekod perubahan penuh ada dalam `CHANGELOG.md`.
 
 ## 1. Apa projek ini
 

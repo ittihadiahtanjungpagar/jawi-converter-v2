@@ -414,3 +414,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 22. `v1.0.7`: navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam panel songsang, semakan abjad DBP. Node 1442/1442, UI 42/42.
 23. `v1.0.8`: wordmark Jawi, papan kekunci bottom sheet, Salin melekat, undo padam, draft dan kekunci terakhir. Node 1442/1442, UI 46/46, saiz 411,916 bait. Had saiz CI dinaikkan ke 512 KB.
 24. `v1.0.9`: latihan telefon tidak lagi terhalang keyboard, token reka bentuk disatukan, ujian sentuh ditambah. Node 1442/1442, UI 46/46, saiz 414,057 bait.
+25. `v1.1.0`: mod `Baca` dalam latihan, lebih 200 soalan bagi setiap mod, nota PEJYD dalam tab Nota, istilah Malaysia sahaja dalam data dan kod, README ditulis semula. Node 1442/1442, halaman 709/709, UI Playwright 4/4, rangka UI 46/46, saiz 438,219 bait.

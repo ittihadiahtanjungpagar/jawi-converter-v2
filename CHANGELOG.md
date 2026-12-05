@@ -4,10 +4,12 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.1.0] - 2026-12-05
+
 ### Added
 
-- Mod `Baca` dalam panel Latihan: baca ayat Jawi yang dipaparkan besar, pilih ejaan Rumi betul daripada 4 pilihan, maklum balas dengan sebab (dari data eja PEJYD), skor 10 soalan. Tukar antara mod `Tulis` (tulis jawapan) dan `Baca` (pilihan ganda) tanpa keluar panel. Tiada pautan luaran; fail kekal satu fail luar talian.
-- Tambah lebih 200 contoh soalan bagi kedua-dua mod latihan: `Tulis` (TESTS: 497 entri) dan `Baca` (BACA_WORDS: 269 entri), dijana melalui enjin convertWord supaya ejaan PEJYD betul.
+- Mod `Baca` dalam panel Latihan: baca perkataan Jawi yang dipaparkan besar, pilih ejaan Rumi betul daripada 4 pilihan, maklum balas dengan sebab daripada data ejaan PEJYD, skor 10 soalan. Tukar antara mod `Tulis` (tulis jawapan) dan `Baca` (pilihan ganda) tanpa keluar panel. Tiada pautan luaran; fail kekal satu fail luar talian.
+- Tambah lebih 200 contoh soalan bagi kedua-dua mod latihan: `Tulis` (`TESTS`: 691 entri) dan `Baca` (`BACA_WORDS`: 266 entri), dijana melalui enjin `convertWord` supaya ejaan PEJYD betul.
 - Reka bentuk mod `Baca`: butang `Papan kekunci Jawi` (`latihTogal`) disembunyikan dan papan kekunci ditutup semasa mod Baca (pilihan ganda, tidak perlu penulisan); muncul semula apabila balik ke mod `Tulis`.
 - Nota pembelajaran Jawi dalam tab `Nota`: asas membaca (arah kanan ke kiri, vokal, tiga kelompok sambungan huruf), lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja/membaca untuk pemula. Nota enjin sedia ada dikekalkan sebagai `Had enjin dan sumber`.
 
