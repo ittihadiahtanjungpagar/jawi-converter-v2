@@ -133,4 +133,40 @@ test.describe('telefon', () => {
     await page.locator('#latihPapan [data-semak]').click();
     await expect(page.locator('#latihMaklum')).toContainText('Salah');
   });
+
+  test('papan kekunci Jawi mobile boleh di-scroll dan butang bawah nampak', async ({ page }) => {
+    await page.goto('/jawi-converter.html');
+    await page.locator('[data-tab="jawiRumi"]').first().click();
+    await page.locator('#jawiRumiPapanBuka').evaluate(el => { el.open = true; });
+
+    const papan = page.locator('#jawiRumiPapan');
+    await expect(papan.locator('[data-jawi]')).not.toHaveCount(0);
+
+    const info = await papan.evaluate(el => {
+      const scroll = el.querySelector('.papan-scroll');
+      const pinned = el.querySelector('.papan-pinned');
+      return {
+        count: el.querySelectorAll('[data-jawi]').length,
+        scrollClient: scroll.clientHeight,
+        scrollHeight: scroll.scrollHeight,
+        overflowY: getComputedStyle(scroll).overflowY,
+        scrollTop: scroll.scrollTop,
+        pinnedBottom: pinned.getBoundingClientRect().bottom,
+        papanBottom: el.getBoundingClientRect().bottom,
+        lastKey: el.querySelectorAll('[data-jawi]')[el.querySelectorAll('[data-jawi]').length - 1].textContent
+      };
+    });
+
+    expect(info.count).toBeGreaterThan(40);
+    expect(info.overflowY).toBe('auto');
+    expect(info.scrollClient).toBeGreaterThanOrEqual(40);
+    expect(info.scrollHeight).toBeGreaterThan(info.scrollClient);
+    expect(info.pinnedBottom).toBeLessThanOrEqual(info.papanBottom + 1);
+
+    const canScroll = await papan.locator('.papan-scroll').evaluate(el => {
+      el.scrollTop = el.scrollHeight;
+      return el.scrollTop > 0;
+    });
+    expect(canScroll).toBe(true);
+  });
 });

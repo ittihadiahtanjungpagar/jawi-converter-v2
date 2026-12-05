@@ -4,6 +4,10 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Fixed
+
+- Papan kekunci Jawi pada mobile: `.papan-scroll` mempunyai `min-height:120px`, `flex:1 1 auto`, `max-height:none`, `overflow-y:auto`; `.latih-papan` `max-height:min(70dvh, 520px)`, `.papan-pinned` tidak kena potong. Bukan lagi `max-height:30dvh` + `8dvh`. Ujian Playwright telefon mengesahkan boleh scroll dan butang bawah nampak.
+
 ## [1.2.0] - 2026-12-06
 
 ### Added

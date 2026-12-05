@@ -561,7 +561,7 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
   background:var(--surface);border-top:1px solid var(--line);
   box-shadow:0 -12px 32px -24px rgba(38,32,20,.7);
   border-radius:var(--radius-lg) var(--radius-lg) 0 0;
-  max-height:30dvh;overflow:hidden;
+  max-height:min(70dvh, 520px);overflow:hidden;
 }
 .latih-papan:not([hidden]){display:flex}
 .papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
@@ -571,11 +571,12 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 .papan-kerap{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:8px;border-bottom:1px solid var(--line-2)}
 .papan-scroll{
   display:flex;flex-wrap:wrap;align-content:flex-start;
-  max-height:26vh;overflow-y:auto;overscroll-behavior:contain;
+  min-height:120px;flex:1 1 auto;max-height:none;overflow-y:auto;overscroll-behavior:contain;
   gap:6px;margin:6px 0;
 }
 .papan-pinned{
   display:flex;gap:6px;padding-top:8px;border-top:1px solid var(--line-2);
+  flex:0 0 auto;
 }
 .papan-pinned .btn{flex:1;min-width:0}
 .papan-key{
@@ -592,7 +593,7 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 @media (pointer:coarse){
   .latih-actions .btn{height:44px}
   .latih-papan .btn{height:44px}
-  .papan-scroll{max-height:8dvh}
+  .papan-scroll{max-height:none;min-height:120px}
   #latihJawab{font-size:var(--type-2xl)}
 }
 .kad-tech{margin-top:14px;font-size:var(--type-sm);color:var(--muted)}
