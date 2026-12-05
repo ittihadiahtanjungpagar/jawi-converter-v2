@@ -108,31 +108,31 @@ Copy to `tools\checkpoints\10-fasa2.html`; ledger Task 2 complete.
 ### Task 3: Jawi→Rumi lookup
 
 **Files:**
-- Modify: `jawiconverterv2\jawi-converter.html` — `#songsang` panel, `REVERSE`, `tukarSongsang(text)`.
+- Modify: `jawiconverterv2\jawi-converter.html` — `#jawiRumi` panel, `REVERSE`, `tukarJawiKeRumi(text)`.
 - Modify: `tools\ui-smoke.html` — three new checks.
 
 **Interfaces:**
 - Consumes: `TESTS`, `EXCEPTIONS`, `normalizeJawi()`.
-- Produces: `REVERSE: Record<string, string[]>`; `tukarSongsang(text: string): { teks: string, anggaran: boolean }`.
+- Produces: `REVERSE: Record<string, string[]>`; `tukarJawiKeRumi(text: string): { teks: string, anggaran: boolean }`.
 
 - [ ] **Step 1: Add failing smoke checks**
-  - `songsang padanan tepat`: set `#songsangIn` to `سلامت`, click `#songsangButang`, assert `#songsangOut` contains `selamat` and not `anggaran`.
+  - `songsang padanan tepat`: set `#jawiRumiMasukan` to `سلامت`, click `#jawiRumiButang`, assert `#jawiRumiKeluaran` contains `selamat` and not `anggaran`.
   - `songsang frasa`: input `بسم الله`, assert output contains `bismillah`.
   - `songsang anggaran`: input `سنة`, assert output contains `sunnah`, label `anggaran` present, and `sunat` listed as alternative.
 
 - [ ] **Step 2: Run smoke test to verify RED**
-Expected: three FAIL because `#songsang` panel does not exist.
+Expected: three FAIL because `#jawiRumi` panel does not exist.
 
 - [ ] **Step 3: Build reverse map**
 
 For each `[rumi, jawi]` in `TESTS` and each `EXCEPTIONS` key, push `rumi` into `REVERSE[normalizeJawi(jawi)]` if not duplicate. Preserve insertion order.
 
-- [ ] **Step 4: Implement `tukarSongsang(text)`**
+- [ ] **Step 4: Implement `tukarJawiKeRumi(text)`**
 
 Try longest phrase match (up to four tokens) against `REVERSE` keys first. For each remaining token: exact lookup; then strip known Jawi suffixes `ڽ`, `ن`, `اکن` or prefixes `بر`, `د`, `ڤم`, `من` and retry with `anggaran = true`; unresolved tokens become `?`. Map punctuation `، ؛ ؟` back to `, ; ?`. Primary Rumi = first entry in the list; alternatives shown in a nested `<details>`. Return `{ teks, anggaran }`.
 
 - [ ] **Step 5: Wire UI and run suites**
-Render output to `#songsangOut`; add label when `anggaran`. Run smoke (all checks pass), Node `720/720`, page `709/709`, 0 console errors, 360px no overflow.
+Render output to `#jawiRumiKeluaran`; add label when `anggaran`. Run smoke (all checks pass), Node `720/720`, page `709/709`, 0 console errors, 360px no overflow.
 
 - [ ] **Step 6: Checkpoint**
 Copy to `tools\checkpoints\10-fasa2.html`; ledger Task 3 complete.

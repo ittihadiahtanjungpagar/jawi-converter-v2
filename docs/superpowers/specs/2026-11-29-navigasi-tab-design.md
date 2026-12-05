@@ -51,7 +51,7 @@ Pilihan: **B**, atas permintaan pengguna. A dan C ditolak kerana B memberi akses
 - Panel:
   - **Tukar** — `<section class="workspace">` (dua pane, `swap` disorok ≤880px), jadual/senarai hasil, dan status "perlu semak". Suis dibuang; enjin guna tetapan rujukan.
   - **Latihan** — kandungan `#latih` sekarang dipindah ke panel (ID dalaman `latihSoal`, `latihJawab`, `latihPapan`, `latihSkor`, butang kekal).
-  - **Songsang** — kandungan `#songsang` sekarang (ID `songsangIn`, `songsangOut`, `songsangButang` kekal).
+  - **Songsang** — kandungan `#jawiRumi` sekarang (ID `songsangIn`, `songsangOut`, `songsangButang` kekal).
   - **Nota** — `#nota`, `#dbg` (Analisis perkataan) dan `#tests` (Tentang enjin + Jalankan ujian) sebagai `<details>` dalam satu panel.
 - Footer `.colophon` dipindah ke dalam panel Nota; garis versi/enjin kekal di situ.
 

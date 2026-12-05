@@ -461,29 +461,29 @@
 
     /* ── Jawi → Rumi ────────────────────────────────────────────────── */
 
-    function songsang(value) {
-      var box = d.getElementById('songsangIn');
+    function jawiRumiKeRumi(value) {
+      var box = d.getElementById('jawiRumiMasukan');
       box.value = value;
       box.dispatchEvent(new w.Event('input', { bubbles: true }));
-      d.getElementById('songsangButang').click();
-      return d.getElementById('songsangOut').textContent;
+      d.getElementById('jawiRumiButang').click();
+      return d.getElementById('jawiRumiKeluaran').textContent;
     }
 
-    check('songsang padanan tepat', function () {
-      var out = songsang('سلامت');
+    check('jawiRumi padanan tepat', function () {
+      var out = jawiRumiKeRumi('سلامت');
       assert(out.indexOf('selamat') >= 0, 'output = ' + out);
       assert(out.indexOf('anggaran') < 0, 'output = ' + out);
       return out;
     });
 
-    check('songsang frasa', function () {
-      var out = songsang('بسم الله');
+    check('jawiRumi frasa', function () {
+      var out = jawiRumiKeRumi('بسم الله');
       assert(out.indexOf('bismillah') >= 0, 'output = ' + out);
       return out;
     });
 
-    check('songsang anggaran', function () {
-      var out = songsang('سنة');
+    check('jawiRumi anggaran', function () {
+      var out = jawiRumiKeRumi('سنة');
       assert(out.indexOf('sunnah') >= 0, 'output = ' + out);
       assert(out.indexOf('anggaran') >= 0, 'label tiada');
       assert(out.indexOf('sunat') >= 0, 'alternatif tiada');
@@ -580,8 +580,8 @@
       return ch + ' → recent';
     });
 
-    check('songsang tanda baca frasa', function () {
-      var out = songsang('بسم الله،');
+    check('jawiRumi tanda baca frasa', function () {
+      var out = jawiRumiKeRumi('بسم الله،');
       assert(out.indexOf('bismillah,') >= 0, 'output = ' + out);
       return out;
     });

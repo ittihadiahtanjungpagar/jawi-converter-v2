@@ -300,25 +300,25 @@ console.log((markExists ? 'PASS' : 'FAIL') + '  penanda: ada dalam mod bertanda'
 
 const normMatch = fullJs.match(/function normalizeJawi\(s\) \{[\s\S]*?\n\}/);
 const revStart = fullJs.indexOf('/* ── Jawi → Rumi');
-const revEnd = fullJs.indexOf('$("songsangButang")', revStart);
+const revEnd = fullJs.indexOf('$("jawiRumiButang")', revStart);
 if (!normMatch || revStart < 0 || revEnd < revStart) {
-  throw new Error('blok songsang tidak dijumpai');
+  throw new Error('blok JawiRumi tidak dijumpai');
 }
 const reverseMod = new Function('TESTS', 'EXCEPTIONS',
   normMatch[0] + '\n' + fullJs.slice(revStart, revEnd) +
-  '\nreturn { tukarSongsang, REVERSE, normalizeJawi };')(TESTS, EXCEPTIONS);
+  '\nreturn { tukarJawiKeRumi, REVERSE, normalizeJawi };')(TESTS, EXCEPTIONS);
 
 let revPass = 0;
 const revFail = [];
 for (const [rumi, jawi] of TESTS) {
-  const r = reverseMod.tukarSongsang(jawi);
+  const r = reverseMod.tukarJawiKeRumi(jawi);
   const k = reverseMod.normalizeJawi(jawi);
   const senarai = reverseMod.REVERSE[k] || [rumi];
   const ok = r.teks === senarai[0] || r.alternatif.indexOf(rumi) >= 0;
   if (ok) revPass++;
   else revFail.push(rumi + ' / ' + jawi + ' -> ' + r.teks + ' [' + senarai.join('|') + ']');
 }
-console.log('Songsang: ' + revPass + '/' + TESTS.length);
+console.log('JawiRumi: ' + revPass + '/' + TESTS.length);
 if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
 
 const SPECIAL = [

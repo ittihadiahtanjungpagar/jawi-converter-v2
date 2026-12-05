@@ -521,17 +521,17 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 .latih-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:var(--type-base);color:var(--muted)}
 .latih-top b{color:var(--navy);font-variant-numeric:tabular-nums}
 .latih-soal{font-family:var(--serif);font-size:var(--type-2xl);margin:12px 0 8px;overflow-wrap:anywhere}
-#latihJawab, #songsangIn{
+#latihJawab, #jawiRumiMasukan{
   width:100%;min-height:84px;padding:12px 14px;border-radius:12px;
   border:1px solid var(--line);background:var(--surface-2);color:var(--ink);
   font-family:var(--jawi);font-size:var(--type-2xl);line-height:1.6;
   direction:rtl;text-align:right;resize:vertical;
 }
-#latihJawab::placeholder, #songsangIn::placeholder{font-family:var(--sans);font-size:var(--type-md);color:var(--muted);text-align:right}
-.songsang-out{margin-top:12px;min-height:1.4em}
-.songsang-teks{font-size:var(--type-lg);color:var(--ink);margin:0 0 4px;overflow-wrap:anywhere}
-.songsang-label{display:inline-block;font-size:var(--type-sm);font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:2px 9px;margin:0 0 6px}
-.songsang-alt{margin-top:8px;font-size:var(--type-base);color:var(--muted)}
+#latihJawab::placeholder, #jawiRumiMasukan::placeholder{font-family:var(--sans);font-size:var(--type-md);color:var(--muted);text-align:right}
+.jawi-rumi-keluaran{margin-top:12px;min-height:1.4em}
+.jawi-rumi-teks{font-size:var(--type-lg);color:var(--ink);margin:0 0 4px;overflow-wrap:anywhere}
+.jawi-rumi-label{display:inline-block;font-size:var(--type-sm);font-weight:600;color:var(--warn);background:var(--warn-soft);border-radius:999px;padding:2px 9px;margin:0 0 6px}
+.jawi-rumi-alt{margin-top:8px;font-size:var(--type-base);color:var(--muted)}
 #salinManualTeks{
   width:100%;min-height:140px;padding:12px 14px;border-radius:12px;
   border:1px solid var(--line);background:var(--surface-2);color:var(--ink);
@@ -729,7 +729,7 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
   <nav id="navBawah" class="bottom" aria-label="Navigasi bawah">
     <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Rumi &gt; Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
     <button type="button" class="nav-btn" data-tab="latih">Latihan Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-4 10 4-10 4L2 9z"/><path d="M6 11v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/><path d="M22 9v6"/></svg></button>
-    <button type="button" class="nav-btn" data-tab="songsang">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="nav-btn" data-tab="jawiRumi">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
     <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
   </nav>
 
@@ -852,27 +852,27 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
       </div>
     </section>
 
-    <!-- Panel Songsang -->
-    <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
+    <!-- Panel Jawi Rumi -->
+    <section class="tab-panel" data-panel="jawiRumi" aria-label="Jawi → Rumi" hidden id="panel-jawiRumi">
       <h2 class="sr" tabindex="-1">Jawi &gt; Rumi</h2>
       <div class="stack" id="jawiRumi">
         <div class="body">
-          <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
+          <textarea id="jawiRumiMasukan" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
             placeholder="Taip Jawi di sini…"></textarea>
-          <details class="panel" id="songsangPapanBuka">
+          <details class="panel" id="jawiRumiPapanBuka">
             <summary>
               <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
               Papan kekunci Jawi
               <span class="hint">untuk telefon tanpa papan kekunci Jawi</span>
             </summary>
             <div class="body">
-              <div id="songsangPapan" class="latih-papan"></div>
+              <div id="jawiRumiPapan" class="latih-papan"></div>
             </div>
           </details>
           <div class="latih-actions" style="margin-top:10px">
-            <button class="btn btn-primary" id="songsangButang" type="button">Tukar</button>
+            <button class="btn btn-primary" id="jawiRumiButang" type="button">Tukar</button>
           </div>
-          <div id="songsangOut" class="songsang-out" role="status" aria-live="polite"></div>
+          <div id="jawiRumiKeluaran" class="jawi-rumi-keluaran" role="status" aria-live="polite"></div>
         </div>
       </div>
     </section>
@@ -1042,7 +1042,7 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
   <nav id="navRail" class="rail" aria-label="Navigasi tepi">
     <button type="button" class="nav-btn" data-tab="tukar" aria-current="page">Rumi &gt; Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h16M14 6l6 6-6 6"/></svg></button>
     <button type="button" class="nav-btn" data-tab="latih">Latihan Jawi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-4 10 4-10 4L2 9z"/><path d="M6 11v5c0 1.66 2.69 3 6 3s6-1.34 6-3v-5"/><path d="M22 9v6"/></svg></button>
-    <button type="button" class="nav-btn" data-tab="songsang">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
+    <button type="button" class="nav-btn" data-tab="jawiRumi">Jawi &gt; Rumi <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12H4M10 6l-6 6 6 6"/></svg></button>
     <button type="button" class="nav-btn" data-tab="nota">Nota <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"></path></svg></button>
   </nav>
 
@@ -3948,7 +3948,7 @@ function simpanRecent(ch) {
   if (ch === " " || JAWI_KEYS.indexOf(ch) < 0) return;
   JAWI_RECENT = [ch].concat(JAWI_RECENT.filter(function (x) { return x !== ch; })).slice(0, 8);
   try { localStorage.setItem("jawi-recent", JSON.stringify(JAWI_RECENT)); } catch (e) {}
-  ["latihPapan", "songsangPapan"].forEach(function (id) {
+  ["latihPapan", "jawiRumiPapan"].forEach(function (id) {
     var row = $(id).querySelector(".papan-kerap");
     if (row) row.innerHTML = kerapKeys().map(function (k) { return papanKey(k); }).join("");
   });
@@ -3956,8 +3956,8 @@ function simpanRecent(ch) {
 
 function setKeyboardOpen() {
   var latih = !$("latihPapan").hidden && !$("panel-latih").hidden;
-  var songsang = $("songsangPapanBuka").open && !$("panel-songsang").hidden;
-  document.body.classList.toggle("keyboard-open", latih || songsang);
+  var jawiRumi = $("jawiRumiPapanBuka").open && !$("panel-jawiRumi").hidden;
+  document.body.classList.toggle("keyboard-open", latih || jawiRumi);
 }
 
 function binaPapan() {
@@ -3965,8 +3965,8 @@ function binaPapan() {
   var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
   $("latihPapan").hidden = true;
   $("latihTogal").textContent = "Papan kekunci Jawi";
-  isiPapan("songsangPapan");
-  $("songsangPapanBuka").open = coarse;
+  isiPapan("jawiRumiPapan");
+  $("jawiRumiPapanBuka").open = coarse;
   setKeyboardOpen();
 }
 
@@ -4051,13 +4051,13 @@ $("latihTogal").addEventListener("click", function () {
 });
 binaPapan();
 
-$("songsangPapan").addEventListener("click", function (e) {
-  klikPapan(e, "songsangIn", function () {
-    $("songsangPapanBuka").open = false;
+$("jawiRumiPapan").addEventListener("click", function (e) {
+  klikPapan(e, "jawiRumiMasukan", function () {
+    $("jawiRumiPapanBuka").open = false;
     setKeyboardOpen();
   });
 });
-$("songsangPapanBuka").addEventListener("toggle", setKeyboardOpen);
+$("jawiRumiPapanBuka").addEventListener("toggle", setKeyboardOpen);
 
 /* ── Jawi → Rumi ───────────────────────────────────────────────────── */
 
@@ -4103,7 +4103,7 @@ function cariTerbalik(token) {
   return { rumi: list[0] + pun, alternatif: list.slice(1), anggaran: anggaran };
 }
 
-function tukarSongsang(text) {
+function tukarJawiKeRumi(text) {
   var tokens = String(text).trim().split(/\s+/).filter(Boolean);
   var hasil = [];
   var alternatif = [];
@@ -4137,19 +4137,19 @@ function tukarSongsang(text) {
   return { teks: hasil.join(" "), anggaran: anggaran, alternatif: alternatif };
 }
 
-function paparSongsang() {
-  var r = tukarSongsang($("songsangIn").value);
-  var html = '<p class="songsang-teks">' + esc(r.teks || "—") + "</p>";
-  if (r.anggaran) html += '<p class="songsang-label">anggaran</p>';
+function paparJawiRumi() {
+  var r = tukarJawiKeRumi($("jawiRumiMasukan").value);
+  var html = '<p class="jawi-rumi-teks">' + esc(r.teks || "—") + "</p>";
+  if (r.anggaran) html += '<p class="jawi-rumi-label">anggaran</p>';
   if (r.alternatif.length) {
-    html += '<details class="songsang-alt"><summary>Alternatif</summary><p>' +
+    html += '<details class="jawi-rumi-alt"><summary>Alternatif</summary><p>' +
       esc(r.alternatif.join(" · ")) + "</p></details>";
   }
-  $("songsangOut").innerHTML = html;
+  $("jawiRumiKeluaran").innerHTML = html;
 }
 
-$("songsangButang").addEventListener("click", paparSongsang);
-$("songsangIn").addEventListener("input", paparSongsang);
+$("jawiRumiButang").addEventListener("click", paparJawiRumi);
+$("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
 
 syncThemeIcon();
 runTests();

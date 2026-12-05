@@ -21,7 +21,7 @@
 
 ## Review Focus
 
-- Hidden panels: `#btnRunTests`, `#latihSemak`, `#songsangButang` still work while their panel is `hidden` — Task 4 adds a check that runs tests from hidden Nota panel and a check that practice works from hidden Latihan panel.
+- Hidden panels: `#btnRunTests`, `#latihSemak`, `#jawiRumiButang` still work while their panel is `hidden` — Task 4 adds a check that runs tests from hidden Nota panel and a check that practice works from hidden Latihan panel.
 - Stale `localStorage["jawi-opts"]` from older builds must not change output — Task 4 adds a check that sets the key to all-false before reload and expects `bapa` → `باڤ`.
 - Bottom bar overlap on iPhone: content must not sit under the bar — Task 5 verifies at 360px in Chrome that `document.elementFromPoint` at the last visible text is not a nav button and scrolling reaches the end.
 - Keyboard focus after tab change: focus goes to the panel heading, never to `#latihJawab` — Task 4 keeps and adapts the existing no-auto-focus check.
@@ -44,7 +44,7 @@ Replace the current `<main>` opening/contents boundary so `<main>` contains exac
 
 - [ ] **Step 2: Move secondary panels**
 
-Replace `<details class="panel" id="latih">` with `<div class="panel" id="latih">` containing its current `.latih-body` markup verbatim. Replace `<details class="panel" id="songsang">` with `<div class="panel" id="songsang">` containing its current `.body` markup verbatim. Keep `<details class="panel" id="dbg">`, `<details class="panel" id="tests">`, `<details class="panel" id="nota">` and `<p class="engine-line">` as `<details>`/paragraph inside `panel-nota`. Put them in order: `dbg`, `tests`, `nota`, `engine-line`. Remove the old `<footer class="colophon">` wrapper.
+Replace `<details class="panel" id="latih">` with `<div class="panel" id="latih">` containing its current `.latih-body` markup verbatim. Replace `<details class="panel" id="jawiRumi">` with `<div class="panel" id="jawiRumi">` containing its current `.body` markup verbatim. Keep `<details class="panel" id="dbg">`, `<details class="panel" id="tests">`, `<details class="panel" id="nota">` and `<p class="engine-line">` as `<details>`/paragraph inside `panel-nota`. Put them in order: `dbg`, `tests`, `nota`, `engine-line`. Remove the old `<footer class="colophon">` wrapper.
 
 - [ ] **Step 3: Add navigation markup**
 

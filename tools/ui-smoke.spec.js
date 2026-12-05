@@ -29,22 +29,22 @@ test('kawasan sentuh slider saiz mencukupi', async ({ page }) => {
 
 test('Jawi → Rumi: id #jawiRumi dan keluaran langsung', async ({ page }) => {
   await page.goto('/jawi-converter.html');
-  await page.locator('#navRail [data-tab="songsang"]').click();
+  await page.locator('#navRail [data-tab="jawiRumi"]').click();
   await expect(page.locator('#jawiRumi')).toBeVisible();
   await expect(page.locator('#songsang')).toHaveCount(0);
 
-  const inp = page.locator('#songsangIn');
+  const inp = page.locator('#jawiRumiMasukan');
   await inp.fill('سلامت');
-  await expect(page.locator('#songsangOut')).toContainText('selamat');
+  await expect(page.locator('#jawiRumiKeluaran')).toContainText('selamat');
 
-  await page.locator('#songsangButang').click();
-  await expect(page.locator('#songsangOut')).toContainText('selamat');
+  await page.locator('#jawiRumiButang').click();
+  await expect(page.locator('#jawiRumiKeluaran')).toContainText('selamat');
 });
 
 test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   let text = '';
-  for (const tab of ['tukar', 'latih', 'songsang', 'nota']) {
+  for (const tab of ['tukar', 'latih', 'jawiRumi', 'nota']) {
     await page.locator(`#navRail [data-tab="${tab}"]`).click();
     if (tab === 'nota') {
       const summaries = page.locator('#panel-nota details summary');

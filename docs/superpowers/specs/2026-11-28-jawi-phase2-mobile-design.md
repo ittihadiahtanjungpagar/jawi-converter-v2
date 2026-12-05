@@ -67,7 +67,7 @@ Dua edisi perlu diselenggara; risiko jurang ciri. Kos: kerja dua kali, bukan kep
 
 ### 6.3 Jawi→Rumi
 
-- Panel `<details id="songsang">` dalam `<main>`.
+- Panel `<details id="jawiRumi">` dalam `<main>`.
 - Input Jawi, butang `Tukar`, output Rumi.
 - Bina `REVERSE` sekali semasa muat: untuk setiap pasangan dalam `TESTS` dan setiap kunci `EXCEPTIONS`, peta `normalize(jawi)` → senarai Rumi unik mengikut turutan kemasukan. Pasangan penuh diutamakan, jadi `ماکنن` → `makanan` dan `دبوک` → `dibuka`, bukan sekadar akar.
 - Untuk input dengan ruang, cuba padanan frasa paling panjang (maksimum 4 token) terhadap kunci `REVERSE` dahulu — ini menangani `بسم الله`, `عيد الفطري`, dll. Keputusan pembina: frasa yang sepadan tidak dipecahkan.
@@ -88,5 +88,5 @@ Dua edisi perlu diselenggara; risiko jurang ciri. Kos: kerja dua kali, bukan kep
 
 - Susun panel baharu supaya tidak menolak footer terlalu jauh di telefon; gunakan `<details>` tertutup secara lalai.
 - Namakan ID: `latih`, `latihSoal`, `latihJawab`, `latihPapan`, `latihSemak`, `latihLangkau`, `latihMula`, `latihSkor`, `songsang`, `songsangIn`, `songsangOut`, `songsangButang`.
-- Fungsi: `mulakanLatihan()`, `semakJawapan()`, `tulisJawi(ch)`, `tukarSongsang(text)`.
+- Fungsi: `mulakanLatihan()`, `semakJawapan()`, `tulisJawi(ch)`, `tukarJawiKeRumi(text)`.
 - Simpan kiraan `SEMAK_*` sedia ada; jangan guna semula nama `needsReview`.
