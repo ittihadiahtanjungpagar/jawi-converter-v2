@@ -549,8 +549,8 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 .btn-mode[aria-pressed="true"]{background:var(--navy);color:var(--surface);border-color:var(--navy)}
 .latih-controls{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:8px 0}
 .latih-controls label{display:flex;gap:4px;align-items:center;font-size:var(--type-sm);color:var(--ink-2)}
-.latih-controls select{min-height:36px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
-.latih-ringkasan{margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:10px;font-size:var(--type-sm)}
+.latih-controls select{min-height:36px;padding:6px 8px;border:1px solid var(--line);border-radius:var(--radius-sm);background:var(--surface);color:var(--ink)}
+.latih-ringkasan{margin-top:10px;padding:10px;border:1px solid var(--line);border-radius:var(--radius-sm);font-size:var(--type-sm)}
 .latih-ringkasan ul{margin:6px 0 0;padding-left:18px}
 .latih-papan{
   position:fixed;left:0;right:0;bottom:calc(76px + env(safe-area-inset-bottom, 0px));z-index:40;
@@ -3530,7 +3530,7 @@ function paparSoalan(keepMaklum) {
   }
   $("latihJawab").hidden = false;
   $("latihBaca").hidden = true;
-  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + LATIH_BILANGAN;
+  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + PRACTICE.order.length;
   $("latihTogal").hidden = false;
   $("latihSemak").hidden = false;
   $("latihLangkau").hidden = false;
@@ -3541,8 +3541,8 @@ function paparSoalan(keepMaklum) {
     return;
   }
   var rumi = TESTS[PRACTICE.order[PRACTICE.index]][0];
-  $("latihSoal").textContent = "Soalan " + (PRACTICE.index + 1) + " / " + LATIH_BILANGAN + " · " + rumi;
-  $("latihSkor").textContent = PRACTICE.correct + " / " + LATIH_BILANGAN;
+  $("latihSoal").textContent = "Soalan " + (PRACTICE.index + 1) + " / " + PRACTICE.order.length + " · " + rumi;
+  $("latihSkor").textContent = PRACTICE.correct + " / " + PRACTICE.order.length;
   $("latihPetunjuk").hidden = false;
   if (!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches)) {
     $("latihJawab").focus();
@@ -3555,13 +3555,13 @@ function selesaiLatihan() {
     PRACTICE.best = PRACTICE.correct;
     simpanBestScore();
   }
-  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + LATIH_BILANGAN;
-  $("latihSkor").textContent = PRACTICE.correct + " / " + LATIH_BILANGAN;
+  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + PRACTICE.order.length;
+  $("latihSkor").textContent = PRACTICE.correct + " / " + PRACTICE.order.length;
   $("latihSoal").textContent = "Tamat.";
   $("latihJawab").value = "";
   $("latihPetunjuk").hidden = true;
-  $("latihMaklum").textContent = "Selesai. Skor " + PRACTICE.correct + " / " + LATIH_BILANGAN +
-    ". Terbaik " + PRACTICE.best + " / " + LATIH_BILANGAN + ". Tekan Mula semula untuk cuba lagi.";
+  $("latihMaklum").textContent = "Selesai. Skor " + PRACTICE.correct + " / " + PRACTICE.order.length +
+    ". Terbaik " + PRACTICE.best + " / " + PRACTICE.order.length + ". Tekan Mula semula untuk cuba lagi.";
 }
 
 function mulakanLatihan() {
@@ -3678,8 +3678,8 @@ function bacaSoalan() {
   $("bacaDengar").hidden = true;
   $("bacaNext").hidden = true;
   $("bacaNext").textContent = "Soalan seterusnya";
-  $("latihSoal").textContent = "Soalan " + (BACA.index + 1) + " / " + LATIH_BILANGAN + " · Markah " + BACA.score;
-  $("latihSkor").textContent = BACA.score + " / " + LATIH_BILANGAN;
+  $("latihSoal").textContent = "Soalan " + (BACA.index + 1) + " / " + BACA.words.length + " · Markah " + BACA.score;
+  $("latihSkor").textContent = BACA.score + " / " + BACA.words.length;
 
   var betul = ejaan ? w[0] : w[1];
   var opts;
@@ -3723,7 +3723,7 @@ function bacaSemak(o) {
     ? "Betul! Kaedah: " + k.label
     : "Salah. " + (ejaan ? "Jawi betul: " + BACA.jawapan : "Rumi betul: " + w[1]) +
       ". Kaedah: " + k.label + ". " + k.reason;
-  $("latihSkor").textContent = BACA.score + " / " + LATIH_BILANGAN;
+  $("latihSkor").textContent = BACA.score + " / " + BACA.words.length;
   $("bacaDengar").hidden = false;
   BACA.dengar = w[1];
   $("bacaNext").hidden = false;
@@ -3757,10 +3757,10 @@ function bacaSelesai() {
   $("bacaNext").hidden = true;
   $("bacaMaklum").textContent = "";
   $("latihSoal").textContent = "Tamat.";
-  $("latihSkor").textContent = BACA.score + " / " + LATIH_BILANGAN;
-  $("latihBest").textContent = "Terbaik: " + BACA_BEST + " / " + LATIH_BILANGAN;
-  $("latihMaklum").textContent = "Selesai. Skor " + BACA.score + " / " + LATIH_BILANGAN +
-    ". Terbaik " + BACA_BEST + " / " + LATIH_BILANGAN + ". Tekan Mula semula untuk cuba lagi.";
+  $("latihSkor").textContent = BACA.score + " / " + BACA.words.length;
+  $("latihBest").textContent = "Terbaik: " + BACA_BEST + " / " + BACA.words.length;
+  $("latihMaklum").textContent = "Selesai. Skor " + BACA.score + " / " + BACA.words.length +
+    ". Terbaik " + BACA_BEST + " / " + BACA.words.length + ". Tekan Mula semula untuk cuba lagi.";
 
   if (BACA.salah.length) {
     var html = "<b>Semakan kata yang salah</b><ul>";

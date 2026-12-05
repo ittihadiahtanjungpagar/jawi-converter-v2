@@ -20,7 +20,7 @@ Fail yang dihantar kepada pengguna ialah **`jawi-converter.html`**.
 4. Tekan mana-mana perkataan Jawi untuk membuka **kad kata**: ejaan besar, suku kata, contoh ayat dan butiran teknikal yang boleh dilipat.
 5. Guna butang **Salin** untuk membawa hasil Jawi ke papan klip. Jika salinan biasa gagal pada iOS, aplikasi membuka dialog **Salin Jawi** dengan teks sedia dipilih; tekan **Salin** sekali lagi.
 6. Guna butang **Muat turun fail teks** untuk menyimpan hasil sebagai fail `.txt`.
-7. Pada tab **Latihan**, pilih mod **Tulis** untuk menaip Jawi, atau mod **Baca** untuk memilih ejaan Rumi yang betul daripada empat pilihan. Tekan **Semak** untuk melihat markah, atau **Langkau** untuk soalan seterusnya. Skor terbaik disimpan pada peranti.
+7. Pada tab **Latihan**, pilih mod **Tulis** (menaip Jawi), **Baca** (memilih Rumi yang betul) atau **Ejaan betul** (memilih Jawi yang betul daripada ejaan janaan). Tekan **Semak** atau **Langkau**. Pilih **Kaedah** untuk satu topik dan **Soalan** untuk 5, 10 atau 20 soalan. Skor terbaik dan senarai kata yang salah disimpan pada peranti; butang **Latih kata yang salah** muncul selepas sesi pertama.
 8. Jika telefon tiada papan kekunci Jawi, tekan **Papan kekunci Jawi** untuk membuka papan kekunci dalam aplikasi. Ia hadir dalam mod **Tulis** dan dalam tab **Jawi > Rumi**.
 9. Pada tab **Nota**, baca asas membaca Jawi, lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja untuk pemula.
 10. Pada tab **Jawi > Rumi**, tampal teks Jawi lalu tekan **Tukar**. Label **anggaran** bermaksud padanan itu tidak unik dan mungkin mempunyai beberapa alternatif.
@@ -44,7 +44,7 @@ Ayat contoh untuk dihantar:
 | Tab | Fungsi |
 |---|---|
 | **Tukar** | Menukar Rumi kepada Jawi; kad kata, isyarat `perlu semak`, senarai kata, salin dan muat turun. |
-| **Latihan Jawi** | Dua mod: **Tulis** (691 soalan) dan **Baca** (266 soalan), 10 soalan setiap pusingan. |
+| **Latihan Jawi** | Tiga mod: **Tulis** (691 soalan), **Baca** (266 soalan) dan **Ejaan betul** (ejaan salah janaan automatik). Pilihan kaedah dan 5/10/20 soalan; 10 soalan lalai. |
 | **Jawi > Rumi** | Menukar Jawi kembali kepada Rumi secara sedaya upaya; hasil tidak unik dilabel **anggaran**. |
 | **Nota** | Asas Jawi, kaedah ejaan PEJYD, langkah pembelajaran dan had enjin. |
 
@@ -70,10 +70,14 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 
 ### Latihan
 
-- Mod **Tulis**: pelajar menaip jawapan Jawi; penilaian menggunakan tetapan tetap `REF_OPTIONS`, jadi markah tidak berubah apabila suis utama ditogol.
-- Mod **Baca**: pelajar membaca Jawi besar dan memilih ejaan Rumi betul daripada empat pilihan. Setiap jawapan disertakan sebab ejaan.
-- Kedua-dua mod mempunyai lebih 200 soalan: `Tulis` 691 entri, `Baca` 266 entri. Susunan soalan rawak, 10 soalan setiap pusingan.
-- Skor terbaik disimpan dalam `localStorage` pada peranti.
+- Mod **Tulis**: pelajar menaip jawapan Jawi; penilaian menggunakan tetapan tetap `REF_OPTIONS`. Jawapan salah disertakan huruf pertama yang berbeza; butang **Petunjuk** memaparkan nama kaedah dan huruf pertama.
+- Mod **Baca**: pelajar membaca Jawi besar dan memilih ejaan Rumi betul daripada empat pilihan. Pilihan salah diutamakan daripada kategori yang sama, kemudian panjang dan huruf pertama yang hampir.
+- Mod **Ejaan betul**: Rumi dipaparkan, pelajar memilih Jawi betul daripada tiga ejaan salah yang dijana dengan menokok alif, menukar qaf kepada kaf atau membuang hamzah.
+- Kedua-dua bank mempunyai lebih 200 soalan: `Tulis` 691 entri, `Baca` 266 entri. Daripada 266 entri Baca, 142 kini berlabel kaedah khusus (KVK, pepet, glotis, diftong, hamzah, geluncuran, homograf); selebihnya `lazim`. Label dijana daripada nota enjin dan corak ejaan, bukan tulisan tangan.
+- Penapis **Kaedah** membenarkan guru menghadkan sesi kepada satu kategori. Bilangan soalan boleh 5, 10 atau 20; paparan menyesuaikan diri jika kumpulan terpilih lebih kecil.
+- Skor terbaik untuk Tulis dan Baca disimpan berasingan dalam `localStorage`. Senarai kata yang salah disimpan, dan butang **Latih kata yang salah** mengulang hanya kata itu.
+- Ringkasan hujung sesi menyenaraikan kata yang salah beserta Jawi betul, nama kaedah dan sebab. Butang **Dengar** muncul selepas setiap jawapan dalam mod pilihan ganda.
+- Semua kocokan guna Fisher–Yates, bukan `sort(() => Math.random() - 0.5)`.
 - Papan kekunci Jawi mempunyai 45 kekunci yang dikira daripada abjad dalam data ujian, dengan sisipan pada kursor, padam, ruang dan kekunci yang kerap digunakan.
 
 ### Audio
@@ -170,7 +174,7 @@ Status semasa:
 |---|---|
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI Playwright | 4/4 |
+| Ujian UI Playwright | 6/6 |
 | Rangka UI dalam pelayar | 46/46 |
 | Bahasa latihan dan antara muka | Istilah Malaysia sahaja; disemak oleh ujian Node dan Playwright |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata semakan) |
@@ -178,7 +182,7 @@ Status semasa:
 | Ralat konsol | 0 |
 | Limpahan mendatar pada 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 438,219 bait (~428 KB) |
+| Saiz fail | 448,595 bait (~438 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap tolakan dan permintaan tarik ke `main`. Ia menjalankan ujian enjin, semakan ID, `npm ci`, pemasangan Chromium, ujian UI Playwright, semakan luar talian dan semakan saiz dengan had 512 KB.
 

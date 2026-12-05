@@ -61,6 +61,16 @@ test('kawalan latihan: kategori, bilangan dan mod ejaan', async ({ page }) => {
   await expect(page.locator('#bacaDengar')).toBeVisible();
 });
 
+test('bilangan soalan ikut saiz kumpulan terpilih', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="latih"]').click();
+  await page.locator('#latihBilangan').selectOption('20');
+  await page.locator('#latihKategori').selectOption('homo');
+  await page.locator('.btn-mode[data-mode="baca"]').click();
+  await expect(page.locator('#latihSoal')).toContainText('/ 4');
+  await expect(page.locator('#bacaOpts .btn')).toHaveCount(4);
+});
+
 test.describe('telefon', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
 

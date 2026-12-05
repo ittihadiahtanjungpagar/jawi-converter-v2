@@ -4,6 +4,23 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Added
+
+- Mod `Ejaan betul` dalam Latihan: Rumi dipaparkan, pelajar memilih Jawi betul daripada tiga ejaan salah yang dijana automatik (alif ditambah, qaf ditukar kepada kaf, hamzah dibuang).
+- Penapis `Kaedah` dengan lapan kategori PEJYD dan pilihan bilangan soalan 5, 10 atau 20. Kategori dijana daripada nota enjin dan corak ejaan; 142 daripada 266 entri Baca kini berlabel kaedah khusus.
+- Butang `Dengar` selepas jawapan mod Baca dan Ejaan betul; petunjuk dan huruf yang berbeza dalam mod Tulis; ringkasan kata yang salah pada hujung sesi.
+- Skor terbaik berasingan untuk Baca, senarai kata salah dalam `localStorage`, dan butang `Latih kata yang salah`.
+
+### Fixed
+
+- `BACA_WORDS`: `mata` kini `مات`, sepadan dengan enjin dan PEJYD.
+- Kocokan guna Fisher–Yates menggantikan `sort(() => Math.random() - 0.5)` yang berat sebelah.
+- Pilihan salah dalam mod Baca diutamakan daripada kategori, panjang dan huruf pertama yang sama.
+
+### Changed
+
+- Harness UI smoke dikemas kini untuk kocokan deterministik; ujian Playwright bertambah kepada 6/6.
+
 ## [1.1.0] - 2026-12-05
 
 ### Added
