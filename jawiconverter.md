@@ -285,7 +285,7 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node (`test-jawi.js`) | **1442/1442** — 720 ujian enjin + 691 songsang + 31 kes khas |
+| Ujian Node (`test-jawi.js`) | **1442/1442** — 720 ujian enjin + 691 JawiRumi + 31 kes khas |
 | Semakan DBP (utama) | **16 sama · 0 beza · 14 tiada entri** (30 kata bug) |
 | Semakan PRPM (silang) | **92 sama · 0 beza · 12 tiada entri** (104 kata karangan) |
 | Ujian dalam halaman | **709/709** |
@@ -298,7 +298,7 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
 | Saiz fail | 414,057 bait (~404 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
-| Ujian UI (`ui-smoke.html`) | **46/46** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, songsang, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
+| Ujian UI (`ui-smoke.html`) | **46/46** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, JawiRumi, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
 Contoh output halaman:
@@ -316,7 +316,7 @@ Contoh output halaman:
 - **Chip contoh** dalam keadaan kosong mengisi input, menukar output dan memfokuskan semula kotak Rumi.
 - **Mod latihan**: 10 kata rawak daripada 691 kata diaudit; pelajar menaip Jawi, menekan `Semak`, melihat betul/salah dan ejaan rujukan, serta skor `n / 10`. Skor terbaik disimpan. Penilaian guna tetapan rujukan tetap supaya suis di panel utama tidak menjejaskan markah.
 - **Papan kekunci Jawi**: 44 kekunci dikira daripada semua aksara dalam data `TESTS`/`EXCEPTIONS`; sesuai untuk telefon, disisip pada kedudukan kursor dengan butang padam. Boleh ditogol.
-- **Jawi → Rumi**: panel songsang best-effort dengan padanan penuh diutamakan, carian frasa sehingga empat token, dan label **anggaran** bila padanan tidak unik atau imbuhan dibuang. Alternatif dipaparkan dalam butiran kecil.
+- **Jawi → Rumi**: panel JawiRumi best-effort dengan padanan penuh diutamakan, carian frasa sehingga empat token, dan label **anggaran** bila padanan tidak unik atau imbuhan dibuang. Alternatif dipaparkan dalam butiran kecil.
 - Suis pilihan: imbuhan, hamzah, qaf, angka.
 - Pilihan disimpan dalam `localStorage` (persistence).
 - `aria-live` untuk pembaca skrin; dialog memulangkan fokus selepas ditutup.
@@ -344,7 +344,7 @@ Beza berikut bukan pepijat; ia keputusan berasaskan sumber:
 **Jangan jalankan `build.js`.** Ia menulis semula UI daripada `shell.html` lama dan akan memadam reka bentuk pelajar. Fail v2 disunting terus.
 
 ```powershell
-# Ujian penuh Node (enjin + songsang)
+# Ujian penuh Node (enjin + JawiRumi)
 npm test
 
 # Ujian UI Playwright
@@ -401,8 +401,8 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 9. Ujian regresi UI `tools/ui-smoke.html`: 8/8 lulus. `tools/apply-ui.js` (script sekali pakai) dipadam. Hasil dipaparkan dalam Review pane melalui `browser.preview`.
 10. Penalaan audio: auto-pilih suara `ms-MY` bila ada, fallback suara lalai, pemilih suara + slider laju dalam kad, storan `jawi-voice`/`jawi-rate`. Ujian UI 21/21; Node 720/720; halaman 709/709; saiz 247,798 bait. Semakan akhir membaiki tetapan yang terpadam apabila storan disekat.
 11. Fasa 2 untuk pengedaran WhatsApp/telefon: mod latihan 10 kata + skor, papan kekunci Jawi 46 kekunci, panel Jawi→Rumi dengan padanan frasa dan label anggaran. PWA kekal digugurkan kerana service worker tidak boleh didaftarkan daripada lampiran WhatsApp. Ujian UI 32/32; Node 720/720; halaman 709/709; saiz 259,682 bait. Semakan akhir membaiki maklum balas tertinggal, skor terbaik ketika langkau, aria-live soalan, dan kekunci ruang/ؤ.
-12. `v1.0.1`: tiada auto-focus pada peranti sentuh, sebab ringkas daripada nota enjin pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa songsang dibuang sebelum padanan. Ujian UI 36/36; Node 720/720; halaman 709/709; saiz 260,136 bait.
-13. Ujian songsang diperluas ke semua 691 pasangan `TESTS` (Node kini 1415/1415). UI smoke masuk CI melalui Playwright (`tools/ui-smoke.spec.js`). `CHANGELOG.md` dan `DEMO.md` ditambah.
+12. `v1.0.1`: tiada auto-focus pada peranti sentuh, sebab ringkas daripada nota enjin pada jawapan salah, kekunci dalam bekas 150px boleh skrol, tanda baca frasa JawiRumi dibuang sebelum padanan. Ujian UI 36/36; Node 720/720; halaman 709/709; saiz 260,136 bait.
+13. Ujian JawiRumi diperluas ke semua 691 pasangan `TESTS` (Node kini 1415/1415). UI smoke masuk CI melalui Playwright (`tools/ui-smoke.spec.js`). `CHANGELOG.md` dan `DEMO.md` ditambah.
 14. `v1.0.2`: fallback **Salin Jawi** apabila `navigator.clipboard` dan `execCommand` gagal pada `file://` iOS. Ujian UI 39/39; Node 1415/1415; halaman 709/709; saiz 261,476 bait.
 15. Runner UI CI ditukar daripada Puppeteer kepada Playwright/Chromium. Deliverable tidak berubah.
 16. Alat audit dipindahkan ke `tools/audit/` dengan laluan relatif repo; endpoint DBP/MUIP dan data sejarah didokumentasikan dalam `tools/audit/README.md`. Skrip `build.js` sengaja tidak disalin.
@@ -411,7 +411,7 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 19. `v1.0.4`: PRPM dijadikan rujukan utama. `prpm-audit.js` semak 104 kata karangan: 92 sama, 0 beza, 12 tiada entri. Entri `mempunyai` diselaraskan dengan PRPM. Ujian Node 1415/1415.
 20. `v1.0.5`: ayat panel Nota ditulis semula. Tiada perubahan enjin; Node 1415/1415, UI 39/39, halaman 709/709.
 21. `v1.0.6`: Kamus DBP kembali jadi rujukan utama; PRPM semakan silang. Apostrof lengkung, kata pinjaman `-ik`, diftong `ea`, `per- + r-`, `senarai`, `mewah`, dan entri RBT dibaiki. DBP bug audit: 16 sama / 0 beza / 14 tiada entri. Node 1442/1442, UI 40/40.
-22. `v1.0.7`: navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam panel songsang, semakan abjad DBP. Node 1442/1442, UI 42/42.
+22. `v1.0.7`: navigasi empat tab, nama Kamus Jawi, papan kekunci Jawi dalam panel JawiRumi, semakan abjad DBP. Node 1442/1442, UI 42/42.
 23. `v1.0.8`: wordmark Jawi, papan kekunci bottom sheet, Salin melekat, undo padam, draft dan kekunci terakhir. Node 1442/1442, UI 46/46, saiz 411,916 bait. Had saiz CI dinaikkan ke 512 KB.
 24. `v1.0.9`: latihan telefon tidak lagi terhalang keyboard, token reka bentuk disatukan, ujian sentuh ditambah. Node 1442/1442, UI 46/46, saiz 414,057 bait.
 25. `v1.1.0`: mod `Baca` dalam latihan, lebih 200 soalan bagi setiap mod, nota PEJYD dalam tab Nota, istilah Malaysia sahaja dalam data dan kod, README ditulis semula. Node 1442/1442, halaman 709/709, UI Playwright 4/4, rangka UI 46/46, saiz 438,219 bait.

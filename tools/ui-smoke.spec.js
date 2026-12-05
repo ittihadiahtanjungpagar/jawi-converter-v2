@@ -137,9 +137,9 @@ test.describe('telefon', () => {
   test('papan kekunci Jawi mobile boleh di-scroll dan butang bawah nampak', async ({ page }) => {
     await page.goto('/jawi-converter.html');
     await page.locator('[data-tab="jawiRumi"]').first().click();
-    await page.locator('#jawiRumiPapanBuka').evaluate(el => { el.open = true; });
+    await page.locator('#papanKekunciJawiBuka').evaluate(el => { el.open = true; });
 
-    const papan = page.locator('#jawiRumiPapan');
+    const papan = page.locator('#papanKekunciJawi');
     await expect(papan.locator('[data-jawi]')).not.toHaveCount(0);
 
     const info = await papan.evaluate(el => {

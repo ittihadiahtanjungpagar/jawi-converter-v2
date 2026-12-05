@@ -860,14 +860,14 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
         <div class="body">
           <textarea id="jawiRumiMasukan" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
             placeholder="Taip Jawi di sini…"></textarea>
-          <details class="panel" id="jawiRumiPapanBuka">
+          <details class="panel" id="papanKekunciJawiBuka">
             <summary>
               <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
               Papan kekunci Jawi
               <span class="hint">untuk telefon tanpa papan kekunci Jawi</span>
             </summary>
             <div class="body">
-              <div id="jawiRumiPapan" class="latih-papan"></div>
+              <div id="papanKekunciJawi" class="latih-papan"></div>
             </div>
           </details>
           <div class="latih-actions" style="margin-top:10px">
@@ -3949,7 +3949,7 @@ function simpanRecent(ch) {
   if (ch === " " || JAWI_KEYS.indexOf(ch) < 0) return;
   JAWI_RECENT = [ch].concat(JAWI_RECENT.filter(function (x) { return x !== ch; })).slice(0, 8);
   try { localStorage.setItem("jawi-recent", JSON.stringify(JAWI_RECENT)); } catch (e) {}
-  ["latihPapan", "jawiRumiPapan"].forEach(function (id) {
+  ["latihPapan", "papanKekunciJawi"].forEach(function (id) {
     var row = $(id).querySelector(".papan-kerap");
     if (row) row.innerHTML = kerapKeys().map(function (k) { return papanKey(k); }).join("");
   });
@@ -3957,7 +3957,7 @@ function simpanRecent(ch) {
 
 function setKeyboardOpen() {
   var latih = !$("latihPapan").hidden && !$("panel-latih").hidden;
-  var jawiRumi = $("jawiRumiPapanBuka").open && !$("panel-jawiRumi").hidden;
+  var jawiRumi = $("papanKekunciJawiBuka").open && !$("panel-jawiRumi").hidden;
   document.body.classList.toggle("keyboard-open", latih || jawiRumi);
 }
 
@@ -3966,8 +3966,8 @@ function binaPapan() {
   var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
   $("latihPapan").hidden = true;
   $("latihTogal").textContent = "Papan kekunci Jawi";
-  isiPapan("jawiRumiPapan");
-  $("jawiRumiPapanBuka").open = coarse;
+  isiPapan("papanKekunciJawi");
+  $("papanKekunciJawiBuka").open = coarse;
   setKeyboardOpen();
 }
 
@@ -4052,13 +4052,13 @@ $("latihTogal").addEventListener("click", function () {
 });
 binaPapan();
 
-$("jawiRumiPapan").addEventListener("click", function (e) {
+$("papanKekunciJawi").addEventListener("click", function (e) {
   klikPapan(e, "jawiRumiMasukan", function () {
-    $("jawiRumiPapanBuka").open = false;
+    $("papanKekunciJawiBuka").open = false;
     setKeyboardOpen();
   });
 });
-$("jawiRumiPapanBuka").addEventListener("toggle", setKeyboardOpen);
+$("papanKekunciJawiBuka").addEventListener("toggle", setKeyboardOpen);
 
 /* ── Jawi → Rumi ───────────────────────────────────────────────────── */
 

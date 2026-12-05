@@ -89,7 +89,7 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 
 ### Jawi ke Rumi
 
-- Peta songsang dibina daripada `TESTS` dan `EXCEPTIONS`.
+- Peta JawiRumi dibina daripada `TESTS` dan `EXCEPTIONS`.
 - Padanan penuh diutamakan, diikuti padanan frasa sehingga empat token.
 - Padanan tidak unik atau imbuhan yang dibuang dilabel **anggaran** bersama alternatif.
 - Token tidak dikenali kekal dengan tanda `?`.
@@ -111,9 +111,9 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 | `DESIGN.md`, `PRODUCT.md` | Token reka bentuk dan konteks produk. |
 | `DEMO.md` | Demo ringkas, contoh input dan output, serta ayat WhatsApp. |
 | `DEVICE-CHECKLIST.md` | Senarai semak ujian WhatsApp dan telefon, serta panduan suara Melayu. |
-| `tools/test-jawi.js` | Rangka ujian Node: menyalin enjin dari `jawi-converter.html`, kemudian menjalankan 720 ujian enjin, 691 ujian songsang dan 31 kes khas. |
+| `tools/test-jawi.js` | Rangka ujian Node: menyalin enjin dari `jawi-converter.html`, kemudian menjalankan 720 ujian enjin, 691 ujian JawiRumi dan 31 kes khas. |
 | `tools/bahasa-larangan.js` | Senarai perkataan larangan untuk ujian bahasa. Digunakan oleh ujian Node dan Playwright; bukan bahasa aplikasi. |
-| `tools/ui-smoke.html` | Ujian regresi dalam pelayar: 46 semakan (kad kata, audio, latihan, papan kekunci, songsang, salinan manual). |
+| `tools/ui-smoke.html` | Ujian regresi dalam pelayar: 46 semakan (kad kata, audio, latihan, papan kekunci, JawiRumi, salinan manual). |
 | `tools/ui-smoke.spec.js` | Ujian Playwright yang menjalankan rangka UI itu dalam Chromium dan menyemak teks semua tab. |
 | `tools/check-ids.js` | Menyemak setiap ID yang dirujuk oleh JS wujud dalam HTML. |
 | `tools/serve.js` | Pelayan statik tempatan untuk Playwright (`npm run serve`). |
@@ -138,7 +138,7 @@ Jalankan arahan berikut dari folder repo:
 # Pasang kebergantungan ujian UI (sekali sahaja)
 npm ci
 
-# Ujian enjin dan songsang
+# Ujian enjin dan JawiRumi
 npm test
 # Jangkaan: "jumlah 1442/1442", "Khas: 31/31",
 # "bahasa: istilah Malaysia sahaja dalam latihan"
@@ -172,7 +172,7 @@ Status semasa:
 
 | Semakan | Keputusan |
 |---|---|
-| Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
+| Ujian Node | 1442/1442 (720 enjin + 691 JawiRumi + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
 | Ujian UI Playwright | 8/8 |
 | Rangka UI dalam pelayar | 46/46 |
@@ -214,7 +214,7 @@ Lighthouse mencatat **Accessibility 100 · Best Practices 100 · SEO 100** tanpa
 
 - Audio bergantung pada suara yang dipasang pada peranti. Tanpa suara Melayu, sebutan kekal menggunakan suara lalai.
 - Ujian pada peranti sebenar untuk WhatsApp ke Chrome lulus pada 30 November 2026. Safari belum diuji.
-- PWA, papan kekunci sistem dan transliterasi songsang sempurna tidak termasuk dalam skop semasa.
+- PWA, papan kekunci sistem dan transliterasi JawiRumi sempurna tidak termasuk dalam skop semasa.
 
 ## 9. Sejarah ringkas
 
