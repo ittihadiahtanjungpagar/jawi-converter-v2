@@ -11,6 +11,10 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Reka bentuk mod `Baca`: butang `Papan kekunci Jawi` (`latihTogal`) disembunyikan dan papan kekunci ditutup semasa mod Baca (pilihan ganda, tidak perlu penulisan); muncul semula apabila balik ke mod `Tulis`.
 - Nota pembelajaran Jawi dalam tab `Nota`: asas membaca (arah kanan ke kiri, vokal, tiga kelompok sambungan huruf), lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja/membaca untuk pemula. Nota enjin sedia ada dikekalkan sebagai `Had enjin dan sumber`.
 
+### Changed
+
+- Tulis semula `README.md` sepenuhnya dalam bahasa Melayu Malaysia: cara guna untuk pelajar dan guru, ringkasan tab, ciri, struktur repo, arahan ujian, status semasa dan sejarah versi. Nombor ujian dan saiz fail diselaraskan dengan keadaan semasa.
+
 ### Fixed
 
 - Latihan Jawi kini guna istilah Malaysia sepenuhnya. Lima belas perkataan diganti dengan: `kerana`, `bahagian`, `bila`, `salji`, `ais`, `sihat`, `stadium`, `juruterbang`, `atuk`, `minit`, `semalam`, `batu bersurat`, `punggung`, `perut`, `anak-anak`.
