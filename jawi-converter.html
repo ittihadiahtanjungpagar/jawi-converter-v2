@@ -2361,6 +2361,83 @@ function needsReview(word) {
   return false;
 }
 
+/* ── Bantuan latihan: tiada DOM, boleh diuji dalam Node ─────────────────── */
+var KAEDAH = {
+  lazim: ["Ejaan lazim", "Setiap vokal ditulis dengan alif, ya atau wau."],
+  kvk: ["Suku kata KVK", "Bunyi a dalam suku kata tertutup tidak ditulis alif."],
+  pepet: ["E pepet", "E pepet di tengah kata tidak ditulis; di awal kata guna alif."],
+  glotis: ["Hentian glotis", "Bunyi k di akhir kata ditulis dengan qaf."],
+  diftong: ["Diftong", "Diftong /ai/ dan /au/ ditulis alif + ya atau wau."],
+  hamzah: ["Hamzah", "Vokal a+u atau a+i tanpa konsonan memerlukan hamzah."],
+  gelun: ["Geluncuran", "Bunyi luncur [y] dan [w] tidak ditulis."],
+  homo: ["Homograf", "Alif dikekalkan pada KVK untuk membezakan makna."]
+};
+
+function kaedahBaca(row, notes) {
+  var rumi = String(row[1] || "").toLowerCase();
+  var jawi = String(row[0] || "");
+  var cat = String(row[2] || "");
+  var sebab = String(row[3] || "");
+  var nota = (notes || []).join(" ");
+  var id = "lazim";
+
+  if (cat && cat !== "lazim" && KAEDAH[cat]) id = cat;
+  else if (/alif digugurkan/.test(nota)) id = "kvk";
+  else if (/hamzah/.test(nota)) id = "hamzah";
+  else if (/alif suku kata tanpa onset|alif selepas wau/.test(nota)) id = "gelun";
+  else if (/[ءأإؤئ]/.test(jawi)) id = "hamzah";
+  else if (/k$/i.test(rumi) && /ق$/.test(jawi)) id = "glotis";
+  else if (/(ai|au)$/i.test(rumi) && /(اي|او)$/.test(jawi)) id = "diftong";
+  else if (/e/.test(rumi) && !/ي/.test(jawi)) id = "pepet";
+  else if (/a[bcdfghjklmnpqrstvwxyz]$/i.test(rumi) && !/ا$/.test(jawi)) id = "kvk";
+
+  return { id: id, label: KAEDAH[id][0], reason: sebab || KAEDAH[id][1] };
+}
+
+function kacau(arr) {
+  var a = Array.prototype.slice.call(arr || []);
+  for (var i = a.length - 1; i > 0; i--) {
+    var j = Math.floor(Math.random() * (i + 1));
+    var t = a[i];
+    a[i] = a[j];
+    a[j] = t;
+  }
+  return a;
+}
+
+function pilihGangguan(rows, answerIndex, count, kaedahId) {
+  var answer = String(rows[answerIndex][1]);
+  var pool = [];
+  for (var i = 0; i < rows.length; i++) {
+    if (i !== answerIndex && String(rows[i][1]) !== answer) pool.push(rows[i]);
+  }
+  pool.sort(function (a, b) {
+    var sa = kaedahId && a[2] === kaedahId ? 0 : 1;
+    var sb = kaedahId && b[2] === kaedahId ? 0 : 1;
+    if (sa !== sb) return sa - sb;
+    var la = Math.abs(String(a[1]).length - answer.length);
+    var lb = Math.abs(String(b[1]).length - answer.length);
+    if (la !== lb) return la - lb;
+    var ia = String(a[1]).charAt(0) === answer.charAt(0) ? 0 : 1;
+    var ib = String(b[1]).charAt(0) === answer.charAt(0) ? 0 : 1;
+    return ia - ib;
+  });
+  var out = [];
+  for (var k = 0; k < pool.length && out.length < count; k++) {
+    if (out.indexOf(pool[k][1]) < 0) out.push(pool[k][1]);
+  }
+  return out;
+}
+
+function ejaanSalah(jawi, rumi, notes) {
+  var s = String(jawi || "");
+  var nota = (notes || []).join(" ");
+  if (/alif digugurkan/.test(nota) && s.charAt(s.length - 1) !== "ا") return s + "ا";
+  if (/ق$/.test(s)) return s.replace(/ق$/, "ك");
+  if (/[ءأإؤئ]/.test(s)) return s.replace(/[ءأإؤئ]/, "");
+  return s.replace(/ا$/, "") || s + "ا";
+}
+
 /* =========================================================================
    6. ANTARA MUKA
    ========================================================================= */
@@ -3087,7 +3164,7 @@ function runTests() {
 
 var BACA_WORDS = [
   ["بوكو","buku","lazim","Setiap vokal ditulis dengan alif, ya atau wau."],
-  ["ماتا","mata","lazim","Alif mewakili bunyi /a/."],
+  ["مات","mata","kvk","Bunyi a pada suku kata akhir tidak ditulis alif."],
   ["كاكي","kaki","lazim","Ya mewakili bunyi /i/ dan /e/ taling."],
   ["باجو","baju","lazim","Ja mewakili bunyi /j/."],
   ["ميجا","meja","lazim","Je mewakili bunyi /dʒ/."],

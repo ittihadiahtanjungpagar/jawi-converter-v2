@@ -13,7 +13,12 @@ if (cut < 0) throw new Error('penanda seksyen 6 tidak dijumpai');
 const head = js.lastIndexOf('/* ====', cut);
 js = js.slice(0, head);
 js = js.replace('"use strict";', '');
-js += '\nmodule.exports = { convertWord, OPTIONS, convert, needsReview, EXCEPTIONS };\n})();';
+js += '\nmodule.exports = { convertWord, OPTIONS, convert, needsReview, EXCEPTIONS,' +
+  ' KAEDAH: typeof KAEDAH !== "undefined" ? KAEDAH : null,' +
+  ' kaedahBaca: typeof kaedahBaca !== "undefined" ? kaedahBaca : null,' +
+  ' kacau: typeof kacau !== "undefined" ? kacau : null,' +
+  ' pilihGangguan: typeof pilihGangguan !== "undefined" ? pilihGangguan : null,' +
+  ' ejaanSalah: typeof ejaanSalah !== "undefined" ? ejaanSalah : null };\n})();';
 
 const Module = require('module');
 const mod = new Module('engine');
@@ -382,6 +387,50 @@ console.log((latinJawi.length ? 'FAIL' : 'PASS') + '  tulisan: ' +
 console.log((dupRumi.length ? 'FAIL' : 'PASS') + '  ulangan: ' +
   (dupRumi.length ? dupRumi.join(', ') : 'tiada jawapan Rumi berulang'));
 if (latinJawi.length || dupRumi.length) process.exitCode = 1;
+
+// Latihan: data, kaedah, kocokan, gangguan dan ejaan salah.
+var lpass = 0;
+function semakLatihan(label, ok) {
+  console.log((ok ? 'PASS' : 'FAIL') + '  latihan ' + label);
+  if (ok) lpass++;
+  else process.exitCode = 1;
+}
+var K = mod.exports.KAEDAH;
+var kaedahBaca = mod.exports.kaedahBaca;
+var kacau = mod.exports.kacau;
+var pilihGangguan = mod.exports.pilihGangguan;
+var ejaanSalah = mod.exports.ejaanSalah;
+
+semakLatihan('mata dalam BACA_WORDS guna مات', /\["مات","mata"/.test(bacaBlock));
+semakLatihan('lapan kategori KAEDAH wujud', K && Object.keys(K).length === 8);
+semakLatihan('kaedah mata kvk', !!(kaedahBaca && kaedahBaca(["مات", "mata", "lazim", ""], ["alif digugurkan (Ca.Ca, t)"]).id === 'kvk'));
+semakLatihan('kaedah lantik homo', !!(kaedahBaca && kaedahBaca(["لانتيق", "lantik", "homo", "Alif dikekalkan."], []).id === 'homo'));
+semakLatihan('kaedah buku lazim', !!(kaedahBaca && kaedahBaca(["بوكو", "buku", "lazim", ""], []).id === 'lazim'));
+
+var randomAsal = Math.random;
+try {
+  Math.random = function () { return 0.5; };
+  var input = [1, 2, 3, 4];
+  var keluar = kacau ? kacau(input) : null;
+  semakLatihan('Fisher-Yates stabil', !!keluar && JSON.stringify(keluar) === JSON.stringify([1, 4, 2, 3]));
+  semakLatihan('kacau tidak ubah input', !!kacau && JSON.stringify(input) === JSON.stringify([1, 2, 3, 4]));
+} finally {
+  Math.random = randomAsal;
+}
+
+var contohBaris = [
+  ["مات", "mata", "kvk", ""],
+  ["ماكن", "makan", "kvk", ""],
+  ["بوكو", "buku", "lazim", ""],
+  ["بولن", "bulan", "kvk", ""],
+  ["ميجا", "meja", "lazim", ""]
+];
+var gangguan = pilihGangguan ? pilihGangguan(contohBaris, 0, 3, 'kvk') : [];
+semakLatihan('gangguan tidak memasukkan jawapan', !!pilihGangguan && gangguan.indexOf('mata') < 0);
+semakLatihan('gangguan unik', new Set(gangguan).size === gangguan.length && gangguan.length === 3);
+semakLatihan('gangguan utamakan kategori sama', gangguan[0] === 'makan' && gangguan[1] === 'bulan');
+semakLatihan('ejaan salah KVK', !!ejaanSalah && ejaanSalah('مات', 'mata', ['alif digugurkan (Ca.Ca, t)']) === 'ماتا');
+semakLatihan('ejaan salah qaf', !!ejaanSalah && ejaanSalah('انق', 'anak', []) === 'انك');
 
 console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
   (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +
