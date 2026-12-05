@@ -134,6 +134,35 @@ test.describe('telefon', () => {
     await expect(page.locator('#latihMaklum')).toContainText('Salah');
   });
 
+  test('menaip Jawi pada papan mobile: nilai betul dan input tidak ditutup', async ({ page }) => {
+    await page.goto('/jawi-converter.html');
+    await page.locator('[data-tab="latih"]').first().click();
+    await page.locator('#latihMula').click();
+
+    const box = page.locator('#latihJawab');
+    for (const ch of ['س', 'ل', 'ا', 'م', 'ت']) {
+      await page.locator('#latihPapan [data-jawi="' + ch + '"]').first().click();
+    }
+
+    await expect(box).toHaveValue('سلامت');
+
+    const info = await page.evaluate(() => {
+      const inp = document.querySelector('#latihJawab');
+      const pap = document.querySelector('#latihPapan');
+      const r = inp.getBoundingClientRect();
+      const k = pap.getBoundingClientRect();
+      return {
+        inputBottom: r.bottom,
+        keyboardTop: k.top,
+        inputVisible: r.height > 0 && r.top >= 0 && r.bottom <= k.top + 1,
+        value: inp.value
+      };
+    });
+    expect(info.value).toBe('سلامت');
+    expect(info.inputVisible).toBe(true);
+    expect(info.inputBottom).toBeLessThanOrEqual(info.keyboardTop + 1);
+  });
+
   test('papan kekunci Jawi mobile boleh di-scroll dan butang bawah nampak', async ({ page }) => {
     await page.goto('/jawi-converter.html');
     await page.locator('[data-tab="jawiRumi"]').first().click();
