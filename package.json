@@ -7,6 +7,7 @@
     "test": "node tools/test-jawi.js",
     "test:ui": "playwright test",
     "serve": "node tools/serve.js 8765",
+    "audit:alat": "node tools/audit/test-alat.js",
     "audit:verify": "node tools/audit/verify-dbp.js",
     "audit:local": "node tools/audit/audit1-local.js && node tools/audit/audit2-local.js && node tools/audit/audit3-local.js && node tools/audit/audit4-local.js",
     "audit:exceptions": "node tools/audit/check-exceptions.js",

@@ -6,7 +6,7 @@ const end = html.indexOf('};', start);
 const block = html.slice(start, end);
 const entries = [...block.matchAll(/([a-z]+):"([^"]+)"/g)].map(m => [m[1], m[2]]);
 const map = new Map(entries);
-const batch2 = require('batch2.json');
+const batch2 = require('./batch2.json');
 const already = [], conflict = [], fresh = [];
 for (const [k, v] of Object.entries(batch2)) {
   if (!map.has(k)) { fresh.push(k); continue; }
