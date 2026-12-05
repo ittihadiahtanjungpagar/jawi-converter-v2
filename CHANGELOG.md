@@ -11,6 +11,12 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Reka bentuk mod `Baca`: butang `Papan kekunci Jawi` (`latihTogal`) disembunyikan dan papan kekunci ditutup semasa mod Baca (pilihan ganda, tidak perlu penulisan); muncul semula apabila balik ke mod `Tulis`.
 - Nota pembelajaran Jawi dalam tab `Nota`: asas membaca (arah kanan ke kiri, vokal, tiga kelompok sambungan huruf), lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja/membaca untuk pemula. Nota enjin sedia ada dikekalkan sebagai `Had enjin dan sumber`.
 
+### Fixed
+
+- Latihan Jawi kini guna istilah Malaysia. Lima belas perkataan Indonesia diganti: `karena`→`kerana`, `bagian`→`bahagian`, `kapan`→`bila`, `salju`→`salji`, `es`→`ais`, `sehat`→`sihat`, `stadion`→`stadium`, `penerbang`→`juruterbang`, `kakek`→`atuk`, `menit`→`minit`, `kemarin`→`semalam`, `prasasti`→`batu bersurat`, `panggul`→`punggung`, `gurung`→`perut`, `anakan`→`anak-anak`.
+- Empat frasa latihan (`hari ini`, `di sini`, `di sana`, `di mana`) kini dipaparkan dalam tulisan Jawi, bukan teks Latin.
+- Ujian Node menambah semakan bahasa: gagal jika perkataan Indonesia muncul dalam `TESTS` atau `BACA_WORDS`, jika medan Jawi mengandungi huruf Latin, atau jika jawapan Rumi berulang.
+
 ## [1.0.9] - 2026-12-05
 
 ### Fixed

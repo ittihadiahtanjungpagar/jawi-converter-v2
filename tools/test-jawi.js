@@ -342,6 +342,56 @@ for (const [rumi, jangka] of SPECIAL) {
 }
 console.log('Khas: ' + spass + '/' + SPECIAL.length);
 
+// Latihan mesti guna bahasa Melayu Malaysia, bukan bahasa Indonesia.
+const INDONESIA = new Set([
+  'karena','bagian','gampang','kemarin','menit','kakek','prasasti','simple','bisa',
+  'sepatu','pensil','mobil','motor','apotek','kantor','polisi','tentara','siswa','dosen',
+  'uang','gratis','toko','celana','tas','jendela','kursi','listrik','salju','es',
+  'bapak','laki-laki','tetangga','universitas','kamar','sikat','sapi','kepiting','cumi',
+  'merica','bicara','berbicara','kapan','besok','senin','kamis','jumat','maret','agustus',
+  'desember','delapan','miliar','triliun','persen','sehat','stadion','penerbang','panggul',
+  'gurung','anakan','yaitu','kalian','jelek','gede','banget','nggak','enggak','udah','aja',
+  'dimana','kemana','darimana'
+]);
+function bacaRumi(block) {
+  const out = [];
+  const re = /\["[^"]*","([^"]*)"/g;
+  let m;
+  while ((m = re.exec(block))) out.push(m[1]);
+  return out;
+}
+function tesRumi(block) {
+  const out = [];
+  const re = /\["([^"]*)"/g;
+  let m;
+  while ((m = re.exec(block))) out.push(m[1]);
+  return out;
+}
+const bacaStart = html.indexOf('var BACA_WORDS = [');
+const bacaBlock = html.slice(bacaStart, html.indexOf('];', bacaStart));
+const tesStart = html.indexOf('var TESTS = [');
+const tesBlock = html.slice(tesStart, html.indexOf('];', tesStart));
+const practiceRumi = bacaRumi(bacaBlock).concat(tesRumi(tesBlock));
+const indoHits = practiceRumi.filter(w =>
+  w.toLowerCase().split(/[^a-z-]+/).filter(Boolean).some(part => INDONESIA.has(part))
+);
+console.log((indoHits.length ? 'FAIL' : 'PASS') + '  bahasa: ' +
+  (indoHits.length ? indoHits.join(', ') : 'tiada perkataan Indonesia dalam latihan'));
+if (indoHits.length) process.exitCode = 1;
+
+const bacaRows = [...bacaBlock.matchAll(/\["([^"]*)","([^"]*)"/g)].map(m => [m[1], m[2]]);
+const latinJawi = bacaRows.filter(([j]) => /[A-Za-z]/.test(j)).map(([, r]) => r);
+const dupRumi = [...bacaRows.reduce((map, [, r]) => {
+  const k = r.toLowerCase();
+  map.set(k, (map.get(k) || 0) + 1);
+  return map;
+}, new Map())].filter(([, n]) => n > 1).map(([r]) => r);
+console.log((latinJawi.length ? 'FAIL' : 'PASS') + '  tulisan: ' +
+  (latinJawi.length ? 'Jawi latin pada ' + latinJawi.join(', ') : 'semua entri Baca guna tulisan Jawi'));
+console.log((dupRumi.length ? 'FAIL' : 'PASS') + '  ulangan: ' +
+  (dupRumi.length ? dupRumi.join(', ') : 'tiada jawapan Rumi berulang'));
+if (latinJawi.length || dupRumi.length) process.exitCode = 1;
+
 console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
   (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +
   (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length + SPECIAL.length));
