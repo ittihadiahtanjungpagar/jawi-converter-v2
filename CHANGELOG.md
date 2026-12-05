@@ -4,6 +4,8 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.2.0] - 2026-12-06
+
 ### Added
 
 - Mod `Ejaan betul` dalam Latihan: Rumi dipaparkan, pelajar memilih Jawi betul daripada ejaan salah yang dijana automatik mengikut kaedah.
@@ -22,7 +24,27 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Changed
 
-- Harness UI smoke dikemas kini untuk kocokan deterministik dan skor peratus; ujian Playwright bertambah kepada 8/8.
+- Harness UI smoke dikemas kini untuk kocokan deterministik dan skor peratus; ujian Playwright bertambah kepada 9/9.
+
+### Renamed
+
+- `paparSongsang()` → `paparJawiRumi()`.
+- `tukarSongsang()` → `tukarJawiKeRumi()`.
+- `data-tab="songsang"` → `data-tab="jawiRumi"`.
+- `data-panel="songsang"`, `#panel-songsang` → `data-panel="jawiRumi"`, `#panel-jawiRumi`.
+- `#songsang` → `#jawiRumi`.
+- `#songsangIn` → `#jawiRumiMasukan`.
+- `#songsangButang` → `#jawiRumiButang`.
+- `#songsangOut` → `#jawiRumiKeluaran`.
+- `#songsangPapan` → `#jawiRumiPapan`.
+- `#songsangPapanBuka`, `songsangPapanBuka` → `#jawiRumiPapanBuka`, `jawiRumiPapanBuka`.
+- `.songsang-*` → `.jawi-rumi-*`.
+- `Jawi → Rumi` keluaran langsung: fungsi `paparJawiRumi()` dipasang pada `input` selain butang `Tukar`; tiada output lama; id `#songsang` tiada.
+
+### Audit
+
+- `batch2-diff.js`: `require('batch2.json')` → `require('./batch2.json')`.
+- Tambah `tools/audit/test-alat.js` + `npm run audit:alat`: 18/18 alat audit luar talian yang tidak menulis fail.
 
 ## [1.1.0] - 2026-12-05
 
