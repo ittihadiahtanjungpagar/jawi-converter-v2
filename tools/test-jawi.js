@@ -342,17 +342,8 @@ for (const [rumi, jangka] of SPECIAL) {
 }
 console.log('Khas: ' + spass + '/' + SPECIAL.length);
 
-// Latihan mesti guna bahasa Melayu Malaysia, bukan bahasa Indonesia.
-const INDONESIA = new Set([
-  'karena','bagian','gampang','kemarin','menit','kakek','prasasti','simple','bisa',
-  'sepatu','pensil','mobil','motor','apotek','kantor','polisi','tentara','siswa','dosen',
-  'uang','gratis','toko','celana','tas','jendela','kursi','listrik','salju','es',
-  'bapak','laki-laki','tetangga','universitas','kamar','sikat','sapi','kepiting','cumi',
-  'merica','bicara','berbicara','kapan','besok','senin','kamis','jumat','maret','agustus',
-  'desember','delapan','miliar','triliun','persen','sehat','stadion','penerbang','panggul',
-  'gurung','anakan','yaitu','kalian','jelek','gede','banget','nggak','enggak','udah','aja',
-  'dimana','kemana','darimana'
-]);
+// Latihan mesti guna istilah Malaysia sahaja.
+const KATA_LARANGAN = new Set(require('./bahasa-larangan'));
 function bacaRumi(block) {
   const out = [];
   const re = /\["[^"]*","([^"]*)"/g;
@@ -372,12 +363,12 @@ const bacaBlock = html.slice(bacaStart, html.indexOf('];', bacaStart));
 const tesStart = html.indexOf('var TESTS = [');
 const tesBlock = html.slice(tesStart, html.indexOf('];', tesStart));
 const practiceRumi = bacaRumi(bacaBlock).concat(tesRumi(tesBlock));
-const indoHits = practiceRumi.filter(w =>
-  w.toLowerCase().split(/[^a-z-]+/).filter(Boolean).some(part => INDONESIA.has(part))
+const luarHits = practiceRumi.filter(w =>
+  w.toLowerCase().split(/[^a-z-]+/).filter(Boolean).some(part => KATA_LARANGAN.has(part))
 );
-console.log((indoHits.length ? 'FAIL' : 'PASS') + '  bahasa: ' +
-  (indoHits.length ? indoHits.join(', ') : 'tiada perkataan Indonesia dalam latihan'));
-if (indoHits.length) process.exitCode = 1;
+console.log((luarHits.length ? 'FAIL' : 'PASS') + '  bahasa: ' +
+  (luarHits.length ? luarHits.join(', ') : 'istilah Malaysia sahaja dalam latihan'));
+if (luarHits.length) process.exitCode = 1;
 
 const bacaRows = [...bacaBlock.matchAll(/\["([^"]*)","([^"]*)"/g)].map(m => [m[1], m[2]]);
 const latinJawi = bacaRows.filter(([j]) => /[A-Za-z]/.test(j)).map(([, r]) => r);

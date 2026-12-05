@@ -13,9 +13,11 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Fixed
 
-- Latihan Jawi kini guna istilah Malaysia. Lima belas perkataan Indonesia diganti: `karena`→`kerana`, `bagian`→`bahagian`, `kapan`→`bila`, `salju`→`salji`, `es`→`ais`, `sehat`→`sihat`, `stadion`→`stadium`, `penerbang`→`juruterbang`, `kakek`→`atuk`, `menit`→`minit`, `kemarin`→`semalam`, `prasasti`→`batu bersurat`, `panggul`→`punggung`, `gurung`→`perut`, `anakan`→`anak-anak`.
+- Latihan Jawi kini guna istilah Malaysia sepenuhnya. Lima belas perkataan diganti dengan: `kerana`, `bahagian`, `bila`, `salji`, `ais`, `sihat`, `stadium`, `juruterbang`, `atuk`, `minit`, `semalam`, `batu bersurat`, `punggung`, `perut`, `anak-anak`.
 - Empat frasa latihan (`hari ini`, `di sini`, `di sana`, `di mana`) kini dipaparkan dalam tulisan Jawi, bukan teks Latin.
-- Ujian Node menambah semakan bahasa: gagal jika perkataan Indonesia muncul dalam `TESTS` atau `BACA_WORDS`, jika medan Jawi mengandungi huruf Latin, atau jika jawapan Rumi berulang.
+- Ujian Node menambah semakan bahasa: gagal jika perkataan luar muncul dalam `TESTS` atau `BACA_WORDS`, jika medan Jawi mengandungi huruf Latin, atau jika jawapan Rumi berulang.
+- Buang dua istilah luar daripada senarai heuristic enjin supaya kod sumber juga guna istilah Malaysia.
+- Ujian UI Playwright menyemak teks semua tab terhadap senarai kata larangan.
 
 ## [1.0.9] - 2026-12-05
 

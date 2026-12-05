@@ -144,13 +144,13 @@ Status semasa:
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
 | Ujian UI | 46/46 |
-| Bahasa latihan | Tiada perkataan Indonesia (disemak oleh ujian Node) |
+| Bahasa latihan | Istilah Malaysia sahaja (disemak oleh ujian Node) |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata bug) |
 | Semakan PRPM | 92 sama · 0 beza · 12 tiada entri (104 kata) |
 | Ralat konsol | 0 |
 | Limpahan mendatar 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 438,245 bait (~428 KB) |
+| Saiz fail | 438,219 bait (~428 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap push dan pull request ke `main`. Ia menjalankan ujian enjin + songsang, semakan ID, `npm ci`, `npx playwright install --with-deps chromium`, ujian UI Playwright, semakan luar talian, dan semakan saiz (had 512 KB).
 

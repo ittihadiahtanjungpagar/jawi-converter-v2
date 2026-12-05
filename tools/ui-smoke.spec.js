@@ -1,4 +1,5 @@
 const { test, expect } = require('@playwright/test');
+const KATA_LARANGAN = require('./bahasa-larangan');
 
 const EXPECTED = '46/46';
 
@@ -24,6 +25,21 @@ test('kawasan sentuh slider saiz mencukupi', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   const h = await page.locator('#optSize').evaluate(el => el.getBoundingClientRect().height);
   expect(h).toBeGreaterThanOrEqual(20);
+});
+
+test('teks antara muka guna istilah Malaysia', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  let text = '';
+  for (const tab of ['tukar', 'latih', 'songsang', 'nota']) {
+    await page.locator(`#navRail [data-tab="${tab}"]`).click();
+    if (tab === 'nota') {
+      const summaries = page.locator('#panel-nota details summary');
+      for (let i = 0; i < await summaries.count(); i++) await summaries.nth(i).click();
+    }
+    text += '\n' + await page.locator(`#panel-${tab}`).innerText();
+  }
+  const hits = KATA_LARANGAN.filter(word => new RegExp('\\b' + word + '\\b', 'i').test(text));
+  expect(hits).toEqual([]);
 });
 
 test.describe('telefon', () => {
