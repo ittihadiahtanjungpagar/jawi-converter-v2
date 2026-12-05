@@ -73,9 +73,9 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 - Mod **Tulis**: pelajar menaip jawapan Jawi; penilaian menggunakan tetapan tetap `REF_OPTIONS`. Jawapan salah disertakan huruf pertama yang berbeza; butang **Petunjuk** memaparkan nama kaedah dan huruf pertama.
 - Mod **Baca**: pelajar membaca Jawi besar dan memilih ejaan Rumi betul daripada empat pilihan. Pilihan salah diutamakan daripada kategori yang sama, kemudian panjang dan huruf pertama yang hampir.
 - Mod **Ejaan betul**: Rumi dipaparkan, pelajar memilih Jawi betul daripada tiga ejaan salah yang dijana dengan menokok alif, menukar qaf kepada kaf atau membuang hamzah.
-- Kedua-dua bank mempunyai lebih 200 soalan: `Tulis` 691 entri, `Baca` 266 entri. Daripada 266 entri Baca, 142 kini berlabel kaedah khusus (KVK, pepet, glotis, diftong, hamzah, geluncuran, homograf); selebihnya `lazim`. Label dijana daripada nota enjin dan corak ejaan, bukan tulisan tangan.
+- Kedua-dua bank mempunyai lebih 200 soalan: `Tulis` 691 entri, `Baca` 266 entri. Pengelas kaedah kini guna suku kata dan nota `dbg` daripada enjin, bukan tekaan regex pada Rumi. Kategori: KVK, akhir (Ca.Ca), pepet, glotis, diftong, hamzah, geluncuran, homograf, ejaan kamus dan lazim. Taburan: Baca 67 lazim / 266 (25%), Tulis 29 lazim / 691 (4%).
 - Penapis **Kaedah** membenarkan guru menghadkan sesi kepada satu kategori. Bilangan soalan boleh 5, 10 atau 20; paparan menyesuaikan diri jika kumpulan terpilih lebih kecil.
-- Skor terbaik untuk Tulis dan Baca disimpan berasingan dalam `localStorage`. Senarai kata yang salah disimpan, dan butang **Latih kata yang salah** mengulang hanya kata itu.
+- Skor terbaik disimpan sebagai peratus dengan kunci berasingan untuk Tulis, Baca dan Ejaan betul; dipaparkan sebagai `Terbaik: N%`. Senarai kata yang salah disimpan, dan butang **Latih kata yang salah** mengulang hanya kata itu. Kata yang dijawab betul dibuang daripada senarai ulangan. Jika penapis menghasilkan 0 kata, mesej jelas dipaparkan.
 - Ringkasan hujung sesi menyenaraikan kata yang salah beserta Jawi betul, nama kaedah dan sebab. Butang **Dengar** muncul selepas setiap jawapan dalam mod pilihan ganda.
 - Semua kocokan guna Fisher–Yates, bukan `sort(() => Math.random() - 0.5)`.
 - Papan kekunci Jawi mempunyai 45 kekunci yang dikira daripada abjad dalam data ujian, dengan sisipan pada kursor, padam, ruang dan kekunci yang kerap digunakan.
@@ -174,7 +174,7 @@ Status semasa:
 |---|---|
 | Ujian Node | 1442/1442 (720 enjin + 691 songsang + 31 kes khas) |
 | Ujian dalam halaman | 709/709 |
-| Ujian UI Playwright | 6/6 |
+| Ujian UI Playwright | 8/8 |
 | Rangka UI dalam pelayar | 46/46 |
 | Bahasa latihan dan antara muka | Istilah Malaysia sahaja; disemak oleh ujian Node dan Playwright |
 | Semakan DBP utama | 16 sama · 0 beza · 14 tiada entri (30 kata semakan) |
@@ -182,7 +182,7 @@ Status semasa:
 | Ralat konsol | 0 |
 | Limpahan mendatar pada 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 448,595 bait (~438 KB) |
+| Saiz fail | 451,831 bait (~441 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap tolakan dan permintaan tarik ke `main`. Ia menjalankan ujian enjin, semakan ID, `npm ci`, pemasangan Chromium, ujian UI Playwright, semakan luar talian dan semakan saiz dengan had 512 KB.
 

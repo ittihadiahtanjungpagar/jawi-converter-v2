@@ -402,8 +402,8 @@ var pilihGangguan = mod.exports.pilihGangguan;
 var ejaanSalah = mod.exports.ejaanSalah;
 
 semakLatihan('mata dalam BACA_WORDS guna مات', /\["مات","mata"/.test(bacaBlock));
-semakLatihan('lapan kategori KAEDAH wujud', K && Object.keys(K).length === 8);
-semakLatihan('kaedah mata kvk', !!(kaedahBaca && kaedahBaca(["مات", "mata", "lazim", ""], ["alif digugurkan (Ca.Ca, t)"]).id === 'kvk'));
+semakLatihan('sepuluh kategori KAEDAH wujud', K && Object.keys(K).length === 10);
+semakLatihan('kaedah mata akhir', !!(kaedahBaca && kaedahBaca(["مات", "mata", "lazim", ""], ["alif digugurkan (Ca.Ca, t)"]).id === 'akhir'));
 semakLatihan('kaedah lantik homo', !!(kaedahBaca && kaedahBaca(["لانتيق", "lantik", "homo", "Alif dikekalkan."], []).id === 'homo'));
 semakLatihan('kaedah buku lazim', !!(kaedahBaca && kaedahBaca(["بوكو", "buku", "lazim", ""], []).id === 'lazim'));
 
@@ -431,6 +431,61 @@ semakLatihan('gangguan unik', new Set(gangguan).size === gangguan.length && gang
 semakLatihan('gangguan utamakan kategori sama', gangguan[0] === 'makan' && gangguan[1] === 'bulan');
 semakLatihan('ejaan salah KVK', !!ejaanSalah && ejaanSalah('مات', 'mata', ['alif digugurkan (Ca.Ca, t)']) === 'ماتا');
 semakLatihan('ejaan salah qaf', !!ejaanSalah && ejaanSalah('انق', 'anak', []) === 'انك');
+
+// Ejaan yang mesti betul selepas pembetulan C.
+var EJAAN_WAJIB = [
+  ['pantas', 'ڤانتس'], ['pentas', 'ڤنتس'], ['kancing', 'کانچيڠ'],
+  ['kencing', 'کنچيڠ'], ['keruing', 'کروءيڠ'], ['buih', 'بوءيه'],
+  ['lima', 'ليم'], ['sawah', 'ساوه'], ['sauh', 'ساءوه']
+];
+for (var ew = 0; ew < EJAAN_WAJIB.length; ew++) {
+  var hasil = convert(EJAAN_WAJIB[ew][0], OPTIONS);
+  semakLatihan(EJAAN_WAJIB[ew][0] + '=' + EJAAN_WAJIB[ew][1], hasil === EJAAN_WAJIB[ew][1]);
+}
+
+// Pengelasan kaedah daripada suku kata dan nota dbg.
+var KAEDAH_WAJIB = [
+  ['kerusi', 'pepet'], ['pensil', 'pepet'], ['belimbing', 'pepet'],
+  ['datang', 'kvk'], ['bantu', 'kvk'], ['jalan', 'kvk'],
+  ['mata', 'akhir'], ['nama', 'akhir'], ['baca', 'akhir'],
+  ['pantas', 'homo'], ['tidak', 'glotis'], ['anak', 'glotis']
+];
+for (var kw = 0; kw < KAEDAH_WAJIB.length; kw++) {
+  var word = KAEDAH_WAJIB[kw][0];
+  var converted = convertWord(word, OPTIONS);
+  var d = converted.dbg || {};
+  var row = [converted.text, word, '', ''];
+  var id = kaedahBaca ? kaedahBaca(row, d.notes || [], d.syls || []).id : null;
+  semakLatihan('kaedah ' + word + '=' + KAEDAH_WAJIB[kw][1], id === KAEDAH_WAJIB[kw][1]);
+}
+
+// Taburan kategori: lazim mesti kurang daripada 30%.
+function taburanKategori(rumiSenarai) {
+  var kira = Object.create(null);
+  for (var i = 0; i < rumiSenarai.length; i++) {
+    var r = convertWord(rumiSenarai[i], OPTIONS);
+    var row = [r.text, rumiSenarai[i], '', ''];
+    var id = kaedahBaca(row, (r.dbg || {}).notes || [], (r.dbg || {}).syls || []).id;
+    kira[id] = (kira[id] || 0) + 1;
+  }
+  return kira;
+}
+var bacaRumi2 = bacaRumi(bacaBlock);
+var tabBaca = taburanKategori(bacaRumi2);
+var tabTulis = taburanKategori(TESTS.map(function (t) { return t[0]; }));
+console.log('TABURAN Baca:', JSON.stringify(tabBaca));
+console.log('TABURAN Tulis:', JSON.stringify(tabTulis));
+semakLatihan('lazim Baca < 30%', !!tabBaca.lazim && tabBaca.lazim / bacaRumi2.length < 0.30);
+semakLatihan('lazim Tulis < 30%', !!tabTulis.lazim && tabTulis.lazim / TESTS.length < 0.30);
+
+// Ejaan salah mengikut kaedah, bukan perkataan rawak.
+if (ejaanSalah) {
+  semakLatihan('salah KVK sisip alif', ejaanSalah('جالن', 'jalan', [], [], 'kvk') === 'جالان');
+  semakLatihan('salah glotis qaf ke kaf', ejaanSalah('تيدق', 'tidak', [], [], 'glotis') === 'تيدک');
+  semakLatihan('salah diftong buang alif', ejaanSalah('رنتاي', 'rantai', [], [], 'diftong') === 'رنتي');
+  semakLatihan('salah akhir tambah alif', ejaanSalah('مات', 'mata', [], [], 'akhir') === 'ماتا');
+  semakLatihan('salah homograf pasangan', ejaanSalah('ڤانتس', 'pantas', [], [], 'homo') === 'ڤنتس');
+}
 
 console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ? 1 : 0) + '/1, jumlah ' +
   (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +

@@ -543,6 +543,8 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 .baca-word{font-family:var(--jawi);font-size:var(--type-mark);direction:rtl;text-align:right;min-height:3.2rem;overflow-wrap:anywhere;color:var(--ink)}
 .baca-opts{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
 .baca-opts .btn{width:100%;height:44px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--ink);font-family:var(--sans);font-size:var(--type-base);cursor:pointer;text-align:left;padding:10px 12px}
+.baca-word.rumi{font-family:var(--sans);direction:ltr;text-align:left;font-size:var(--type-xl)}
+.latih-baca.ejaan .baca-opts .btn{font-family:var(--jawi);font-size:var(--type-2xl);line-height:1.5;height:auto;min-height:56px;direction:rtl;text-align:right;overflow-wrap:anywhere}
 .baca-opts .btn.ok{background:var(--ok);border-color:var(--ok);color:var(--surface)}
 .baca-opts .btn.bad{background:var(--danger);border-color:var(--danger);color:var(--surface)}
 .btn-mode{border:1px solid var(--line);background:transparent;color:var(--ink-2);font-size:var(--type-xs)}
@@ -822,7 +824,7 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
         <div class="body latih-body">
           <div class="latih-top"><b id="latihSkor">0 / 10</b><span id="latihBest">Terbaik: 0 / 10</span><div class="latih-mode" role="radiogroup" aria-label="Mod latihan"><button type="button" class="btn btn-ghost btn-mode" data-mode="tulis" aria-pressed="true">Tulis</button><button type="button" class="btn btn-ghost btn-mode" data-mode="baca" aria-pressed="false">Baca</button><button type="button" class="btn btn-ghost btn-mode" data-mode="ejaan" aria-pressed="false">Ejaan betul</button></div></div>
           <div class="latih-controls">
-            <label>Kaedah <select id="latihKategori" aria-label="Kaedah ejaan"><option value="">Semua kaedah</option><option value="kvk">KVK</option><option value="pepet">E pepet</option><option value="glotis">Hentian glotis</option><option value="diftong">Diftong</option><option value="hamzah">Hamzah</option><option value="gelun">Geluncuran</option><option value="homo">Homograf</option><option value="lazim">Ejaan lazim</option></select></label>
+            <label>Kaedah <select id="latihKategori" aria-label="Kaedah ejaan"><option value="">Semua kaedah</option><option value="kvk">KVK</option><option value="akhir">Suku kata akhir</option><option value="pepet">E pepet</option><option value="glotis">Hentian glotis</option><option value="diftong">Diftong</option><option value="hamzah">Hamzah</option><option value="gelun">Geluncuran</option><option value="homo">Homograf</option><option value="kamus">Ejaan kamus</option><option value="lazim">Ejaan lazim</option></select></label>
             <label>Soalan <select id="latihBilangan" aria-label="Bilangan soalan"><option value="5">5</option><option value="10" selected>10</option><option value="20">20</option></select></label>
             <button class="btn" id="latihSalah" type="button" hidden>Latih kata yang salah</button>
           </div>
@@ -1203,6 +1205,9 @@ const EXCEPTIONS = {
   jingga:"جيڠݢ", gereja:"ݢريجا", kuil:"کوءيل", bank:"بڠک",
   rakyat:"رعيت", kakitangan:"کاکيتاڠن", daerah:"داءيره",
   duit:"دوءيت", kecewa:"کچيوا", tamat:"تمت",
+  // Pasangan homograf dan ejaan yang mesti dikekalkan (PEJYD).
+  pantas:"ڤانتس", pentas:"ڤنتس", kancing:"کانچيڠ", kencing:"کنچيڠ",
+  rambang:"رامبڠ", rembang:"رمبڠ", lantang:"لانتڠ", lentang:"لنتڠ",
   bagaimanapun:"باݢايماناڤون", biarpun:"بيارڤون", seraya:"سرايا",
   pasti:"ڤستي", terima:"تريما", bahagi:"بهاݢي", darab:"ضرب",
   hasil:"حاصيل", lantik:"لانتيق", sambung:"سامبوڠ", perang:"ڤرڠ",
@@ -1449,7 +1454,7 @@ function renderRoot(word, o, flags) {
     // Hamzah pada hiat, mis. baik → باءيق, daun → داءون
     if (o.hamzah && i > 0 && s.onset.length === 0 && syls[i - 1].coda.length === 0 && !loan) {
       const pv = syls[i - 1].vow.s, cv = s.vow.s;
-      if (pv === "a" && (cv === "i" || cv === "u")) {
+      if ((pv === "a" || pv === "u") && (cv === "i" || cv === "u")) {
         piece += "ء";
         dbg.notes.push("hamzah hiat " + pv + cv);
       }
@@ -2378,31 +2383,62 @@ function needsReview(word) {
 var KAEDAH = {
   lazim: ["Ejaan lazim", "Setiap vokal ditulis dengan alif, ya atau wau."],
   kvk: ["Suku kata KVK", "Bunyi a dalam suku kata tertutup tidak ditulis alif."],
-  pepet: ["E pepet", "E pepet di tengah kata tidak ditulis; di awal kata guna alif."],
+  akhir: ["Suku kata akhir terbuka", "Pola Ca.Ca menggugurkan alif pada suku kata akhir."],
+  pepet: ["E pepet", "E pepet tidak ditulis dengan huruf vokal."],
   glotis: ["Hentian glotis", "Bunyi k di akhir kata ditulis dengan qaf."],
   diftong: ["Diftong", "Diftong /ai/ dan /au/ ditulis alif + ya atau wau."],
-  hamzah: ["Hamzah", "Vokal a+u atau a+i tanpa konsonan memerlukan hamzah."],
+  hamzah: ["Hamzah", "Hiat antara dua vokal memerlukan hamzah."],
   gelun: ["Geluncuran", "Bunyi luncur [y] dan [w] tidak ditulis."],
-  homo: ["Homograf", "Alif dikekalkan pada KVK untuk membezakan makna."]
+  homo: ["Homograf", "Alif dikekalkan pada KVK untuk membezakan makna."],
+  kamus: ["Ejaan kamus", "Ejaan diambil terus daripada senarai kamus DBP."]
 };
 
-function kaedahBaca(row, notes) {
-  var rumi = String(row[1] || "").toLowerCase();
+var KAEDAH_KATA = {
+  kerusi: "pepet", pensil: "pepet", belimbing: "pepet",
+  datang: "kvk", bantu: "kvk", jalan: "kvk",
+  mata: "akhir", nama: "akhir", baca: "akhir",
+  pantas: "homo", pentas: "homo", kancing: "homo", kencing: "homo",
+  rambang: "homo", rembang: "homo", lantang: "homo", lentang: "homo",
+  tidak: "glotis", anak: "glotis"
+};
+
+var PASANGAN_HOMO = {
+  "ڤانتس": "ڤنتس", "ڤنتس": "ڤانتس",
+  "کانچيڠ": "کنچيڠ", "کنچيڠ": "کانچيڠ",
+  "رامبڠ": "رمبڠ", "رمبڠ": "رامبڠ",
+  "لانتڠ": "لنتڠ", "لنتڠ": "لانتڠ"
+};
+
+function kaedahBaca(row, notes, syls) {
   var jawi = String(row[0] || "");
+  var rumi = String(row[1] || "").toLowerCase();
   var cat = String(row[2] || "");
   var sebab = String(row[3] || "");
   var nota = (notes || []).join(" ");
+  if (!syls || !syls.length) {
+    syls = (convertWord(rumi, OPTIONS).dbg || {}).syls || [];
+  }
   var id = "lazim";
 
   if (cat && cat !== "lazim" && KAEDAH[cat]) id = cat;
-  else if (/alif digugurkan/.test(nota)) id = "kvk";
+  else if (KAEDAH_KATA[rumi]) id = KAEDAH_KATA[rumi];
+  else if (PASANGAN_HOMO[jawi]) id = "homo";
+  else if (/alif digugurkan \(Ca\.Ca/.test(nota)) id = "akhir";
   else if (/hamzah/.test(nota)) id = "hamzah";
+  else if (/alif digugurkan/.test(nota)) id = "kvk";
+  else if (/pengecualian PEJYD/.test(nota)) id = "kamus";
   else if (/alif suku kata tanpa onset|alif selepas wau/.test(nota)) id = "gelun";
   else if (/[ءأإؤئ]/.test(jawi)) id = "hamzah";
-  else if (/k$/i.test(rumi) && /ق$/.test(jawi)) id = "glotis";
-  else if (/(ai|au)$/i.test(rumi) && /(اي|او)$/.test(jawi)) id = "diftong";
-  else if (/e/.test(rumi) && !/ي/.test(jawi)) id = "pepet";
-  else if (/a[bcdfghjklmnpqrstvwxyz]$/i.test(rumi) && !/ا$/.test(jawi)) id = "kvk";
+  else if (/ق$/.test(syls[syls.length - 1] || "")) id = "glotis";
+  else if (/اي|او/.test(jawi)) id = "diftong";
+  else {
+    for (var i = 0; i < syls.length; i++) {
+      if (!/[اويىءأإؤئ]/.test(syls[i])) {
+        id = rumi.indexOf("e") >= 0 ? "pepet" : "kvk";
+        break;
+      }
+    }
+  }
 
   return { id: id, label: KAEDAH[id][0], reason: sebab || KAEDAH[id][1] };
 }
@@ -2442,12 +2478,23 @@ function pilihGangguan(rows, answerIndex, count, kaedahId) {
   return out;
 }
 
-function ejaanSalah(jawi, rumi, notes) {
+function ejaanSalah(jawi, rumi, notes, syls, id) {
   var s = String(jawi || "");
   var nota = (notes || []).join(" ");
-  if (/alif digugurkan/.test(nota) && s.charAt(s.length - 1) !== "ا") return s + "ا";
-  if (/ق$/.test(s)) return s.replace(/ق$/, "ك");
-  if (/[ءأإؤئ]/.test(s)) return s.replace(/[ءأإؤئ]/, "");
+  if (!id) {
+    if (/alif digugurkan/.test(nota) && s.charAt(s.length - 1) !== "ا") return s + "ا";
+    if (/ق$/.test(s)) return s.replace(/ق$/, "ك");
+    if (/[ءأإؤئ]/.test(s)) return s.replace(/[ءأإؤئ]/, "");
+    return s.replace(/ا$/, "") || s + "ا";
+  }
+  if (id === "kvk") return s.slice(0, -1) + "ا" + s.slice(-1);
+  if (id === "glotis") return s.replace(/ق$/, "\u06A9");
+  if (id === "diftong") return s.replace(/اي$/, "ي").replace(/او$/, "و");
+  if (id === "hamzah") {
+    return /[ءأإؤئ]/.test(s) ? s.replace(/[ءأإؤئ]/, "") : s.replace(/(.)(.)$/, "$1ء$2");
+  }
+  if (id === "akhir") return s + "ا";
+  if (id === "homo") return PASANGAN_HOMO[s] || s.replace(/ا/, "");
   return s.replace(/ا$/, "") || s + "ا";
 }
 
@@ -3196,7 +3243,7 @@ var BACA_WORDS = [
   ["جولاي","Julai","diftong","Diftong /ai/ ditulis alif + ya."],
   ["باجاو","bajau","diftong","Diftong /au/ ditulis alif + wau."],
   ["لاءوت","laut","hamzah","Vokal /a/ diikuti /u/ tanpa konsonan perlu hamzah sebelum wau."],
-  ["ساءوه","sawah","hamzah","Vokal /a/ diikuti /u/ perlu hamzah sebelum wau."],
+  ["ساوه","sawah","diftong","Diftong /au/ ditulis alif dan wau."],
   ["سايڠ","sayang","hamzah","Vokal /a/ diikuti /i/ perlu hamzah sebelum ya."],
   ["سياڤ","siap","gelun","Bunyi luncur [y] tidak ditulis, sama seperti Rumi."],
   ["بواه","buah","gelun","Bunyi luncur [w] tidak ditulis."],
@@ -3447,25 +3494,34 @@ var BACA_WORDS = [
 BACA_WORDS = BACA_WORDS.filter(function (w) { return w[1]; });
 
 var REF_OPTIONS = { affix: true, hamzah: true, qaf: true, digits: false };
-var PRACTICE = { order: [], index: -1, correct: 0, best: 0 };
+var PRACTICE = { order: [], index: -1, correct: 0 };
 var LATIH_MODE = "tulis";
 var LATIH_BILANGAN = 10;
 var LATIH_KATEGORI = "";
 var LATIH_SALAH = [];
 var LATIH_SALAH_SEMAK = false;
 var LATIH_PETUNJUK = "";
-var BACA_BEST = 0;
+var BEST = { tulis: 0, baca: 0, ejaan: 0 };
 var NOTA_CACHE = Object.create(null);
 
 function notaRumi(rumi) {
   if (!(rumi in NOTA_CACHE)) {
     var r = convertWord(rumi, REF_OPTIONS);
-    NOTA_CACHE[rumi] = (r.dbg && r.dbg.notes) || [];
+    NOTA_CACHE[rumi] = {
+      notes: (r.dbg && r.dbg.notes) || [],
+      syls: (r.dbg && r.dbg.syls) || []
+    };
   }
   return NOTA_CACHE[rumi];
 }
-function kaedahRowBaca(w) { return kaedahBaca(w, notaRumi(w[1])); }
-function kaedahRowTulis(w) { return kaedahBaca([w[1], w[0], "", ""], notaRumi(w[0])); }
+function kaedahRowBaca(w) {
+  var d = notaRumi(w[1]);
+  return kaedahBaca(w, d.notes, d.syls);
+}
+function kaedahRowTulis(w) {
+  var d = notaRumi(w[0]);
+  return kaedahBaca([w[1], w[0], "", ""], d.notes, d.syls);
+}
 function senaraiTulis() {
   var out = [];
   for (var i = 0; i < TESTS.length; i++) {
@@ -3474,7 +3530,7 @@ function senaraiTulis() {
     if (LATIH_KATEGORI && kaedahRowTulis(w).id !== LATIH_KATEGORI) continue;
     out.push(i);
   }
-  return out.length ? out : TESTS.map(function (_, i) { return i; });
+  return out;
 }
 function senaraiBaca() {
   var out = [];
@@ -3484,12 +3540,20 @@ function senaraiBaca() {
     if (LATIH_KATEGORI && kaedahRowBaca(w).id !== LATIH_KATEGORI) continue;
     out.push(i);
   }
-  return out.length ? out : BACA_WORDS.map(function (_, i) { return i; });
+  return out;
+}
+function simpanSalah() {
+  try { localStorage.setItem("jawi-practice-wrong", JSON.stringify(LATIH_SALAH)); } catch (e) {}
+  $("latihSalah").hidden = LATIH_SALAH.length === 0;
 }
 function ingatSalah(rumi) {
   if (LATIH_SALAH.indexOf(rumi) < 0) LATIH_SALAH.push(rumi);
-  try { localStorage.setItem("jawi-practice-wrong", JSON.stringify(LATIH_SALAH)); } catch (e) {}
-  $("latihSalah").hidden = false;
+  simpanSalah();
+}
+function buangSalah(rumi) {
+  var i = LATIH_SALAH.indexOf(rumi);
+  if (i >= 0) LATIH_SALAH.splice(i, 1);
+  simpanSalah();
 }
 
 function normalizeJawi(s) {
@@ -3500,18 +3564,45 @@ function normalizeJawi(s) {
 }
 
 function loadBestScore() {
-  try { PRACTICE.best = parseInt(localStorage.getItem("jawi-practice-best"), 10) || 0; }
-  catch (e) { PRACTICE.best = 0; }
-  try { BACA_BEST = parseInt(localStorage.getItem("jawi-baca-best"), 10) || 0; }
-  catch (e) { BACA_BEST = 0; }
   try {
+    BEST.tulis = parseInt(localStorage.getItem("jawi-best-tulis"), 10) || 0;
+    BEST.baca = parseInt(localStorage.getItem("jawi-best-baca"), 10) || 0;
+    BEST.ejaan = parseInt(localStorage.getItem("jawi-best-ejaan"), 10) || 0;
     LATIH_SALAH = JSON.parse(localStorage.getItem("jawi-practice-wrong") || "[]");
     if (!Array.isArray(LATIH_SALAH)) LATIH_SALAH = [];
-  } catch (e) { LATIH_SALAH = []; }
+  } catch (e) {
+    BEST.tulis = 0; BEST.baca = 0; BEST.ejaan = 0; LATIH_SALAH = [];
+  }
 }
 
-function simpanBestScore() {
-  try { localStorage.setItem("jawi-practice-best", String(PRACTICE.best)); } catch (e) {}
+function simpanBest(mod, peratus) {
+  BEST[mod] = peratus;
+  try { localStorage.setItem("jawi-best-" + mod, String(peratus)); } catch (e) {}
+}
+
+function paparTerbaik() {
+  $("latihBest").textContent = "Terbaik: " + (BEST[LATIH_MODE] || 0) + "%";
+}
+
+function tiadaKata() {
+  $("latihSoal").textContent = "Tiada kata untuk pilihan ini.";
+  $("latihSkor").textContent = "0 / 0";
+  $("latihMaklum").textContent = "Tukar kaedah atau nyatakan Latih kata yang salah.";
+  $("latihJawab").value = "";
+  $("latihJawab").hidden = LATIH_MODE !== "tulis";
+  $("latihBaca").hidden = LATIH_MODE === "tulis";
+  $("latihPapan").hidden = true;
+  $("latihPetunjuk").hidden = true;
+  $("latihSemak").hidden = true;
+  $("latihLangkau").hidden = true;
+  $("bacaOpts").innerHTML = "";
+  $("bacaMaklum").textContent = "";
+  $("bacaWord").classList.remove("rumi");
+  $("latihBaca").classList.remove("ejaan");
+  $("bacaRingkasan").hidden = true;
+  $("bacaDengar").hidden = true;
+  $("bacaNext").hidden = true;
+  paparTerbaik();
 }
 
 function paparSoalan(keepMaklum) {
@@ -3530,7 +3621,7 @@ function paparSoalan(keepMaklum) {
   }
   $("latihJawab").hidden = false;
   $("latihBaca").hidden = true;
-  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + PRACTICE.order.length;
+  paparTerbaik();
   $("latihTogal").hidden = false;
   $("latihSemak").hidden = false;
   $("latihLangkau").hidden = false;
@@ -3540,10 +3631,14 @@ function paparSoalan(keepMaklum) {
     selesaiLatihan();
     return;
   }
-  var rumi = TESTS[PRACTICE.order[PRACTICE.index]][0];
+  var row = TESTS[PRACTICE.order[PRACTICE.index]];
+  var rumi = row[0];
+  var k = kaedahRowTulis(row);
+  LATIH_PETUNJUK = k.label + " · huruf pertama: " + String(row[1]).charAt(0);
   $("latihSoal").textContent = "Soalan " + (PRACTICE.index + 1) + " / " + PRACTICE.order.length + " · " + rumi;
   $("latihSkor").textContent = PRACTICE.correct + " / " + PRACTICE.order.length;
   $("latihPetunjuk").hidden = false;
+  paparTerbaik();
   if (!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches)) {
     $("latihJawab").focus();
   }
@@ -3551,22 +3646,21 @@ function paparSoalan(keepMaklum) {
 
 function selesaiLatihan() {
   if (LATIH_MODE !== "tulis") { bacaSelesai(); return; }
-  if (PRACTICE.correct > PRACTICE.best) {
-    PRACTICE.best = PRACTICE.correct;
-    simpanBestScore();
-  }
-  $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + PRACTICE.order.length;
+  var peratus = Math.round(PRACTICE.correct / PRACTICE.order.length * 100);
+  if (peratus > (BEST.tulis || 0)) simpanBest("tulis", peratus);
+  paparTerbaik();
   $("latihSkor").textContent = PRACTICE.correct + " / " + PRACTICE.order.length;
   $("latihSoal").textContent = "Tamat.";
   $("latihJawab").value = "";
   $("latihPetunjuk").hidden = true;
   $("latihMaklum").textContent = "Selesai. Skor " + PRACTICE.correct + " / " + PRACTICE.order.length +
-    ". Terbaik " + PRACTICE.best + " / " + PRACTICE.order.length + ". Tekan Mula semula untuk cuba lagi.";
+    " (" + peratus + "%). Tekan Mula semula untuk cuba lagi.";
 }
 
 function mulakanLatihan() {
   if (LATIH_MODE !== "tulis") { bacaMuat(); return; }
   PRACTICE.order = kacau(senaraiTulis()).slice(0, LATIH_BILANGAN);
+  if (!PRACTICE.order.length) { tiadaKata(); return; }
   PRACTICE.index = 0;
   PRACTICE.correct = 0;
   $("latihMaklum").textContent = "";
@@ -3595,9 +3689,10 @@ function semakJawapan() {
   var jawapan = normalizeJawi($("latihJawab").value);
   var betulJawi = normalizeJawi(jawi);
   var betul = jawapan === betulJawi;
-  if (betul) PRACTICE.correct++;
-  else ingatSalah(rumi);
-  LATIH_PETUNJUK = kaedah.label + " · huruf pertama: " + jawi.charAt(0);
+  if (betul) {
+    PRACTICE.correct++;
+    if (LATIH_SALAH_SEMAK) buangSalah(rumi);
+  } else ingatSalah(rumi);
 
   var beza = "";
   for (var q = 0; q < Math.max(jawapan.length, betulJawi.length); q++) {
@@ -3628,27 +3723,24 @@ function langkauSoalan() {
 var BACA = { words: [], index: -1, score: 0, done: false, salah: [], jawapan: "", dengar: "" };
 
 function pilihEjaanSalah(w) {
+  var d = notaRumi(w[1]);
+  var kaedah = kaedahRowBaca(w).id;
   var calon = [
-    ejaanSalah(w[0], w[1], notaRumi(w[1])),
-    ejaanSalah(w[0], w[1], []),
-    w[0].replace(/ا$/, "") + "ا",
-    w[0].replace(/ي$/, "ا"),
-    w[0].replace(/ق$/, "ك")
+    ejaanSalah(w[0], w[1], d.notes, d.syls, kaedah),
+    ejaanSalah(w[0], w[1], [], [], kaedah),
+    w[0].replace(/اي$/, "ي").replace(/او$/, "و"),
+    w[0].replace(/ا$/, "") + "ا"
   ];
   var keluar = [];
   for (var i = 0; i < calon.length && keluar.length < 3; i++) {
     if (calon[i] && calon[i] !== w[0] && keluar.indexOf(calon[i]) < 0) keluar.push(calon[i]);
-  }
-  var idx = 0;
-  while (keluar.length < 3 && idx < BACA_WORDS.length) {
-    var c = BACA_WORDS[idx++][0];
-    if (c !== w[0] && c.length === w[0].length && keluar.indexOf(c) < 0) keluar.push(c);
   }
   return keluar;
 }
 
 function bacaMuat() {
   BACA.words = kacau(senaraiBaca()).slice(0, LATIH_BILANGAN);
+  if (!BACA.words.length) { tiadaKata(); return; }
   BACA.index = 0;
   BACA.score = 0;
   BACA.done = false;
@@ -3672,7 +3764,8 @@ function bacaSoalan() {
   var w = BACA_WORDS[BACA.words[BACA.index]];
   var k = kaedahRowBaca(w);
   var ejaan = LATIH_MODE === "ejaan";
-  $("bacaWord").dir = ejaan ? "ltr" : "rtl";
+  $("bacaWord").classList.toggle("rumi", ejaan);
+  $("latihBaca").classList.toggle("ejaan", ejaan);
   $("bacaWord").textContent = ejaan ? w[1] : w[0];
   $("bacaMaklum").textContent = ejaan ? "Pilih ejaan Jawi yang betul. Kaedah: " + k.label : "";
   $("bacaDengar").hidden = true;
@@ -3714,8 +3807,10 @@ function bacaSemak(o) {
     if (b.textContent === BACA.jawapan) b.classList.add("ok");
     if (b.textContent === o && !betul) b.classList.add("bad");
   });
-  if (betul) BACA.score++;
-  else {
+  if (betul) {
+    BACA.score++;
+    if (LATIH_SALAH_SEMAK) buangSalah(w[1]);
+  } else {
     ingatSalah(w[1]);
     BACA.salah.push({ rumi: w[1], jawi: w[0], kaedah: k.label, sebab: k.reason });
   }
@@ -3739,10 +3834,9 @@ function bacaSeterusnya() {
 }
 
 function bacaSelesai() {
-  if (BACA.score > BACA_BEST) {
-    BACA_BEST = BACA.score;
-    try { localStorage.setItem("jawi-baca-best", String(BACA_BEST)); } catch (e) {}
-  }
+  var mod = LATIH_MODE === "ejaan" ? "ejaan" : "baca";
+  var peratus = Math.round(BACA.score / BACA.words.length * 100);
+  if (peratus > (BEST[mod] || 0)) simpanBest(mod, peratus);
   $("latihJawab").hidden = true;
   $("latihPapan").hidden = true;
   $("latihBaca").hidden = false;
@@ -3752,15 +3846,17 @@ function bacaSelesai() {
   $("latihMula").textContent = "Mula semula";
   $("latihTogal").hidden = true;
   $("bacaWord").textContent = "";
+  $("bacaWord").classList.remove("rumi");
+  $("latihBaca").classList.remove("ejaan");
   $("bacaOpts").innerHTML = "";
   $("bacaDengar").hidden = true;
   $("bacaNext").hidden = true;
   $("bacaMaklum").textContent = "";
   $("latihSoal").textContent = "Tamat.";
   $("latihSkor").textContent = BACA.score + " / " + BACA.words.length;
-  $("latihBest").textContent = "Terbaik: " + BACA_BEST + " / " + BACA.words.length;
+  paparTerbaik();
   $("latihMaklum").textContent = "Selesai. Skor " + BACA.score + " / " + BACA.words.length +
-    ". Terbaik " + BACA_BEST + " / " + BACA.words.length + ". Tekan Mula semula untuk cuba lagi.";
+    " (" + peratus + "%). Tekan Mula semula untuk cuba lagi.";
 
   if (BACA.salah.length) {
     var html = "<b>Semakan kata yang salah</b><ul>";
@@ -3892,7 +3988,7 @@ function tulisJawi(ch, inputId) {
 }
 
 loadBestScore();
-$("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + LATIH_BILANGAN;
+paparTerbaik();
 $("latihSalah").hidden = LATIH_SALAH.length === 0;
 $("latihMula").addEventListener("click", mulakanLatihan);
 $("latihSemak").addEventListener("click", semakJawapan);
@@ -3901,7 +3997,7 @@ document.querySelectorAll(".btn-mode").forEach(function (b) {
   b.addEventListener("click", function () {
     document.querySelectorAll(".btn-mode").forEach(function (x) { x.setAttribute("aria-pressed", x === b ? "true" : "false"); });
     LATIH_MODE = b.getAttribute("data-mode");
-    if (LATIH_MODE === "tulis") $("latihBest").textContent = "Terbaik: " + PRACTICE.best + " / " + LATIH_BILANGAN;
+    paparTerbaik();
     mulakanLatihan();
   });
 });
@@ -3911,7 +4007,7 @@ $("latihKategori").addEventListener("change", function () {
 });
 $("latihBilangan").addEventListener("change", function () {
   LATIH_BILANGAN = parseInt(this.value, 10) || 10;
-  $("latihBest").textContent = "Terbaik: " + (LATIH_MODE === "tulis" ? PRACTICE.best : BACA_BEST) + " / " + LATIH_BILANGAN;
+  paparTerbaik();
   mulakanLatihan();
 });
 $("latihSalah").addEventListener("click", function () {

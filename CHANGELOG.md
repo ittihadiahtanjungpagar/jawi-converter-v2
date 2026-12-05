@@ -6,20 +6,23 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ### Added
 
-- Mod `Ejaan betul` dalam Latihan: Rumi dipaparkan, pelajar memilih Jawi betul daripada tiga ejaan salah yang dijana automatik (alif ditambah, qaf ditukar kepada kaf, hamzah dibuang).
-- Penapis `Kaedah` dengan lapan kategori PEJYD dan pilihan bilangan soalan 5, 10 atau 20. Kategori dijana daripada nota enjin dan corak ejaan; 142 daripada 266 entri Baca kini berlabel kaedah khusus.
-- Butang `Dengar` selepas jawapan mod Baca dan Ejaan betul; petunjuk dan huruf yang berbeza dalam mod Tulis; ringkasan kata yang salah pada hujung sesi.
-- Skor terbaik berasingan untuk Baca, senarai kata salah dalam `localStorage`, dan butang `Latih kata yang salah`.
+- Mod `Ejaan betul` dalam Latihan: Rumi dipaparkan, pelajar memilih Jawi betul daripada ejaan salah yang dijana automatik mengikut kaedah.
+- Penapis `Kaedah`, pilihan 5/10/20 soalan, butang `Dengar`, petunjuk dan ringkasan kata yang salah.
+- Kategori `akhir` (Ca.Ca) dan `kamus` (nota `pengecualian PEJYD`). Pengelas `kaedahBaca` guna suku kata dan nota `dbg`, bukan regex pada Rumi. Taburan: Baca 25% lazim, Tulis 4% lazim.
+- Entri `EXCEPTIONS` baharu: `pantas`, `pentas`, `kancing`, `kencing`, `rambang`, `lantang` dan pasangannya; hiat `u+i` kini menulis hamzah (`keruing`, `buih`, `suis`).
 
 ### Fixed
 
-- `BACA_WORDS`: `mata` kini `مات`, sepadan dengan enjin dan PEJYD.
-- Kocokan guna Fisher–Yates menggantikan `sort(() => Math.random() - 0.5)` yang berat sebelah.
-- Pilihan salah dalam mod Baca diutamakan daripada kategori, panjang dan huruf pertama yang sama.
+- `LATIH_PETUNJUK` dikira dalam `paparSoalan()` untuk soalan semasa, bukan selepas jawapan.
+- Skor terbaik disimpan sebagai peratus dengan kunci localStorage berasingan `jawi-best-tulis`, `jawi-best-baca`, `jawi-best-ejaan`; label `Terbaik: N%` disegar setiap kali mod ditukar.
+- Kata yang dijawab betul dalam mod ulangan dibuang daripada `LATIH_SALAH`. Penapis dengan 0 kata memaparkan mesej jelas, bukan jatuh semula ke semua kata.
+- `BACA_WORDS`: `mata` kini `مات`; `sawah` kini `ساوه`.
+- Kocokan guna Fisher–Yates; pilihan salah dalam mod Baca diutamakan daripada kategori, panjang dan huruf pertama yang sama.
+- Butang Jawi dalam mod `Ejaan betul` guna `var(--jawi)`, `var(--type-2xl)` dan tinggi yang menyesuaikan diri; teks Rumi guna `var(--sans)` dan align kiri melalui kelas `.baca-word.rumi`.
 
 ### Changed
 
-- Harness UI smoke dikemas kini untuk kocokan deterministik; ujian Playwright bertambah kepada 6/6.
+- Harness UI smoke dikemas kini untuk kocokan deterministik dan skor peratus; ujian Playwright bertambah kepada 8/8.
 
 ## [1.1.0] - 2026-12-05
 

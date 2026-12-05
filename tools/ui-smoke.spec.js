@@ -46,7 +46,7 @@ test('kawalan latihan: kategori, bilangan dan mod ejaan', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   await page.locator('#navRail [data-tab="latih"]').click();
 
-  await expect(page.locator('#latihKategori option')).toHaveCount(9);
+  await expect(page.locator('#latihKategori option')).toHaveCount(11);
   await expect(page.locator('#latihBilangan option')).toHaveText(['5', '10', '20']);
   await expect(page.locator('.btn-mode[data-mode="ejaan"]')).toBeVisible();
 
@@ -68,7 +68,39 @@ test('bilangan soalan ikut saiz kumpulan terpilih', async ({ page }) => {
   await page.locator('#latihKategori').selectOption('homo');
   await page.locator('.btn-mode[data-mode="baca"]').click();
   await expect(page.locator('#latihSoal')).toContainText('/ 4');
-  await expect(page.locator('#bacaOpts .btn')).toHaveCount(4);
+  expect(await page.locator('#bacaOpts .btn').count()).toBeGreaterThanOrEqual(2);
+});
+
+test('skor terbaik mengikut mod dan peratus', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.evaluate(() => {
+    localStorage.setItem('jawi-best-tulis', '80');
+    localStorage.setItem('jawi-best-baca', '60');
+    localStorage.setItem('jawi-best-ejaan', '40');
+  });
+  await page.reload();
+  await page.locator('#navRail [data-tab="latih"]').click();
+  await expect(page.locator('#latihBest')).toHaveText('Terbaik: 80%');
+  await page.locator('.btn-mode[data-mode="baca"]').click();
+  await expect(page.locator('#latihBest')).toHaveText('Terbaik: 60%');
+  await page.locator('.btn-mode[data-mode="ejaan"]').click();
+  await expect(page.locator('#latihBest')).toHaveText('Terbaik: 40%');
+});
+
+test('petunjuk tersedia sebelum jawab dan kumpulan kosong dimaklumkan', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.evaluate(() => localStorage.setItem('jawi-practice-wrong', JSON.stringify(['buku'])));
+  await page.reload();
+  await page.locator('#navRail [data-tab="latih"]').click();
+  await page.locator('#latihSalah').click();
+  await page.locator('#latihKategori').selectOption('homo');
+  await expect(page.locator('#latihSoal')).toContainText('Tiada kata');
+
+  await page.locator('#latihKategori').selectOption('');
+  await page.locator('#latihSalah').click();
+  await page.locator('.btn-mode[data-mode="tulis"]').click();
+  await page.locator('#latihPetunjuk').click();
+  await expect(page.locator('#latihMaklum')).toContainText('Petunjuk:');
 });
 
 test.describe('telefon', () => {

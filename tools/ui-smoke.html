@@ -503,7 +503,7 @@
     });
 
     check('skor terbaik disimpan bila langkau akhir', function () {
-      w.localStorage.removeItem('jawi-practice-best');
+      w.localStorage.removeItem('jawi-best-tulis');
       startDeterministicPractice();
       answerAndCheck('باڤ');
       answerAndCheck('نام');
@@ -512,9 +512,9 @@
       var langkau = d.getElementById('latihLangkau');
       for (var i = 0; i < 6; i++) langkau.click();
       assert(d.getElementById('latihSoal').textContent === 'Tamat.', 'soalan = ' + d.getElementById('latihSoal').textContent);
-      assert(w.localStorage.getItem('jawi-practice-best') === '4',
-        'storan = ' + w.localStorage.getItem('jawi-practice-best'));
-      return '4 disimpan';
+      assert(w.localStorage.getItem('jawi-best-tulis') === '40',
+        'storan = ' + w.localStorage.getItem('jawi-best-tulis'));
+      return '40% disimpan';
     });
 
     check('soalan diumumkan', function () {
