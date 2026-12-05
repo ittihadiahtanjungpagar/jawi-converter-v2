@@ -866,6 +866,114 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
     <section class="tab-panel" data-panel="nota" aria-label="Nota" hidden id="panel-nota">
       <h2 class="sr" tabindex="-1">Nota</h2>
       <div class="stack">
+        <details class="panel" id="notaAsas">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Asas membaca Jawi
+            <span class="hint">arah, vokal dan sambungan huruf</span>
+          </summary>
+          <div class="body">
+            <p>Jawi ditulis dan dibaca dari <b>kanan ke kiri</b>. Tiada huruf besar atau kecil; bentuk huruf
+            bergantung pada kedudukannya dalam perkataan.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Huruf</th><th>Bunyi</th><th>Contoh</th></tr></thead>
+                <tbody>
+                  <tr><td class="j">ا</td><td>a</td><td><span class="j">ماتا</span> mata</td></tr>
+                  <tr><td class="j">ي</td><td>i / e taling</td><td><span class="j">كاكي</span> kaki</td></tr>
+                  <tr><td class="j">و</td><td>u / o</td><td><span class="j">بوكو</span> buku</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p style="margin-top:12px">Sambungan huruf menentukan cara huruf dicantum:</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Kelompok</th><th>Huruf</th><th>Sifat</th></tr></thead>
+                <tbody>
+                  <tr><td>A</td><td class="j">ا د ذ ر ز و ۏ ة</td><td>Tidak bersambung ke huruf selepasnya.</td></tr>
+                  <tr><td>B</td><td class="j">ب ت ث ج چ ح خ س ش ص ض ط ظ ع غ ڠ ف ڤ ق ك ڬ ل م ن ه ي ى ڽ</td><td>Bersambung dengan huruf sebelum dan selepas.</td></tr>
+                  <tr><td>C</td><td class="j">ء</td><td>Hamzah tidak bersambung dengan huruf sebelum atau selepasnya.</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="notaKaedah">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Lapan kaedah ejaan PEJYD
+            <span class="hint">ejaan lazim, KVK, pepet, qaf, diftong, hamzah</span>
+          </summary>
+          <div class="body">
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Kaedah</th><th>Peraturan</th><th>Contoh</th></tr></thead>
+                <tbody>
+                  <tr>
+                    <td><b>1. Ejaan lazim</b></td>
+                    <td>Kata Melayu jati dieja dengan sistem vokal alif, ya dan wau.</td>
+                    <td><span class="j">بوكو</span> buku · <span class="j">ڬورو</span> guru · <span class="j">ميجا</span> meja</td>
+                  </tr>
+                  <tr>
+                    <td><b>2. Suku kata tertutup (KVK)</b></td>
+                    <td>Bunyi <b>a</b> dalam suku kata tertutup tidak ditulis dengan alif.</td>
+                    <td><span class="j">جالن</span> jalan · <span class="j">ماكن</span> makan · <span class="j">داتڠ</span> datang</td>
+                  </tr>
+                  <tr>
+                    <td><b>3. E pepet</b></td>
+                    <td>Di tengah kata, e pepet tidak ditulis dengan huruf vokal; di awal kata ditulis dengan alif.</td>
+                    <td><span class="j">تله</span> telah · <span class="j">سكوله</span> sekolah · <span class="j">امق</span> emak</td>
+                  </tr>
+                  <tr>
+                    <td><b>4. Hentian glotis</b></td>
+                    <td>Bunyi k di akhir kata Melayu jati ditulis dengan qaf <b>ق</b>, bukan kaf.</td>
+                    <td><span class="j">تيدق</span> tidak · <span class="j">اديق</span> adik · <span class="j">انق</span> anak</td>
+                  </tr>
+                  <tr>
+                    <td><b>5. Diftong</b></td>
+                    <td>Diftong /ai/, /au/ dan /oi/ ditulis dengan dua huruf vokal supaya tidak keliru dengan /i/ dan /u/.</td>
+                    <td><span class="j">باكاو</span> bakau · <span class="j">رنتاي</span> rantai · <span class="j">جولاي</span> Julai</td>
+                  </tr>
+                  <tr>
+                    <td><b>6. Gelinciran (hamzah)</b></td>
+                    <td>Apabila vokal /a/ diikuti /u/ atau /i/ tanpa konsonan di antara dua suku kata, tambah hamzah <b>ء</b> sebelum wau atau ya.</td>
+                    <td><span class="j">لاءوت</span> laut · <span class="j">ساءوه</span> sauh · <span class="j">ساوه</span> sawah · <span class="j">سايڠ</span> sayang</td>
+                  </tr>
+                  <tr>
+                    <td><b>7. Geluncuran</b></td>
+                    <td>Bunyi luncur [y] dan [w] tidak ditulis, sama seperti Rumi. Hanya [w] sebelum /i/ ditambah hamzah.</td>
+                    <td><span class="j">سياڤ</span> siap · <span class="j">بواه</span> buah · <span class="j">بوءيه</span> buih</td>
+                  </tr>
+                  <tr>
+                    <td><b>8. Homograf</b></td>
+                    <td>Untuk mengelakkan kekeliruan, <b>a</b> dikekalkan dengan alif walaupun suku kata tertutup.</td>
+                    <td><span class="j">لانتيق</span> lantik · <span class="j">لنتيق</span> lentik · <span class="j">ڤانتس</span> pantas · <span class="j">ڤنتس</span> pentas</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="notaCara">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Cara mengeja dan membaca
+            <span class="hint">langkah untuk pemula</span>
+          </summary>
+          <div class="body">
+            <ol style="margin:0;padding-left:20px;line-height:1.8">
+              <li>Sebut nama huruf dari <b>kanan ke kiri</b>.</li>
+              <li>Gabungkan huruf menjadi suku kata.</li>
+              <li>Baca suku kata berturutan sehingga menjadi perkataan penuh.</li>
+              <li>Semak makna dan ejaan dalam tab <b>Latihan Jawi</b>.</li>
+            </ol>
+            <p style="margin-bottom:0">Mulakan dengan perkataan mudah seperti <span class="j">بوكو</span> (buku),
+            kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan).</p>
+          </div>
+        </details>
+
         <details class="panel" id="dbg">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
@@ -896,8 +1004,8 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
         <details class="panel" id="nota">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-            Nota
-            <span class="hint">sumber rujukan dan had enjin</span>
+            Had enjin dan sumber
+            <span class="hint">rujukan audit dan batasan ejaan</span>
           </summary>
           <div class="body">
             <p>Ejaan di sini berdasarkan 1,271 kata yang diaudit dengan rujukan <i>Kamus Dewan Perdana</i>

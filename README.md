@@ -17,9 +17,10 @@ Deliverable: **`jawi-converter.html`**.
 3. Taip Rumi dalam tab **Tukar**; Jawi muncul di panel kanan.
 4. Ketik mana-mana kata Jawi untuk membuka **kad kata** (Rumi, Jawi, suku kata, cara ejaan).
 5. Butang **Senarai kata** atau lencana **perlu semak** membuka senarai kata.
-6. Tab **Latihan**: 10 kata rawak, taip Jawi, tekan **Semak**, skor dipaparkan.
-7. Papan kekunci Jawi tersedia dalam latihan dan dalam Jawi > Rumi (boleh dibuka); sesuai untuk telefon tanpa papan kekunci Jawi.
-8. Tab **Songsang**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
+6. Tab **Latihan**: 10 kata rawak. Mod **Tulis** menaip Jawi; mod **Baca** memilih ejaan Rumi betul daripada 4 pilihan. Skor dipaparkan.
+7. Tab **Nota**: asas membaca Jawi, lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja untuk pemula.
+8. Papan kekunci Jawi tersedia dalam latihan dan dalam Jawi > Rumi (boleh dibuka); sesuai untuk telefon tanpa papan kekunci Jawi.
+9. Tab **Songsang**: masukkan Jawi, tekan **Tukar**. Label **anggaran** bermaksud padanan tidak unik.
 
 Guna bar bawah (telefon) atau rail tepi (desktop) untuk bertukar antara Rumi > Jawi, Latihan Jawi, Jawi > Rumi dan Nota.
 
