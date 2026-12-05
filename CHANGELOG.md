@@ -18,6 +18,7 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 - Ujian Node menambah semakan bahasa: gagal jika perkataan luar muncul dalam `TESTS` atau `BACA_WORDS`, jika medan Jawi mengandungi huruf Latin, atau jika jawapan Rumi berulang.
 - Buang dua istilah luar daripada senarai heuristic enjin supaya kod sumber juga guna istilah Malaysia.
 - Ujian UI Playwright menyemak teks semua tab terhadap senarai kata larangan.
+- Bersihkan fail arkib (`jawi-converter.backup.html` dan `tools/checkpoints/*.html`): buang istilah luar daripada senarai heuristic supaya tiada lagi dalam mana-mana fail kod yang dikesan. `dompet` dikekalkan kerana ia perkataan Melayu DBP (Jawi `دومڤيت`).
 
 ## [1.0.9] - 2026-12-05
 
