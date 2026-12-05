@@ -4,6 +4,8 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.3.1] - 2026-12-06
+
 ### Fixed
 
 - `#latihPapan` pada mobile tidak menutup `#latihJawab`: `max-height` dikurangkan ke `min(45dvh, 360px)`. Nilai Jawi tetap masuk dan kelihatan di atas papan; `.papan-scroll` masih `min-height:120px` + `overflow-y:auto`. Ujian Playwright telefon mengesahkan `value="سلامت"`, `inputBottom <= keyboardTop`, `scrollClient=120`, `scrollHeight=344`.

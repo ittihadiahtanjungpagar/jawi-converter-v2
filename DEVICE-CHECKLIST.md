@@ -12,7 +12,7 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 | Peranti 2 | |
 | OS / versi | |
 | Pelayar | |
-| Versi fail | `v1.3.0` |
+| Versi fail | `v1.3.1` |
 | Tarikh ujian | |
 | Penguji | |
 
@@ -103,7 +103,7 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 ```
 Peranti:
 OS/Pelayar:
-Versi fail: v1.3.0
+Versi fail: v1.3.1
 
 PASS:
 FAIL:
