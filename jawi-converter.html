@@ -855,7 +855,7 @@ body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 
     <!-- Panel Songsang -->
     <section class="tab-panel" data-panel="songsang" aria-label="Jawi → Rumi" hidden id="panel-songsang">
       <h2 class="sr" tabindex="-1">Jawi &gt; Rumi</h2>
-      <div class="stack" id="songsang">
+      <div class="stack" id="jawiRumi">
         <div class="body">
           <textarea id="songsangIn" dir="rtl" spellcheck="false" aria-label="Teks Jawi"
             placeholder="Taip Jawi di sini…"></textarea>
@@ -4137,7 +4137,7 @@ function tukarSongsang(text) {
   return { teks: hasil.join(" "), anggaran: anggaran, alternatif: alternatif };
 }
 
-$("songsangButang").addEventListener("click", function () {
+function paparSongsang() {
   var r = tukarSongsang($("songsangIn").value);
   var html = '<p class="songsang-teks">' + esc(r.teks || "—") + "</p>";
   if (r.anggaran) html += '<p class="songsang-label">anggaran</p>';
@@ -4146,7 +4146,10 @@ $("songsangButang").addEventListener("click", function () {
       esc(r.alternatif.join(" · ")) + "</p></details>";
   }
   $("songsangOut").innerHTML = html;
-});
+}
+
+$("songsangButang").addEventListener("click", paparSongsang);
+$("songsangIn").addEventListener("input", paparSongsang);
 
 syncThemeIcon();
 runTests();

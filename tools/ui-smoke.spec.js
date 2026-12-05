@@ -27,6 +27,20 @@ test('kawasan sentuh slider saiz mencukupi', async ({ page }) => {
   expect(h).toBeGreaterThanOrEqual(20);
 });
 
+test('Jawi → Rumi: id #jawiRumi dan keluaran langsung', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="songsang"]').click();
+  await expect(page.locator('#jawiRumi')).toBeVisible();
+  await expect(page.locator('#songsang')).toHaveCount(0);
+
+  const inp = page.locator('#songsangIn');
+  await inp.fill('سلامت');
+  await expect(page.locator('#songsangOut')).toContainText('selamat');
+
+  await page.locator('#songsangButang').click();
+  await expect(page.locator('#songsangOut')).toContainText('selamat');
+});
+
 test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   let text = '';
