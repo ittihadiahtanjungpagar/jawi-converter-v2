@@ -1264,6 +1264,17 @@ const REDUP_EXCEPTIONS = {
   "terkata-kata": "ترکاتا-کات"
 };
 
+/* Jadual berasingan. TIDAK disuap ke KNOWN/JAWI_KEYS/REVERSE/TESTS.
+   [peraturan] PUEJBM 2005/2020 — ejaan khas dan nama khas. */
+const EXC_RJ = {
+  "e-mel": "ايميل",
+  "terengganu": "ترڠݢانو",
+  "ahmad": "احمد",
+  "abdullah": "عبدالله",
+  "ali": "علي",
+  "ismail": "اسماعيل"
+};
+
 // Kata yang mengandungi "e" taling (bunyi /e/)
 const E_TALING = new Set([
   "ekor","meja","sate","elak","tengok","rendang","beca","teh","gelek",
@@ -1672,9 +1683,10 @@ function convertWord(raw, o) {
 
   // Apostrof dalam transliterasi Arab diabaikan semasa carian kamus:
   // Qur'an → قرءان (DBP: al-Quran = القرءان)
-  const ex = EXCEPTIONS[w] || (wKey !== w ? EXCEPTIONS[wKey] : null);
+  const exRJ = EXC_RJ[raw] || EXC_RJ[w];
+  const ex = EXCEPTIONS[w] || (wKey !== w ? EXCEPTIONS[wKey] : null) || exRJ;
   if (ex) {
-    return { text: ex, dbg: { word: raw, syls: [ex], notes: ["pengecualian PEJYD"] } };
+    return { text: ex, dbg: { word: raw, syls: [ex], notes: exRJ ? ["ejaan khas PUEJBM 2005/2020 [peraturan]"] : ["pengecualian PEJYD"] } };
   }
   if (!/^[a-z']+$/.test(w)) {
     return { text: raw, dbg: { word: raw, syls: [raw], notes: ["bukan perkataan"] } };
@@ -2035,7 +2047,16 @@ function suffixJawi(sfx) {
 }
 
 function convert(text, opts) {
-  text = String(text).replace(/[\u2018\u2019\u02BC]/g, "'");
+  const KEEP = [];
+  function keepMark(str) {
+    const idx = KEEP.length;
+    KEEP.push(str);
+    return "\u0001" + String.fromCharCode(0xE000 + idx) + "\u0001";
+  }
+  /* Petikan Melayu ‘…’ dikekalkan; apostrof dalaman Qur'an dibuang oleh convertWord. */
+  text = String(text).replace(/(^|[\s(])‘([A-Za-z][A-Za-z’']*)’(?=$|[\s).,!?:;])/g,
+    function (m, lead, word) { return lead + keepMark("‘") + word + keepMark("’"); });
+  text = text.replace(/[\u2018\u2019\u02BC]/g, "'");
   const marked = !!(opts && opts.marked);
   const dbgList = [];
   let markCount = 0;
@@ -2047,7 +2068,6 @@ function convert(text, opts) {
   }
 
   // 0) Lindungi URL dan e-mel daripada ditransliterasi
-  const KEEP = [];
   let src = text.replace(/(?:https?:\/\/|www\.)[^\s]+|[\w.+-]+@[\w-]+(?:\.[\w-]+)+/gi,
     function (m) {
       const trail = m.match(/[.,;:!?)\]]+$/);
@@ -2056,6 +2076,24 @@ function convert(text, opts) {
       // Penanda guna aksara guna-khas supaya tidak disentuh oleh regex perkataan/angka
       return "\u0001" + String.fromCharCode(0xE000 + KEEP.length - 1) + "\u0001" +
         (trail ? trail[0] : "");
+    });
+
+  /* Entri EXC_RJ dengan sengkang (contoh e-mel) dilindungi sebelum regex perkataan. */
+  Object.keys(EXC_RJ).forEach(function (key) {
+    if (!/[^a-z']/.test(key)) return;
+    const esc = key.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    src = src.replace(new RegExp("(^|[^A-Za-z])(" + esc + ")(?=$|[^A-Za-z])", "gi"),
+      function (m, lead, word) { return lead + keepMark(EXC_RJ[word.toLowerCase()] || word); });
+  });
+
+  /* 0.5) Petikan tunggal di hulu/hilir perkataan kekal.
+     Apostrof dalaman (Qur'an) tidak disentuh; convertWord buang untuk carian kamus. */
+  src = src.replace(/(^|[\s(])'([A-Za-z][A-Za-z']*)'(?=$|[\s).,!?:;])/g,
+    function (m, lead, word) {
+      const a = KEEP.length;
+      KEEP.push("'"); KEEP.push("'");
+      return lead + "\u0001" + String.fromCharCode(0xE000 + a) + "\u0001" + word +
+        "\u0001" + String.fromCharCode(0xE000 + a + 1) + "\u0001";
     });
 
   // 1) Kata al- yang disatukan: Al-Quran → القرءان, Al-Qur'an → القرءان

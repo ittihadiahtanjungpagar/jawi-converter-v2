@@ -491,6 +491,31 @@ console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ?
   (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +
   (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length + SPECIAL.length));
 
+/* PUEJBM 2005/2020 — jangkaan daripada piawaian, bukan output enjin. */
+const PUEJBM_TESTS = [
+  ["'tidak'", "'تيدق'"],
+  ['‘tidak’', '‘تيدق’'],
+  ["Qur'an", 'قرءان'],
+  ["'Qur'an'", "'قرءان'"],
+  ['e-mel', 'ايميل'],
+  ['ke-3', 'ک-3'],
+  ['Terengganu', 'ترڠݢانو'],
+  ['Ahmad', 'احمد'],
+  ['Abdullah', 'عبدالله'],
+  ['Ali', 'علي'],
+  ['Ismail', 'اسماعيل']
+];
+let puejbmPass = 0;
+for (const [src, exp] of PUEJBM_TESTS) {
+  const got = convert(src, OPTIONS);
+  const ok = got === exp;
+  console.log((ok ? 'PASS' : 'FAIL') + '  PUEJBM ' + src.padEnd(12) + JSON.stringify(got) +
+    (ok ? '' : '  jangka: ' + JSON.stringify(exp)));
+  if (ok) puejbmPass++;
+  else process.exitCode = 1;
+}
+console.log('PUEJBM: ' + puejbmPass + '/' + PUEJBM_TESTS.length);
+
 require('./regresi-rj').semakRegresi();
 
 console.log('\n--- sampel ---');
