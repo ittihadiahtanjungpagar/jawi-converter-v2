@@ -1,0 +1,3662 @@
+{
+ "mode": "before",
+ "tukar": [
+  {
+   "jawi": "باڤ",
+   "rumi": {
+    "teks": "bapa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نام",
+   "rumi": {
+    "teks": "nama",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مات",
+   "rumi": {
+    "teks": "mata",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کات",
+   "rumi": {
+    "teks": "kata",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ساي",
+   "rumi": {
+    "teks": "saya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "چوبا",
+   "rumi": {
+    "teks": "cuba",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سکوله",
+   "rumi": {
+    "teks": "sekolah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بوکو",
+   "rumi": {
+    "teks": "buku",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ݢورو",
+   "rumi": {
+    "teks": "guru",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "رومه",
+   "rumi": {
+    "teks": "rumah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ماکن",
+   "rumi": {
+    "teks": "makan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اورڠ",
+   "rumi": {
+    "teks": "orang",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "داتڠ",
+   "rumi": {
+    "teks": "datang",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سلامت",
+   "rumi": {
+    "teks": "selamat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "دنيا",
+   "rumi": {
+    "teks": "dunia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "هاڽ",
+   "rumi": {
+    "teks": "hanya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راج",
+   "rumi": {
+    "teks": "raja",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راي",
+   "rumi": {
+    "teks": "raya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "باچ",
+   "rumi": {
+    "teks": "baca",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راس",
+   "rumi": {
+    "teks": "rasa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ساڤ",
+   "rumi": {
+    "teks": "sapa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راب",
+   "rumi": {
+    "teks": "raba",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مان",
+   "rumi": {
+    "teks": "mana",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سام",
+   "rumi": {
+    "teks": "sama",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "باک",
+   "rumi": {
+    "teks": "baka",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راݢ",
+   "rumi": {
+    "teks": "raga",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نراک",
+   "rumi": {
+    "teks": "neraka",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "راماي",
+   "rumi": {
+    "teks": "ramai",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤولاو",
+   "rumi": {
+    "teks": "pulau",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايبو",
+   "rumi": {
+    "teks": "ibu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اوبي",
+   "rumi": {
+    "teks": "ubi",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايکور",
+   "rumi": {
+    "teks": "ekor",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اوبور",
+   "rumi": {
+    "teks": "obor",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سمڤيت",
+   "rumi": {
+    "teks": "sempit",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "همڤير",
+   "rumi": {
+    "teks": "hampir",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کيري",
+   "rumi": {
+    "teks": "kiri",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بيرو",
+   "rumi": {
+    "teks": "biru",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سوتو",
+   "rumi": {
+    "teks": "soto",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ساتي",
+   "rumi": {
+    "teks": "sate",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "امڤت",
+   "rumi": {
+    "teks": "empat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ابو",
+   "rumi": {
+    "teks": "abu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سمڤن",
+   "rumi": {
+    "teks": "sampan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "واڠ",
+   "rumi": {
+    "teks": "wang",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ديوان",
+   "rumi": {
+    "teks": "dewan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ميواه",
+   "rumi": {
+    "teks": "mewah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيواس",
+   "rumi": {
+    "teks": "tewas",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيڠوق",
+   "rumi": {
+    "teks": "tengok",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيݢ",
+   "rumi": {
+    "teks": "tiga",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کيت",
+   "rumi": {
+    "teks": "kita",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مريک",
+   "rumi": {
+    "teks": "mereka",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جک",
+   "rumi": {
+    "teks": "jika",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جوݢ",
+   "rumi": {
+    "teks": "juga",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤد",
+   "rumi": {
+    "teks": "pada",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سوک",
+   "rumi": {
+    "teks": "suka",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ليم",
+   "rumi": {
+    "teks": "lima",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اين",
+   "rumi": {
+    "teks": "ini",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايت",
+   "rumi": {
+    "teks": "itu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "دان",
+   "rumi": {
+    "teks": "dan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اد",
+   "rumi": {
+    "teks": "ada",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ممباچ",
+   "rumi": {
+    "teks": "membaca",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ماکنن",
+   "rumi": {
+    "teks": "makanan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کأمڤت",
+   "rumi": {
+    "teks": "keempat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ناسي",
+   "rumi": {
+    "teks": "nasi",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيه",
+   "rumi": {
+    "teks": "teh",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "لمق",
+   "rumi": {
+    "teks": "lemak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مينوم",
+   "rumi": {
+    "teks": "minum",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تاريق",
+   "rumi": {
+    "teks": "tarik",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "باڽق",
+   "rumi": {
+    "teks": "banyak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيدق",
+   "rumi": {
+    "teks": "tidak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "رومهڽ",
+   "rumi": {
+    "teks": "rumahnya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ممباچاکن",
+   "rumi": {
+    "teks": "membacakan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤلاجر",
+   "rumi": {
+    "teks": "pelajar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سأورڠ",
+   "rumi": {
+    "teks": "seorang",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کأداءن",
+   "rumi": {
+    "teks": "keadaan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "برماءين",
+   "rumi": {
+    "teks": "bermain",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بريتا",
+   "rumi": {
+    "teks": "berita",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "للاکي",
+   "rumi": {
+    "teks": "lelaki",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کلوارݢ",
+   "rumi": {
+    "teks": "keluarga",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کامڤوڠ",
+   "rumi": {
+    "teks": "kampung",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "باندر",
+   "rumi": {
+    "teks": "bandar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ورنا",
+   "rumi": {
+    "teks": "warna",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "لاما",
+   "rumi": {
+    "teks": "lama",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "هريماو",
+   "rumi": {
+    "teks": "harimau",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کريتا",
+   "rumi": {
+    "teks": "kereta",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کڤد",
+   "rumi": {
+    "teks": "kepada",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "درڤد",
+   "rumi": {
+    "teks": "daripada",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سهاج",
+   "rumi": {
+    "teks": "sahaja",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تيليۏيشن",
+   "rumi": {
+    "teks": "televisyen",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ماءنسي",
+   "rumi": {
+    "teks": "manusia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خبر",
+   "rumi": {
+    "teks": "khabar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اخبار",
+   "rumi": {
+    "teks": "akhbar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مشارکت",
+   "rumi": {
+    "teks": "masyarakat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عرب",
+   "rumi": {
+    "teks": "arab",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قوات",
+   "rumi": {
+    "teks": "kuat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صيحت",
+   "rumi": {
+    "teks": "sihat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فهم",
+   "rumi": {
+    "teks": "faham",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "زمان",
+   "rumi": {
+    "teks": "zaman",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "زکاة",
+   "rumi": {
+    "teks": "zakat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شرط",
+   "rumi": {
+    "teks": "syarat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شريکت",
+   "rumi": {
+    "teks": "syarikat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خاص",
+   "rumi": {
+    "teks": "khas",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قرءان",
+   "rumi": {
+    "teks": "quran",
+    "anggaran": true,
+    "alternatif": [
+     "qur'an"
+    ]
+   }
+  },
+  {
+   "jawi": "قاريء",
+   "rumi": {
+    "teks": "qari",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "وضوء",
+   "rumi": {
+    "teks": "wuduk",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ظاليم",
+   "rumi": {
+    "teks": "zalim",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قوم",
+   "rumi": {
+    "teks": "kaum",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "معاف",
+   "rumi": {
+    "teks": "maaf",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ساعت",
+   "rumi": {
+    "teks": "saat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صحابت",
+   "rumi": {
+    "teks": "sahabat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤينديق",
+   "rumi": {
+    "teks": "pendek",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بوليه",
+   "rumi": {
+    "teks": "boleh",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سجاره",
+   "rumi": {
+    "teks": "sejarah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤنوليسن",
+   "rumi": {
+    "teks": "penulisan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڠاجر",
+   "rumi": {
+    "teks": "mengajar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڽمڤايکن",
+   "rumi": {
+    "teks": "menyampaikan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کماجوان",
+   "rumi": {
+    "teks": "kemajuan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤرمڤوان",
+   "rumi": {
+    "teks": "perempuan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤاکاين",
+   "rumi": {
+    "teks": "pakaian",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کأهلين",
+   "rumi": {
+    "teks": "keahlian",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڠوبه",
+   "rumi": {
+    "teks": "mengubah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڠالي",
+   "rumi": {
+    "teks": "mengali",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڠڠکت",
+   "rumi": {
+    "teks": "mengangkat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڽالا",
+   "rumi": {
+    "teks": "menyala",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مڽاڽي",
+   "rumi": {
+    "teks": "menyanyi",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مناري",
+   "rumi": {
+    "teks": "menari",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "منچاري",
+   "rumi": {
+    "teks": "mencari",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ممبري",
+   "rumi": {
+    "teks": "memberi",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "توجوان",
+   "rumi": {
+    "teks": "tujuan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "د",
+   "rumi": {
+    "teks": "di",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "دي",
+   "rumi": {
+    "teks": "dia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اي",
+   "rumi": {
+    "teks": "ia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ک",
+   "rumi": {
+    "teks": "ke",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مليسيا",
+   "rumi": {
+    "teks": "malaysia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بهاس",
+   "rumi": {
+    "teks": "bahasa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بهاوا",
+   "rumi": {
+    "teks": "bahawa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بهاݢيا",
+   "rumi": {
+    "teks": "bahagia",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بهاي",
+   "rumi": {
+    "teks": "bahaya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ملائکة",
+   "rumi": {
+    "teks": "malaikat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اخرة",
+   "rumi": {
+    "teks": "akhirat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صلاة",
+   "rumi": {
+    "teks": "solat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مسجد",
+   "rumi": {
+    "teks": "masjid",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کتاب",
+   "rumi": {
+    "teks": "kitab",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "محمد",
+   "rumi": {
+    "teks": "muhammad",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نبي",
+   "rumi": {
+    "teks": "nabi",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "رسول",
+   "rumi": {
+    "teks": "rasul",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اجازه",
+   "rumi": {
+    "teks": "ijazah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "علميه",
+   "rumi": {
+    "teks": "ilmiah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "علماء",
+   "rumi": {
+    "teks": "ulama",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حکمت",
+   "rumi": {
+    "teks": "hikmat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کلام",
+   "rumi": {
+    "teks": "kalam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايمان",
+   "rumi": {
+    "teks": "iman",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "إسلام",
+   "rumi": {
+    "teks": "islam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "احسان",
+   "rumi": {
+    "teks": "ihsan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "تقوى",
+   "rumi": {
+    "teks": "takwa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "دعاء",
+   "rumi": {
+    "teks": "doa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فطره",
+   "rumi": {
+    "teks": "fitrah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صدقه",
+   "rumi": {
+    "teks": "sedekah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حج",
+   "rumi": {
+    "teks": "haji",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عمرة",
+   "rumi": {
+    "teks": "umrah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "رمضان",
+   "rumi": {
+    "teks": "ramadan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شوال",
+   "rumi": {
+    "teks": "syawal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عيد الفطري",
+   "rumi": {
+    "teks": "aidilfitri",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عيد الأضحى",
+   "rumi": {
+    "teks": "aidiladha",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قربان",
+   "rumi": {
+    "teks": "korban",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عقيقه",
+   "rumi": {
+    "teks": "akikah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نکاح",
+   "rumi": {
+    "teks": "nikah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "طلاق",
+   "rumi": {
+    "teks": "talak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "روجوع",
+   "rumi": {
+    "teks": "rujuk",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اذان",
+   "rumi": {
+    "teks": "azan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "امام",
+   "rumi": {
+    "teks": "imam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خطيب",
+   "rumi": {
+    "teks": "khatib",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بلال",
+   "rumi": {
+    "teks": "bilal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سورة",
+   "rumi": {
+    "teks": "surah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايات",
+   "rumi": {
+    "teks": "ayat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حديث",
+   "rumi": {
+    "teks": "hadis",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سنة",
+   "rumi": {
+    "teks": "sunnah",
+    "anggaran": true,
+    "alternatif": [
+     "sunat"
+    ]
+   }
+  },
+  {
+   "jawi": "واجب",
+   "rumi": {
+    "teks": "wajib",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سنة",
+   "rumi": {
+    "teks": "sunnah",
+    "anggaran": true,
+    "alternatif": [
+     "sunat"
+    ]
+   }
+  },
+  {
+   "jawi": "حرام",
+   "rumi": {
+    "teks": "haram",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حلال",
+   "rumi": {
+    "teks": "halal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مکروه",
+   "rumi": {
+    "teks": "makruh",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شکور",
+   "rumi": {
+    "teks": "syukur",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صبر",
+   "rumi": {
+    "teks": "sabar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "توکل",
+   "rumi": {
+    "teks": "tawakal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اخلاص",
+   "rumi": {
+    "teks": "ikhlas",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "امانه",
+   "rumi": {
+    "teks": "amanah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ادب",
+   "rumi": {
+    "teks": "adab",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اخلاق",
+   "rumi": {
+    "teks": "akhlak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "علمو",
+   "rumi": {
+    "teks": "ilmu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حکمه",
+   "rumi": {
+    "teks": "hikmah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فلسفه",
+   "rumi": {
+    "teks": "falsafah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "منطق",
+   "rumi": {
+    "teks": "mantik",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عالم",
+   "rumi": {
+    "teks": "alam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "انسان",
+   "rumi": {
+    "teks": "insan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جين",
+   "rumi": {
+    "teks": "jin",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شيطان",
+   "rumi": {
+    "teks": "syaitan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ابليس",
+   "rumi": {
+    "teks": "iblis",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نفسو",
+   "rumi": {
+    "teks": "nafsu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "روح",
+   "rumi": {
+    "teks": "roh",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قبور",
+   "rumi": {
+    "teks": "kubur",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شرݢ",
+   "rumi": {
+    "teks": "syurga",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حساب",
+   "rumi": {
+    "teks": "hisab",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سيرت",
+   "rumi": {
+    "teks": "sirat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "محشر",
+   "rumi": {
+    "teks": "mahsyar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قيامة",
+   "rumi": {
+    "teks": "kiamat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "برزخ",
+   "rumi": {
+    "teks": "barzakh",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جبريل",
+   "rumi": {
+    "teks": "jibril",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ميکائيل",
+   "rumi": {
+    "teks": "mikail",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عزرائيل",
+   "rumi": {
+    "teks": "izrail",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اسرافيل",
+   "rumi": {
+    "teks": "israfil",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايذين",
+   "rumi": {
+    "teks": "izin",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "غاءيب",
+   "rumi": {
+    "teks": "ghaib",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شرع",
+   "rumi": {
+    "teks": "syarak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "شريعة",
+   "rumi": {
+    "teks": "syariat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فتوى",
+   "rumi": {
+    "teks": "fatwa",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حکوم",
+   "rumi": {
+    "teks": "hukum",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حاکيم",
+   "rumi": {
+    "teks": "hakim",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عاديل",
+   "rumi": {
+    "teks": "adil",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "توبة",
+   "rumi": {
+    "teks": "taubat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "استغفار",
+   "rumi": {
+    "teks": "istighfar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "صلوات",
+   "rumi": {
+    "teks": "selawat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سلام",
+   "rumi": {
+    "teks": "salam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "السلام عليکم",
+   "rumi": {
+    "teks": "assalamualaikum",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "بسم الله",
+   "rumi": {
+    "teks": "bismillah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "الحمد لله",
+   "rumi": {
+    "teks": "alhamdulillah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "سبحان الله",
+   "rumi": {
+    "teks": "subhanallah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "استغفرالله",
+   "rumi": {
+    "teks": "astaghfirullah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "اسراء",
+   "rumi": {
+    "teks": "israk",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "معراج",
+   "rumi": {
+    "teks": "mikraj",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "هجرة",
+   "rumi": {
+    "teks": "hijrah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "القرءان",
+   "rumi": {
+    "teks": "alquran",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ايڠݢريس",
+   "rumi": {
+    "teks": "inggeris",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ممهمي",
+   "rumi": {
+    "teks": "memahami",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤمهمن",
+   "rumi": {
+    "teks": "pemahaman",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ڤرصحابتن",
+   "rumi": {
+    "teks": "persahabatan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کصيحتن",
+   "rumi": {
+    "teks": "kesihatan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کأداءنڽ",
+   "rumi": {
+    "teks": "keadaannya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ماکننڽ",
+   "rumi": {
+    "teks": "makanannya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "باچاءنڽ",
+   "rumi": {
+    "teks": "bacaannya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کݢوناءنڽ",
+   "rumi": {
+    "teks": "kegunaannya",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ال",
+   "rumi": {
+    "teks": "al",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عبادة",
+   "rumi": {
+    "teks": "ibadah",
+    "anggaran": true,
+    "alternatif": [
+     "ibadat"
+    ]
+   }
+  },
+  {
+   "jawi": "عبارت",
+   "rumi": {
+    "teks": "ibarat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عمل",
+   "rumi": {
+    "teks": "amal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عملن",
+   "rumi": {
+    "teks": "amalan",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عقل",
+   "rumi": {
+    "teks": "akal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عقيدة",
+   "rumi": {
+    "teks": "akidah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "عادت",
+   "rumi": {
+    "teks": "adat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فتنه",
+   "rumi": {
+    "teks": "fitnah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فصيح",
+   "rumi": {
+    "teks": "fasih",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فرض",
+   "rumi": {
+    "teks": "fardu",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "فجر",
+   "rumi": {
+    "teks": "fajar",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "هديه",
+   "rumi": {
+    "teks": "hadiah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حاضير",
+   "rumi": {
+    "teks": "hadir",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حق",
+   "rumi": {
+    "teks": "hak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حقيقت",
+   "rumi": {
+    "teks": "hakikat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حال",
+   "rumi": {
+    "teks": "hal",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حسرت",
+   "rumi": {
+    "teks": "hasrat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حيات",
+   "rumi": {
+    "teks": "hayat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "هداية",
+   "rumi": {
+    "teks": "hidayah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حجاب",
+   "rumi": {
+    "teks": "hijab",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حکايت",
+   "rumi": {
+    "teks": "hikayat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حروف",
+   "rumi": {
+    "teks": "huruf",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "حکومن",
+   "rumi": {
+    "teks": "hukuman",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "انصاف",
+   "rumi": {
+    "teks": "insaf",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "استعادت",
+   "rumi": {
+    "teks": "istiadat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جماعه",
+   "rumi": {
+    "teks": "jemaah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جسد",
+   "rumi": {
+    "teks": "jasad",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جهاد",
+   "rumi": {
+    "teks": "jihad",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جنب",
+   "rumi": {
+    "teks": "junub",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "جزوء",
+   "rumi": {
+    "teks": "juzuk",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قاعده",
+   "rumi": {
+    "teks": "kaedah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کلمه",
+   "rumi": {
+    "teks": "kalimah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قاموس",
+   "rumi": {
+    "teks": "kamus",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خليفه",
+   "rumi": {
+    "teks": "khalifah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خاصيت",
+   "rumi": {
+    "teks": "khasiat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خيانت",
+   "rumi": {
+    "teks": "khianat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خدمت",
+   "rumi": {
+    "teks": "khidmat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خلاف",
+   "rumi": {
+    "teks": "khilaf",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خطبه",
+   "rumi": {
+    "teks": "khutbah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "خصوص",
+   "rumi": {
+    "teks": "khusus",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "قبلة",
+   "rumi": {
+    "teks": "kiblat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "کفور",
+   "rumi": {
+    "teks": "kufur",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "لفظ",
+   "rumi": {
+    "teks": "lafaz",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مقام",
+   "rumi": {
+    "teks": "makam",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "معمور",
+   "rumi": {
+    "teks": "makmur",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "معصية",
+   "rumi": {
+    "teks": "maksiat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مقصود",
+   "rumi": {
+    "teks": "maksud",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "منفعت",
+   "rumi": {
+    "teks": "manfaat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "ميت",
+   "rumi": {
+    "teks": "mayat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "موافقت",
+   "rumi": {
+    "teks": "muafakat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مفتي",
+   "rumi": {
+    "teks": "mufti",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "معجزة",
+   "rumi": {
+    "teks": "mukjizat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "موءمن",
+   "rumi": {
+    "teks": "mukmin",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "منافق",
+   "rumi": {
+    "teks": "munafik",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مرتد",
+   "rumi": {
+    "teks": "murtad",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مسافير",
+   "rumi": {
+    "teks": "musafir",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مصيبة",
+   "rumi": {
+    "teks": "musibat",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "مطلق",
+   "rumi": {
+    "teks": "mutlak",
+    "anggaran": false,
+    "alternatif": []
+   }
+  },
+  {
+   "jawi": "نفقه",
+   "rumi": {
+    "teks": "nafkah",
+    "anggaran": false,
+    "alternatif": []
+   }
+  }
+ ],
+ "keys": [
+  "ب",
+  "ا",
+  "ڤ",
+  "ن",
+  "م",
+  "ت",
+  "ک",
+  "س",
+  "ي",
+  "چ",
+  "و",
+  "ل",
+  "ه",
+  "ݢ",
+  "ر",
+  "ڠ",
+  "د",
+  "ڽ",
+  "ج",
+  "ق",
+  "أ",
+  "ء",
+  "ۏ",
+  "ش",
+  "خ",
+  "ع",
+  "ص",
+  "ح",
+  "ف",
+  "ز",
+  "ة",
+  "ط",
+  "ض",
+  "ظ",
+  "ئ",
+  "إ",
+  "ى",
+  "ذ",
+  "ث",
+  "غ",
+  "٢",
+  "،",
+  "؛",
+  "؟",
+  " "
+ ],
+ "review": [
+  {
+   "rumi": "bapa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nama",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mata",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kata",
+   "perluSemak": false
+  },
+  {
+   "rumi": "saya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "cuba",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sekolah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "buku",
+   "perluSemak": false
+  },
+  {
+   "rumi": "guru",
+   "perluSemak": false
+  },
+  {
+   "rumi": "rumah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "orang",
+   "perluSemak": false
+  },
+  {
+   "rumi": "datang",
+   "perluSemak": false
+  },
+  {
+   "rumi": "selamat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "dunia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hanya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "raja",
+   "perluSemak": false
+  },
+  {
+   "rumi": "raya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "baca",
+   "perluSemak": false
+  },
+  {
+   "rumi": "rasa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sapa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "raba",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mana",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sama",
+   "perluSemak": false
+  },
+  {
+   "rumi": "baka",
+   "perluSemak": false
+  },
+  {
+   "rumi": "raga",
+   "perluSemak": false
+  },
+  {
+   "rumi": "neraka",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ramai",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pulau",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ibu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ubi",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ekor",
+   "perluSemak": false
+  },
+  {
+   "rumi": "obor",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sempit",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hampir",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kiri",
+   "perluSemak": false
+  },
+  {
+   "rumi": "biru",
+   "perluSemak": false
+  },
+  {
+   "rumi": "soto",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sate",
+   "perluSemak": false
+  },
+  {
+   "rumi": "empat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "abu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sampan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "wang",
+   "perluSemak": false
+  },
+  {
+   "rumi": "dewan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mewah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tewas",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tengok",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tiga",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kita",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mereka",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jika",
+   "perluSemak": false
+  },
+  {
+   "rumi": "juga",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pada",
+   "perluSemak": false
+  },
+  {
+   "rumi": "suka",
+   "perluSemak": false
+  },
+  {
+   "rumi": "lima",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ini",
+   "perluSemak": false
+  },
+  {
+   "rumi": "itu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "dan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ada",
+   "perluSemak": false
+  },
+  {
+   "rumi": "membaca",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makanan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "keempat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nasi",
+   "perluSemak": false
+  },
+  {
+   "rumi": "teh",
+   "perluSemak": false
+  },
+  {
+   "rumi": "lemak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "minum",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tarik",
+   "perluSemak": false
+  },
+  {
+   "rumi": "banyak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tidak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "rumahnya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "membacakan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pelajar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "seorang",
+   "perluSemak": false
+  },
+  {
+   "rumi": "keadaan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bermain",
+   "perluSemak": false
+  },
+  {
+   "rumi": "berita",
+   "perluSemak": false
+  },
+  {
+   "rumi": "lelaki",
+   "perluSemak": false
+  },
+  {
+   "rumi": "keluarga",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kampung",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bandar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "warna",
+   "perluSemak": false
+  },
+  {
+   "rumi": "lama",
+   "perluSemak": false
+  },
+  {
+   "rumi": "harimau",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kereta",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kepada",
+   "perluSemak": false
+  },
+  {
+   "rumi": "daripada",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sahaja",
+   "perluSemak": false
+  },
+  {
+   "rumi": "televisyen",
+   "perluSemak": false
+  },
+  {
+   "rumi": "manusia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khabar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akhbar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "masyarakat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "arab",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kuat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sihat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "faham",
+   "perluSemak": false
+  },
+  {
+   "rumi": "zaman",
+   "perluSemak": false
+  },
+  {
+   "rumi": "zakat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syarat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syarikat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khas",
+   "perluSemak": false
+  },
+  {
+   "rumi": "quran",
+   "perluSemak": false
+  },
+  {
+   "rumi": "qari",
+   "perluSemak": false
+  },
+  {
+   "rumi": "wuduk",
+   "perluSemak": false
+  },
+  {
+   "rumi": "zalim",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kaum",
+   "perluSemak": false
+  },
+  {
+   "rumi": "maaf",
+   "perluSemak": false
+  },
+  {
+   "rumi": "saat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sahabat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pendek",
+   "perluSemak": false
+  },
+  {
+   "rumi": "boleh",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sejarah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "penulisan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mengajar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "menyampaikan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kemajuan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "perempuan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pakaian",
+   "perluSemak": false
+  },
+  {
+   "rumi": "keahlian",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mengubah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mengali",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mengangkat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "menyala",
+   "perluSemak": false
+  },
+  {
+   "rumi": "menyanyi",
+   "perluSemak": false
+  },
+  {
+   "rumi": "menari",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mencari",
+   "perluSemak": false
+  },
+  {
+   "rumi": "memberi",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tujuan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "di",
+   "perluSemak": false
+  },
+  {
+   "rumi": "dia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ke",
+   "perluSemak": false
+  },
+  {
+   "rumi": "malaysia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bahasa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bahawa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bahagia",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bahaya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "malaikat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akhirat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "solat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "masjid",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kitab",
+   "perluSemak": false
+  },
+  {
+   "rumi": "muhammad",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nabi",
+   "perluSemak": false
+  },
+  {
+   "rumi": "rasul",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ijazah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ilmiah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ulama",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hikmat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kalam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "iman",
+   "perluSemak": false
+  },
+  {
+   "rumi": "islam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ihsan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "takwa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "doa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fitrah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sedekah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "haji",
+   "perluSemak": false
+  },
+  {
+   "rumi": "umrah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ramadan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syawal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "aidilfitri",
+   "perluSemak": false
+  },
+  {
+   "rumi": "aidiladha",
+   "perluSemak": false
+  },
+  {
+   "rumi": "korban",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akikah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nikah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "talak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "rujuk",
+   "perluSemak": false
+  },
+  {
+   "rumi": "azan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "imam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khatib",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bilal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "surah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ayat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hadis",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sunnah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "wajib",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sunat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "haram",
+   "perluSemak": false
+  },
+  {
+   "rumi": "halal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makruh",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syukur",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sabar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "tawakal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ikhlas",
+   "perluSemak": false
+  },
+  {
+   "rumi": "amanah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "adab",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akhlak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ilmu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hikmah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "falsafah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mantik",
+   "perluSemak": false
+  },
+  {
+   "rumi": "alam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "insan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jin",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syaitan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "iblis",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nafsu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "roh",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kubur",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syurga",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hisab",
+   "perluSemak": false
+  },
+  {
+   "rumi": "sirat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mahsyar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kiamat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "barzakh",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jibril",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mikail",
+   "perluSemak": false
+  },
+  {
+   "rumi": "izrail",
+   "perluSemak": false
+  },
+  {
+   "rumi": "israfil",
+   "perluSemak": false
+  },
+  {
+   "rumi": "izin",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ghaib",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syarak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "syariat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fatwa",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hukum",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hakim",
+   "perluSemak": false
+  },
+  {
+   "rumi": "adil",
+   "perluSemak": false
+  },
+  {
+   "rumi": "taubat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "istighfar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "selawat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "salam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "assalamualaikum",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bismillah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "alhamdulillah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "subhanallah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "astaghfirullah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "israk",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mikraj",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hijrah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "alquran",
+   "perluSemak": false
+  },
+  {
+   "rumi": "inggeris",
+   "perluSemak": false
+  },
+  {
+   "rumi": "memahami",
+   "perluSemak": false
+  },
+  {
+   "rumi": "pemahaman",
+   "perluSemak": false
+  },
+  {
+   "rumi": "persahabatan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kesihatan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "keadaannya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makanannya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "bacaannya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kegunaannya",
+   "perluSemak": false
+  },
+  {
+   "rumi": "al",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ibadah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "ibarat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "amal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "amalan",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "akidah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "adat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fitnah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fasih",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fardu",
+   "perluSemak": false
+  },
+  {
+   "rumi": "fajar",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hadiah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hadir",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hakikat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hal",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hasrat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hayat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hidayah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hijab",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hikayat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "huruf",
+   "perluSemak": false
+  },
+  {
+   "rumi": "hukuman",
+   "perluSemak": false
+  },
+  {
+   "rumi": "insaf",
+   "perluSemak": false
+  },
+  {
+   "rumi": "istiadat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jemaah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jasad",
+   "perluSemak": false
+  },
+  {
+   "rumi": "jihad",
+   "perluSemak": false
+  },
+  {
+   "rumi": "junub",
+   "perluSemak": false
+  },
+  {
+   "rumi": "juzuk",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kaedah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kalimah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kamus",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khalifah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khasiat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khianat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khidmat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khilaf",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khutbah",
+   "perluSemak": false
+  },
+  {
+   "rumi": "khusus",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kiblat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "kufur",
+   "perluSemak": false
+  },
+  {
+   "rumi": "lafaz",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makam",
+   "perluSemak": false
+  },
+  {
+   "rumi": "makmur",
+   "perluSemak": false
+  },
+  {
+   "rumi": "maksiat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "maksud",
+   "perluSemak": false
+  },
+  {
+   "rumi": "manfaat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mayat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "muafakat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mufti",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mukjizat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mukmin",
+   "perluSemak": false
+  },
+  {
+   "rumi": "munafik",
+   "perluSemak": false
+  },
+  {
+   "rumi": "murtad",
+   "perluSemak": false
+  },
+  {
+   "rumi": "musafir",
+   "perluSemak": false
+  },
+  {
+   "rumi": "musibat",
+   "perluSemak": false
+  },
+  {
+   "rumi": "mutlak",
+   "perluSemak": false
+  },
+  {
+   "rumi": "nafkah",
+   "perluSemak": false
+  }
+ ]
+}
