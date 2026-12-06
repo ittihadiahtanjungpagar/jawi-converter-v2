@@ -564,15 +564,15 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
   max-height:min(45dvh, 360px);overflow:hidden;
 }
 .latih-papan:not([hidden]){display:flex}
-.papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:8px}
+.papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;min-height:28px;padding:0}
 .papan-head-akses{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
 .papan-head-akses .btn{height:36px;min-width:44px;padding:0 8px;font-family:var(--sans);font-size:var(--type-sm)}
 .papan-head b{font-family:var(--sans);font-size:var(--type-sm);color:var(--muted)}
-.papan-kerap{display:flex;flex-wrap:wrap;gap:6px;padding-bottom:8px;border-bottom:1px solid var(--line-2)}
+.latih-papan .papan-head .btn{height:28px;min-height:28px;padding:0 8px;line-height:1}
 .papan-scroll{
   display:flex;flex-wrap:wrap;align-content:flex-start;
-  min-height:120px;flex:1 1 auto;max-height:none;overflow-y:auto;overscroll-behavior:contain;
-  gap:6px;margin:6px 0;
+  min-height:72px;flex:1 1 auto;max-height:none;overflow-y:auto;overscroll-behavior:contain;
+  gap:4px;margin:6px 0;
 }
 .papan-pinned{
   display:flex;gap:6px;padding-top:8px;border-top:1px solid var(--line-2);
@@ -580,7 +580,7 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 }
 .papan-pinned .btn{flex:1;min-width:0}
 .papan-key{
-  position:relative;min-width:44px;height:44px;padding:0 10px;
+  position:relative;min-width:36px;height:44px;padding:0 10px;
   display:inline-flex;flex-direction:column;align-items:center;justify-content:center;
   font-family:var(--jawi);font-size:var(--type-xl);line-height:1;
 }
@@ -589,11 +589,15 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
   font-family:var(--mono);font-size:var(--type-xs);color:var(--muted);line-height:1;
 }
 .latih-papan .btn{min-width:44px;font-family:var(--jawi);font-size:var(--type-xl);padding:0 10px}
+.latih-papan .papan-key{font-size:var(--type-lg)}
 .latih-actions{display:flex;gap:8px;flex-wrap:wrap}
 @media (pointer:coarse){
   .latih-actions .btn{height:44px}
-  .latih-papan .btn{height:44px}
-  .papan-scroll{max-height:none;min-height:120px}
+  .latih-papan .btn{height:38px;min-height:38px}
+  .papan-key{height:38px;min-height:38px;min-width:36px}
+
+  .papan-scroll{max-height:none;min-height:72px;gap:4px}
+  .latih-papan{max-height:min(36dvh,280px)}
   #latihJawab{font-size:var(--type-2xl)}
 }
 .kad-tech{margin-top:14px;font-size:var(--type-sm);color:var(--muted)}
@@ -669,13 +673,19 @@ details.panel > summary:active{background:var(--surface-2)}
   .pane + .pane .pane-head{border-top:1px solid var(--line)}
   .jawi-out{min-height:250px}
 }
-body.keyboard-open .app{padding-bottom:calc(360px + env(safe-area-inset-bottom, 0px))}
+body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76px) + 16px + env(safe-area-inset-bottom, 0px))}
+@media (max-height:699px){
+  body.keyboard-open .topbar{display:none}
+  body.keyboard-open .lead{display:none}
+  body.keyboard-open .app{padding-top:calc(8px + env(safe-area-inset-top, 0px))}
+  body.keyboard-open .latih-body{padding-top:8px}
+}
 @media (min-width: 881px){
   .bottom{display:none}
   .rail{display:flex}
   .app{padding-left:calc(108px + env(safe-area-inset-left, 0px))}
   .latih-papan{left:88px;bottom:0;max-width:640px;border-radius:var(--radius-lg) var(--radius-lg) var(--radius-lg) 0}
-  body.keyboard-open .app{padding-bottom:calc(300px + env(safe-area-inset-bottom, 0px))}
+  body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76px) + 16px + env(safe-area-inset-bottom, 0px))}
 }
 @media (max-width:620px){
   .app{
@@ -3640,6 +3650,7 @@ function paparSoalan(keepMaklum) {
   $("latihSkor").textContent = PRACTICE.correct + " / " + PRACTICE.order.length;
   $("latihPetunjuk").hidden = false;
   paparTerbaik();
+  scrollPapan();
   if (!(window.matchMedia && window.matchMedia("(pointer: coarse)").matches)) {
     $("latihJawab").focus();
   }
@@ -3910,17 +3921,9 @@ var JAWI_RECENT = (function () {
   } catch (e) { return []; }
 })();
 
-function kerapKeys() {
-  var out = [];
-  JAWI_RECENT.concat(JAWI_DATA.top).forEach(function (ch) {
-    if (ch !== " " && out.indexOf(ch) < 0) out.push(ch);
-  });
-  return out.slice(0, 12);
-}
-
 function papanKey(ch) {
   var label = ch === " " ? "␣" : ch;
-  var cue = JAWI_CUE[ch] || "";
+  var cue = ch === " " ? "" : (JAWI_CUE[ch] || "");
   var name = ch === " " ? "ruang" : ch;
   return '<button class="btn papan-key" type="button" data-jawi="' + esc(ch) +
     '" aria-label="Sisip ' + esc(name) + '">' + esc(label) +
@@ -3928,18 +3931,13 @@ function papanKey(ch) {
 }
 
 function isiPapan(id) {
-  var kerap = kerapKeys().map(function (ch) { return papanKey(ch); }).join("");
-  var semua = JAWI_KEYS.map(function (ch) { return papanKey(ch); }).join("");
+  var semua = JAWI_KEYS.filter(function (ch) { return ch !== " "; }).map(function (ch) { return papanKey(ch); }).join("");
   $(id).innerHTML =
     '<div class="papan-head"><b>Kekunci Jawi</b>' +
     (id === "latihPapan"
-      ? '<div class="papan-head-akses">' +
-        '<button class="btn btn-primary" type="button" data-semak>Semak</button>' +
-        '<button class="btn" type="button" data-langkau>Langkau</button>' +
-        '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button></div>'
+      ? '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button>'
       : '<button class="btn btn-ghost" type="button" data-tutup>Tutup</button>') +
     '</div>' +
-    '<div class="papan-kerap" aria-label="Kekunci kerap">' + kerap + '</div>' +
     '<div class="papan-scroll" aria-label="Semua kekunci">' + semua + '</div>' +
     '<div class="papan-pinned">' + papanKey(" ") +
     '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button></div>';
@@ -3949,16 +3947,63 @@ function simpanRecent(ch) {
   if (ch === " " || JAWI_KEYS.indexOf(ch) < 0) return;
   JAWI_RECENT = [ch].concat(JAWI_RECENT.filter(function (x) { return x !== ch; })).slice(0, 8);
   try { localStorage.setItem("jawi-recent", JSON.stringify(JAWI_RECENT)); } catch (e) {}
-  ["latihPapan", "papanKekunciJawi"].forEach(function (id) {
-    var row = $(id).querySelector(".papan-kerap");
-    if (row) row.innerHTML = kerapKeys().map(function (k) { return papanKey(k); }).join("");
+}
+
+var papanResizeObserver = null;
+
+function kiraPapanH() {
+  var h = 0;
+  document.querySelectorAll(".latih-papan").forEach(function (p) {
+    if (p.hidden) return;
+    var cs = window.getComputedStyle(p);
+    if (cs.display === "none" || cs.visibility === "hidden") return;
+    var r = p.getBoundingClientRect();
+    if (r.height > 0 && r.width > 0) h = Math.max(h, r.height);
   });
+  document.documentElement.style.setProperty("--papan-h", Math.round(h) + "px");
+}
+
+function scrollEl(id) {
+  var el = $(id);
+  if (!el || el.hidden) return;
+  el.scrollIntoView({ block: "start" });
+  // scrollIntoView tidak tahu papan kekunci fixed; kira manual dengan --papan-h.
+  var panel = document.querySelector(".latih-papan:not([hidden])");
+  var panelTop = panel ? panel.getBoundingClientRect().top : window.innerHeight;
+  var r = el.getBoundingClientRect();
+  var margin = 8;
+  var dy = r.bottom - (panelTop - margin);
+  if (dy > 0) window.scrollBy(0, dy);
+  else if (r.top < 0) window.scrollBy(0, Math.ceil(r.top));
+}
+
+function scrollPapan() {
+  window.requestAnimationFrame(function () {
+    kiraPapanH();
+    window.requestAnimationFrame(function () {
+      var latih = !$("latihPapan").hidden && !$("panel-latih").hidden;
+      var jawiRumi = $("papanKekunciJawiBuka").open && !$("panel-jawiRumi").hidden;
+      if (latih) { scrollEl("latihSoal"); scrollEl("latihJawab"); scrollEl("latihSemak"); scrollEl("latihJawab"); scrollEl("latihSemak"); scrollEl("latihSoal"); }
+      if (jawiRumi) { scrollEl("jawiRumiMasukan"); scrollEl("jawiRumiButang"); scrollEl("jawiRumiMasukan"); }
+      kiraPapanH();
+    });
+  });
+}
+
+function observarPapan() {
+  if (!window.ResizeObserver || papanResizeObserver) return;
+  papanResizeObserver = new ResizeObserver(function () { kiraPapanH(); scrollPapan(); });
+  document.querySelectorAll(".latih-papan").forEach(function (p) { papanResizeObserver.observe(p); });
 }
 
 function setKeyboardOpen() {
   var latih = !$("latihPapan").hidden && !$("panel-latih").hidden;
   var jawiRumi = $("papanKekunciJawiBuka").open && !$("panel-jawiRumi").hidden;
+  var coarse = window.matchMedia && window.matchMedia("(pointer: coarse)").matches;
   document.body.classList.toggle("keyboard-open", latih || jawiRumi);
+  if (coarse && latih) $("latihJawab").setAttribute("inputmode", "none"); else $("latihJawab").removeAttribute("inputmode");
+  if (coarse && jawiRumi) $("jawiRumiMasukan").setAttribute("inputmode", "none"); else $("jawiRumiMasukan").removeAttribute("inputmode");
+  scrollPapan();
 }
 
 function binaPapan() {
@@ -3968,6 +4013,7 @@ function binaPapan() {
   $("latihTogal").textContent = "Papan kekunci Jawi";
   isiPapan("papanKekunciJawi");
   $("papanKekunciJawiBuka").open = coarse;
+  observarPapan();
   setKeyboardOpen();
 }
 
@@ -3985,7 +4031,7 @@ function tulisJawi(ch, inputId) {
     var at = s + ch.length;
     box.setSelectionRange(at, at);
   }
-  box.focus();
+  box.focus({ preventScroll: true });
 }
 
 loadBestScore();
@@ -4026,9 +4072,6 @@ function klikPapan(e, inputId, tutup) {
   var b = e.target.closest("button");
   if (!b) return;
   if (b.hasAttribute("data-tutup")) { tutup(); return; }
-  if (b.hasAttribute("data-semak")) { semakJawapan(); return; }
-  if (b.hasAttribute("data-langkau")) { langkauSoalan(); return; }
-  if (b.hasAttribute("data-mula")) { mulakanLatihan(); return; }
   if (b.hasAttribute("data-backspace")) tulisJawi(null, inputId);
   else if (b.hasAttribute("data-jawi")) {
     var ch = b.getAttribute("data-jawi");
@@ -4059,6 +4102,16 @@ $("papanKekunciJawi").addEventListener("click", function (e) {
   });
 });
 $("papanKekunciJawiBuka").addEventListener("toggle", setKeyboardOpen);
+
+/* Papan kekunci tidak boleh merampas fokus/selection textarea. */
+["latihPapan", "papanKekunciJawi"].forEach(function (id) {
+  var panel = $(id);
+  ["pointerdown", "mousedown"].forEach(function (ev) {
+    panel.addEventListener(ev, function (e) { e.preventDefault(); });
+  });
+});
+window.addEventListener("resize", function () { kiraPapanH(); scrollPapan(); });
+window.addEventListener("orientationchange", function () { window.requestAnimationFrame(function () { kiraPapanH(); scrollPapan(); }); });
 
 /* ── Jawi → Rumi ───────────────────────────────────────────────────── */
 

@@ -555,19 +555,19 @@
 
     check('papan kekunci sheet dengan kekunci dipin', function () {
       var p = d.getElementById('latihPapan');
-      var kerap = p.querySelector('.papan-kerap');
       var scroll = p.querySelector('.papan-scroll');
       var pin = p.querySelector('.papan-pinned');
-      assert(kerap && scroll && pin, 'struktur sheet tidak lengkap');
-      assert(kerap.querySelectorAll('[data-jawi]').length === 12, 'kekunci kerap = ' + kerap.querySelectorAll('[data-jawi]').length);
-      assert(scroll.querySelectorAll('[data-jawi]').length === 45, 'semua kekunci = ' + scroll.querySelectorAll('[data-jawi]').length);
+      assert(!p.querySelector('.papan-kerap'), 'papan kerap tidak dibuang');
+      assert(scroll && pin, 'struktur sheet tidak lengkap');
+      assert(scroll.querySelectorAll('[data-jawi]').length === 44, 'semua kekunci = ' + scroll.querySelectorAll('[data-jawi]').length);
+      assert(!scroll.querySelector('[data-jawi=" "]'), 'ruang berulang dalam scroll');
       assert(pin.querySelector('[data-jawi=" "]') && pin.querySelector('[data-backspace]'), 'ruang atau padam tiada');
-      return '12 kerap / 45 semua / ruang+padam';
+      return '44 semua / ruang+padam';
     });
 
-    check('kekunci terakhir disimpan dan dipapar', function () {
+    check('kekunci terakhir disimpan', function () {
       var p = d.getElementById('latihPapan');
-      var key = p.querySelector('.papan-kerap [data-jawi]') || p.querySelector('.papan-scroll [data-jawi]');
+      var key = p.querySelector('.papan-scroll [data-jawi]');
       assert(key, 'tiada kekunci');
       var ch = key.getAttribute('data-jawi');
       var box = d.getElementById('latihJawab');
@@ -576,7 +576,6 @@
       assert(box.value.indexOf(ch) >= 0, 'aksara tidak disisip');
       var recent = JSON.parse(w.localStorage.getItem('jawi-recent') || '[]');
       assert(recent.indexOf(ch) === 0, 'recent = ' + JSON.stringify(recent));
-      assert(p.querySelector('.papan-kerap [data-jawi]').getAttribute('data-jawi') === ch, 'baris kerap tidak dikemaskini');
       return ch + ' → recent';
     });
 

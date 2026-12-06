@@ -125,12 +125,11 @@ test.describe('telefon', () => {
     await page.locator('[data-tab="latih"]').first().click();
     await page.locator('#latihMula').click();
     const papan = await page.locator('#latihPapan').boundingBox();
-    const semak = await page.locator('#latihPapan [data-semak]').boundingBox();
+    const semak = await page.locator('#latihSemak').boundingBox();
     expect(papan).not.toBeNull();
     expect(semak).not.toBeNull();
-    expect(semak.y).toBeGreaterThan(papan.y);
     expect(semak.y + semak.height).toBeLessThanOrEqual(844);
-    await page.locator('#latihPapan [data-semak]').click();
+    await page.locator('#latihSemak').click();
     await expect(page.locator('#latihMaklum')).toContainText('Salah');
   });
 
@@ -161,6 +160,15 @@ test.describe('telefon', () => {
     expect(info.value).toBe('سلامت');
     expect(info.inputVisible).toBe(true);
     expect(info.inputBottom).toBeLessThanOrEqual(info.keyboardTop + 1);
+  });
+
+  test('papan kerap dibuang', async ({ page }) => {
+    await page.goto('/jawi-converter.html');
+    await page.locator('[data-tab="latih"]').first().click();
+    await page.locator('#latihMula').click();
+
+    await expect(page.locator('#latihPapan .papan-kerap')).toHaveCount(0);
+    await expect(page.locator('#latihPapan .papan-scroll [data-jawi]')).not.toHaveCount(0);
   });
 
   test('papan kekunci Jawi mobile boleh di-scroll dan butang bawah nampak', async ({ page }) => {

@@ -4,6 +4,18 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.4.0] - 2026-12-06
+
+### Fixed
+
+- Papan kekunci Jawi telefon: `#latihPapan` `max-height:min(36dvh,280px)`, `.papan-key` `38px`, `min-width:36px`, `gap:4px`, `.papan-scroll` `min-height:72px` + `overflow-y:auto`, `.papan-pinned` tidak terpotong. `.papan-head` `min-height:28px`, `margin-bottom:4px`, butang `Tutup` `28px`. `--papan-h` `ResizeObserver`, `scrollIntoView block:start`, `inputmode=none`, `preventScroll`.
+- `.papan-head` tidak lagi ada `.papan-head-akses`/`data-semak`/`data-langkau`; `Semak`, `Langkau`, `Mula semula` di bawah textarea kekal.
+- `kiraPapanH`/`papan-h`, short-screen `body.keyboard-open`, `scrollIntoView block:start` + kira `scrollBy`.
+
+### Removed
+
+- `.papan-kerap` `Kekunci kerap` + `kerapKeys()` dibuang. `.papan-scroll` mengandungi kekunci non-ruang (44), `.papan-pinned` `␣` + `⌫`. `.papan-key` ruang tidak berulang; `␣ <small>␣</small>` dibuang. `.papan-kerap` CSS dibuang.
+
 ## [1.3.1] - 2026-12-06
 
 ### Fixed
