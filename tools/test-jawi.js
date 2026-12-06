@@ -516,6 +516,28 @@ for (const [src, exp] of PUEJBM_TESTS) {
 }
 console.log('PUEJBM: ' + puejbmPass + '/' + PUEJBM_TESTS.length);
 
+/* PUEJBM 2005/2020 — akar, qaf sebelum -an, warga, awalan. */
+const STEM_TESTS = [
+  ['dimakan', 'دماکن'],
+  ['tindakan', 'تينداقن'],
+  ['kedudukan', 'کدودوکن'],
+  ['pergerakan', 'ڤرݢرقن'],
+  ['penyelidikan', 'ڤڽليديقن'],
+  ['pemilikan', 'ڤميليقن'],
+  ['kewarganegaraan', 'کوارݢانݢاران'],
+  ['warganegara', 'وارݢانݢارا'],
+  ['menyayangi', 'مڽاياڠي']
+];
+let stemPass = 0;
+for (const [src, exp] of STEM_TESTS) {
+  const got = convertWord(src, OPTIONS).text, ok = got === exp;
+  console.log((ok ? 'PASS' : 'FAIL') + '  STEM ' + src.padEnd(16) + JSON.stringify(got) +
+    (ok ? '' : '  jangka: ' + JSON.stringify(exp)));
+  if (ok) stemPass++;
+  else process.exitCode = 1;
+}
+console.log('STEM: ' + stemPass + '/' + STEM_TESTS.length);
+
 require('./regresi-rj').semakRegresi();
 
 console.log('\n--- sampel ---');
