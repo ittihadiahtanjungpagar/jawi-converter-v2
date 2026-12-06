@@ -135,8 +135,8 @@
   ["pergerakan", "ڤرڬرقن"]
   ["penyelidikan", "ڤڽليديقن"]
   ["pemilikan", "ڤميليقن"]
-  ["kewarganegaraan", "کوارݢانراقن"]
-  ["warganegara", "وارݢانرا"]
+  ["kewarganegaraan", "کورݢانݢاراءن"]
+  ["warganegara", "ورݢانݢارا"]
   ["menyayangi", "مڽاياڠي"]
   ```
 
