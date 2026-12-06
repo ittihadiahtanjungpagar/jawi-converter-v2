@@ -565,8 +565,6 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
 }
 .latih-papan:not([hidden]){display:flex}
 .papan-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:4px;min-height:28px;padding:0}
-.papan-head-akses{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
-.papan-head-akses .btn{height:36px;min-width:44px;padding:0 8px;font-family:var(--sans);font-size:var(--type-sm)}
 .papan-head b{font-family:var(--sans);font-size:var(--type-sm);color:var(--muted)}
 .latih-papan .papan-head .btn{height:28px;min-height:28px;padding:0 8px;line-height:1}
 .papan-scroll{
@@ -3881,7 +3879,7 @@ function bacaSelesai() {
   }
 }
 
-var JAWI_DATA = (function () {
+var JAWI_KEYS = (function () {
   var count = Object.create(null);
   function add(s) {
     for (var i = 0; i < s.length; i++) {
@@ -3893,12 +3891,8 @@ var JAWI_DATA = (function () {
   Object.keys(EXCEPTIONS).forEach(function (k) { add(EXCEPTIONS[k]); });
   add("٢،؛؟");
   count[" "] = 0;
-  var keys = Object.keys(count);
-  var top = keys.filter(function (ch) { return ch !== " "; })
-    .sort(function (a, b) { return count[b] - count[a]; }).slice(0, 12);
-  return { keys: keys, count: count, top: top };
+  return Object.keys(count);
 })();
-var JAWI_KEYS = JAWI_DATA.keys;
 
 var JAWI_CUE = (function () {
   var m = Object.create(null);
@@ -3910,15 +3904,6 @@ var JAWI_CUE = (function () {
   };
   Object.keys(extra).forEach(function (k) { m[k] = extra[k]; });
   return m;
-})();
-
-var JAWI_RECENT = (function () {
-  try {
-    var a = JSON.parse(localStorage.getItem("jawi-recent") || "[]");
-    return Array.isArray(a) ? a.filter(function (ch) {
-      return ch !== " " && JAWI_KEYS.indexOf(ch) >= 0;
-    }).slice(0, 8) : [];
-  } catch (e) { return []; }
 })();
 
 function papanKey(ch) {
@@ -3941,12 +3926,6 @@ function isiPapan(id) {
     '<div class="papan-scroll" aria-label="Semua kekunci">' + semua + '</div>' +
     '<div class="papan-pinned">' + papanKey(" ") +
     '<button class="btn" type="button" data-backspace aria-label="Padam satu aksara">⌫</button></div>';
-}
-
-function simpanRecent(ch) {
-  if (ch === " " || JAWI_KEYS.indexOf(ch) < 0) return;
-  JAWI_RECENT = [ch].concat(JAWI_RECENT.filter(function (x) { return x !== ch; })).slice(0, 8);
-  try { localStorage.setItem("jawi-recent", JSON.stringify(JAWI_RECENT)); } catch (e) {}
 }
 
 var papanResizeObserver = null;
@@ -4076,7 +4055,6 @@ function klikPapan(e, inputId, tutup) {
   else if (b.hasAttribute("data-jawi")) {
     var ch = b.getAttribute("data-jawi");
     tulisJawi(ch, inputId);
-    simpanRecent(ch);
   }
 }
 

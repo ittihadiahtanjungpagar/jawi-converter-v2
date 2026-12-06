@@ -1,6 +1,5 @@
 const fs = require('fs');
 const path = require('path');
-const Module = require('module');
 const { chromium } = require('playwright');
 
 const INPUT = 'C:/Users/SufiGamerZ/Desktop/Webapps/karangan test.txt';
@@ -9,16 +8,7 @@ const OUT = path.join(__dirname, 'visual');
 fs.mkdirSync(OUT, { recursive: true });
 
 const text = fs.readFileSync(INPUT, 'utf8');
-const html = fs.readFileSync(path.join(ROOT, 'jawi-converter.html'), 'utf8');
-const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
-const cut = js.indexOf('   6. ANTARA MUKA');
-const head = js.lastIndexOf('/* ====', cut);
-js = js.slice(0, head).replace('"use strict";', '');
-js += '\nmodule.exports = { convertWord };\n})();';
-const mod = new Module('engine');
-mod._compile(js, 'engine.js');
-const { convertWord } = mod.exports;
+const { convertWord } = require('./audit/load-engine').loadEngine();
 const REF = { affix: true, hamzah: true, qaf: true, digits: false };
 
 const norm = s => String(s || '')

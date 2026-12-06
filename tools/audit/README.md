@@ -46,6 +46,7 @@ Apabila sumber berbeza, **Kamus DBP diutamakan**. PRPM digunakan sebagai semakan
 | `check-words.js <kata...>` | Cetak Jawi bagi kata yang diberikan. |
 | `check-text.js <ayat>` | Cetak Jawi bagi ayat. |
 | `dump-dbg.js <kata>` | Tunjuk suku kata dan nota enjin. |
+| `load-engine.js` | Pemuat enjin dikongsi; ganti salinan `JADUAL HURUF` + `Module._compile`. |
 | `test-alat.js` | Ujian kesihatan 18 alat luar talian yang tidak menulis fail (`npm run audit:alat`). |
 
 ### Audit langsung (perlu internet)

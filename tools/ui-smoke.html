@@ -27,7 +27,6 @@
     localStorage.removeItem('jawi-practice-best');
     localStorage.removeItem('jawi-opts');
     localStorage.removeItem('jawi-draft');
-    localStorage.removeItem('jawi-recent');
     localStorage.setItem('jawi-opts', JSON.stringify({affix:false,hamzah:false,qaf:false,digits:true}));
   } catch (e) {}
   frame.src = '../jawi-converter.html?v=' + Date.now();
@@ -565,7 +564,7 @@
       return '44 semua / ruang+padam';
     });
 
-    check('kekunci terakhir disimpan', function () {
+    check('kekunci terakhir menyisip', function () {
       var p = d.getElementById('latihPapan');
       var key = p.querySelector('.papan-scroll [data-jawi]');
       assert(key, 'tiada kekunci');
@@ -574,9 +573,7 @@
       box.value = '';
       key.click();
       assert(box.value.indexOf(ch) >= 0, 'aksara tidak disisip');
-      var recent = JSON.parse(w.localStorage.getItem('jawi-recent') || '[]');
-      assert(recent.indexOf(ch) === 0, 'recent = ' + JSON.stringify(recent));
-      return ch + ' → recent';
+      return ch + ' → masukan';
     });
 
     check('jawiRumi tanda baca frasa', function () {

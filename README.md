@@ -1,6 +1,6 @@
 # Kamus Jawi v2
 
-Kemas kini: 6 Disember 2026. Versi pakej dan penerbitan semasa: `1.4.0`. Rekod perubahan penuh ada dalam `CHANGELOG.md`.
+Kemas kini: 6 Disember 2026. Versi pakej dan penerbitan semasa: `1.4.1`. Rekod perubahan penuh ada dalam `CHANGELOG.md`.
 
 ## 1. Apa projek ini
 
@@ -105,7 +105,6 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 |---|---|
 | `jawi-converter.html` | **Deliverable utama**. Satu fail luar talian; semua CSS, JS, fon dan ujian tertanam. |
 | `jawiconverter.md` | Rekod projek: sejarah audit, peraturan ejaan, keputusan reka bentuk dan log versi. |
-| `jawi-converter.backup.html` | Salinan lama yang menyimpan senarai `TESTS` untuk aliran bina lama. |
 | `CHANGELOG.md` | Rekod perubahan mengikut versi. |
 | `README.md` | Dokumen ini. |
 | `DESIGN.md`, `PRODUCT.md` | Token reka bentuk dan konteks produk. |
@@ -121,8 +120,6 @@ Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **La
 | `tools/audit-karangan.js` | Audit karangan `.txt` melalui Playwright; laporan disimpan dalam `tools/visual/`. |
 | `tools/audit/` | Skrip audit DBP dan MUIP bersama data sejarah. Baca `tools/audit/README.md`. |
 | `tools/visual/` | Tangkapan skrin, laporan Lighthouse, laporan Chrome dan audit karangan. |
-| `tools/checkpoints/` | Salinan fail pada setiap titik semakan (01–15) sebelum repo git wujud. |
-| `tools/style.css`, `tools/body.html` | Sumber reka bentuk lama yang telah diserap ke dalam deliverable. **Jangan guna untuk bina semula.** |
 | `package.json`, `package-lock.json` | Skrip `npm test` dan `npm run test:ui`; `@playwright/test` hanya untuk ujian dan CI. |
 | `playwright.config.js` | Tetapan Playwright: Chromium, `baseURL` dan pelayan web automatik. |
 | `docs/superpowers/specs/` | Tiga dokumen reka bentuk yang diluluskan. |
@@ -182,7 +179,7 @@ Status semasa:
 | Ralat konsol | 0 |
 | Limpahan mendatar pada 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 454,801 bait (~445 KB) |
+| Saiz fail | 453,791 bait (~443 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap tolakan dan permintaan tarik ke `main`. Ia menjalankan ujian enjin, semakan ID, `npm ci`, pemasangan Chromium, ujian UI Playwright, semakan luar talian dan semakan saiz dengan had 512 KB.
 

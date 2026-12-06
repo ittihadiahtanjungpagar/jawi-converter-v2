@@ -1,23 +1,12 @@
 const fs = require('fs');
 const path = require('path');
-const Module = require('module');
 
 const BASE = 'https://prpm.dbp.gov.my/cari1?keyword=';
 const DIR = __dirname;
-const FILE = path.join(DIR, '..', '..', 'jawi-converter.html');
 const OUT = path.join(DIR, 'prpm-results.json');
 const DELAY = 120;
 
-const html = fs.readFileSync(FILE, 'utf8');
-const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
-const cut = js.indexOf('   6. ANTARA MUKA');
-const head = js.lastIndexOf('/* ====', cut);
-js = js.slice(0, head).replace('"use strict";', '');
-js += '\nmodule.exports = { convertWord };\n})();';
-const mod = new Module('engine');
-mod._compile(js, 'engine.js');
-const { convertWord } = mod.exports;
+const { convertWord } = require('./load-engine').loadEngine();
 const REF = { affix: true, hamzah: true, qaf: true, digits: false };
 
 const decode = s => String(s)

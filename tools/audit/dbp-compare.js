@@ -1,20 +1,6 @@
 const path = require('path');
 const fs = require('fs');
-const Module = require('module');
-
-const FILE = path.join(__dirname, '..', '..', 'jawi-converter.html');
-const html = fs.readFileSync(FILE, 'utf8');
-
-const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
-if (!js) throw new Error('blok skrip enjin tidak dijumpai');
-const cut = js.indexOf('   6. ANTARA MUKA');
-const head = js.lastIndexOf('/* ====', cut);
-js = js.slice(0, head).replace('"use strict";', '');
-js += '\nmodule.exports = { convertWord, OPTIONS };\n})();';
-const mod = new Module('engine');
-mod._compile(js, 'engine.js');
-const { convertWord, OPTIONS } = mod.exports;
+const { convertWord, OPTIONS } = require('./load-engine').loadEngine();
 
 const WORDS = [
   // asas

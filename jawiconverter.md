@@ -20,7 +20,6 @@ Fail utama:
 
 - `C:\Users\SufiGamerZ\Desktop\Webapps\jawiconverterv2\jawi-converter.html` — deliverable semasa: UI pelajar, kad kata, isyarat semak, audio Rumi, chip contoh.
 - `C:\Users\SufiGamerZ\Desktop\Webapps\jawi-converter.html` — salinan asal yang dikekalkan sebagai rujukan; tidak disentuh.
-- `C:\Users\SufiGamerZ\Desktop\Webapps\jawi-converter.backup.html` — menyimpan senarai `const TESTS` dalam halaman yang digunakan semasa build.
 
 Alat bina dan ujian (folder sementara OpenCode):
 
@@ -30,7 +29,7 @@ Alat bina dan ujian (folder sementara OpenCode):
 - `C:\Users\SufiGamerZ\Desktop\Webapps\jawiconverterv2\tools\checkpoints\` — salinan checkpoint setiap tugas (menggantikan git).
 - `C:\Users\SufiGamerZ\Desktop\Webapps\jawiconverterv2\tools\style.css`, `body.html` — sumber reka bentuk yang telah diserap ke dalam fail v2.
 - `C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\shell.html` — templat UI asal dengan placeholder `__FONT__`, `__ENGINE__`, `__TESTS__`; menyimpan `TEXT_TESTS`, teks petunjuk/footer, suis, persistence dan live region.
-- `C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\build.js` — membina semula `jawi-converter.html` daripada shell + enjin (daripada HTML semasa) + ujian (daripada fail backup).
+- `C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\build.js` — membina semula `jawi-converter.html` daripada shell + enjin (daripada HTML semasa) + ujian (daripada `jawi-converter.html`).
 - `C:\Users\SufiGamerZ\AppData\Local\Temp\opencode\test-jawi.js` — harness ujian Node; mengeksport enjin dan `OPTIONS`.
 - `check-words.js` — mencetak Jawi bagi senarai kata.
 - `check-text.js` — mencetak Jawi bagi ayat.
@@ -45,7 +44,7 @@ Alat bina dan ujian (folder sementara OpenCode):
 Aliran build:
 
 1. `build.js` membaca enjin daripada `jawi-converter.html` semasa.
-2. Ujian dibaca daripada `jawi-converter.backup.html`.
+2. Ujian dibaca daripada `jawi-converter.html`.
 3. Shell dibaca daripada folder sementara.
 4. Output ditulis semula ke `jawi-converter.html`.
 5. Placeholder yang tinggal disemak; build gagal jika ada baki.
@@ -419,3 +418,4 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 27. `v1.3.0`: papan kekunci Jawi mobile boleh di-scroll, `.papan-scroll` `min-height:120px`, `.papan-pinned` tidak dipotong; `#papanKekunciJawi`, `#papanKekunciJawiBuka`. Node 1442/1442, halaman 709/709, UI 10/10, ids 79/60.
 28. `v1.3.1`: `#latihPapan` tidak menutup `#latihJawab` pada mobile; `max-height:min(45dvh,360px)`, input `سلامت` kelihatan di atas keyboard. Node 1442/1442, halaman 709/709, UI 11/11, ids 79/60.
 29. `v1.4.0`: papan keyboard telefon kecil; `#latihPapan max-height:min(36dvh,280px)`, `.papan-key 38px`, `.papan-scroll min-height:72px`, `.papan-head` `28px`, `.papan-kerap` dibuang, duplicate `Semak/Langkau` dan `␣` dibuang; `--papan-h`, `ResizeObserver`, `scrollIntoView block:start`, `inputmode=none`, `preventScroll`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60.
+30. `v1.4.1`: `fix 1,2,7,8,5`. `JAWI_RECENT` dibuang; `.papan-head-akses` dibuang; `graphify update`; arkib `backup/checkpoints/style/body` dibuang; `tools/audit/load-engine.js`; `diff-tests` `test-jawi` vs `jawi-converter.html`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60, audit `18/18`.

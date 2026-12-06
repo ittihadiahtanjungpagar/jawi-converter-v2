@@ -8,9 +8,9 @@ function get(f) {
   return [...t.matchAll(/\["([^"]+)","([^"]+)"\]/g)].map(m => m[1]);
 }
 const A = get(path.join(__dirname, '..', 'test-jawi.js'));
-const B = get(path.join(__dirname, '..', '..', 'jawi-converter.backup.html'));
-console.log('test-jawi', A.length, 'backup', B.length);
+const B = get(path.join(__dirname, '..', '..', 'jawi-converter.html'));
+console.log('test-jawi', A.length, 'deliverable', B.length);
 const sb = new Set(B);
-console.log('hilang dalam backup:', A.filter(w => !sb.has(w)).join(', ') || 'tiada');
+console.log('hilang dalam deliverable:', A.filter(w => !sb.has(w)).join(', ') || 'tiada');
 const sa = new Set(A);
 console.log('hilang dalam test-jawi:', B.filter(w => !sa.has(w)).join(', ') || 'tiada');

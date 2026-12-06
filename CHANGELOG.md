@@ -4,6 +4,20 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.4.1] - 2026-12-06
+
+### Fixed
+
+- `JAWI_RECENT`/`simpanRecent`/`jawi-recent`/`JAWI_DATA` kod mati dibuang; `JAWI_KEYS` dihitung terus. `.papan-head-akses` CSS mati dibuang.
+
+### Changed
+
+- `graphify-out` dikemas kini `graphify update` (`1043` nod, `1181` tepi). Fail arkib buang. `tools/audit/load-engine.js`; `diff-tests` `test-jawi.js` vs `jawi-converter.html`.
+
+### Removed
+
+- Buang `jawi-converter.backup.html`, `tools/checkpoints/*`, `tools/style.css`, `tools/body.html`.
+
 ## [1.4.0] - 2026-12-06
 
 ### Fixed

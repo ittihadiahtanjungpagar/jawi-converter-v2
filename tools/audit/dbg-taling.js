@@ -1,15 +1,4 @@
-const path = require('path');
-const fs = require('fs'), Module = require('module');
-const html = fs.readFileSync(path.join(__dirname, '..', '..', 'jawi-converter.html'), 'utf8');
-const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
-let js = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
-const cut = js.indexOf('   6. ANTARA MUKA');
-const head = js.lastIndexOf('/* ====', cut);
-js = js.slice(0, head).replace('"use strict";', '');
-js += '\nmodule.exports={isTaling,E_TALING,renderRoot};\n})();';
-const mod = new Module('e');
-mod._compile(js, 'e.js');
-const x = mod.exports;
+const x = require('./load-engine').loadEngine(['isTaling', 'E_TALING', 'renderRoot']);
 console.log('has pensel:', x.E_TALING.has('pensel'), 'size', x.E_TALING.size);
 console.log(x.isTaling('pensel', 1, 2, true), x.isTaling('pensel', 0, 2, true));
 console.log(JSON.stringify(x.renderRoot('pensel', {})));
