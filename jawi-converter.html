@@ -2157,15 +2157,20 @@ function convert(text, opts) {
 
       const first = convertWord(pre + w, OPTIONS);
       const tail = sfx ? suffixJawi(sfx) : "";
+      let firstText = first.text;
+      /* [peraturan] PUEJBM 2005/2020 — alif unsur pertama kata ganda berimbuhan. */
+      if (pre && /a$/.test(w) && !/ا$/.test(firstText)) {
+        firstText += "ا";
+      }
 
       if (pre) {
         const second = convertWord(w, OPTIONS);
-        const jawi = first.text + "-" + second.text + tail;
+        const jawi = firstText + "-" + second.text + tail;
         dbgList.push({
           word: m,
           jawi: jawi,
           syls: first.dbg.syls.concat("-", second.dbg.syls, tail ? [tail] : []),
-          notes: first.dbg.notes.concat("kata ganda berimbuhan")
+          notes: first.dbg.notes.concat("kata ganda berimbuhan [peraturan] PUEJBM 2005/2020")
         });
         return markOut(jawi, dbgList.length - 1);
       }
@@ -2416,7 +2421,7 @@ var TESTS = [
 var TEXT_TESTS = [
   ["Kanak-kanak bermain di halaman.", "کانق٢ برماءين د هالمن."],
   ["Dia berhati-hati dan bertubi-tubi.", "دي برهاتي-هاتي دان برتوبي-توبي."],
-  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوک-سوک."],
+  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوکا-سوک."],
   ["Rumah-rumahnya besar.", "رومه٢ڽ بسر."],
   ["Sebaik-baiknya kita bersabar.", "سباءيق-باءيقڽ کيت برصبر."],
   ["Dia berkata-kata.", "دي برکاتا-کات."],

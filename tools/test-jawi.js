@@ -238,7 +238,7 @@ console.log('\n' + pass + '/' + TESTS.length + ' (' + Math.round(pass/TESTS.leng
 const TEXT_TESTS = [
   ["Kanak-kanak bermain di halaman.", "کانق٢ برماءين د هالمن."],
   ["Dia berhati-hati dan bertubi-tubi.", "دي برهاتي-هاتي دان برتوبي-توبي."],
-  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوک-سوک."],
+  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوکا-سوک."],
   ["Rumah-rumahnya besar.", "رومه٢ڽ بسر."],
   ["Sebaik-baiknya kita bersabar.", "سباءيق-باءيقڽ کيت برصبر."],
   ["Dia berkata-kata.", "دي برکاتا-کات."],
@@ -526,11 +526,13 @@ const STEM_TESTS = [
   ['pemilikan', 'ڤميليقن'],
   ['kewarganegaraan', 'کوارݢانݢاران'],
   ['warganegara', 'وارݢانݢارا'],
-  ['menyayangi', 'مڽاياڠي']
+  ['menyayangi', 'مڽاياڠي'],
+  ['bersama-sama', 'برساما-سام'],
+  ['bersuka-suka', 'برسوکا-سوک']
 ];
 let stemPass = 0;
 for (const [src, exp] of STEM_TESTS) {
-  const got = convertWord(src, OPTIONS).text, ok = got === exp;
+  const got = convert(src, OPTIONS), ok = got === exp;
   console.log((ok ? 'PASS' : 'FAIL') + '  STEM ' + src.padEnd(16) + JSON.stringify(got) +
     (ok ? '' : '  jangka: ' + JSON.stringify(exp)));
   if (ok) stemPass++;
