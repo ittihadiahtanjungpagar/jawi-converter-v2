@@ -28,8 +28,8 @@ function banding() {
   for (let i = 0; i < a.tukar.length; i++) {
     const x = a.tukar[i], y = b.tukar[i];
     if (!y || JSON.stringify(x) !== JSON.stringify(y)) {
-      tukarDiff.push({ jawi: x.jawi, dibenarkan: DIBENARKAN.has(x.rumi) ||
-        Object.values(x.rumi).some(s => typeof s === 'string' && DIBENARKAN.has(s.replace(/[،؛؟.!:"()]/g, ''))) });
+      const rumiBersih = String(x.rumi || '').replace(/[،؛؟.!:"()]/g, '').trim();
+      tukarDiff.push({ jawi: x.jawi, dibenarkan: DIBENARKAN.has(rumiBersih) });
     }
   }
   const luar = keyDiff.length + reviewDiff.length + tukarDiff.filter(d => !d.dibenarkan).length;

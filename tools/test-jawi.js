@@ -497,6 +497,8 @@ const PUEJBM_TESTS = [
   ['‘tidak’', '‘تيدق’'],
   ["Qur'an", 'قرءان'],
   ["'Qur'an'", "'قرءان'"],
+  ["'e-mel'", "'ايميل'"],
+  ['‘e-mel’', '‘ايميل’'],
   ['e-mel', 'ايميل'],
   ['ke-3', 'ک-3'],
   ['Terengganu', 'ترڠݢانو'],
@@ -520,7 +522,7 @@ console.log('PUEJBM: ' + puejbmPass + '/' + PUEJBM_TESTS.length);
 const STEM_TESTS = [
   ['dimakan', 'دماکن'],
   ['tindakan', 'تينداقن'],
-  ['kedudukan', 'کدودوکن'],
+  ['kedudukan', 'کدودوقن'],
   ['pergerakan', 'ڤرݢرقن'],
   ['penyelidikan', 'ڤڽليديقن'],
   ['pemilikan', 'ڤميليقن'],
@@ -528,7 +530,9 @@ const STEM_TESTS = [
   ['warganegara', 'وارݢانݢارا'],
   ['menyayangi', 'مڽاياڠي'],
   ['bersama-sama', 'برساما-سام'],
-  ['bersuka-suka', 'برسوکا-سوک']
+  ['bersuka-suka', 'برسوکا-سوک'],
+  ['pemakanan', 'ڤماکنن'],
+  ['memakanan', 'مماکنن']
 ];
 let stemPass = 0;
 for (const [src, exp] of STEM_TESTS) {

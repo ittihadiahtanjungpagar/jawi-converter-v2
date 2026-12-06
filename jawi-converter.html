@@ -1601,7 +1601,7 @@ const K_ROOT = new Set([
   "didik", "usik", "bentuk", "jejak", "tokok", "cetak",
   "masuk", "rosak",
   /* [peraturan] PUEJBM 2005/2020 — k akar sebelum -an ditulis qaf. */
-  "tindak", "gerak", "selidik", "milik"
+  "tindak", "gerak", "selidik", "milik", "duduk"
 ]);
 
 // Akar yang disahkan menerima akhiran -i (ziarah+i → زيارهي).
@@ -1741,7 +1741,7 @@ function convertWord(raw, o) {
       /* Akar lengkap selepas awalan: di+makan, bukan di+ma+kan. */
       let akarSelepasAwalan = false;
       for (const [p] of PREFIXES) {
-        if (!body.startsWith(p)) continue;
+        if (p !== "di" || !body.startsWith(p)) continue;
         const remX = body.slice(p.length); if (KNOWN.has(remX) && !kTail(remX.slice(0, -2))) { akarSelepasAwalan = true; break; }
       }
       if (akarSelepasAwalan) continue;
@@ -1759,7 +1759,7 @@ function convertWord(raw, o) {
       /* Akar lengkap selepas awalan: di+makan, bukan di+mak+an. */
       let akarSelepasAwalan = false;
       for (const [p] of PREFIXES) {
-        if (!body.startsWith(p)) continue;
+        if (p !== "di" || !body.startsWith(p)) continue;
         const remX = body.slice(p.length); if (KNOWN.has(remX) && !kTail(remX.slice(0, -2))) { akarSelepasAwalan = true; break; }
       }
       if (akarSelepasAwalan) continue;
@@ -2089,7 +2089,7 @@ function convert(text, opts) {
     return "\u0001" + String.fromCharCode(0xE000 + idx) + "\u0001";
   }
   /* Petikan Melayu ‘…’ dikekalkan; apostrof dalaman Qur'an dibuang oleh convertWord. */
-  text = String(text).replace(/(^|[\s(])‘([A-Za-z][A-Za-z’']*)’(?=$|[\s).,!?:;])/g,
+  text = String(text).replace(/(^|[\s(])‘([A-Za-z][A-Za-z’'\-]*)’(?=$|[\s).,!?:;])/g,
     function (m, lead, word) { return lead + keepMark("‘") + word + keepMark("’"); });
   text = text.replace(/[\u2018\u2019\u02BC]/g, "'");
   const marked = !!(opts && opts.marked);
@@ -2111,6 +2111,15 @@ function convert(text, opts) {
       // Penanda guna aksara guna-khas supaya tidak disentuh oleh regex perkataan/angka
       return "\u0001" + String.fromCharCode(0xE000 + KEEP.length - 1) + "\u0001" +
         (trail ? trail[0] : "");
+    });
+
+  /* Petikan ASCII direka lebih awal supaya entri bersengkang kekal berpetik. */
+  src = src.replace(/(^|[\s(])'([A-Za-z][A-Za-z'\-]*)'(?=$|[\s).,!?:;])/g,
+    function (m, lead, word) {
+      const a = KEEP.length;
+      KEEP.push("'"); KEEP.push("'");
+      return lead + "\u0001" + String.fromCharCode(0xE000 + a) + "\u0001" + word +
+        "\u0001" + String.fromCharCode(0xE000 + a + 1) + "\u0001";
     });
 
   /* Entri EXC_RJ dengan sengkang (contoh e-mel) dilindungi sebelum regex perkataan. */
