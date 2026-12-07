@@ -4,6 +4,22 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.5.0] - 2026-12-07
+
+### Changed
+
+- Rumi → Jawi kini mengikut **PUEJBM 2005/2020** sahaja; enjin Rumi → Jawi dibaiki di seksyen `1. JADUAL HURUF`–`5. PEMPROSESAN TEKS`.
+- Snapshot REGRESI dibekukan sebelum/selepas: 300 input `tukarJawiKeRumi`, `JAWI_KEYS`, 300 `needsReview`. Beza luar skop `0`.
+- `EXC_RJ` berasingan; tidak disuap ke `KNOWN`/`JAWI_KEYS`/`REVERSE`/`TESTS`.
+
+### Fixed
+
+- Petikan `'…'`/`‘…’` kekal; apostrof dalaman seperti `Qur'an` dibuang untuk carian kamus.
+- `e-mel`, `Terengganu`, `Ahmad`, `Abdullah`, `Ali`, `Ismail`, `warganegara`, `kewarganegaraan` guna ejaan khas berlabel `[peraturan]`.
+- `dimakan` → `دماکن`; akar `k` sebelum `-an` guna qaf: `tindakan`, `kedudukan`, `pergerakan`, `penyelidikan`, `pemilikan`.
+- Kata ganda berimbuhan mengekalkan alif pada unsur pertama: `bersuka-suka`, `bersama-sama`.
+- Reviewer bebas: tiada Critical; 3 Important + 3 Minor dibaiki.
+
 ## [1.4.1] - 2026-12-06
 
 ### Fixed

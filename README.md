@@ -1,6 +1,6 @@
 # Kamus Jawi v2
 
-Kemas kini: 6 Disember 2026. Versi pakej dan penerbitan semasa: `1.4.1`. Rekod perubahan penuh ada dalam `CHANGELOG.md`.
+Kemas kini: 7 Disember 2026. Versi pakej dan penerbitan semasa: `1.5.0`. Rekod perubahan penuh ada dalam `CHANGELOG.md`.
 
 ## 1. Apa projek ini
 
@@ -179,7 +179,7 @@ Status semasa:
 | Ralat konsol | 0 |
 | Limpahan mendatar pada 360px | Tiada |
 | Rujukan rangkaian | 0 |
-| Saiz fail | 453,791 bait (~443 KB) |
+| Saiz fail | 457,959 bait (~447 KB) |
 
 CI GitHub Actions (`.github/workflows/test.yml`) berjalan pada setiap tolakan dan permintaan tarik ke `main`. Ia menjalankan ujian enjin, semakan ID, `npm ci`, pemasangan Chromium, ujian UI Playwright, semakan luar talian dan semakan saiz dengan had 512 KB.
 
