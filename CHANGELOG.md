@@ -4,6 +4,12 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.6.1] - 2026-12-08
+
+### Added
+
+- Test diagnostik bulatan Rumi→Jawi→Rumi dalam `tools/test-jawi.js`: `Bulatan: N/691`, maksimum 8 contoh gagal, tiada perubahan `exitCode` CI.
+
 ### Changed
 
 - Rujukan piawaian ejaan diselaraskan kepada **Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020**: teks UI, nota enjin, komen kod dan label ujian kini guna `PUEJBMD`; tiada perubahan tingkah laku enjin.
