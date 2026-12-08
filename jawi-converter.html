@@ -4356,10 +4356,62 @@ function tukarJawiRumi(text, jrmap) {
   return { teks: hasil.join(" "), alternatif: alternatif, anggaran: anggaran, perkataan: perkataan };
 }
 
+function jrmapFallback() {
+  var m = new Map();
+  function add(rumi, jawi) {
+    var k = normalizeJawiRumi(jawi);
+    if (!m.has(k)) m.set(k, []);
+    if (m.get(k).indexOf(rumi) < 0) m.get(k).push(rumi);
+  }
+  for (var i = 0; i < TESTS.length; i++) add(TESTS[i][0], TESTS[i][1]);
+  Object.keys(EXCEPTIONS).forEach(function (rumi) { add(rumi, EXCEPTIONS[rumi]); });
+  return m;
+}
+
+function initJrmap() {
+  JRMAP = jrmapFallback();
+  window.JRMAP_READY = false;
+  function siap(loaded) {
+    window.JRMAP = JRMAP;
+    window.JRMAP_READY = true;
+    if (loaded) { try { paparJawiRumi(); } catch (e) {} }
+  }
+  try {
+    if (typeof DecompressionStream !== "function" || typeof Response !== "function") {
+      siap(false);
+      return;
+    }
+    var bytes = Uint8Array.from(atob(JRMAP_GZIP), function (c) { return c.charCodeAt(0); });
+    var stream = new DecompressionStream("gzip");
+    var writer = stream.writable.getWriter();
+    writer.write(bytes);
+    writer.close();
+    new Response(stream.readable).arrayBuffer().then(function (buf) {
+      var txt = new TextDecoder("utf-8").decode(buf);
+      var m = new Map();
+      txt.split("\n").forEach(function (line) {
+        var i = line.indexOf("|");
+        if (i < 0) return;
+        m.set(line.slice(0, i), line.slice(i + 1).split(","));
+      });
+      if (m.size) JRMAP = m;
+      siap(true);
+    }).catch(function () { siap(false); });
+  } catch (e) {
+    siap(false);
+  }
+}
+
 function paparJawiRumi() {
   var r = tukarJawiRumi($("jawiRumiMasukan").value, JRMAP);
   var html = '<p class="jawi-rumi-teks">' + esc(r.teks || "—") + "</p>";
   if (r.anggaran) html += '<p class="jawi-rumi-label">anggaran</p>';
+  if ((r.perkataan || []).some(function (p) { return p.status === "perlu semak"; })) {
+    html += '<p class="jawi-rumi-label">perlu semak</p>';
+  }
+  if ((r.perkataan || []).some(function (p) { return p.sumber === "tekaan"; })) {
+    html += '<p class="jawi-rumi-label">[tekaan]</p>';
+  }
   if (r.alternatif.length) {
     html += '<details class="jawi-rumi-alt"><summary>Alternatif</summary><p>' +
       esc(r.alternatif.join(" · ")) + "</p></details>";
@@ -4369,6 +4421,7 @@ function paparJawiRumi() {
 
 $("jawiRumiButang").addEventListener("click", paparJawiRumi);
 $("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
+initJrmap();
 
 syncThemeIcon();
 runTests();

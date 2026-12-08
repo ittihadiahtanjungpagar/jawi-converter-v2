@@ -49,10 +49,12 @@
     return true;
   }
 
+  var cuba = 0;
   function run() {
     var w = frame.contentWindow;
     var d = frame.contentDocument;
     if (!d || !d.body || !d.getElementById('rumi') || ran) return;
+    if (w.JRMAP_READY !== true && cuba++ < 200) { setTimeout(run, 25); return; }
     ran = true;
     w.onerror = function (msg) { errors.push(String(msg)); };
 

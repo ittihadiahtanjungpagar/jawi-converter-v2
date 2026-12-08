@@ -41,6 +41,22 @@ test('Jawi → Rumi: id #jawiRumi dan keluaran langsung', async ({ page }) => {
   await expect(page.locator('#jawiRumiKeluaran')).toContainText('selamat');
 });
 
+test('Jawi → Rumi: kamus penuh dimuat dan kes penerimaan', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await expect.poll(() => page.evaluate(() =>
+    window.JRMAP_READY === true && !!window.JRMAP && window.JRMAP.size > 60000
+  )).toBe(true);
+
+  await page.locator('#navRail [data-tab="jawiRumi"]').click();
+  const inp = page.locator('#jawiRumiMasukan');
+  for (const [jawi, rumi] of [
+    ['ڤولاو', 'pulau'], ['تولق', 'tolak'], ['كلينيک', 'klinik'], ['دابادي', 'di abadi']
+  ]) {
+    await inp.fill(jawi);
+    await expect(page.locator('#jawiRumiKeluaran')).toContainText(rumi);
+  }
+});
+
 test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   let text = '';
