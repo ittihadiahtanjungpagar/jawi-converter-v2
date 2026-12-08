@@ -4,6 +4,8 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.6.0] - 2026-12-08
+
 ### Added
 
 - Enjin Jawi→Rumi hibrid berasaskan `jrmap`: 64,505 kunci Jawi daripada 66,667 pasangan `rumijawi.tsv`, disusun DBP > MUIP > pasangan asal. Data gzip-base64 ditanam dalam HTML satu fail dan dibuka dengan `DecompressionStream`.

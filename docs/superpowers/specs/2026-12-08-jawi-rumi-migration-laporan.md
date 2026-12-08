@@ -78,4 +78,4 @@ Reviewer bebas: **tiada Critical**. Important dibaiki: aliran `DecompressionStre
 - `318ead0` — ui: integrasi jrmap async
 - (commit ini) — docs: laporan migrasi Jawi→Rumi
 
-Tiada tag/release baharu untuk migrasi ini; release terkini kekal `v1.5.0`.
+Release `v1.6.0`: https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/tag/v1.6.0
