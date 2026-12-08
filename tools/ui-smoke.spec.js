@@ -43,8 +43,11 @@ test('Jawi → Rumi: id #jawiRumi dan keluaran langsung', async ({ page }) => {
 
 test('Jawi → Rumi: kamus penuh dimuat dan kes penerimaan', async ({ page }) => {
   await page.goto('/jawi-converter.html');
-  await expect.poll(() => page.evaluate(() =>
-    window.JRMAP_READY === true && !!window.JRMAP && window.JRMAP.size > 60000
+  const fullKamus = await page.evaluate(() =>
+    typeof DecompressionStream === 'function' && typeof Blob === 'function');
+  await expect.poll(() => page.evaluate((penuh) =>
+    window.JRMAP_READY === true && !!window.JRMAP &&
+    (!penuh || window.JRMAP.size > 60000), fullKamus
   )).toBe(true);
 
   await page.locator('#navRail [data-tab="jawiRumi"]').click();

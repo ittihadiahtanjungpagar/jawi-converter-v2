@@ -30,7 +30,7 @@ Migrasi siap. Enjin Jawi → Rumi dalam `jawi-converter.html` kini guna kamus hi
 - Sumber: 66,667 pasangan TSV; 65,953 kata Rumi unik; 66,015 entri cache DBP/MUIP.
 - Selepas normalisasi: **64,505 kunci Jawi unik**.
 - Compact: 1,543,990 bait. Gzip: 451,443 bait. Base64: 601,924 aksara.
-- HTML akhir: **1,064,814 bait** (had CI 1,500,000). Rujukan rangkaian: **0**.
+- HTML akhir: **1,064,915 bait** (had CI 1,500,000). Rujukan rangkaian: **0**.
 - Priority calon: DBP (`r=0`) → MUIP (`r=1`) → pasangan asal TSV (`r=2`). Semua varian Jawi DBP/MUIP/TSV jadi kunci carian.
 - Contoh: `سمبيلن` → `sembilan | sambilan`; `عابد` dan `عبيد` → `abid`.
 
@@ -45,20 +45,24 @@ Label: `anggaran` bila >1 calon atau calon rule-only; `perlu semak` dipaparkan b
 | Arahan | Hasil |
 |---|---|
 | `node tools/test-jawi.js` | EXIT 0. Node 1416/1442 (jumlah WW+teks+digit); Semak 8/8; PUEJBM 13/13; STEM 13/13; JawiRumi 665/691 |
-| `node tools/test-jawi-rumi.js` | EXIT 0. **11/11** — 8 kes penerimaan + normalisasi + ZWNJ/punca + OOV |
+| `node tools/test-jawi-rumi.js` | EXIT 0. **13/13** — 8 kes penerimaan + `JRMAP_GZIP` sepadan fixture (2) + normalisasi + ZWNJ/punca + OOV |
 | `node tools/audit/test-alat.js` | EXIT 0. Alat audit luar talian **18/18** |
 | `node tools/audit/regresi-rj.js` | EXIT 0. **keys=0 review=0 tukar=0 beza luar skop=0** |
 | `node tools/check-ids.js` | EXIT 0. ids 79, refs 60 |
 | `npx.cmd playwright test` | EXIT 0. **13 passed** |
 
-Nota `JawiRumi 665/691` dalam `tools/test-jawi.js`: 26 entri `TESTS` (nama khas dan kata agama seperti `muhammad`, `jibril`, `subhanallah`, `مڠعمل`) tiada kunci Jawi dalam `jrmap`, jadi jatuh ke transkripsi `[tekaan]`. Harness itu bersifat maklumat dan tidak menetapkan `exitCode`; kes penerimaan rasmi ada dalam `tools/test-jawi-rumi.js` (11/11).
+Nota `JawiRumi 665/691` dalam `tools/test-jawi.js`: 26 entri `TESTS` (nama khas dan kata agama seperti `muhammad`, `jibril`, `subhanallah`, `مڠعمل`) tiada kunci Jawi dalam `jrmap`, jadi jatuh ke transkripsi `[tekaan]`. Harness itu bersifat maklumat dan tidak menetapkan `exitCode`; kes penerimaan rasmi ada dalam `tools/test-jawi-rumi.js` (13/13).
 
 Snapshot REGRESI dibekukan semula (`tools/snapshot-rj.js before` then `after`) kerana pertukaran enjin Jawi → Rumi disengajakan. `keys` (JAWI_KEYS) dan `review` (needsReview) kekal sama — enjin Rumi → Jawi tidak berubah.
+
+## Pembetulan reviewer
+
+Reviewer bebas: **tiada Critical**. Important dibaiki: aliran `DecompressionStream` guna `Blob.stream().pipeThrough()` supaya tiada `writer.write()`/`writer.close()` rejection tak terurus; placeholder `Memuat kamus…` dipaparkan semasa decode; ujian menghantar peta secara eksplisit dan menyemak `JRMAP_GZIP` terhadap fixture. Minor dibaiki: had 12 gabungan `jrGabung()` dibuang, spec Playwright bercabang ikut ketersediaan API, `ui-smoke.html` gagal eksplisit selepas 5 saat, dan docs diselaraskan dengan skop sebenar `jrTeka()`.
 
 ## Batasan
 
 1. `DecompressionStream` diperlukan untuk liputan penuh. Pelayar tanpa API itu mendapat fallback `TESTS`/`EXCEPTIONS` (~1,100 entri) dan `JRMAP_READY` ditetapkan dengan data terhad.
-2. Transkripsi `[tekaan]` menganggar alif/ya/wau, diftong `ai/au/oi`, hamzah, qaf/kaf dan ta marbutah mengikut suku kata. Ia bukan ejaan rasmi; kata luar kamus, nama khas dan pinjaman perlu semakan manusia.
+2. Transkripsi `[tekaan]` ialah pemetaan huruf tetap + dftong `ai/au/oi` + pilihan `w/y` lawan `u/i` mengikut jiran vokal. Ia bukan analisis suku kata penuh (hamzah, qaf/kaf, ta marbutah tidak diterapkan sebagai aturan berasingan) dan bukan ejaan rasmi; kata luar kamus, nama khas dan pinjaman perlu semakan manusia.
 3. Pemisahan imbuhan hanya jika **setiap** serpihan ada entri `jrmap`. `د` + `ابادي` → `di abadi` berfungsi; `مڠ` tiada entri berdiri sendiri jadi awalan itu tidak dipisahkan automatik.
 4. `سمبيلن` mengekalkan dua calon dengan turutan DBP (`sembilan`) then MUIP (`sambilan`), seperti keputusan pengguna.
 5. `سنة` calon pertama ialah `sanat` (DBP), bukan `sunnah` (MUIP); jangkaan `tools/ui-smoke.html` dikemas kini.

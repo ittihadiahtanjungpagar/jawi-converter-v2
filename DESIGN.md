@@ -272,4 +272,4 @@ Rounded but not pill-shaped by default. Cards use 18px, inputs and buttons 10–
 
 ### Batasan rule-based
 
-Transkripsi fallback menganggar alif/ya/wau mengikut suku kata terbuka/tertutup, diftong `ai/au/oi`, hamzah awal/tengah, qaf untuk `/k/` akhir Melayu lawan kaf pinjaman Barat, dan ta marbutah untuk pinjaman Arab. Ia tidak menggantikan kamus; hasilnya ditanda `[tekaan]` + `perlu semak`. Kata yang awalannya tiada entri berdiri sendiri (contoh `مڠ`) tidak dipisahkan automatik.
+Transkripsi fallback ialah pemetaan huruf tetap + dftong `ai/au/oi` + pilihan `w/y` lawan `u/i` mengikut jiran vokal. Ia **tidak** melaksanakan analisis suku kata penuh bagi alif/ya/wau, hamzah, qaf/kaf atau ta marbutah, dan tidak menggantikan kamus; hasilnya ditanda `[tekaan]` + `perlu semak`. Kata yang awalannya tiada entri berdiri sendiri (contoh `مڠ`) tidak dipisahkan automatik.

@@ -20,6 +20,13 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 - `REVERSE`, `cariTerbalik()`, `tukarJawiKeRumi()` daripada blok Jawi→Rumi.
 
+### Fixed
+
+- Aliran `DecompressionStream` guna `Blob.stream().pipeThrough()`; tiada rejection tak terurus daripada `writer.write()`/`writer.close()`.
+- Placeholder `Memuat kamus…` semasa kamus dinyahmampat; output fallback tidak lagi ditukar senyap selepas itu.
+- Ujian `test-jawi-rumi` menghantar peta eksplisit dan menyemak `JRMAP_GZIP` terhadap fixture (13/13).
+- Had 12 gabungan `jrGabung()` dibuang; `ui-smoke` gagal eksplisit selepas 5 saat; spec Playwright bercabang ikut ketersediaan API.
+
 ## [1.5.0] - 2026-12-07
 
 ### Changed

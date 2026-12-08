@@ -4216,7 +4216,7 @@ function jrGabung(senarai) {
   for (var i = 0; i < senarai.length; i++) {
     var next = [];
     for (var a = 0; a < out.length; a++) {
-      for (var b = 0; b < senarai[i].length && next.length < 12; b++) {
+      for (var b = 0; b < senarai[i].length; b++) {
         next.push((out[a] ? out[a] + " " : "") + senarai[i][b]);
       }
     }
@@ -4377,16 +4377,14 @@ function initJrmap() {
     if (loaded) { try { paparJawiRumi(); } catch (e) {} }
   }
   try {
-    if (typeof DecompressionStream !== "function" || typeof Response !== "function") {
+    if (typeof DecompressionStream !== "function" || typeof Response !== "function" ||
+        typeof Blob !== "function") {
       siap(false);
       return;
     }
     var bytes = Uint8Array.from(atob(JRMAP_GZIP), function (c) { return c.charCodeAt(0); });
-    var stream = new DecompressionStream("gzip");
-    var writer = stream.writable.getWriter();
-    writer.write(bytes);
-    writer.close();
-    new Response(stream.readable).arrayBuffer().then(function (buf) {
+    var stream = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("gzip"));
+    new Response(stream).arrayBuffer().then(function (buf) {
       var txt = new TextDecoder("utf-8").decode(buf);
       var m = new Map();
       txt.split("\n").forEach(function (line) {
@@ -4403,6 +4401,10 @@ function initJrmap() {
 }
 
 function paparJawiRumi() {
+  if (window.JRMAP_READY !== true) {
+    $("jawiRumiKeluaran").innerHTML = '<p class="jawi-rumi-label">Memuat kamus…</p>';
+    return;
+  }
   var r = tukarJawiRumi($("jawiRumiMasukan").value, JRMAP);
   var html = '<p class="jawi-rumi-teks">' + esc(r.teks || "—") + "</p>";
   if (r.anggaran) html += '<p class="jawi-rumi-label">anggaran</p>';

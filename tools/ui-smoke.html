@@ -54,9 +54,14 @@
     var w = frame.contentWindow;
     var d = frame.contentDocument;
     if (!d || !d.body || !d.getElementById('rumi') || ran) return;
-    if (w.JRMAP_READY !== true && cuba++ < 200) { setTimeout(run, 25); return; }
-    ran = true;
     w.onerror = function (msg) { errors.push(String(msg)); };
+    if (w.JRMAP_READY !== true) {
+      if (cuba++ < 200) { setTimeout(run, 25); return; }
+      box.innerHTML = '<p class="fail">GAGAL: kamus tidak siap selepas 5 saat</p>';
+      box.setAttribute('data-results', 'GAGAL');
+      return;
+    }
+    ran = true;
 
     function set(txt) {
       var i = d.getElementById('rumi');
