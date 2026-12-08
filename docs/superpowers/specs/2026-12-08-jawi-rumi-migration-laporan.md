@@ -72,6 +72,6 @@ Snapshot REGRESI dibekukan semula (`tools/snapshot-rj.js before` then `after`) k
 - `56a0035` — build: jrmap Jawi→Rumi dari rumijawi.tsv + cache
 - `d88ce8e` — feat: enjin hibrid Jawi→Rumi
 - `318ead0` — ui: integrasi jrmap async
-- (commit docs/laporan) — docs: laporan migrasi Jawi→Rumi
+- (commit ini) — docs: laporan migrasi Jawi→Rumi
 
 Tiada tag/release baharu untuk migrasi ini; release terkini kekal `v1.5.0`.
