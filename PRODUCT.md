@@ -14,11 +14,11 @@ web
 
 ## Product Purpose
 
-Convert Rumi Malay text to Jawi according to PEJYD and Kamus Dewan Perdana spelling, then let a student inspect each word, practise spelling, and check Jawi back to Rumi. Success means a student can copy correct Jawi into WhatsApp without a server and without sending text anywhere.
+Convert Rumi Malay text to Jawi according to PUEJBMD 2020 and Kamus Dewan Perdana spelling, then let a student inspect each word, practise spelling, and check Jawi back to Rumi. Success means a student can copy correct Jawi into WhatsApp without a server and without sending text anywhere.
 
 ## Positioning
 
-The product combines an audited PEJYD/DBP engine with word-level teaching. Each Jawi word opens a card with syllables, a student-friendly spelling note, and optional audio. The reverse mode labels non-unique matches as `anggaran` with alternatives instead of hiding uncertainty.
+The product combines an audited PUEJBMD 2020 engine with word-level teaching. Each Jawi word opens a card with syllables, a student-friendly spelling note, and optional audio. The reverse mode labels non-unique matches as `anggaran` with alternatives instead of hiding uncertainty.
 
 ## Operating Context
 
@@ -45,7 +45,7 @@ The product combines an audited PEJYD/DBP engine with word-level teaching. Each 
 
 - Name: `Kamus Jawi`.
 - Wordmark asset: the uploaded `Jawi` logo, embedded once as a data URI and reused in the header and empty state.
-- Authority proof: DBP, PEJYD, Kamus Dewan Perdana, PRPM, and MUIP references are factual, not decorative.
+- Authority proof: DBP, PUEJBMD, Kamus Dewan Perdana, PRPM, and MUIP references are factual, not decorative.
 - Voice: plain Malay, teacher-like, concise. No sales language, jokes at the point of error, or invented claims.
 
 ## Evidence on Hand

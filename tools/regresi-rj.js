@@ -38,7 +38,7 @@ function banding() {
 
 function labelSumber() {
   return [
-    "[peraturan] PUEJBM 2005/2020 — petikan, e-mel, ke-3, nama khas, awalan/akhiran, qaf akar, kata ganda",
+    "[peraturan] PUEJBMD 2020 — petikan, e-mel, ke-3, nama khas, awalan/akhiran, qaf akar, kata ganda",
     "[tekaan] tiada dimasukkan kamus; ditanda 'perlu semak'",
     "[gold] EMAS ditangguh — gold.csv tidak wujud"
   ];
