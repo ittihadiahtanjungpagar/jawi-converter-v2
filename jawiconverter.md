@@ -1,6 +1,6 @@
 # Jawi Converter — Rekod Projek
 
-Tarikh kemas kini terakhir: 28 November 2026
+Tarikh kemas kini terakhir: 8 Disember 2026
 
 ## 1. Ringkasan
 
@@ -420,3 +420,30 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 29. `v1.4.0`: papan keyboard telefon kecil; `#latihPapan max-height:min(36dvh,280px)`, `.papan-key 38px`, `.papan-scroll min-height:72px`, `.papan-head` `28px`, `.papan-kerap` dibuang, duplicate `Semak/Langkau` dan `␣` dibuang; `--papan-h`, `ResizeObserver`, `scrollIntoView block:start`, `inputmode=none`, `preventScroll`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60.
 30. `v1.4.1`: `fix 1,2,7,8,5`. `JAWI_RECENT` dibuang; `.papan-head-akses` dibuang; `graphify update`; arkib `backup/checkpoints/style/body` dibuang; `tools/audit/load-engine.js`; `diff-tests` `test-jawi` vs `jawi-converter.html`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60, audit `18/18`.
 31. `v1.5.0`: PUEJBM 2005/2020 Rumi→Jawi; `EXC_RJ` terasing; REGRESI snapshot `keys/review/tukar=0`; petikan, e-mel, nama khas, stemmer akar/qaf, kata ganda berimbuhan. PUEJBM 13/13, STEM 13/13, Node 1442/1442, UI 12/12, ids 79/60. Reviewer bebas bersih.
+32. Migrasi Jawi→Rumi (8 Disember 2026): enjin hibrid `jrmap` 64,505 kunci Jawi daripada 66,667 pasangan `rumijawi.tsv`; priority **DBP > MUIP > pasangan asal**; semua varian Jawi DBP/MUIP/TSV dijadikan kunci. Data gzip-base64 (451,443 bait gzip; 601,924 aksara) ditanam dalam satu HTML dan dibuka dengan `DecompressionStream`. Lookup tepat → pemisahan imbuhan `د/مڠ/بر/ڤڠ/ڤم/من` + `له/کن/ان/ڽ` (setiap serpihan mesti ada entri kamus) → transkripsi `[tekaan]` berstatus `perlu semak`. `normalizeJawiRumi()` berasingan; `normalizeJawi()` tidak disentuh. Rumi→Jawi, ID, papan kekunci, tema dan navigasi tidak berubah. Ujian: `test-jawi-rumi 11/11`, Node `1442/1442`, REGRESI `keys=0 review=0 tukar=0`, Playwright `13/13`. Saiz HTML 1,060,000 bait; had CI `1500000`.
+
+## Enjin Jawi → Rumi (selepas migrasi)
+
+### Sumber dan priority
+
+- `rumijawi.tsv`: 66,667 pasangan Rumi→Jawi, 65,953 kata Rumi unik.
+- `tools/audit/rumijawi-cache.json`: 66,015 entri cache DBP/MUIP; `tools/audit/rumijawi-report.json`: ringkasan audit.
+- `tools/build-jrmap.js`: penjana build-time. Hasil: 64,505 kunci Jawi unik selepas normalisasi; string padat 1,543,990 bait; gzip 451,443 bait; base64 601,924 aksara.
+- Susunan calon bagi satu kunci Jawi: DBP (`r=0`) → MUIP (`r=1`) → pasangan asal TSV (`r=2`). Dua calon `سمبيلن` dikekalkan: `sembilan` (DBP) then `sambilan` (MUIP).
+
+### Aliran runtime
+
+1. `initJrmap()` — `atob(JRMAP_GZIP)` → `DecompressionStream('gzip')` → `Response.arrayBuffer()` → `TextDecoder` → `Map`. Fallback `TESTS`/`EXCEPTIONS` jika API tidak tersedia. `JRMAP_READY` ditetapkan selepas siap.
+2. `normalizeJawiRumi()` — buang ZWNJ/ZWJ; `ك→ک`, `گ/ڬ→ݢ`, `ى→ي`, `أإؤئ→ء`. Fungsi `normalizeJawi()` asal kekal untuk latihan.
+3. `tukarJawiRumi()` — tokenisasi ruang, padanan frasa 2–4 token, then lookup tepat `jrmap`.
+4. Jika tiada padanan: `jrCariAffix()` — imbuhan awalan/akhiran, setiap serpihan disahkan dalam `jrmap`.
+5. Jika masih tiada: `jrTeka()` — transkripsi peraturan (alif/ya/wau, diftong `ai/au/oi`, hamzah, qaf/kaf, ta marbutah); berlabel `[tekaan]` dan status `perlu semak`.
+6. Lebih daripada satu calon atau calon rule-only → label `anggaran`. Semua calon dipaparkan dalam `<details class="jawi-rumi-alt">Alternatif</details>`.
+
+### Batasan
+
+- `DecompressionStream` diperlukan untuk liputan penuh; pelayar tanpa API itu mendapat fallback `TESTS`/`EXCEPTIONS` sahaja (~1,100 entri).
+- Transkripsi `[tekaan]` ialah anggaran suku kata, bukan ejaan rasmi; kata pinjaman dan nama khas luar kamus perlu semakan manusia.
+- Pemisahan imbuhan hanya berlaku jika awalan dan akar kedua-duanya wujud dalam `jrmap` (contoh `د` + `ابادي` → `di abadi`). `مڠ` tiada entri berdiri sendiri, jadi awalan itu tidak dipisahkan secara automatik.
+- Paparan alternatif kekal `<details>`; tidak boleh diklik untuk menggantikan jawapan seperti token Rumi→Jawi.
+- Tiada `gold.csv`; label `[gold]` tidak didakwa. Sumber rule-only ialah `[tekaan]`, status `perlu semak`.

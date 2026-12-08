@@ -252,3 +252,24 @@ Rounded but not pill-shaped by default. Cards use 18px, inputs and buttons 10–
 - **Don't** fade body copy with opacity to create hierarchy.
 - **Don't** nest cards inside cards; use `.stack` and dividers.
 - **Don't** use emoji or generic icons in place of the authored 18px SVG set.
+
+## Jawi → Rumi engine (migrasi 8 Disember 2026)
+
+### Keputusan
+
+- Satu fail HTML kekal. Kamus tidak dimuat dengan `fetch`; data gzip-base64 ditanam dan dibuka dengan `DecompressionStream` (API pelayar terbina, bukan rangkaian).
+- Priority calon: **DBP > MUIP > pasangan asal**. Semua varian Jawi daripada `rumijawi-cache.json` (DBP/MUIP) dan `rumijawi.tsv` dijadikan kunci Jawi→Rumi.
+- `سمبيلن` mengekalkan dua calon; turutan `sembilan` (DBP) then `sambilan` (MUIP).
+- `normalizeJawi()` tidak diubah kerana dikongsi oleh latihan dan semakan ejaan. Fungsi baharu `normalizeJawiRumi()` melakukan normalisasi PUEJBM 2020 untuk arah Jawi→Rumi sahaja.
+- Set imbuhan Jawi ditukar kepada awalan `د`, `مڠ`, `بر`, `ڤڠ`, `ڤم`, `من` dan akhiran `له`, `کن`, `ان`, `ڽ`. Setiap serpihan mesti ada entri kamus sebelum dipakai.
+- Alternatif kekal `<details class="jawi-rumi-alt">` dengan semua calon. Mekanisme token boleh klik milik Rumi→Jawi (`data-d`/`LAST_DEBUG`); guna semula akan mengganggu reka bentuk itu.
+- Label sumber `[tekaan]`; status `perlu semak` dipaparkan berasingan daripada label `anggaran`. Tiada dakwaan `[gold]` kerana `gold.csv` tidak wujud.
+- Had saiz CI dinaikkan daripada `524288` kepada `1500000` bait.
+
+### Aliran
+
+`initJrmap()` → `normalizeJawiRumi()` → padanan frasa/teks penuh → lookup `jrmap` → pemisahan imbuhan → transkripsi peraturan. Jika kamus belum siap, output sementara guna fallback `TESTS`/`EXCEPTIONS`, kemudian rendered semula sebaik `JRMAP_READY`.
+
+### Batasan rule-based
+
+Transkripsi fallback menganggar alif/ya/wau mengikut suku kata terbuka/tertutup, diftong `ai/au/oi`, hamzah awal/tengah, qaf untuk `/k/` akhir Melayu lawan kaf pinjaman Barat, dan ta marbutah untuk pinjaman Arab. Ia tidak menggantikan kamus; hasilnya ditanda `[tekaan]` + `perlu semak`. Kata yang awalannya tiada entri berdiri sendiri (contoh `مڠ`) tidak dipisahkan automatik.

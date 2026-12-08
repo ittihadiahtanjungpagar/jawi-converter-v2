@@ -4,6 +4,22 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Added
+
+- Enjin Jawi→Rumi hibrid berasaskan `jrmap`: 64,505 kunci Jawi daripada 66,667 pasangan `rumijawi.tsv`, disusun DBP > MUIP > pasangan asal. Data gzip-base64 ditanam dalam HTML satu fail dan dibuka dengan `DecompressionStream`.
+- `tools/build-jrmap.js`, `tools/jrmap-node.json`, `tools/test-jawi-rumi.js`; had saiz CI `1500000` bait.
+- `normalizeJawiRumi()`, `jawiRumiCari()`, `tukarJawiRumi()`, `initJrmap()`, fallback `TESTS`/`EXCEPTIONS` dan status `perlu semak` / label `[tekaan]`.
+
+### Changed
+
+- Panel Jawi→Rumi kini guna kamus penuh, bukan `REVERSE` kecil daripada `TESTS` + `EXCEPTIONS`. `normalizeJawi()` tidak diubah; Rumi→Jawi, ID, papan kekunci, tema dan navigasi kekal.
+- Snapshot REGRESI dibekukan semula selepas pertukaran enjin Jawi→Rumi: `keys=0 review=0 tukar=0`.
+- `tools/test-jawi.js`, `tools/snapshot-rj.js`, `tools/ui-smoke.html`, `tools/ui-smoke.spec.js` dikemas kini untuk enjin baharu.
+
+### Removed
+
+- `REVERSE`, `cariTerbalik()`, `tukarJawiKeRumi()` daripada blok Jawi→Rumi.
+
 ## [1.5.0] - 2026-12-07
 
 ### Changed
