@@ -322,6 +322,20 @@ for (const [rumi, jawi] of TESTS) {
 console.log('JawiRumi: ' + revPass + '/' + TESTS.length);
 if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
 
+// Diagnostik bulatan: guna enjin Rumi→Jawi sebagai oracle untuk enjin Jawi→Rumi.
+let bulatPass = 0;
+const bulatFail = [];
+for (const [rumi] of TESTS) {
+  const jawi = convertWord(rumi, OPTIONS).text;
+  const r = reverseMod.tukarJawiRumi(jawi, jrFixture);
+  const semua = [r.teks].concat(r.alternatif || []);
+  if (semua.indexOf(rumi) >= 0) bulatPass++;
+  else bulatFail.push(rumi + ' -> ' + jawi + ' -> ' + r.teks +
+    ' [' + (r.alternatif || []).join('|') + ']');
+}
+console.log('Bulatan: ' + bulatPass + '/' + TESTS.length);
+if (bulatFail.length) console.log(bulatFail.slice(0, 8).join('\n'));
+
 const SPECIAL = [
   ["SWT", "سبحانه وتعالى"],
   ["SAW", "صلى الله عليه وسلم"],
