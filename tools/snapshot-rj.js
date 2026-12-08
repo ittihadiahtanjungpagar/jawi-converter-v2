@@ -28,9 +28,10 @@ const normMatch = fullJs.match(/function normalizeJawi\(s\) \{[\s\S]*?\n\}/);
 const revStart = fullJs.indexOf('/* ── Jawi → Rumi');
 const revEnd = fullJs.indexOf('$("jawiRumiButang")', revStart);
 if (!normMatch || revStart < 0 || revEnd < revStart) throw new Error('blok JawiRumi tidak dijumpai');
-const reverseMod = new Function('TESTS', 'EXCEPTIONS',
+const jrFixture = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'jrmap-node.json'), 'utf8')).pairs);
+const reverseMod = new Function('JRMAP',
   normMatch[0] + '\n' + fullJs.slice(revStart, revEnd) +
-  '\nreturn { tukarJawiKeRumi, REVERSE, normalizeJawi };')(TESTS, EXCEPTIONS);
+  '\nreturn { tukarJawiRumi, jawiRumiCari, normalizeJawiRumi };')(jrFixture);
 
 const kStart = fullJs.indexOf('var JAWI_KEYS = (function () {');
 const kEnd = fullJs.indexOf('})();', kStart);
@@ -43,7 +44,7 @@ if (mode !== 'before' && mode !== 'after') throw new Error('guna: node tools/sna
 
 const tukar = TESTS.slice(0, 300).map(t => {
   const jawi = t[1];
-  return { jawi, rumi: reverseMod.tukarJawiKeRumi(jawi) };
+  return { jawi, rumi: reverseMod.tukarJawiRumi(jawi, jrFixture) };
 });
 const review = TESTS.slice(0, 300).map(t => ({ rumi: t[0], perluSemak: needsReview(t[0]) }));
 

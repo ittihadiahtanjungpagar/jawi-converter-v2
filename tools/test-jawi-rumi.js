@@ -36,10 +36,10 @@ const KES = [
   ['تولق', 'tolak'],
   ['کلينيک', 'klinik'],
   ['ساودارا', 'saudara'],
-  ['سمبيلن', 'sambilan', 'sembilan'],
+  ['سمبيلن', 'sembilan', 'sambilan'],
   ['عابد', 'abid'],
   ['عبيد', 'abid'],
-  ['دابادي', 'di', 'abadi']
+  ['دابادي', 'di abadi']
 ];
 for (const k of KES) {
   const r = engine.tukarJawiRumi(k[0], new Map());

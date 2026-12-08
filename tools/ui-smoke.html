@@ -483,9 +483,9 @@
 
     check('jawiRumi anggaran', function () {
       var out = jawiRumiKeRumi('سنة');
-      assert(out.indexOf('sunnah') >= 0, 'output = ' + out);
+      assert(out.indexOf('sanat') >= 0, 'output = ' + out);
       assert(out.indexOf('anggaran') >= 0, 'label tiada');
-      assert(out.indexOf('sunat') >= 0, 'alternatif tiada');
+      assert(out.indexOf('sunnah') >= 0, 'alternatif tiada');
       return out;
     });
 

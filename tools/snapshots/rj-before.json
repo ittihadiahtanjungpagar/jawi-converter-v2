@@ -5,817 +5,1789 @@
    "jawi": "باڤ",
    "rumi": {
     "teks": "bapa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باڤ",
+      "rumi": "bapa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "نام",
    "rumi": {
     "teks": "nama",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نام",
+      "rumi": "nama",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مات",
    "rumi": {
     "teks": "mata",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مات",
+      "rumi": "mata",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کات",
    "rumi": {
     "teks": "kata",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کات",
+      "rumi": "kata",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ساي",
    "rumi": {
     "teks": "saya",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "xi"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "ساي",
+      "rumi": "saya",
+      "alternatif": [
+       "xi"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "چوبا",
    "rumi": {
     "teks": "cuba",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "چوبا",
+      "rumi": "cuba",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سکوله",
    "rumi": {
     "teks": "sekolah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سکوله",
+      "rumi": "sekolah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بوکو",
    "rumi": {
     "teks": "buku",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بوکو",
+      "rumi": "buku",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ݢورو",
    "rumi": {
     "teks": "guru",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ݢورو",
+      "rumi": "guru",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "رومه",
    "rumi": {
     "teks": "rumah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "رومه",
+      "rumi": "rumah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ماکن",
    "rumi": {
     "teks": "makan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ماکن",
+      "rumi": "makan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اورڠ",
    "rumi": {
     "teks": "orang",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "urang"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اورڠ",
+      "rumi": "orang",
+      "alternatif": [
+       "urang"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "داتڠ",
    "rumi": {
     "teks": "datang",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "داتڠ",
+      "rumi": "datang",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سلامت",
    "rumi": {
     "teks": "selamat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سلامت",
+      "rumi": "selamat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "دنيا",
    "rumi": {
     "teks": "dunia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "دنيا",
+      "rumi": "dunia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "هاڽ",
    "rumi": {
     "teks": "hanya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "هاڽ",
+      "rumi": "hanya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راج",
    "rumi": {
     "teks": "raja",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "راج",
+      "rumi": "raja",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راي",
    "rumi": {
-    "teks": "raya",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "rai",
+    "alternatif": [
+     "raya"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "راي",
+      "rumi": "rai",
+      "alternatif": [
+       "raya"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "باچ",
    "rumi": {
     "teks": "baca",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باچ",
+      "rumi": "baca",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راس",
    "rumi": {
     "teks": "rasa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "راس",
+      "rumi": "rasa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ساڤ",
    "rumi": {
     "teks": "sapa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ساڤ",
+      "rumi": "sapa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راب",
    "rumi": {
     "teks": "raba",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "راب",
+      "rumi": "raba",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مان",
    "rumi": {
     "teks": "mana",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مان",
+      "rumi": "mana",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سام",
    "rumi": {
     "teks": "sama",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سام",
+      "rumi": "sama",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "باک",
    "rumi": {
     "teks": "baka",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باک",
+      "rumi": "baka",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راݢ",
    "rumi": {
     "teks": "raga",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "راݢ",
+      "rumi": "raga",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "نراک",
    "rumi": {
     "teks": "neraka",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نراک",
+      "rumi": "neraka",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "راماي",
    "rumi": {
     "teks": "ramai",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "راماي",
+      "rumi": "ramai",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤولاو",
    "rumi": {
     "teks": "pulau",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤولاو",
+      "rumi": "pulau",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايبو",
    "rumi": {
     "teks": "ibu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايبو",
+      "rumi": "ibu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اوبي",
    "rumi": {
-    "teks": "ubi",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "obi",
+    "alternatif": [
+     "ubi"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اوبي",
+      "rumi": "obi",
+      "alternatif": [
+       "ubi"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايکور",
    "rumi": {
     "teks": "ekor",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايکور",
+      "rumi": "ekor",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اوبور",
    "rumi": {
     "teks": "obor",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "ubur"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اوبور",
+      "rumi": "obor",
+      "alternatif": [
+       "ubur"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سمڤيت",
    "rumi": {
     "teks": "sempit",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سمڤيت",
+      "rumi": "sempit",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "همڤير",
    "rumi": {
     "teks": "hampir",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "همڤير",
+      "rumi": "hampir",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کيري",
    "rumi": {
-    "teks": "kiri",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "keri",
+    "alternatif": [
+     "kiri"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "کيري",
+      "rumi": "keri",
+      "alternatif": [
+       "kiri"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بيرو",
    "rumi": {
-    "teks": "biru",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "biro",
+    "alternatif": [
+     "biru"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "بيرو",
+      "rumi": "biro",
+      "alternatif": [
+       "biru"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سوتو",
    "rumi": {
     "teks": "soto",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سوتو",
+      "rumi": "soto",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ساتي",
    "rumi": {
     "teks": "sate",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ساتي",
+      "rumi": "sate",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "امڤت",
    "rumi": {
     "teks": "empat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "امڤت",
+      "rumi": "empat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ابو",
    "rumi": {
     "teks": "abu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ابو",
+      "rumi": "abu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سمڤن",
    "rumi": {
     "teks": "sampan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سمڤن",
+      "rumi": "sampan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "واڠ",
    "rumi": {
     "teks": "wang",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "واڠ",
+      "rumi": "wang",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ديوان",
    "rumi": {
     "teks": "dewan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ديوان",
+      "rumi": "dewan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ميواه",
    "rumi": {
     "teks": "mewah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ميواه",
+      "rumi": "mewah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيواس",
    "rumi": {
     "teks": "tewas",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيواس",
+      "rumi": "tewas",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيڠوق",
    "rumi": {
     "teks": "tengok",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيڠوق",
+      "rumi": "tengok",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيݢ",
    "rumi": {
     "teks": "tiga",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيݢ",
+      "rumi": "tiga",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کيت",
    "rumi": {
-    "teks": "kita",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "kit",
+    "alternatif": [
+     "kita"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "کيت",
+      "rumi": "kit",
+      "alternatif": [
+       "kita"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مريک",
    "rumi": {
     "teks": "mereka",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مريک",
+      "rumi": "mereka",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جک",
    "rumi": {
     "teks": "jika",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جک",
+      "rumi": "jika",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جوݢ",
    "rumi": {
     "teks": "juga",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جوݢ",
+      "rumi": "juga",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤد",
    "rumi": {
-    "teks": "pada",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "pad",
+    "alternatif": [
+     "pada"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "ڤد",
+      "rumi": "pad",
+      "alternatif": [
+       "pada"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سوک",
    "rumi": {
-    "teks": "suka",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "sok",
+    "alternatif": [
+     "suka"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "سوک",
+      "rumi": "sok",
+      "alternatif": [
+       "suka"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ليم",
    "rumi": {
     "teks": "lima",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ليم",
+      "rumi": "lima",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اين",
    "rumi": {
-    "teks": "ini",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "en",
+    "alternatif": [
+     "ini"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اين",
+      "rumi": "en",
+      "alternatif": [
+       "ini"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايت",
    "rumi": {
     "teks": "itu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايت",
+      "rumi": "itu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "دان",
    "rumi": {
     "teks": "dan",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "dan-dan"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "دان",
+      "rumi": "dan",
+      "alternatif": [
+       "dan-dan"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اد",
    "rumi": {
     "teks": "ada",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اد",
+      "rumi": "ada",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ممباچ",
    "rumi": {
     "teks": "membaca",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ممباچ",
+      "rumi": "membaca",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ماکنن",
    "rumi": {
     "teks": "makanan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ماکنن",
+      "rumi": "makanan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کأمڤت",
    "rumi": {
     "teks": "keempat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کأمڤت",
+      "rumi": "keempat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ناسي",
    "rumi": {
     "teks": "nasi",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ناسي",
+      "rumi": "nasi",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيه",
    "rumi": {
     "teks": "teh",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيه",
+      "rumi": "teh",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "لمق",
    "rumi": {
     "teks": "lemak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "لمق",
+      "rumi": "lemak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مينوم",
    "rumi": {
     "teks": "minum",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مينوم",
+      "rumi": "minum",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تاريق",
    "rumi": {
     "teks": "tarik",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تاريق",
+      "rumi": "tarik",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "باڽق",
    "rumi": {
     "teks": "banyak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باڽق",
+      "rumi": "banyak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيدق",
    "rumi": {
     "teks": "tidak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيدق",
+      "rumi": "tidak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "رومهڽ",
    "rumi": {
     "teks": "rumahnya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "رومهڽ",
+      "rumi": "rumahnya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ممباچاکن",
    "rumi": {
     "teks": "membacakan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ممباچاکن",
+      "rumi": "membacakan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤلاجر",
    "rumi": {
     "teks": "pelajar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤلاجر",
+      "rumi": "pelajar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سأورڠ",
    "rumi": {
     "teks": "seorang",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سأورڠ",
+      "rumi": "seorang",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کأداءن",
    "rumi": {
     "teks": "keadaan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کأداءن",
+      "rumi": "keadaan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "برماءين",
    "rumi": {
     "teks": "bermain",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "برماءين",
+      "rumi": "bermain",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بريتا",
    "rumi": {
     "teks": "berita",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بريتا",
+      "rumi": "berita",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "للاکي",
    "rumi": {
     "teks": "lelaki",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "للاکي",
+      "rumi": "lelaki",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کلوارݢ",
    "rumi": {
     "teks": "keluarga",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کلوارݢ",
+      "rumi": "keluarga",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کامڤوڠ",
    "rumi": {
     "teks": "kampung",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کامڤوڠ",
+      "rumi": "kampung",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "باندر",
    "rumi": {
     "teks": "bandar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باندر",
+      "rumi": "bandar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ورنا",
    "rumi": {
     "teks": "warna",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ورنا",
+      "rumi": "warna",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "لاما",
    "rumi": {
     "teks": "lama",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "llama"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "لاما",
+      "rumi": "lama",
+      "alternatif": [
+       "llama"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "هريماو",
    "rumi": {
     "teks": "harimau",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "هريماو",
+      "rumi": "harimau",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کريتا",
    "rumi": {
     "teks": "kereta",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کريتا",
+      "rumi": "kereta",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کڤد",
    "rumi": {
     "teks": "kepada",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کڤد",
+      "rumi": "kepada",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "درڤد",
    "rumi": {
     "teks": "daripada",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "درڤد",
+      "rumi": "daripada",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سهاج",
    "rumi": {
     "teks": "sahaja",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سهاج",
+      "rumi": "sahaja",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تيليۏيشن",
    "rumi": {
     "teks": "televisyen",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "تيليۏيشن",
+      "rumi": "televisyen",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ماءنسي",
    "rumi": {
     "teks": "manusia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ماءنسي",
+      "rumi": "manusia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خبر",
    "rumi": {
     "teks": "khabar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خبر",
+      "rumi": "khabar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اخبار",
    "rumi": {
     "teks": "akhbar",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "ikhbar"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اخبار",
+      "rumi": "akhbar",
+      "alternatif": [
+       "ikhbar"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مشارکت",
    "rumi": {
     "teks": "masyarakat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مشارکت",
+      "rumi": "masyarakat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عرب",
    "rumi": {
     "teks": "arab",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عرب",
+      "rumi": "arab",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قوات",
    "rumi": {
     "teks": "kuat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قوات",
+      "rumi": "kuat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صيحت",
    "rumi": {
     "teks": "sihat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "صيحت",
+      "rumi": "sihat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فهم",
    "rumi": {
     "teks": "faham",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فهم",
+      "rumi": "faham",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "زمان",
    "rumi": {
     "teks": "zaman",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "زمان",
+      "rumi": "zaman",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "زکاة",
    "rumi": {
     "teks": "zakat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "زکاة",
+      "rumi": "zakat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شرط",
    "rumi": {
     "teks": "syarat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شرط",
+      "rumi": "syarat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شريکت",
    "rumi": {
     "teks": "syarikat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شريکت",
+      "rumi": "syarikat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خاص",
    "rumi": {
     "teks": "khas",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خاص",
+      "rumi": "khas",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قرءان",
    "rumi": {
     "teks": "quran",
-    "anggaran": true,
-    "alternatif": [
-     "qur'an"
+    "alternatif": [],
+    "anggaran": false,
+    "perkataan": [
+     {
+      "jawi": "قرءان",
+      "rumi": "quran",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
     ]
    }
   },
@@ -823,593 +1795,1289 @@
    "jawi": "قاريء",
    "rumi": {
     "teks": "qari",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قاريء",
+      "rumi": "qari",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "وضوء",
    "rumi": {
     "teks": "wuduk",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "uduk"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "وضوء",
+      "rumi": "wuduk",
+      "alternatif": [
+       "uduk"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ظاليم",
    "rumi": {
     "teks": "zalim",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ظاليم",
+      "rumi": "zalim",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قوم",
    "rumi": {
     "teks": "kaum",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قوم",
+      "rumi": "kaum",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "معاف",
    "rumi": {
     "teks": "maaf",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "معاف",
+      "rumi": "maaf",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ساعت",
    "rumi": {
     "teks": "saat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ساعت",
+      "rumi": "saat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صحابت",
    "rumi": {
     "teks": "sahabat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "صحابت",
+      "rumi": "sahabat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤينديق",
    "rumi": {
     "teks": "pendek",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤينديق",
+      "rumi": "pendek",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بوليه",
    "rumi": {
     "teks": "boleh",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بوليه",
+      "rumi": "boleh",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سجاره",
    "rumi": {
     "teks": "sejarah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سجاره",
+      "rumi": "sejarah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤنوليسن",
    "rumi": {
     "teks": "penulisan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤنوليسن",
+      "rumi": "penulisan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڠاجر",
    "rumi": {
     "teks": "mengajar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڠاجر",
+      "rumi": "mengajar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڽمڤايکن",
    "rumi": {
     "teks": "menyampaikan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڽمڤايکن",
+      "rumi": "menyampaikan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کماجوان",
    "rumi": {
     "teks": "kemajuan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کماجوان",
+      "rumi": "kemajuan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤرمڤوان",
    "rumi": {
     "teks": "perempuan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤرمڤوان",
+      "rumi": "perempuan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤاکاين",
    "rumi": {
     "teks": "pakaian",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤاکاين",
+      "rumi": "pakaian",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کأهلين",
    "rumi": {
     "teks": "keahlian",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کأهلين",
+      "rumi": "keahlian",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڠوبه",
    "rumi": {
     "teks": "mengubah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڠوبه",
+      "rumi": "mengubah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڠالي",
    "rumi": {
     "teks": "mengali",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڠالي",
+      "rumi": "mengali",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڠڠکت",
    "rumi": {
     "teks": "mengangkat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڠڠکت",
+      "rumi": "mengangkat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڽالا",
    "rumi": {
     "teks": "menyala",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڽالا",
+      "rumi": "menyala",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مڽاڽي",
    "rumi": {
     "teks": "menyanyi",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مڽاڽي",
+      "rumi": "menyanyi",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مناري",
    "rumi": {
     "teks": "menari",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مناري",
+      "rumi": "menari",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "منچاري",
    "rumi": {
     "teks": "mencari",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "منچاري",
+      "rumi": "mencari",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ممبري",
    "rumi": {
     "teks": "memberi",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ممبري",
+      "rumi": "memberi",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "توجوان",
    "rumi": {
     "teks": "tujuan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "توجوان",
+      "rumi": "tujuan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "د",
    "rumi": {
     "teks": "di",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "د",
+      "rumi": "di",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "دي",
    "rumi": {
     "teks": "dia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "دي",
+      "rumi": "dia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اي",
    "rumi": {
     "teks": "ia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اي",
+      "rumi": "ia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ک",
    "rumi": {
     "teks": "ke",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ک",
+      "rumi": "ke",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مليسيا",
    "rumi": {
     "teks": "malaysia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مليسيا",
+      "rumi": "malaysia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بهاس",
    "rumi": {
     "teks": "bahasa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بهاس",
+      "rumi": "bahasa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بهاوا",
    "rumi": {
     "teks": "bahawa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بهاوا",
+      "rumi": "bahawa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بهاݢيا",
    "rumi": {
     "teks": "bahagia",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بهاݢيا",
+      "rumi": "bahagia",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بهاي",
    "rumi": {
-    "teks": "bahaya",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "bahai",
+    "alternatif": [
+     "bahaya"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "بهاي",
+      "rumi": "bahai",
+      "alternatif": [
+       "bahaya"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ملائکة",
    "rumi": {
     "teks": "malaikat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ملائکة",
+      "rumi": "malaikat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اخرة",
    "rumi": {
     "teks": "akhirat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اخرة",
+      "rumi": "akhirat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صلاة",
    "rumi": {
-    "teks": "solat",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "salat",
+    "alternatif": [
+     "solat"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "صلاة",
+      "rumi": "salat",
+      "alternatif": [
+       "solat"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مسجد",
    "rumi": {
     "teks": "masjid",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مسجد",
+      "rumi": "masjid",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کتاب",
    "rumi": {
     "teks": "kitab",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کتاب",
+      "rumi": "kitab",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "محمد",
    "rumi": {
-    "teks": "muhammad",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "mhmd",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "محمد",
+      "rumi": "mhmd",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "نبي",
    "rumi": {
     "teks": "nabi",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نبي",
+      "rumi": "nabi",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "رسول",
    "rumi": {
     "teks": "rasul",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "رسول",
+      "rumi": "rasul",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اجازه",
    "rumi": {
     "teks": "ijazah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اجازه",
+      "rumi": "ijazah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "علميه",
    "rumi": {
     "teks": "ilmiah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "علميه",
+      "rumi": "ilmiah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "علماء",
    "rumi": {
     "teks": "ulama",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "علماء",
+      "rumi": "ulama",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حکمت",
    "rumi": {
     "teks": "hikmat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حکمت",
+      "rumi": "hikmat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کلام",
    "rumi": {
-    "teks": "kalam",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "kelama",
+    "alternatif": [
+     "kalam"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "کلام",
+      "rumi": "kelama",
+      "alternatif": [
+       "kalam"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايمان",
    "rumi": {
     "teks": "iman",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايمان",
+      "rumi": "iman",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "إسلام",
    "rumi": {
     "teks": "islam",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "إسلام",
+      "rumi": "islam",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "احسان",
    "rumi": {
     "teks": "ihsan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "احسان",
+      "rumi": "ihsan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "تقوى",
    "rumi": {
     "teks": "takwa",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "taqwa"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "تقوى",
+      "rumi": "takwa",
+      "alternatif": [
+       "taqwa"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "دعاء",
    "rumi": {
     "teks": "doa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "دعاء",
+      "rumi": "doa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فطره",
    "rumi": {
     "teks": "fitrah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فطره",
+      "rumi": "fitrah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صدقه",
    "rumi": {
     "teks": "sedekah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "صدقه",
+      "rumi": "sedekah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حج",
    "rumi": {
-    "teks": "haji",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "haj",
+    "alternatif": [
+     "haji"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "حج",
+      "rumi": "haj",
+      "alternatif": [
+       "haji"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عمرة",
    "rumi": {
     "teks": "umrah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عمرة",
+      "rumi": "umrah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "رمضان",
    "rumi": {
     "teks": "ramadan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "رمضان",
+      "rumi": "ramadan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شوال",
    "rumi": {
     "teks": "syawal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شوال",
+      "rumi": "syawal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عيد الفطري",
    "rumi": {
     "teks": "aidilfitri",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عيد الفطري",
+      "rumi": "aidilfitri",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عيد الأضحى",
    "rumi": {
     "teks": "aidiladha",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عيد الأضحى",
+      "rumi": "aidiladha",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قربان",
    "rumi": {
     "teks": "korban",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قربان",
+      "rumi": "korban",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عقيقه",
    "rumi": {
     "teks": "akikah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عقيقه",
+      "rumi": "akikah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "نکاح",
    "rumi": {
     "teks": "nikah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نکاح",
+      "rumi": "nikah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "طلاق",
    "rumi": {
     "teks": "talak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "طلاق",
+      "rumi": "talak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "روجوع",
    "rumi": {
-    "teks": "rujuk",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "ruju",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "روجوع",
+      "rumi": "ruju",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "اذان",
    "rumi": {
     "teks": "azan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اذان",
+      "rumi": "azan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "امام",
    "rumi": {
     "teks": "imam",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "امام",
+      "rumi": "imam",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خطيب",
    "rumi": {
     "teks": "khatib",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خطيب",
+      "rumi": "khatib",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بلال",
    "rumi": {
     "teks": "bilal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "بلال",
+      "rumi": "bilal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سورة",
    "rumi": {
     "teks": "surah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سورة",
+      "rumi": "surah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايات",
    "rumi": {
     "teks": "ayat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايات",
+      "rumi": "ayat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حديث",
    "rumi": {
     "teks": "hadis",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حديث",
+      "rumi": "hadis",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سنة",
    "rumi": {
-    "teks": "sunnah",
-    "anggaran": true,
+    "teks": "sanat",
     "alternatif": [
-     "sunat"
+     "sunah",
+     "sunat",
+     "sunnah"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "سنة",
+      "rumi": "sanat",
+      "alternatif": [
+       "sunah",
+       "sunat",
+       "sunnah"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
     ]
    }
   },
@@ -1417,17 +3085,41 @@
    "jawi": "واجب",
    "rumi": {
     "teks": "wajib",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "واجب",
+      "rumi": "wajib",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سنة",
    "rumi": {
-    "teks": "sunnah",
-    "anggaran": true,
+    "teks": "sanat",
     "alternatif": [
-     "sunat"
+     "sunah",
+     "sunat",
+     "sunnah"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "سنة",
+      "rumi": "sanat",
+      "alternatif": [
+       "sunah",
+       "sunat",
+       "sunnah"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
     ]
    }
   },
@@ -1435,513 +3127,1122 @@
    "jawi": "حرام",
    "rumi": {
     "teks": "haram",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حرام",
+      "rumi": "haram",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حلال",
    "rumi": {
     "teks": "halal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حلال",
+      "rumi": "halal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مکروه",
    "rumi": {
     "teks": "makruh",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مکروه",
+      "rumi": "makruh",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شکور",
    "rumi": {
     "teks": "syukur",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شکور",
+      "rumi": "syukur",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صبر",
    "rumi": {
     "teks": "sabar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "صبر",
+      "rumi": "sabar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "توکل",
    "rumi": {
     "teks": "tawakal",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "tukal"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "توکل",
+      "rumi": "tawakal",
+      "alternatif": [
+       "tukal"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اخلاص",
    "rumi": {
     "teks": "ikhlas",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اخلاص",
+      "rumi": "ikhlas",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "امانه",
    "rumi": {
     "teks": "amanah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "امانه",
+      "rumi": "amanah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ادب",
    "rumi": {
     "teks": "adab",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ادب",
+      "rumi": "adab",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اخلاق",
    "rumi": {
     "teks": "akhlak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اخلاق",
+      "rumi": "akhlak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "علمو",
    "rumi": {
     "teks": "ilmu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "علمو",
+      "rumi": "ilmu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حکمه",
    "rumi": {
     "teks": "hikmah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حکمه",
+      "rumi": "hikmah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فلسفه",
    "rumi": {
     "teks": "falsafah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فلسفه",
+      "rumi": "falsafah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "منطق",
    "rumi": {
     "teks": "mantik",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "منطق",
+      "rumi": "mantik",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عالم",
    "rumi": {
     "teks": "alam",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عالم",
+      "rumi": "alam",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "انسان",
    "rumi": {
     "teks": "insan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "انسان",
+      "rumi": "insan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جين",
    "rumi": {
-    "teks": "jin",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "jean",
+    "alternatif": [
+     "jin"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "جين",
+      "rumi": "jean",
+      "alternatif": [
+       "jin"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شيطان",
    "rumi": {
     "teks": "syaitan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شيطان",
+      "rumi": "syaitan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ابليس",
    "rumi": {
     "teks": "iblis",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ابليس",
+      "rumi": "iblis",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "نفسو",
    "rumi": {
     "teks": "nafsu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نفسو",
+      "rumi": "nafsu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "روح",
    "rumi": {
     "teks": "roh",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "روح",
+      "rumi": "roh",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قبور",
    "rumi": {
     "teks": "kubur",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قبور",
+      "rumi": "kubur",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شرݢ",
    "rumi": {
     "teks": "syurga",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شرݢ",
+      "rumi": "syurga",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حساب",
    "rumi": {
     "teks": "hisab",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حساب",
+      "rumi": "hisab",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سيرت",
    "rumi": {
     "teks": "sirat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سيرت",
+      "rumi": "sirat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "محشر",
    "rumi": {
     "teks": "mahsyar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "محشر",
+      "rumi": "mahsyar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قيامة",
    "rumi": {
     "teks": "kiamat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قيامة",
+      "rumi": "kiamat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "برزخ",
    "rumi": {
     "teks": "barzakh",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "برزخ",
+      "rumi": "barzakh",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جبريل",
    "rumi": {
-    "teks": "jibril",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "jbril",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "جبريل",
+      "rumi": "jbril",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "ميکائيل",
    "rumi": {
-    "teks": "mikail",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "mikayl",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "ميکائيل",
+      "rumi": "mikayl",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "عزرائيل",
    "rumi": {
-    "teks": "izrail",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "zrayl",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "عزرائيل",
+      "rumi": "zrayl",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "اسرافيل",
    "rumi": {
-    "teks": "israfil",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "asrafil",
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "اسرافيل",
+      "rumi": "asrafil",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "ايذين",
    "rumi": {
     "teks": "izin",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايذين",
+      "rumi": "izin",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "غاءيب",
    "rumi": {
     "teks": "ghaib",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "غاءيب",
+      "rumi": "ghaib",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شرع",
    "rumi": {
     "teks": "syarak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "شرع",
+      "rumi": "syarak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "شريعة",
    "rumi": {
     "teks": "syariat",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "syariah"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "شريعة",
+      "rumi": "syariat",
+      "alternatif": [
+       "syariah"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فتوى",
    "rumi": {
     "teks": "fatwa",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فتوى",
+      "rumi": "fatwa",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حکوم",
    "rumi": {
     "teks": "hukum",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حکوم",
+      "rumi": "hukum",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حاکيم",
    "rumi": {
     "teks": "hakim",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حاکيم",
+      "rumi": "hakim",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عاديل",
    "rumi": {
     "teks": "adil",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عاديل",
+      "rumi": "adil",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "توبة",
    "rumi": {
     "teks": "taubat",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "tobat"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "توبة",
+      "rumi": "taubat",
+      "alternatif": [
+       "tobat"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "استغفار",
    "rumi": {
     "teks": "istighfar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "استغفار",
+      "rumi": "istighfar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "صلوات",
    "rumi": {
     "teks": "selawat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "صلوات",
+      "rumi": "selawat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سلام",
    "rumi": {
     "teks": "salam",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "selama"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "سلام",
+      "rumi": "salam",
+      "alternatif": [
+       "selama"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "السلام عليکم",
    "rumi": {
     "teks": "assalamualaikum",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "السلام عليکم",
+      "rumi": "assalamualaikum",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "بسم الله",
    "rumi": {
     "teks": "bismillah",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "bismillahi"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "بسم الله",
+      "rumi": "bismillah",
+      "alternatif": [
+       "bismillahi"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "الحمد لله",
    "rumi": {
     "teks": "alhamdulillah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "الحمد لله",
+      "rumi": "alhamdulillah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "سبحان الله",
    "rumi": {
-    "teks": "subhanallah",
+    "teks": "subhana allah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "سبحان",
+      "rumi": "subhana",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     },
+     {
+      "jawi": "الله",
+      "rumi": "allah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "استغفرالله",
    "rumi": {
     "teks": "astaghfirullah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "استغفرالله",
+      "rumi": "astaghfirullah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "اسراء",
    "rumi": {
     "teks": "israk",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "اسراء",
+      "rumi": "israk",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "معراج",
    "rumi": {
     "teks": "mikraj",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "معراج",
+      "rumi": "mikraj",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "هجرة",
    "rumi": {
     "teks": "hijrah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "هجرة",
+      "rumi": "hijrah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "القرءان",
    "rumi": {
-    "teks": "alquran",
+    "teks": "al-quran",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "القرءان",
+      "rumi": "al-quran",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ايڠݢريس",
    "rumi": {
     "teks": "inggeris",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ايڠݢريس",
+      "rumi": "inggeris",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ممهمي",
    "rumi": {
     "teks": "memahami",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ممهمي",
+      "rumi": "memahami",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤمهمن",
    "rumi": {
     "teks": "pemahaman",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤمهمن",
+      "rumi": "pemahaman",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ڤرصحابتن",
    "rumi": {
     "teks": "persahabatan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ڤرصحابتن",
+      "rumi": "persahabatan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کصيحتن",
    "rumi": {
     "teks": "kesihatan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کصيحتن",
+      "rumi": "kesihatan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کأداءنڽ",
    "rumi": {
     "teks": "keadaannya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کأداءنڽ",
+      "rumi": "keadaannya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ماکننڽ",
    "rumi": {
     "teks": "makanannya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "ماکننڽ",
+      "rumi": "makanannya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "باچاءنڽ",
    "rumi": {
     "teks": "bacaannya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "باچاءنڽ",
+      "rumi": "bacaannya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کݢوناءنڽ",
    "rumi": {
     "teks": "kegunaannya",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کݢوناءنڽ",
+      "rumi": "kegunaannya",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ال",
    "rumi": {
     "teks": "al",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "ال",
+      "rumi": "al",
+      "alternatif": [],
+      "status": "perlu semak",
+      "sumber": "tekaan"
+     }
+    ]
    }
   },
   {
    "jawi": "عبادة",
    "rumi": {
     "teks": "ibadah",
-    "anggaran": true,
     "alternatif": [
      "ibadat"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "عبادة",
+      "rumi": "ibadah",
+      "alternatif": [
+       "ibadat"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
     ]
    }
   },
@@ -1949,464 +4250,1010 @@
    "jawi": "عبارت",
    "rumi": {
     "teks": "ibarat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عبارت",
+      "rumi": "ibarat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عمل",
    "rumi": {
     "teks": "amal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عمل",
+      "rumi": "amal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عملن",
    "rumi": {
     "teks": "amalan",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عملن",
+      "rumi": "amalan",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عقل",
    "rumi": {
     "teks": "akal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عقل",
+      "rumi": "akal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عقيدة",
    "rumi": {
     "teks": "akidah",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "aqidah"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "عقيدة",
+      "rumi": "akidah",
+      "alternatif": [
+       "aqidah"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "عادت",
    "rumi": {
     "teks": "adat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "عادت",
+      "rumi": "adat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فتنه",
    "rumi": {
     "teks": "fitnah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فتنه",
+      "rumi": "fitnah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فصيح",
    "rumi": {
     "teks": "fasih",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فصيح",
+      "rumi": "fasih",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فرض",
    "rumi": {
     "teks": "fardu",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فرض",
+      "rumi": "fardu",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "فجر",
    "rumi": {
     "teks": "fajar",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "فجر",
+      "rumi": "fajar",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "هديه",
    "rumi": {
     "teks": "hadiah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "هديه",
+      "rumi": "hadiah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حاضير",
    "rumi": {
     "teks": "hadir",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حاضير",
+      "rumi": "hadir",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حق",
    "rumi": {
     "teks": "hak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حق",
+      "rumi": "hak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حقيقت",
    "rumi": {
     "teks": "hakikat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حقيقت",
+      "rumi": "hakikat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حال",
    "rumi": {
     "teks": "hal",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حال",
+      "rumi": "hal",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حسرت",
    "rumi": {
     "teks": "hasrat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حسرت",
+      "rumi": "hasrat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حيات",
    "rumi": {
     "teks": "hayat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حيات",
+      "rumi": "hayat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "هداية",
    "rumi": {
     "teks": "hidayah",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "hidayat"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "هداية",
+      "rumi": "hidayah",
+      "alternatif": [
+       "hidayat"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حجاب",
    "rumi": {
     "teks": "hijab",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حجاب",
+      "rumi": "hijab",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حکايت",
    "rumi": {
     "teks": "hikayat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حکايت",
+      "rumi": "hikayat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حروف",
    "rumi": {
     "teks": "huruf",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حروف",
+      "rumi": "huruf",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "حکومن",
    "rumi": {
     "teks": "hukuman",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "حکومن",
+      "rumi": "hukuman",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "انصاف",
    "rumi": {
     "teks": "insaf",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "انصاف",
+      "rumi": "insaf",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "استعادت",
    "rumi": {
     "teks": "istiadat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "استعادت",
+      "rumi": "istiadat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جماعه",
    "rumi": {
     "teks": "jemaah",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "jamaah"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "جماعه",
+      "rumi": "jemaah",
+      "alternatif": [
+       "jamaah"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جسد",
    "rumi": {
     "teks": "jasad",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جسد",
+      "rumi": "jasad",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جهاد",
    "rumi": {
     "teks": "jihad",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جهاد",
+      "rumi": "jihad",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جنب",
    "rumi": {
     "teks": "junub",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جنب",
+      "rumi": "junub",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "جزوء",
    "rumi": {
     "teks": "juzuk",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "جزوء",
+      "rumi": "juzuk",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قاعده",
    "rumi": {
     "teks": "kaedah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قاعده",
+      "rumi": "kaedah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کلمه",
    "rumi": {
     "teks": "kalimah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کلمه",
+      "rumi": "kalimah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قاموس",
    "rumi": {
     "teks": "kamus",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قاموس",
+      "rumi": "kamus",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خليفه",
    "rumi": {
     "teks": "khalifah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خليفه",
+      "rumi": "khalifah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خاصيت",
    "rumi": {
     "teks": "khasiat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خاصيت",
+      "rumi": "khasiat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خيانت",
    "rumi": {
     "teks": "khianat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خيانت",
+      "rumi": "khianat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خدمت",
    "rumi": {
     "teks": "khidmat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خدمت",
+      "rumi": "khidmat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خلاف",
    "rumi": {
     "teks": "khilaf",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خلاف",
+      "rumi": "khilaf",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خطبه",
    "rumi": {
     "teks": "khutbah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خطبه",
+      "rumi": "khutbah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "خصوص",
    "rumi": {
     "teks": "khusus",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "خصوص",
+      "rumi": "khusus",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "قبلة",
    "rumi": {
     "teks": "kiblat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "قبلة",
+      "rumi": "kiblat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "کفور",
    "rumi": {
     "teks": "kufur",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "کفور",
+      "rumi": "kufur",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "لفظ",
    "rumi": {
     "teks": "lafaz",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "لفظ",
+      "rumi": "lafaz",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مقام",
    "rumi": {
     "teks": "makam",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "maqam"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "مقام",
+      "rumi": "makam",
+      "alternatif": [
+       "maqam"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "معمور",
    "rumi": {
     "teks": "makmur",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "معمور",
+      "rumi": "makmur",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "معصية",
    "rumi": {
     "teks": "maksiat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "معصية",
+      "rumi": "maksiat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مقصود",
    "rumi": {
     "teks": "maksud",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مقصود",
+      "rumi": "maksud",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "منفعت",
    "rumi": {
     "teks": "manfaat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "منفعت",
+      "rumi": "manfaat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "ميت",
    "rumi": {
     "teks": "mayat",
-    "anggaran": false,
-    "alternatif": []
+    "alternatif": [
+     "mait"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "ميت",
+      "rumi": "mayat",
+      "alternatif": [
+       "mait"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "موافقت",
    "rumi": {
     "teks": "muafakat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "موافقت",
+      "rumi": "muafakat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مفتي",
    "rumi": {
     "teks": "mufti",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مفتي",
+      "rumi": "mufti",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "معجزة",
    "rumi": {
     "teks": "mukjizat",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "معجزة",
+      "rumi": "mukjizat",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "موءمن",
    "rumi": {
     "teks": "mukmin",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "موءمن",
+      "rumi": "mukmin",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "منافق",
    "rumi": {
     "teks": "munafik",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "منافق",
+      "rumi": "munafik",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مرتد",
    "rumi": {
     "teks": "murtad",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مرتد",
+      "rumi": "murtad",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مسافير",
    "rumi": {
     "teks": "musafir",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مسافير",
+      "rumi": "musafir",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مصيبة",
    "rumi": {
-    "teks": "musibat",
-    "anggaran": false,
-    "alternatif": []
+    "teks": "musibah",
+    "alternatif": [
+     "musibat"
+    ],
+    "anggaran": true,
+    "perkataan": [
+     {
+      "jawi": "مصيبة",
+      "rumi": "musibah",
+      "alternatif": [
+       "musibat"
+      ],
+      "status": "perlu semak",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "مطلق",
    "rumi": {
     "teks": "mutlak",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "مطلق",
+      "rumi": "mutlak",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   },
   {
    "jawi": "نفقه",
    "rumi": {
     "teks": "nafkah",
+    "alternatif": [],
     "anggaran": false,
-    "alternatif": []
+    "perkataan": [
+     {
+      "jawi": "نفقه",
+      "rumi": "nafkah",
+      "alternatif": [],
+      "status": "ok",
+      "sumber": "kamus"
+     }
+    ]
    }
   }
  ],

@@ -304,16 +304,17 @@ const revEnd = fullJs.indexOf('$("jawiRumiButang")', revStart);
 if (!normMatch || revStart < 0 || revEnd < revStart) {
   throw new Error('blok JawiRumi tidak dijumpai');
 }
-const reverseMod = new Function('TESTS', 'EXCEPTIONS',
+const jrFixture = new Map(JSON.parse(fs.readFileSync(path.join(__dirname, 'jrmap-node.json'), 'utf8')).pairs);
+const reverseMod = new Function('JRMAP',
   normMatch[0] + '\n' + fullJs.slice(revStart, revEnd) +
-  '\nreturn { tukarJawiKeRumi, REVERSE, normalizeJawi };')(TESTS, EXCEPTIONS);
+  '\nreturn { tukarJawiRumi, jawiRumiCari, normalizeJawiRumi };')(jrFixture);
 
 let revPass = 0;
 const revFail = [];
 for (const [rumi, jawi] of TESTS) {
-  const r = reverseMod.tukarJawiKeRumi(jawi);
-  const k = reverseMod.normalizeJawi(jawi);
-  const senarai = reverseMod.REVERSE[k] || [rumi];
+  const r = reverseMod.tukarJawiRumi(jawi);
+  const k = reverseMod.normalizeJawiRumi(jawi);
+  const senarai = jrFixture.get(k) || [rumi];
   const ok = r.teks === senarai[0] || r.alternatif.indexOf(rumi) >= 0;
   if (ok) revPass++;
   else revFail.push(rumi + ' / ' + jawi + ' -> ' + r.teks + ' [' + senarai.join('|') + ']');
