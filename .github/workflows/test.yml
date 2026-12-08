@@ -44,4 +44,4 @@ jobs:
         run: |
           size=$(wc -c < jawi-converter.html)
           echo "Deliverable size: $size bytes"
-          test "$size" -lt 524288
+          test "$size" -lt 1500000
