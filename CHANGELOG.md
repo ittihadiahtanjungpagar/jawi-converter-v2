@@ -4,6 +4,13 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+## [1.6.2] - 2026-12-08
+
+### Changed
+
+- Nota dikemas kini berdasarkan bahan PUEJBMD: pembetulan kumpulan sambungan huruf, hamzah dan contoh homograf; topik ta marbutah, nama khas, akronim, singkatan dan angka ditambah.
+- Hierarki sumber dan batas enjin dijelaskan. Tiada perubahan tingkah laku enjin.
+
 ## [1.6.1] - 2026-12-08
 
 ### Added

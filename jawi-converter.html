@@ -898,7 +898,9 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
           </summary>
           <div class="body">
             <p>Jawi ditulis dan dibaca dari <b>kanan ke kiri</b>. Tiada huruf besar atau kecil; bentuk huruf
-            bergantung pada kedudukannya dalam perkataan.</p>
+            bergantung pada kedudukannya dalam perkataan. Sistem ejaan mengutamakan <b>ekonomi</b> (huruf
+            secukupnya), <b>kepastian</b> (ejaan jelas mengurangkan kesamaran) dan <b>ramai pengguna</b>
+            (ejaan yang lazim digunakan).</p>
             <div class="tbl-wrap">
               <table>
                 <thead><tr><th>Huruf</th><th>Bunyi</th><th>Contoh</th></tr></thead>
@@ -914,19 +916,22 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
               <table>
                 <thead><tr><th>Kelompok</th><th>Huruf</th><th>Sifat</th></tr></thead>
                 <tbody>
-                  <tr><td>A</td><td class="j">ا د ذ ر ز و ۏ ة</td><td>Tidak bersambung ke huruf selepasnya.</td></tr>
-                  <tr><td>B</td><td class="j">ب ت ث ج چ ح خ س ش ص ض ط ظ ع غ ڠ ف ڤ ق ك ڬ ل م ن ه ي ى ڽ</td><td>Bersambung dengan huruf sebelum dan selepas.</td></tr>
+                  <tr><td>A</td><td class="j">ا ة د ذ ر ز و ۏ</td><td>Tidak bersambung ke huruf selepasnya.</td></tr>
+                  <tr><td>B</td><td class="j">ب ت ث ج چ ح خ س ش ص ض ط ظ ع غ ڠ ف ڤ ق ك ڬ ل م ن ه</td><td>Boleh bersambung dengan huruf sebelum dan selepas.</td></tr>
+                  <tr><td>AB</td><td class="j">ي ى ڽ</td><td>Boleh bersambung; <span class="j">ي</span> juga bersambung apabila menerima akhiran, seperti <span class="j">تنتىڽ</span> (tantenya).</td></tr>
                   <tr><td>C</td><td class="j">ء</td><td>Hamzah tidak bersambung dengan huruf sebelum atau selepasnya.</td></tr>
                 </tbody>
               </table>
             </div>
+            <p>Kata Jawi dibahagikan kepada tiga kelompok: <b>Melayu jati</b>, <b>serapan Arab</b> (termasuk Parsi)
+            dan <b>serapan Inggeris</b> atau bahasa lain yang belum sebati dengan sebutan Melayu.</p>
           </div>
         </details>
 
         <details class="panel" id="notaKaedah">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-            Lapan kaedah ejaan PUEJBMD
+            Kaedah ejaan PUEJBMD
             <span class="hint">ejaan lazim, KVK, pepet, qaf, diftong, hamzah</span>
           </summary>
           <div class="body">
@@ -960,23 +965,114 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
                     <td><span class="j">باكاو</span> bakau · <span class="j">رنتاي</span> rantai · <span class="j">جولاي</span> Julai</td>
                   </tr>
                   <tr>
-                    <td><b>6. Gelinciran (hamzah)</b></td>
-                    <td>Apabila vokal /a/ diikuti /u/ atau /i/ tanpa konsonan di antara dua suku kata, tambah hamzah <b>ء</b> sebelum wau atau ya.</td>
-                    <td><span class="j">لاءوت</span> laut · <span class="j">ساءوه</span> sauh · <span class="j">ساوه</span> sawah · <span class="j">سايڠ</span> sayang</td>
+                    <td><b>6. Hamzah pemisah</b></td>
+                    <td>Hamzah ditulis separas dengan huruf lain untuk memisahkan bunyi vokal dalam dua suku kata, seperti <b>ai, ao, au, ui, oi, ué</b> dan <b>ue</b>.</td>
+                    <td><span class="j">كوءيني</span> kuini · <span class="j">ڤوءيسي</span> puisi · <span class="j">کونستيتوءن</span> konstituen · <span class="j">فريکوءنسي</span> frekuensi</td>
                   </tr>
                   <tr>
                     <td><b>7. Geluncuran</b></td>
-                    <td>Bunyi luncur [y] dan [w] tidak ditulis, sama seperti Rumi. Hanya [w] sebelum /i/ ditambah hamzah.</td>
+                    <td>Bunyi luncur [y] dan [w] tidak ditulis berasingan daripada vokal; ejaan mengikut bentuk kata dan entri kamus.</td>
                     <td><span class="j">سياڤ</span> siap · <span class="j">بواه</span> buah · <span class="j">بوءيه</span> buih</td>
                   </tr>
                   <tr>
                     <td><b>8. Homograf</b></td>
-                    <td>Untuk mengelakkan kekeliruan, <b>a</b> dikekalkan dengan alif walaupun suku kata tertutup.</td>
-                    <td><span class="j">لانتيق</span> lantik · <span class="j">لنتيق</span> lentik · <span class="j">ڤانتس</span> pantas · <span class="j">ڤنتس</span> pentas</td>
+                    <td>Hamzah di atas atau di bawah alif boleh membezakan ejaan kata yang sama bunyinya atau nama khas.</td>
+                    <td><span class="j">ايه</span> ayah · <span class="j">إيه</span> eh · <span class="j">اين</span> ini · <span class="j">إين</span> inn · <span class="j">اوڠ</span> Awang · <span class="j">أوڠ</span> Ong</td>
                   </tr>
                 </tbody>
               </table>
             </div>
+            <p>Bunyi <b>k</b> akhir dengan qaf <span class="j">ق</span> ialah konvensyen ejaan kata Melayu jati yang digunakan enjin ini. Istilah Arab mengekalkan ejaan asal.</p>
+          </div>
+        </details>
+
+        <details class="panel" id="notaHamzah">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Hamzah dan ta marbutah
+            <span class="hint">bentuk huruf mengikut bunyi dan kata</span>
+          </summary>
+          <div class="body">
+            <p>Hamzah boleh menjadi pemisah antara dua bunyi vokal atau dikekalkan mengikut ejaan Arab dalam istilah keislaman.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Keadaan</th><th>Contoh</th></tr></thead>
+                <tbody>
+                  <tr><td>Pemisah vokal</td><td><span class="j">كوءيني</span> kuini · <span class="j">ڤوءيسي</span> puisi · <span class="j">کونستيتوءن</span> konstituen · <span class="j">فريکوءنسي</span> frekuensi</td></tr>
+                  <tr><td>Istilah keislaman: ejaan Arab dikekalkan</td><td><span class="j">دار الآخرة</span> darulakhirat · <span class="j">مؤذن</span> muazin · <span class="j">مؤمن</span> mukmin · <span class="j">قارئة</span> qariah</td></tr>
+                  <tr><td>Hamzah tanpa rumah</td><td><span class="j">داءيره</span> daerah · <span class="j">فاءيده</span> faedah · <span class="j">سوءال</span> soal · <span class="j">وباء</span> wabak</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Ta marbutah <span class="j">ة</span> pada istilah keislaman dikekalkan mengikut ejaan sumber, seperti <span class="j">اخرة</span> akhirat dan <span class="j">كلمة</span> kalimah. Kata umum yang disebut [t] menggunakan ta <span class="j">ت</span>, seperti <span class="j">عاقبت</span> akibat, <span class="j">سورت</span> surat dan <span class="j">طبيعت</span> tabiat. Kata umum yang disebut [h] menggunakan ha <span class="j">ه</span>, seperti <span class="j">فلسفه</span> falsafah.</p>
+          </div>
+        </details>
+
+        <details class="panel" id="notaNamaKhas">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Kata nama khas
+            <span class="hint">ejaan asal Arab, sebutan Inggeris</span>
+          </summary>
+          <div class="body">
+            <p>Nama khas Arab dikekalkan sedekat mungkin dengan ejaan asal walaupun sebutan Melayu berbeza.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Nama</th><th>Jawi</th></tr></thead>
+                <tbody>
+                  <tr><td>Abdullah</td><td class="j">عبد الله</td></tr>
+                  <tr><td>Aisyah</td><td class="j">عائشة</td></tr>
+                  <tr><td>Fatimah</td><td class="j">فاطمة</td></tr>
+                  <tr><td>Uthman</td><td class="j">عثمان</td></tr>
+                  <tr><td>Palestin</td><td class="j">فلسطين</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Nama khas Inggeris dieja menurut sebutan British dalam kamus semasa. Pada sebutan pertama, Jawi boleh disertai nama Rumi dalam kurungan.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Nama</th><th>Jawi</th></tr></thead>
+                <tbody>
+                  <tr><td>Yvonne</td><td class="j">ايۏون</td></tr>
+                  <tr><td>James Bond</td><td class="j">جيمز بوند</td></tr>
+                  <tr><td>Nelson Mandela</td><td class="j">نيلسن منديلا</td></tr>
+                  <tr><td>WhatsApp</td><td class="j">وهتساڤ</td></tr>
+                  <tr><td>McDonald's</td><td><span class="j">مکدونلدز</span> (McDonald's)</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </details>
+
+        <details class="panel" id="notaAkronim">
+          <summary>
+            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+            Akronim, singkatan dan angka
+            <span class="hint">eja ikut sebutan atau nama huruf</span>
+          </summary>
+          <div class="body">
+            <p>Akronim yang boleh disebut sebagai perkataan dieja mengikut bunyi dalam bahasa asalnya.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Akronim</th><th>Jawi</th></tr></thead>
+                <tbody>
+                  <tr><td>PLUS</td><td class="j">ڤلوس</td></tr>
+                  <tr><td>UNESCO</td><td class="j">يونيسکو</td></tr>
+                  <tr><td>ASEAN</td><td class="j">اسيان</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Singkatan yang dilafazkan huruf demi huruf menggunakan nama huruf Rumi dalam Jawi dan titik selepas setiap huruf.</p>
+            <div class="tbl-wrap">
+              <table>
+                <thead><tr><th>Singkatan</th><th>Jawi</th></tr></thead>
+                <tbody>
+                  <tr><td>DBP</td><td class="j">دي.بي.ڤي.</td></tr>
+                  <tr><td>UPM</td><td class="j">يو.ڤي.عيم.</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <p>Angka yang lazim digunakan dalam teks Jawi ialah angka Arab <b>0–9</b>, dibaca dari kiri ke kanan. Abjad Jawi, abjad Rumi atau angka Roman boleh digunakan untuk penomboran senarai.</p>
           </div>
         </details>
 
@@ -988,13 +1084,14 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
           </summary>
           <div class="body">
             <ol style="margin:0;padding-left:20px;line-height:1.8">
-              <li>Sebut nama huruf dari <b>kanan ke kiri</b>.</li>
-              <li>Gabungkan huruf menjadi suku kata.</li>
-              <li>Baca suku kata berturutan sehingga menjadi perkataan penuh.</li>
-              <li>Semak makna dan ejaan dalam tab <b>Latihan Jawi</b>.</li>
+              <li>Kenal pasti kelompok kata: Melayu jati, serapan Arab atau serapan Inggeris.</li>
+              <li>Baca huruf dan sambungannya dari <b>kanan ke kiri</b>.</li>
+              <li>Gabungkan huruf menjadi suku kata, kemudian baca hingga menjadi perkataan penuh.</li>
+              <li>Semak makna dan ejaan dalam tab <b>Latihan Jawi</b>; rujuk PUEJBMD, KDP atau PRPM jika ragu-ragu.</li>
             </ol>
             <p style="margin-bottom:0">Mulakan dengan perkataan mudah seperti <span class="j">بوكو</span> (buku),
-            kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan).</p>
+            kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan). Contoh ini menerangkan kaedah;
+            bagi perkataan yang meragukan, semak entri kamus atau pedoman.</p>
           </div>
         </details>
 
@@ -1032,13 +1129,17 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
             <span class="hint">rujukan audit dan batasan ejaan</span>
           </summary>
           <div class="body">
-            <p>Ejaan di sini berdasarkan 1,271 kata yang diaudit dengan rujukan <i>Kamus Dewan Perdana</i>
-            (DBP) dan <i>eJawiMakmur</i> (MUIP). Enjin mengikut PUEJBMD 2020 untuk alif suku kata terbuka, dua belas
+            <p>Rujukan ejaan mengikut keutamaan: <b>PUEJBMD 2020</b> sebagai pedoman, <b>Kamus Dewan Perdana (KDP 2020)</b>
+            untuk bentuk kata, <b>Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi (DKBM 2016)</b> sebagai daftar kata,
+            kemudian <b>PRPM</b> untuk semakan dalam talian. Audit projek turut membandingkan 1,271 kata dengan
+            <i>eJawiMakmur</i> (MUIP), iaitu rujukan silang, bukan pengganti pedoman.
+            Enjin melaksanakan sebahagian kaedah PUEJBMD 2020, termasuk alif suku kata terbuka, dua belas
             konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan
             <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>. Tanda baca Jawi
             ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
             <p>Enjin memilih <i>e</i> pepet atau <i>e</i> taling secara heuristik kerana Rumi tidak
-            membezakan kedua-duanya. Tanda "perlu semak" bermaksud ejaan itu patut disemak semula.
+            membezakan kedua-duanya. Nama khas dan akronim mungkin tiada dalam data enjin. Hasil `[tekaan]`
+            atau tanda `perlu semak` wajar dibandingkan dengan pedoman dan disemak melalui PRPM.
             Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
           </div>
         </details>

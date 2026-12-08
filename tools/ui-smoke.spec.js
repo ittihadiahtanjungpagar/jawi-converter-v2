@@ -75,6 +75,46 @@ test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   expect(hits).toEqual([]);
 });
 
+test('nota: asas dan kaedah PUEJBMD', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="nota"]').click();
+  const panel = page.locator('#panel-nota');
+  await panel.locator('#notaAsas summary').click();
+  await expect(panel.locator('#notaAsas')).toContainText('AB');
+  await expect(panel.locator('#notaAsas')).toContainText('تنتىڽ');
+  await panel.locator('#notaKaedah summary').click();
+  await expect(panel.locator('#notaKaedah')).toContainText('كوءيني');
+  await expect(panel.locator('#notaKaedah')).toContainText('إيه');
+  await expect(panel.locator('#notaKaedah')).not.toContainText('Lapan kaedah');
+});
+
+test('nota: topik PUEJBMD baharu', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="nota"]').click();
+  const panel = page.locator('#panel-nota');
+  for (const id of ['notaHamzah', 'notaNamaKhas', 'notaAkronim']) {
+    await expect(panel.locator('#' + id)).toHaveCount(1);
+  }
+  for (const title of ['Hamzah dan ta marbutah', 'Kata nama khas', 'Akronim, singkatan dan angka']) {
+    await expect(panel.locator('summary', { hasText: title })).toHaveCount(1);
+  }
+  await expect(panel).toContainText('عاقبت');
+  await expect(panel).toContainText('عبد الله');
+  await expect(panel).toContainText('دي.بي.ڤي.');
+});
+
+test('nota: sumber dan had enjin', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="nota"]').click();
+  const panel = page.locator('#panel-nota');
+  const semua = panel.locator('details summary');
+  for (let i = 0; i < await semua.count(); i++) await semua.nth(i).click();
+  await expect(panel.locator('#nota')).toContainText('PUEJBMD 2020');
+  await expect(panel.locator('#nota')).toContainText('KDP 2020');
+  await expect(panel.locator('#nota')).toContainText('DKBM 2016');
+  await expect(panel.locator('#nota')).toContainText('PRPM');
+});
+
 test('kawalan latihan: kategori, bilangan dan mod ejaan', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   await page.locator('#navRail [data-tab="latih"]').click();
