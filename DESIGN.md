@@ -260,7 +260,7 @@ Rounded but not pill-shaped by default. Cards use 18px, inputs and buttons 10–
 - Satu fail HTML kekal. Kamus tidak dimuat dengan `fetch`; data gzip-base64 ditanam dan dibuka dengan `DecompressionStream` (API pelayar terbina, bukan rangkaian).
 - Priority calon: **DBP > MUIP > pasangan asal**. Semua varian Jawi daripada `rumijawi-cache.json` (DBP/MUIP) dan `rumijawi.tsv` dijadikan kunci Jawi→Rumi.
 - `سمبيلن` mengekalkan dua calon; turutan `sembilan` (DBP) then `sambilan` (MUIP).
-- `normalizeJawi()` tidak diubah kerana dikongsi oleh latihan dan semakan ejaan. Fungsi baharu `normalizeJawiRumi()` melakukan normalisasi PUEJBM 2020 untuk arah Jawi→Rumi sahaja.
+- `normalizeJawi()` tidak diubah kerana dikongsi oleh latihan dan semakan ejaan. Fungsi baharu `normalizeJawiRumi()` melakukan normalisasi PUEJBMD 2020 untuk arah Jawi→Rumi sahaja.
 - Set imbuhan Jawi ditukar kepada awalan `د`, `مڠ`, `بر`, `ڤڠ`, `ڤم`, `من` dan akhiran `له`, `کن`, `ان`, `ڽ`. Setiap serpihan mesti ada entri kamus sebelum dipakai.
 - Alternatif kekal `<details class="jawi-rumi-alt">` dengan semua calon. Mekanisme token boleh klik milik Rumi→Jawi (`data-d`/`LAST_DEBUG`); guna semula akan mengganggu reka bentuk itu.
 - Label sumber `[tekaan]`; status `perlu semak` dipaparkan berasingan daripada label `anggaran`. Tiada dakwaan `[gold]` kerana `gold.csv` tidak wujud.

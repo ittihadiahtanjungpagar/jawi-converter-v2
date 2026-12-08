@@ -21,15 +21,15 @@ Tujuan: sahkan fail `jawi-converter.html` yang dihantar melalui WhatsApp berfung
 - [ ] Fail diterima sebagai dokumen `.html`, bukan `.txt`.
 - [ ] WhatsApp membenarkan **Open with Chrome** (Android) atau **Open in Safari** (iOS).
 - [ ] Jika terbuka dalam paparan WhatsApp, butang `⋮ → Open in browser` berfungsi.
-- [ ] Tajuk halaman: **Kamus Jawi: Rumi kepada Jawi (PEJYD)**.
-- [ ] Subtitle: **Tukar Rumi ke Jawi mengikut PEJYD DBP.**
+- [ ] Tajuk halaman: **Kamus Jawi: Rumi kepada Jawi (PUEJBMD)**.
+- [ ] Subtitle: **Tukar Rumi ke Jawi mengikut PUEJBMD 2020.**
 - [ ] Ujian dalam halaman tersembunyi; tiada jadual besar muncul.
 
 ## B. Penukaran
 
 - [ ] Taip `Selamat pagi.` → `سلامت ڤاݢي.`
 - [ ] `Kanak-kanak bermain di halaman.` → `کانق٢ برماءين د هالمن.`
-- [ ] Tiada suis ejaan. Hasil konsisten mengikut PEJYD DBP.
+- [ ] Tiada suis ejaan. Hasil konsisten mengikut PUEJBMD 2020.
 - [ ] Teks 250 kata masih ditukar penuh; nota "Teks panjang" muncul.
 - [ ] Tiada skrol mendatar.
 

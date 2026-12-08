@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
-<meta name="description" content="Penukar teks Rumi kepada tulisan Jawi mengikut peraturan PEJYD/DBP. Berfungsi sepenuhnya di luar talian dalam pelayar anda.">
+<meta name="description" content="Penukar teks Rumi kepada tulisan Jawi mengikut Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020. Berfungsi sepenuhnya di luar talian dalam pelayar anda.">
 <meta name="color-scheme" content="light dark">
 <meta name="theme-color" id="metaTheme" content="#F4F0E7">
-<title>Kamus Jawi: Rumi kepada Jawi (PEJYD)</title>
+<title>Kamus Jawi: Rumi kepada Jawi (PUEJBMD)</title>
 <script>
   (function () {
     try {
@@ -719,7 +719,7 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
       <span class="brand-logo" aria-hidden="true"></span>
       <div>
         <h1>Kamus Jawi</h1>
-        <p>Tukar Rumi ke Jawi mengikut PEJYD DBP.</p>
+        <p>Tukar Rumi ke Jawi mengikut PUEJBMD 2020.</p>
       </div>
     </div>
     <div class="topbar-actions">
@@ -821,7 +821,7 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
         </div>
       </details>
 
-      <p class="hint">Ejaan Jawi di sini mengikut piawaian PEJYD DBP.</p>
+      <p class="hint">Ejaan Jawi di sini mengikut Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020.</p>
 
       <p class="sr" id="liveOut" role="status" aria-live="polite"></p>
     </section>
@@ -926,7 +926,7 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
         <details class="panel" id="notaKaedah">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-            Lapan kaedah ejaan PEJYD
+            Lapan kaedah ejaan PUEJBMD
             <span class="hint">ejaan lazim, KVK, pepet, qaf, diftong, hamzah</span>
           </summary>
           <div class="body">
@@ -1033,7 +1033,7 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
           </summary>
           <div class="body">
             <p>Ejaan di sini berdasarkan 1,271 kata yang diaudit dengan rujukan <i>Kamus Dewan Perdana</i>
-            (DBP) dan <i>eJawiMakmur</i> (MUIP). Enjin mengikut PEJYD untuk alif suku kata terbuka, dua belas
+            (DBP) dan <i>eJawiMakmur</i> (MUIP). Enjin mengikut PUEJBMD 2020 untuk alif suku kata terbuka, dua belas
             konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan
             <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>. Tanda baca Jawi
             ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
@@ -1099,7 +1099,7 @@ const ONSET2 = new Set([
 ]);
 
 /* =========================================================================
-   2. PENGECUALIAN BERGELAR (didokumenkan dalam rujukan PEJYD)
+   2. PENGECUALIAN BERGELAR (didokumenkan dalam rujukan PUEJBMD)
    ========================================================================= */
 
 const EXCEPTIONS = {
@@ -1214,7 +1214,7 @@ const EXCEPTIONS = {
   jingga:"جيڠݢ", gereja:"ݢريجا", kuil:"کوءيل", bank:"بڠک",
   rakyat:"رعيت", kakitangan:"کاکيتاڠن", daerah:"داءيره",
   duit:"دوءيت", kecewa:"کچيوا", tamat:"تمت",
-  // Pasangan homograf dan ejaan yang mesti dikekalkan (PEJYD).
+  // Pasangan homograf dan ejaan yang mesti dikekalkan (PUEJBMD).
   pantas:"ڤانتس", pentas:"ڤنتس", kancing:"کانچيڠ", kencing:"کنچيڠ",
   rambang:"رامبڠ", rembang:"رمبڠ", lantang:"لانتڠ", lentang:"لنتڠ",
   bagaimanapun:"باݢايماناڤون", biarpun:"بيارڤون", seraya:"سرايا",
@@ -1265,7 +1265,7 @@ const REDUP_EXCEPTIONS = {
 };
 
 /* Jadual berasingan. TIDAK disuap ke KNOWN/JAWI_KEYS/REVERSE/TESTS.
-   [peraturan] PUEJBM 2005/2020 — ejaan khas dan nama khas. */
+   [peraturan] PUEJBMD 2020 — ejaan khas dan nama khas. */
 const EXC_RJ = {
   "e-mel": "ايميل",
   "terengganu": "ترڠݢانو",
@@ -1273,11 +1273,11 @@ const EXC_RJ = {
   "abdullah": "عبدالله",
   "ali": "علي",
   "ismail": "اسماعيل",
-  /* [peraturan] PUEJBM 2005/2020 — warga mengekalkan wau; turunan gabungan akar. */
+  /* [peraturan] PUEJBMD 2020 — warga mengekalkan wau; turunan gabungan akar. */
   "warga": "وارݢا",
   "warganegara": "ورݢانݢارا",
   "kewarganegaraan": "کورݢانݢاراءن",
-  /* [peraturan] PUEJBM 2005/2020 — alif akar dikekalkan sebelum -an. */
+  /* [peraturan] PUEJBMD 2020 — alif akar dikekalkan sebelum -an. */
   "tindak": "تينداق"
 };
 
@@ -1600,7 +1600,7 @@ const K_ROOT = new Set([
   "baik", "tarik", "naik", "letak", "pijak", "petik",
   "didik", "usik", "bentuk", "jejak", "tokok", "cetak",
   "masuk", "rosak",
-  /* [peraturan] PUEJBM 2005/2020 — k akar sebelum -an ditulis qaf. */
+  /* [peraturan] PUEJBMD 2020 — k akar sebelum -an ditulis qaf. */
   "tindak", "gerak", "selidik", "milik", "duduk"
 ]);
 
@@ -1694,7 +1694,7 @@ function convertWord(raw, o) {
   const exRJ = EXC_RJ[raw] || EXC_RJ[w];
   const ex = EXCEPTIONS[w] || (wKey !== w ? EXCEPTIONS[wKey] : null) || exRJ;
   if (ex) {
-    return { text: ex, dbg: { word: raw, syls: [ex], notes: exRJ ? ["ejaan khas PUEJBM 2005/2020 [peraturan]"] : ["pengecualian PEJYD"] } };
+    return { text: ex, dbg: { word: raw, syls: [ex], notes: exRJ ? ["ejaan khas PUEJBMD 2020 [peraturan]"] : ["pengecualian PUEJBMD"] } };
   }
   if (!/^[a-z']+$/.test(w)) {
     return { text: raw, dbg: { word: raw, syls: [raw], notes: ["bukan perkataan"] } };
@@ -2014,7 +2014,7 @@ function convertWord(raw, o) {
   if (rootLocked && EXC_RJ[rest]) {
     body = {
       text: EXC_RJ[rest],
-      dbg: { syls: [EXC_RJ[rest]], notes: ["akar PUEJBM 2005/2020 [peraturan]"] }
+      dbg: { syls: [EXC_RJ[rest]], notes: ["akar PUEJBMD 2020 [peraturan]"] }
     };
   }
 
@@ -2167,7 +2167,7 @@ function convert(text, opts) {
       const first = convertWord(pre + w, OPTIONS);
       const tail = sfx ? suffixJawi(sfx) : "";
       let firstText = first.text;
-      /* [peraturan] PUEJBM 2005/2020 — alif unsur pertama kata ganda berimbuhan. */
+      /* [peraturan] PUEJBMD 2020 — alif unsur pertama kata ganda berimbuhan. */
       if (pre && /a$/.test(w) && !/ا$/.test(firstText)) {
         firstText += "ا";
       }
@@ -2179,7 +2179,7 @@ function convert(text, opts) {
           word: m,
           jawi: jawi,
           syls: first.dbg.syls.concat("-", second.dbg.syls, tail ? [tail] : []),
-          notes: first.dbg.notes.concat("kata ganda berimbuhan [peraturan] PUEJBM 2005/2020")
+          notes: first.dbg.notes.concat("kata ganda berimbuhan [peraturan] PUEJBMD 2020")
         });
         return markOut(jawi, dbgList.length - 1);
       }
@@ -2522,7 +2522,7 @@ function kaedahBaca(row, notes, syls) {
   else if (/alif digugurkan \(Ca\.Ca/.test(nota)) id = "akhir";
   else if (/hamzah/.test(nota)) id = "hamzah";
   else if (/alif digugurkan/.test(nota)) id = "kvk";
-  else if (/pengecualian PEJYD/.test(nota)) id = "kamus";
+  else if (/pengecualian PUEJBMD/.test(nota)) id = "kamus";
   else if (/alif suku kata tanpa onset|alif selepas wau/.test(nota)) id = "gelun";
   else if (/[ءأإؤئ]/.test(jawi)) id = "hamzah";
   else if (/ق$/.test(syls[syls.length - 1] || "")) id = "glotis";
@@ -2704,11 +2704,11 @@ function updateSemak() {
 }
 
 var MESRA = [
-  ["pengecualian PEJYD", "Ejaan ini diambil terus daripada kamus DBP."],
+  ["pengecualian PUEJBMD", "Ejaan ini diambil terus daripada kamus DBP."],
   ["kata ganda penuh", "Kata ganda penuh ditulis dengan angka ٢."],
   ["kata ganda", "Kata ganda ditulis dengan sengkang atau angka ٢."],
   ["hamzah hiat", "Hamzah ditulis antara dua vokal."],
-  ["alif digugurkan", "Alif akhir digugurkan kerana pola Ca.Ca dan konsonan PEJYD."],
+  ["alif digugurkan", "Alif akhir digugurkan kerana pola Ca.Ca dan konsonan PUEJBMD."],
   ["alif awal akar digugurkan selepas nasal", "Alif akar digugurkan selepas awalan sengau."],
   ["alif akar dikekalkan", "Alif akar dikekalkan selepas awalan."],
   ["alif pemisah", "Alif ditulis sebagai pemisah sebelum akhiran -an."],
@@ -2722,7 +2722,7 @@ var MESRA = [
   ["kata tanpa vokal", "Tiada vokal dikesan, jadi ejaan bergantung pada bacaan."],
   ["alif suku kata", "Alif ditulis pada suku kata terbuka."],
   ["alif selepas wau", "Alif ditulis selepas wau pada suku kata tertutup."],
-  ["alif pola", "Alif ditulis mengikut pola suku kata PEJYD."],
+  ["alif pola", "Alif ditulis mengikut pola suku kata PUEJBMD."],
   ["imbuhan", "Kata ini dipecahkan kepada awalan, akar dan akhiran."],
   ["kata al- disatukan", "Kata al- yang ada entri kamus ditulis bersambung."]
 ];
@@ -2882,7 +2882,7 @@ function openKata(i) {
   var dlg = $("kadKata");
   var jawi = d.jawi || d.syls.join("");
   var mesra = mesraNota(d.notes || []);
-  if (!mesra.length) mesra = ["Ejaan ini mengikut peraturan suku kata PEJYD."];
+  if (!mesra.length) mesra = ["Ejaan ini mengikut peraturan suku kata PUEJBMD."];
 
   var flag = needsReview(d.word)
     ? '<p class="kad-label" style="color:var(--warn)">Perlu semak ejaan</p>' +

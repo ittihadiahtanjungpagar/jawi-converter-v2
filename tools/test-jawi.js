@@ -506,8 +506,8 @@ console.log('\nTeks: ' + tpass + '/' + TEXT_TESTS.length + ', digit: ' + (dgOk ?
   (pass + tpass + (dgOk ? 1 : 0) + rpass + (markClean ? 1 : 0) + (markExists ? 1 : 0) + revPass + spass) + '/' +
   (TESTS.length + TEXT_TESTS.length + 1 + REVIEW_TESTS.length + 2 + TESTS.length + SPECIAL.length));
 
-/* PUEJBM 2005/2020 — jangkaan daripada piawaian, bukan output enjin. */
-const PUEJBM_TESTS = [
+/* PUEJBMD 2020 — jangkaan daripada piawaian, bukan output enjin. */
+const PUEJBMD_TESTS = [
   ["'tidak'", "'تيدق'"],
   ['‘tidak’', '‘تيدق’'],
   ["Qur'an", 'قرءان'],
@@ -522,18 +522,18 @@ const PUEJBM_TESTS = [
   ['Ali', 'علي'],
   ['Ismail', 'اسماعيل']
 ];
-let puejbmPass = 0;
-for (const [src, exp] of PUEJBM_TESTS) {
+let puejbmdPass = 0;
+for (const [src, exp] of PUEJBMD_TESTS) {
   const got = convert(src, OPTIONS);
   const ok = got === exp;
-  console.log((ok ? 'PASS' : 'FAIL') + '  PUEJBM ' + src.padEnd(12) + JSON.stringify(got) +
+  console.log((ok ? 'PASS' : 'FAIL') + '  PUEJBMD ' + src.padEnd(12) + JSON.stringify(got) +
     (ok ? '' : '  jangka: ' + JSON.stringify(exp)));
-  if (ok) puejbmPass++;
+  if (ok) puejbmdPass++;
   else process.exitCode = 1;
 }
-console.log('PUEJBM: ' + puejbmPass + '/' + PUEJBM_TESTS.length);
+console.log('PUEJBMD: ' + puejbmdPass + '/' + PUEJBMD_TESTS.length);
 
-/* PUEJBM 2005/2020 — akar, qaf sebelum -an, warga, awalan. */
+/* PUEJBMD 2020 — akar, qaf sebelum -an, warga, awalan. */
 const STEM_TESTS = [
   ['dimakan', 'دماکن'],
   ['tindakan', 'تينداقن'],

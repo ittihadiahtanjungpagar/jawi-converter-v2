@@ -4,7 +4,7 @@ Kemas kini: 7 Disember 2026. Versi pakej dan penerbitan semasa: `1.5.0`. Rekod p
 
 ## 1. Apa projek ini
 
-`jawi-converter.html` ialah aplikasi **satu fail** yang menukar teks Rumi kepada tulisan Jawi mengikut peraturan PEJYD dan DBP. Semua kod, gaya, fon dan ujian tertanam di dalam fail itu. Aplikasi ini **berfungsi sepenuhnya luar talian**: tiada CDN, tiada alamat `http`, tiada pelayan, dan tiada data dihantar keluar dari peranti.
+`jawi-converter.html` ialah aplikasi **satu fail** yang menukar teks Rumi kepada tulisan Jawi mengikut Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020. Semua kod, gaya, fon dan ujian tertanam di dalam fail itu. Aplikasi ini **berfungsi sepenuhnya luar talian**: tiada CDN, tiada alamat `http`, tiada pelayan, dan tiada data dihantar keluar dari peranti.
 
 Kegunaan utama: guru menghantar fail ini melalui WhatsApp kepada pelajar. Pelajar membukanya dengan Chrome di telefon, sama ada terus dari WhatsApp atau dari folder `Downloads`. Tiada pemasangan dan tiada perkhidmatan hos diperlukan.
 
@@ -22,7 +22,7 @@ Fail yang dihantar kepada pengguna ialah **`jawi-converter.html`**.
 6. Guna butang **Muat turun fail teks** untuk menyimpan hasil sebagai fail `.txt`.
 7. Pada tab **Latihan**, pilih mod **Tulis** (menaip Jawi), **Baca** (memilih Rumi yang betul) atau **Ejaan betul** (memilih Jawi yang betul daripada ejaan janaan). Tekan **Semak** atau **Langkau**. Pilih **Kaedah** untuk satu topik dan **Soalan** untuk 5, 10 atau 20 soalan. Skor terbaik dan senarai kata yang salah disimpan pada peranti; butang **Latih kata yang salah** muncul selepas sesi pertama.
 8. Jika telefon tiada papan kekunci Jawi, tekan **Papan kekunci Jawi** untuk membuka papan kekunci dalam aplikasi. Ia hadir dalam mod **Tulis** dan dalam tab **Jawi > Rumi**.
-9. Pada tab **Nota**, baca asas membaca Jawi, lapan kaedah ejaan PEJYD dengan contoh, dan langkah mengeja untuk pemula.
+9. Pada tab **Nota**, baca asas membaca Jawi, lapan kaedah ejaan PUEJBMD dengan contoh, dan langkah mengeja untuk pemula.
 10. Pada tab **Jawi > Rumi**, tampal teks Jawi lalu tekan **Tukar**. Label **anggaran** bermaksud padanan itu tidak unik dan mungkin mempunyai beberapa alternatif.
 
 Guna bar navigasi bawah pada telefon atau bar tepi pada komputer untuk bertukar tab. Tukar tema terang dan gelap dengan ikon bulan atau matahari di penjuru kanan atas.
@@ -46,7 +46,7 @@ Ayat contoh untuk dihantar:
 | **Tukar** | Menukar Rumi kepada Jawi; kad kata, isyarat `perlu semak`, senarai kata, salin dan muat turun. |
 | **Latihan Jawi** | Tiga mod: **Tulis** (691 soalan), **Baca** (266 soalan) dan **Ejaan betul** (ejaan salah janaan automatik). Pilihan kaedah dan 5/10/20 soalan; 10 soalan lalai. |
 | **Jawi > Rumi** | Menukar Jawi kembali kepada Rumi secara sedaya upaya; hasil tidak unik dilabel **anggaran**. |
-| **Nota** | Asas Jawi, kaedah ejaan PEJYD, langkah pembelajaran dan had enjin. |
+| **Nota** | Asas Jawi, kaedah ejaan PUEJBMD, langkah pembelajaran dan had enjin. |
 
 Semua butang utama menggunakan bahasa Melayu Malaysia: **Mula**, **Semak**, **Langkau**, **Mula semula**, **Salin**, **Muat turun fail teks**, **Padam semua teks**, **Jalankan ujian**.
 
@@ -225,7 +225,7 @@ Lighthouse mencatat **Accessibility 100 · Best Practices 100 · SEO 100** tanpa
 8. `v1.0.5`–`v1.0.6`: kemas kini nota dan pembetulan semakan ejaan RBT, apostrof, diftong dan imbuhan.
 9. `v1.0.7`–`v1.0.8`: navigasi empat tab, papan kekunci Jawi dalam Jawi ke Rumi, papan kekunci bentuk helaian bawah, pembatalan padam dan notis salin.
 10. `v1.0.9`: pembetulan latihan telefon, penyatuan token reka bentuk dan ujian sentuh tambahan. Had saiz CI dinaikkan kepada 512 KB.
-11. Perubahan belum dikeluarkan: mod **Baca**, lebih 200 soalan bagi setiap mod latihan, nota PEJYD, pembersihan istilah dan pengujian bahasa automatik.
+11. Perubahan belum dikeluarkan: mod **Baca**, lebih 200 soalan bagi setiap mod latihan, nota PUEJBMD, pembersihan istilah dan pengujian bahasa automatik.
 
 ---
 

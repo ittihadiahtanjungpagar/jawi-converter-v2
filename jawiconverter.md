@@ -8,7 +8,7 @@ Tarikh kemas kini terakhir: 8 Disember 2026
 
 Objektif utama:
 
-- Ejaan mengikut **PEJYD/DBP**. **Kamus Dewan Perdana / Kamus DBP** (`https://kamus.dbp.gov.my/`) menjadi rujukan utama audit; PRPM@DBP sebagai semakan silang, **eJawiMakmur (MUIP)** sebagai rujukan kedua.
+- Ejaan mengikut **Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020**. **Kamus Dewan Perdana / Kamus DBP** (`https://kamus.dbp.gov.my/`) menjadi rujukan utama audit; PRPM@DBP sebagai semakan silang, **eJawiMakmur (MUIP)** sebagai rujukan kedua.
 - Tiada baris/harakat dalam output.
 - Glyph Jawi dipaparkan dengan betul menggunakan fon Noto Naskh yang tertanam.
 - Setiap pembaikan disemak terhadap sumber sebelum dianggap selesai.
@@ -419,7 +419,7 @@ Nota: `audit-dbp.js` menulis `audit-dbp-<start>-<end>.json` dalam folder `tools/
 28. `v1.3.1`: `#latihPapan` tidak menutup `#latihJawab` pada mobile; `max-height:min(45dvh,360px)`, input `سلامت` kelihatan di atas keyboard. Node 1442/1442, halaman 709/709, UI 11/11, ids 79/60.
 29. `v1.4.0`: papan keyboard telefon kecil; `#latihPapan max-height:min(36dvh,280px)`, `.papan-key 38px`, `.papan-scroll min-height:72px`, `.papan-head` `28px`, `.papan-kerap` dibuang, duplicate `Semak/Langkau` dan `␣` dibuang; `--papan-h`, `ResizeObserver`, `scrollIntoView block:start`, `inputmode=none`, `preventScroll`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60.
 30. `v1.4.1`: `fix 1,2,7,8,5`. `JAWI_RECENT` dibuang; `.papan-head-akses` dibuang; `graphify update`; arkib `backup/checkpoints/style/body` dibuang; `tools/audit/load-engine.js`; `diff-tests` `test-jawi` vs `jawi-converter.html`. Node 1442/1442, halaman 709/709 + 46/46, UI 12/12, ids 79/60, audit `18/18`.
-31. `v1.5.0`: PUEJBM 2005/2020 Rumi→Jawi; `EXC_RJ` terasing; REGRESI snapshot `keys/review/tukar=0`; petikan, e-mel, nama khas, stemmer akar/qaf, kata ganda berimbuhan. PUEJBM 13/13, STEM 13/13, Node 1442/1442, UI 12/12, ids 79/60. Reviewer bebas bersih.
+31. `v1.5.0`: PUEJBMD 2020 Rumi→Jawi; `EXC_RJ` terasing; REGRESI snapshot `keys/review/tukar=0`; petikan, e-mel, nama khas, stemmer akar/qaf, kata ganda berimbuhan. PUEJBMD 13/13, STEM 13/13, Node 1442/1442, UI 12/12, ids 79/60. Reviewer bebas bersih.
 32. `v1.6.0`: Migrasi Jawi→Rumi (8 Disember 2026): enjin hibrid `jrmap` 64,505 kunci Jawi daripada 66,667 pasangan `rumijawi.tsv`; priority **DBP > MUIP > pasangan asal**; semua varian Jawi DBP/MUIP/TSV dijadikan kunci. Data gzip-base64 (451,443 bait gzip; 601,924 aksara) ditanam dalam satu HTML dan dibuka dengan `DecompressionStream`. Lookup tepat → pemisahan imbuhan `د/مڠ/بر/ڤڠ/ڤم/من` + `له/کن/ان/ڽ` (setiap serpihan mesti ada entri kamus) → transkripsi `[tekaan]` berstatus `perlu semak`. `normalizeJawiRumi()` berasingan; `normalizeJawi()` tidak disentuh. Rumi→Jawi, ID, papan kekunci, tema dan navigasi tidak berubah. Ujian: `test-jawi-rumi 13/13` (termasuk semakan `JRMAP_GZIP` terhadap fixture), Node EXIT 0, REGRESI `keys=0 review=0 tukar=0`, Playwright `13/13`. Saiz HTML 1,064,915 bait; had CI `1500000`.
 
 ## Enjin Jawi → Rumi (selepas migrasi)

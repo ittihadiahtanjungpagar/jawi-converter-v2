@@ -4,6 +4,10 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Changed
+
+- Rujukan piawaian ejaan diselaraskan kepada **Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020**: teks UI, nota enjin, komen kod dan label ujian kini guna `PUEJBMD`; tiada perubahan tingkah laku enjin.
+
 ## [1.6.0] - 2026-12-08
 
 ### Added
