@@ -315,13 +315,39 @@ for (const [rumi, jawi] of TESTS) {
   const r = reverseMod.tukarJawiRumi(jawi);
   const k = reverseMod.normalizeJawiRumi(jawi);
   const senarai = jrFixture.get(k) || [rumi];
-  const ok = r.teks === senarai[0] || r.alternatif.indexOf(rumi) >= 0;
+  const calon = [r.teks].concat(r.alternatif || []);
+  const ok = calon.indexOf(rumi) >= 0;
   if (ok) revPass++;
   else revFail.push(rumi + ' / ' + jawi + ' -> ' + r.teks + ' [' + senarai.join('|') + ']');
 }
 console.log('JawiRumi: ' + revPass + '/' + TESTS.length);
-if (revFail.length) console.log(revFail.slice(0, 8).join('\n'));
-
+if (revFail.length) console.log(revFail.join('\n'));
+const reverseLossKey = ([rumi, jawi, output]) => rumi + '\0' + jawi + '\0' + output;
+const reverseKnownLosses = new Set([
+  ['muhammad','محمد','mhmd'], ['rujuk','روجوع','ruju'], ['jibril','جبريل','jbril'],
+  ['mikail','ميکائيل','mikayl'], ['izrail','عزرائيل','zrayl'], ['israfil','اسرافيل','asrafil'],
+  ['subhanallah','سبحان الله','subhana allah'], ['alquran','القرءان','al-quran'],
+  ['ibadahnya','عبادةڽ','ibadatnya'], ['mengamal','مڠعمل','mngml'],
+  ['alfatihah','الفاتحة','alfathh'], ['albaqarah','البقرة','albqrh'],
+  ['alikhlas','الإخلاص','al-ikhlas'], ['alfalaq','الفلق','alflq'],
+  ['alkafirun','الکافرون','alkafrun'], ['almulk','الملک','almlk'], ['alqadr','القدر','alqdr'],
+  ['kemanusiaannya','کماءنسياءنڽ','kemanusiaan nya'], ['keburukannya','کبوروقنڽ','keburukan nya'],
+  ['kebajikannya','کباجيقنڽ','kebajikan nya'], ['keasyikannya','کعاشيقنڽ','keasyikan nya'],
+  ['kebanyakannya','کباڽقنڽ','kebanyakan nya'], ['rm','رم','ram'], ['dbp','دبڤ','debap'],
+  ['alamin','الأمين','al-amin'], ['qur\'an','قرءان','quran'], ['terimaan','تريماءن','triman'],
+  ['penyair','ڤڽعير','pڽir'], ['penyelesaian','ڤڽلساين','pڽlsain'],
+  ['mempelajarinya','ممڤلاجريڽ','mempelajari nya'], ['melukainya','ملوکاءيڽ','melukai nya'],
+  ['berusahawan','براوسهاون','bar usahawan'], ['bukakan','بوکاکن','bukakn']
+].map(reverseLossKey));
+const reverseBaselineCheck = (actual, expected) => actual.size === expected.size && [...actual].every(key => expected.has(key));
+const actualReverseLosses = new Set();
+for (const [rumi, jawi] of TESTS) {
+  const result = reverseMod.tukarJawiRumi(jawi);
+  if (![result.teks].concat(result.alternatif || []).includes(rumi)) {
+    actualReverseLosses.add(reverseLossKey([rumi, jawi, result.teks]));
+  }
+}
+if (!reverseBaselineCheck(actualReverseLosses, reverseKnownLosses)) process.exitCode = 1;
 // Diagnostik bulatan: guna enjin Rumi→Jawi sebagai oracle untuk enjin Jawi→Rumi.
 let bulatPass = 0;
 const bulatFail = [];
@@ -334,7 +360,33 @@ for (const [rumi] of TESTS) {
     ' [' + (r.alternatif || []).join('|') + ']');
 }
 console.log('Bulatan: ' + bulatPass + '/' + TESTS.length);
-if (bulatFail.length) console.log(bulatFail.slice(0, 8).join('\n'));
+if (bulatFail.length) console.log(bulatFail.join('\n'));
+const roundTripLossKey = ([rumi, jawi, output]) => rumi + '\0' + jawi + '\0' + output;
+const roundTripKnownLosses = new Set([
+  ['muhammad','محمد','mhmd'], ['rujuk','روجوع','ruju'], ['jibril','جبريل','jbril'],
+  ['mikail','ميکائيل','mikayl'], ['izrail','عزرائيل','zrayl'], ['israfil','اسرافيل','asrafil'],
+  ['subhanallah','سبحان الله','subhana allah'], ['alquran','القرءان','al-quran'],
+  ['ibadahnya','عبادةڽ','ibadatnya'], ['mengamal','مڠعمل','mngml'],
+  ['alfatihah','الفاتحة','alfathh'], ['albaqarah','البقرة','albqrh'],
+  ['alikhlas','الإخلاص','al-ikhlas'], ['alfalaq','الفلق','alflq'],
+  ['alkafirun','الکافرون','alkafrun'], ['almulk','الملک','almlk'], ['alqadr','القدر','alqdr'],
+  ['kemanusiaannya','کماءنسياءنڽ','kemanusiaan nya'], ['keburukannya','کبوروقنڽ','keburukan nya'],
+  ['kebajikannya','کباجيقنڽ','kebajikan nya'], ['keasyikannya','کعاشيقنڽ','keasyikan nya'],
+  ['kebanyakannya','کباڽقنڽ','kebanyakan nya'], ['rm','رم','ram'], ['dbp','دبڤ','debap'],
+  ['alamin','الأمين','al-amin'], ['qur\'an','قرءان','quran'], ['terimaan','تريماءن','triman'],
+  ['penyair','ڤڽعير','pڽir'], ['penyelesaian','ڤڽلساين','pڽlsain'],
+  ['mempelajarinya','ممڤلاجريڽ','mempelajari nya'], ['melukainya','ملوکاءيڽ','melukai nya'],
+  ['berusahawan','براوسهاون','bar usahawan'], ['bukakan','بوکاکن','bukakn']
+].map(roundTripLossKey));
+const actualRoundTripLosses = new Set();
+for (const [rumi] of TESTS) {
+  const jawi = convertWord(rumi, OPTIONS).text;
+  const result = reverseMod.tukarJawiRumi(jawi, jrFixture);
+  if (![result.teks].concat(result.alternatif || []).includes(rumi)) {
+    actualRoundTripLosses.add(roundTripLossKey([rumi, jawi, result.teks]));
+  }
+}
+if (!reverseBaselineCheck(actualRoundTripLosses, roundTripKnownLosses)) process.exitCode = 1;
 
 const SPECIAL = [
   ["SWT", "سبحانه وتعالى"],

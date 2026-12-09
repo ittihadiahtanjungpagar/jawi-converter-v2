@@ -18,8 +18,8 @@ jobs:
         with:
           node-version: "24"
 
-      - name: Engine tests
-        run: node tools/test-jawi.js
+      - name: Engine and documentation checks
+        run: npm test
 
       - name: DOM id check
         run: node tools/check-ids.js

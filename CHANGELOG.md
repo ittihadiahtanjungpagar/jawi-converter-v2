@@ -4,6 +4,17 @@ Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Change
 
 ## [Unreleased]
 
+### Changed
+
+- README ditulis semula dengan panduan ringkas untuk pelajar, guru dan penyumbang; nombor ujian serta dakwaan peranti lama dibuang.
+- Ujian Jawi → Rumi kini hanya menerima sumber asal jika muncul dalam hasil atau pilihan alternatif. Kehilangan maklumat yang diluluskan direkod sebagai baseline berasingan berdasarkan Rumi, Jawi dan output; kes baharu, output berubah atau baseline lapuk menggagalkan ujian.
+
+### Added
+
+- `npm test` menyemak kesepadanan versi README dengan `package.json` dan mengesan aksara rosak U+FFFD dalam README serta changelog.
+- `npm run check:docs` untuk menjalankan semakan dokumentasi secara berasingan.
+- `tools/gate-regression.test.js` mengesahkan perubahan output dalam baseline songsang menggagalkan ujian.
+
 ## [1.6.2] - 2026-12-08
 
 ### Changed

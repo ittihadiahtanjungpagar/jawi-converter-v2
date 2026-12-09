@@ -4,7 +4,8 @@
   "private": true,
   "description": "Offline Rumi to Jawi converter for WhatsApp and phones",
   "scripts": {
-    "test": "node tools/test-jawi.js",
+    "test": "node tools/test-jawi.js && node tools/gate-regression.test.js && node tools/check-docs.js --self-test && npm run check:docs",
+    "check:docs": "node tools/check-docs.js",
     "test:ui": "playwright test",
     "serve": "node tools/serve.js 8765",
     "audit:alat": "node tools/audit/test-alat.js",
