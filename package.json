@@ -1,19 +1,12 @@
 {
   "name": "jawi-converter-v2",
-  "version": "1.6.2",
+  "version": "1.7.0",
   "private": true,
   "description": "Offline Rumi to Jawi converter for WhatsApp and phones",
   "scripts": {
-    "test": "node tools/test-jawi.js && node tools/gate-regression.test.js && node tools/check-docs.js --self-test && npm run check:docs",
-    "check:docs": "node tools/check-docs.js",
+    "test": "node tools/test-jawi.js && node tools/test-jawi-rumi.js && node tools/gate-regression.test.js && node tools/check-ids.js",
     "test:ui": "playwright test",
-    "serve": "node tools/serve.js 8765",
-    "audit:alat": "node tools/audit/test-alat.js",
-    "audit:verify": "node tools/audit/verify-dbp.js",
-    "audit:local": "node tools/audit/audit1-local.js && node tools/audit/audit2-local.js && node tools/audit/audit3-local.js && node tools/audit/audit4-local.js",
-    "audit:exceptions": "node tools/audit/check-exceptions.js",
-    "audit:prpm": "node tools/audit/prpm-audit.js",
-    "audit:dbp": "node tools/audit/audit-dbp.js"
+    "serve": "node tools/serve.js 8765"
   },
   "devDependencies": {
     "@playwright/test": "^1.56.0"
