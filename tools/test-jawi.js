@@ -331,13 +331,10 @@ const reverseKnownLosses = new Set([
   ['alfatihah','الفاتحة','alfathh'], ['albaqarah','البقرة','albqrh'],
   ['alikhlas','الإخلاص','al-ikhlas'], ['alfalaq','الفلق','alflq'],
   ['alkafirun','الکافرون','alkafrun'], ['almulk','الملک','almlk'], ['alqadr','القدر','alqdr'],
-  ['kemanusiaannya','کماءنسياءنڽ','kemanusiaan nya'], ['keburukannya','کبوروقنڽ','keburukan nya'],
-  ['kebajikannya','کباجيقنڽ','kebajikan nya'], ['keasyikannya','کعاشيقنڽ','keasyikan nya'],
-  ['kebanyakannya','کباڽقنڽ','kebanyakan nya'], ['rm','رم','ram'], ['dbp','دبڤ','debap'],
+  ['rm','رم','ram'], ['dbp','دبڤ','debap'],
   ['alamin','الأمين','al-amin'], ['qur\'an','قرءان','quran'], ['terimaan','تريماءن','triman'],
   ['penyair','ڤڽعير','pڽir'], ['penyelesaian','ڤڽلساين','pڽlsain'],
-  ['mempelajarinya','ممڤلاجريڽ','mempelajari nya'], ['melukainya','ملوکاءيڽ','melukai nya'],
-  ['berusahawan','براوسهاون','bar usahawan'], ['bukakan','بوکاکن','bukakn']
+  ['bukakan','بوکاکن','bukakn']
 ].map(reverseLossKey));
 const reverseBaselineCheck = (actual, expected) => actual.size === expected.size && [...actual].every(key => expected.has(key));
 const actualReverseLosses = new Set();
@@ -370,13 +367,10 @@ const roundTripKnownLosses = new Set([
   ['alfatihah','الفاتحة','alfathh'], ['albaqarah','البقرة','albqrh'],
   ['alikhlas','الإخلاص','al-ikhlas'], ['alfalaq','الفلق','alflq'],
   ['alkafirun','الکافرون','alkafrun'], ['almulk','الملک','almlk'], ['alqadr','القدر','alqdr'],
-  ['kemanusiaannya','کماءنسياءنڽ','kemanusiaan nya'], ['keburukannya','کبوروقنڽ','keburukan nya'],
-  ['kebajikannya','کباجيقنڽ','kebajikan nya'], ['keasyikannya','کعاشيقنڽ','keasyikan nya'],
-  ['kebanyakannya','کباڽقنڽ','kebanyakan nya'], ['rm','رم','ram'], ['dbp','دبڤ','debap'],
+  ['rm','رم','ram'], ['dbp','دبڤ','debap'],
   ['alamin','الأمين','al-amin'], ['qur\'an','قرءان','quran'], ['terimaan','تريماءن','triman'],
   ['penyair','ڤڽعير','pڽir'], ['penyelesaian','ڤڽلساين','pڽlsain'],
-  ['mempelajarinya','ممڤلاجريڽ','mempelajari nya'], ['melukainya','ملوکاءيڽ','melukai nya'],
-  ['berusahawan','براوسهاون','bar usahawan'], ['bukakan','بوکاکن','bukakn']
+  ['bukakan','بوکاکن','bukakn']
 ].map(roundTripLossKey));
 const actualRoundTripLosses = new Set();
 for (const [rumi] of TESTS) {

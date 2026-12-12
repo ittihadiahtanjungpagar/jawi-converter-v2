@@ -75,4 +75,60 @@ ok('ZWNJ + tanda baca', zwnj.teks === 'saudara,', JSON.stringify(zwnj));
 const oov = engine.tukarJawiRumi('ززز', map);
 ok('OOV ditanda', !!oov.teks && (oov.perkataan || []).some(p => p.status === 'perlu semak'), JSON.stringify(oov));
 
-console.log('JawiRumi: ' + pass + '/' + (KES.length + 5));
+// Titik ASCII selepas perkataan Jawi mesti dibuang sebelum carian kamus.
+const titik = engine.jawiRumiCari('صيحت.', map);
+ok('tanda baca titik ditanggalkan untuk carian', titik.rumi === 'sihat.', JSON.stringify(titik));
+const titikAyat = engine.tukarJawiRumi('فيزيکل. مشارکت.', map);
+ok('tanda baca titik dalam ayat', titikAyat.teks === 'fizikal. masyarakat.', JSON.stringify(titikAyat));
+
+// Akar + akhiran hasil satu perkataan Rumi, bukan dua.
+const aka = engine.tukarJawiRumi('كسيمڤولنڽ،', map);
+ok('akhiran ڽ tanpa ruang', aka.teks === 'kesimpulannya,', JSON.stringify(aka));
+const lah = engine.tukarJawiRumi('ادله', map);
+ok('akhiran له tanpa ruang', lah.teks === 'adalah', JSON.stringify(lah));
+
+// Nilai awalan mesti bentuk imbuhan, bukan bacaan perkataan bebas.
+const br = engine.tukarJawiRumi('براوسهاون', map);
+ok('awalan بر memberi ber-', br.teks === 'berusahawan', JSON.stringify(br));
+
+// ٢ selepas akar ialah penanda ganda, bukan angka 2.
+const ganda = engine.tukarJawiRumi('سايور٢', map);
+ok('٢ menandakan gandaan', ganda.teks === 'sayur-sayur', JSON.stringify(ganda));
+
+// Semua digit Arab-Amerika lazim dipetakan.
+const digit = engine.tukarJawiRumi('١٤٥٦٧٨٩٠', map);
+ok('digit Arab penuh', digit.teks === '14567890', JSON.stringify(digit));
+
+// Homograf: calon pertama mesti bacaan lazim, bukan calon tersenarai dahulu.
+const HOMOGRAF = [
+  ['اين', 'ini'], ['کيت', 'kita'], ['ڤد', 'pada'], ['ݢاي', 'gaya'],
+  ['ڤولا', 'pula'], ['منتڤ', 'menetap'], ['ممستيکن', 'memastikan'],
+  ['چينا', 'china'], ['سلوروه', 'seluruh']
+];
+for (const [jawi, rumi] of HOMOGRAF) {
+  const r = engine.tukarJawiRumi(jawi, map);
+  ok('homograf ' + jawi, r.teks === rumi, JSON.stringify(r));
+}
+
+// Ejaan Jawivariasi daripada karangan: mesti ada alias dalam kamus.
+const VARIAN = [
+  ['مڽکسيکن', 'menyaksikan'], ['ماساله', 'masalah'], ['تينداقن', 'tindakan'],
+  ['سنتياسا', 'sentiasa'], ['دکد', 'dekad'], ['هاءيون٢', 'haiwan-haiwan'],
+  ['کس٢', 'kes-kes'], ['ڤلوسوق', 'pelusuk'], ['سلسيم بوروڠ', 'selesema burung'],
+  ['اݢنسي', 'agensi']
+];
+// Varian yang patut diselesaikan oleh peraturan umum, bukan alias.
+const VARIAN_AUTO = [
+  ['برادا', 'berada'], ['ماكلومت', 'maklumat'], ['سوسيل', 'sosial'],
+  ['فنومينا', 'fenomena'], ['سوله-اوله', 'seolah-olah']
+];
+for (const [jawi, rumi] of VARIAN) {
+  const r = engine.tukarJawiRumi(jawi, map);
+  ok('varian ' + jawi, r.teks === rumi, JSON.stringify(r));
+}
+for (const [jawi, rumi] of VARIAN_AUTO) {
+  const r = engine.tukarJawiRumi(jawi, map);
+  ok('varian-auto ' + jawi, r.teks === rumi, JSON.stringify(r));
+}
+
+console.log('JawiRumi: ' + pass + '/' + (KES.length + 36));

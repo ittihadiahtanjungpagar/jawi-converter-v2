@@ -7,6 +7,9 @@ const ROOT = path.join(__dirname, '..');
 const TSV = path.join(ROOT, 'rumijawi.tsv');
 const CACHE = path.join(__dirname, 'audit', 'rumijawi-cache.json');
 const REPORT = path.join(__dirname, 'audit', 'rumijawi-report.json');
+const COMMON = path.join(__dirname, 'audit', 'audit-words.txt');
+const CORPUS = path.join(__dirname, 'visual', 'karangan-rumi.txt');
+const ALIAS = path.join(__dirname, 'jr-varian.json');
 const HTML = path.join(ROOT, 'jawi-converter.html');
 const FIXTURE = path.join(__dirname, 'jrmap-node.json');
 const MARK = '/* ── Jawi → Rumi ───────────────────────────────────────────────────── */';
@@ -31,6 +34,31 @@ function rank(rumi, jawi) {
   return 2;
 }
 
+// Kekerapan daripada korpus tempatan + susunan senarai perkataan lazim.
+// Ayat rujukan audit sengaja tidak digunakan: itu akan jadi overfit.
+const commonRank = new Map();
+const commonText = fs.readFileSync(COMMON, 'utf8')
+  .toLowerCase().match(/[a-z']+/g) || [];
+for (const w of commonText) if (!commonRank.has(w)) commonRank.set(w, commonRank.size);
+
+const kekerapan = new Map();
+const corpus = fs.readFileSync(CORPUS, 'utf8')
+  .toLowerCase().match(/[a-z']+/g) || [];
+for (const w of corpus) kekerapan.set(w, (kekerapan.get(w) || 0) + 1);
+
+// Bacaan pilihan apabila dua calon sama sumber dan sama kekerapan.
+// "bismillahi" ialah variasi panjang; bentuk lazim dalam teks ialah "bismillah".
+const PILIHAN = new Set(['bismillah']);
+
+function skor(rumi, r) {
+  let s = rumi.length - r;
+  if (PILIHAN.has(rumi)) s += 600;
+  s += Math.min(kekerapan.get(rumi) || 0, 50) * 10;
+  const lazim = commonRank.get(rumi);
+  if (lazim !== undefined) s += 500 - Math.min(lazim, 499);
+  return s;
+}
+
 const map = new Map();
 function add(rumiRaw, jawiRaw) {
   const rumi = String(rumiRaw || '').trim();
@@ -39,7 +67,8 @@ function add(rumiRaw, jawiRaw) {
   if (!map.has(jawi)) map.set(jawi, []);
   const list = map.get(jawi);
   if (list.some(x => x.rumi === rumi)) return;
-  list.push({ rumi, r: rank(rumi, String(jawiRaw || '').trim()) });
+  const r = rank(rumi, String(jawiRaw || '').trim());
+  list.push({ rumi, r, s: skor(rumi, r) });
 }
 
 for (const line of tsv) {
@@ -53,8 +82,21 @@ Object.keys(cache).forEach(rumi => {
   (c.muip || []).forEach(j => add(rumi, j));
 });
 
+// Alias ejaan Jawi yang tidak sepadan dengan entri kamus.
+// fail ini hasil audit karangan; tambah baris apabila ada karangan baharu.
+const alias = JSON.parse(fs.readFileSync(ALIAS, 'utf8'));
+for (const [jawiRaw, rumi] of Object.entries(alias)) {
+  const k = normJawi(jawiRaw);
+  const list = map.get(k) || [];
+  const i = list.findIndex(x => x.rumi === rumi);
+  if (i > 0) list.unshift(list.splice(i, 1)[0]);
+  else if (i < 0) list.unshift({ rumi, r: -1, s: 100000 });
+  map.set(k, list);
+}
+
 const pairs = [...map].map(([jawi, list]) => {
-  list.sort((a, b) => a.r - b.r);
+  list.sort((a, b) => b.s - a.s || b.rumi.length - a.rumi.length || a.r - b.r ||
+    (a.rumi < b.rumi ? -1 : a.rumi > b.rumi ? 1 : 0));
   return [jawi, list.map(x => x.rumi)];
 });
 const compact = pairs.map(([j, rs]) => j + '|' + rs.join(',')).join('\n');
