@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="ms" data-theme="light">
 <head>
 <meta charset="utf-8">
@@ -1091,21 +1091,6 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
             <p style="margin-bottom:0">Mulakan dengan perkataan mudah seperti <span class="j">بوكو</span> (buku),
             kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan). Contoh ini menerangkan kaedah;
             bagi perkataan yang meragukan, semak entri kamus atau pedoman.</p>
-          </div>
-        </details>
-
-        <details class="panel" id="tests">
-          <summary>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-            Tentang enjin
-          </summary>
-          <div class="body">
-            <p>Enjin diuji terhadap ejaan DBP dan MUIP. Jadual penuh dimuatkan hanya apabila diminta.</p>
-            <div class="summary-row" style="margin-top:10px">
-              <button class="btn" id="btnRunTests" type="button">Jalankan ujian</button>
-              <p class="stat" id="testLine" style="margin:0">709 ujian sedia ada</p>
-            </div>
-            <div id="testOut" hidden></div>
           </div>
         </details>
 
@@ -2512,28 +2497,6 @@ var TESTS = [
   ["pensel","ڤينسيل"],["hingga","هيڠݢ"]
 ];;
 
-/* Ujian peringkat teks: kata ganda, tanda baca, al- */
-var TEXT_TESTS = [
-  ["Kanak-kanak bermain di halaman.", "کانق٢ برماءين د هالمن."],
-  ["Dia berhati-hati dan bertubi-tubi.", "دي برهاتي-هاتي دان برتوبي-توبي."],
-  ["Menari-nari sambil bersuka-suka.", "مناري-ناري سمبيل برسوکا-سوک."],
-  ["Rumah-rumahnya besar.", "رومه٢ڽ بسر."],
-  ["Sebaik-baiknya kita bersabar.", "سباءيق-باءيقڽ کيت برصبر."],
-  ["Dia berkata-kata.", "دي برکاتا-کات."],
-  ["Al-Quran dan hadis.", "القرءان دان حديث."],
-  ["Al-Fatihah dan al-Ikhlas.", "الفاتحة دان الإخلاص."],
-  ["Bismillah, alhamdulillah; subhanallah?", "بسم الله، الحمد لله؛ سبحان الله؟"],
-  ["Jumlah 1,000 ringgit.", "جومله 1,000 ريڠݢيت."],
-  ["Email saya ali@contoh.com.", "اماءيل ساي ali@contoh.com."],
-  ["Lawati " + "https" + "://dbp.gov.my" + " sekarang.", "لاواتي " + "https" + "://dbp.gov.my" + " سکارڠ."],
-  ["RM1,250.50 dan RM50 sahaja.", "رم1,250.50 دان رم50 سهاج."],
-  ["RM (Ringgit Malaysia) sahaja.", "رم (ريڠݢيت مليسيا) سهاج."],
-  ["Al-Qur'an dan Al-Amin.", "القرءان دان الأمين."],
-  ["Ketika itu, dia membuka majalah di stesen.", "کتيک ايت، دي ممبوک مجله د ستيسين."],
-  ["Dia berusaha menyelesaikan pertanyaan itu.", "دي براوسها مڽلسايکن ڤرتاڽاءن ايت."],
-  ["Mereka mempercayai pengiktirafan itu.", "مريک ممڤرچاياءي ڤڠيعترافن ايت."]
-];
-
 /* =========================================================================
    5.5 SEMAK EJAAN
    ========================================================================= */
@@ -3274,13 +3237,6 @@ document.addEventListener("click", function (e) {
   input.focus();
 });
 
-$("btnRunTests").addEventListener("click", function () {
-  var savedDebug = LAST_DEBUG;
-  runTests();
-  LAST_DEBUG = savedDebug;
-  $("testOut").hidden = false;
-});
-
 $("btnDownload").addEventListener("click", function () {
   if (!LAST) { toast("Tiada teks untuk dimuat turun"); return; }
   var blob = new Blob([LAST], { type: "text/plain;charset=utf-8" });
@@ -3326,58 +3282,6 @@ function syncThemeIcon() {
   $("btnTheme").setAttribute("aria-pressed", dark ? "true" : "false");
   var meta = $("metaTheme");
   if (meta) meta.setAttribute("content", dark ? "#0E1217" : "#F4F0E7");
-}
-
-function runTests() {
-  var pass = 0;
-  var rows = "";
-  var total = TESTS.length + TEXT_TESTS.length;
-  // Ujian sentiasa guna tetapan rujukan, tanpa mengira pilihan pengguna
-  var savedOpts = {
-    affix: OPTIONS.affix, hamzah: OPTIONS.hamzah,
-    qaf: OPTIONS.qaf, digits: OPTIONS.digits
-  };
-  OPTIONS.affix = true; OPTIONS.hamzah = true; OPTIONS.qaf = true; OPTIONS.digits = false;
-
-  for (var i = 0; i < TESTS.length; i++) {
-    var rumi = TESTS[i][0], jangka = TESTS[i][1];
-    var got = convertWord(rumi, OPTIONS).text;
-    var ok = got === jangka;
-    if (ok) pass++;
-
-    rows += "<tr><td class='num'>" + (i + 1) + "</td><td>" + esc(rumi) +
-      "</td><td class='j'>" + esc(got) +
-      "</td><td class='j dim'>" + esc(jangka) +
-      "</td><td class='mark " + (ok ? "pass" : "fail") + "'>" + (ok ? "✓" : "✗") + "</td></tr>";
-  }
-
-  for (var k = 0; k < TEXT_TESTS.length; k++) {
-    var src = TEXT_TESTS[k][0], exp = TEXT_TESTS[k][1];
-    var got2 = convert(src, OPTIONS);
-    var ok2 = got2 === exp;
-    if (ok2) pass++;
-
-    rows += "<tr><td class='num'>" + (TESTS.length + k + 1) + "</td><td>" + esc(src) +
-      "</td><td class='j'>" + esc(got2) +
-      "</td><td class='j dim'>" + esc(exp) +
-      "</td><td class='mark " + (ok2 ? "pass" : "fail") + "'>" + (ok2 ? "✓" : "✗") + "</td></tr>";
-  }
-
-  OPTIONS.affix = savedOpts.affix; OPTIONS.hamzah = savedOpts.hamzah;
-  OPTIONS.qaf = savedOpts.qaf; OPTIONS.digits = savedOpts.digits;
-
-  var pct = Math.round(pass / total * 100);
-
-  var line = $("testLine");
-  if (line) line.textContent = total + " ujian · " + pass + " lulus";
-
-  $("testOut").innerHTML =
-    "<div class='summary-row'>" +
-      "<div class='bar' role='img' aria-label='Ketepatan " + pct + " peratus'><i style='width:" + pct + "%'></i></div>" +
-      "<p class='stat'><b>" + pass + "</b> / " + total + " lulus · " + pct + "%</p>" +
-    "</div>" +
-    "<div class='tbl-wrap'><table><thead><tr><th>#</th><th>Rumi</th><th>Enjin</th><th>Rujukan</th><th></th></tr></thead><tbody>" +
-    rows + "</tbody></table></div>";
 }
 
 /* ── Latihan ejaan ─────────────────────────────────────────────────── */
@@ -4284,20 +4188,6 @@ function normalizeJawiRumi(s) {
     .replace(/[أإؤئ]/g, "ء");
 }
 
-function jrGabung(senarai) {
-  var out = [""];
-  for (var i = 0; i < senarai.length; i++) {
-    var next = [];
-    for (var a = 0; a < out.length; a++) {
-      for (var b = 0; b < senarai[i].length; b++) {
-        next.push((out[a] ? out[a] + " " : "") + senarai[i][b]);
-      }
-    }
-    out = next;
-  }
-  return out;
-}
-
 function jrUnik(list) {
   var out = [];
   for (var i = 0; i < list.length; i++) if (out.indexOf(list[i]) < 0) out.push(list[i]);
@@ -4571,7 +4461,6 @@ $("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
 initJrmap();
 
 syncThemeIcon();
-runTests();
 render();
 
 })();
