@@ -466,8 +466,6 @@ span.j{font-family:var(--jawi);font-size:var(--type-xl);direction:rtl;unicode-bi
   font-family:var(--jawi);font-size:var(--type-xl);vertical-align:-1px;
   color:var(--ink-2);padding:0 3px;
 }
-.engine-line{margin:12px 0 0;font-size:var(--type-sm);color:var(--muted)}
-.engine-line b{color:var(--ink-2)}
 
 /* ── Dialog kad ────────────────────────────────────────────────────── */
 .sheet{
@@ -1096,22 +1094,10 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
           </div>
         </details>
 
-        <details class="panel" id="dbg">
-          <summary>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
-            Analisis perkataan
-            <span class="hint">lihat bagaimana setiap kata dipecahkan</span>
-          </summary>
-          <div class="body">
-            <div id="dbgOut"></div>
-          </div>
-        </details>
-
         <details class="panel" id="tests">
           <summary>
             <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
             Tentang enjin
-            <span class="hint">709 ujian · 1,271 kata diaudit</span>
           </summary>
           <div class="body">
             <p>Enjin diuji terhadap ejaan DBP dan MUIP. Jadual penuh dimuatkan hanya apabila diminta.</p>
@@ -1144,8 +1130,6 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
             Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
           </div>
         </details>
-
-        <p class="engine-line"><b>709 ujian lulus</b> · 1,271 kata diaudit DBP &amp; MUIP</p>
       </div>
     </section>
   </main>
@@ -3142,7 +3126,6 @@ function render() {
     output.innerHTML = EMPTY_HTML;
     $("countRumi").textContent = "0 aksara";
     $("countJawi").textContent = "0 aksara";
-    $("dbgOut").innerHTML = "";
     $("notaPanjang").hidden = true;
     updateSemak();
     LAST = "";
@@ -3160,33 +3143,6 @@ function render() {
   $("notaPanjang").hidden = LAST_DEBUG.length <= 200;
   updateSemak();
   announce("Hasil Jawi dikemas kini, " + LAST.replace(/\s/g, "").length + " aksara.");
-
-  renderDebug();
-}
-
-function renderDebug() {
-  var box = $("dbgOut");
-  if (!$("dbg").open || !LAST_DEBUG.length) { box.innerHTML = ""; return; }
-
-  var rows = "";
-  var seen = Object.create(null);
-  var n = 0;
-
-  for (var i = 0; i < LAST_DEBUG.length; i++) {
-    var d = LAST_DEBUG[i];
-    var key = d.word + "|" + d.syls.join("");
-    if (seen[key]) continue;
-    seen[key] = 1;
-    n++;
-
-    rows += "<tr><td class='num'>" + n + "</td><td>" + esc(d.word) + "</td><td>" +
-      d.syls.map(function (s) { return "<span class='syl'>" + esc(s) + "</span>"; }).join("") +
-      "</td><td class='note'>" + esc(d.notes.join(" · ") || "tiada") + "</td></tr>";
-  }
-
-  box.innerHTML =
-    "<div class='tbl-wrap'><table><thead><tr><th>#</th><th>Rumi</th><th>Suku kata</th><th>Peraturan</th></tr></thead><tbody>" +
-    rows + "</tbody></table></div>";
 }
 
 var undoAction = null;
@@ -3322,7 +3278,6 @@ $("btnRunTests").addEventListener("click", function () {
   var savedDebug = LAST_DEBUG;
   runTests();
   LAST_DEBUG = savedDebug;
-  renderDebug();
   $("testOut").hidden = false;
 });
 
@@ -3345,8 +3300,6 @@ $("optSize").addEventListener("input", function () {
   $("sizeOut").textContent = this.value;
   try { localStorage.setItem("jawi-size", this.value); } catch (e) {}
 });
-
-$("dbg").addEventListener("toggle", renderDebug);
 
 $("btnTheme").addEventListener("click", function () {
   var root = document.documentElement;
