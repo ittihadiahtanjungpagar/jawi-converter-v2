@@ -1,6 +1,6 @@
 # Kamus Jawi — Penukar Rumi ke Jawi
 
-**Versi 1.7.0** · [Sejarah perubahan](CHANGELOG.md)
+**Versi 1.7.1** · [Sejarah perubahan](CHANGELOG.md)
 
 Aplikasi satu fail (`jawi-converter.html`) untuk menukar teks Rumi kepada tulisan Jawi. Ia boleh dihantar melalui WhatsApp dan digunakan **tanpa internet** selepas dimuat turun.
 

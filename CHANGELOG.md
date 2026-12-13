@@ -2,6 +2,31 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.7.1] - 2026-12-13
+
+### Added
+
+- Button **Semak di DBP** dalam kad kata: buka PRPM DBP untuk semakan ejaan rasmi.
+- Dokumentasi developer: cara jana semula peta Jawi → Rumi dan guna `loadEngine`.
+
+### Changed
+
+- README ditulis semula untuk pelajar sekolah menengah, guru dan penyumbang.
+- Tata letak `.pane-head` membalut baris supaya butang alat tidak terpotong pada skrin sempit.
+- Ranking Jawi → Rumi: `بوروڠ` kini memilih `burung` dahulu dengan `borong` sebagai alternatif.
+- `tools/build-jrmap.js` menerima input korpus dan laporan yang tiada tanpa gagal; fallback ke fixture repo.
+
+### Fixed
+
+- Alat build tidak lagi gagal `ENOENT` apabila `tools/visual/karangan-rumi.txt` atau `tools/audit/rumijawi-report.json` tiada.
+- `DEMO.md` tidak lagi merujuk tangkapan skrin yang telah dibuang.
+
+### Removed
+
+- Panel "Analisis perkataan", statistik audit, panel "Tentang enjin" dan butang "Jalankan ujian" dibuang daripada antara muka.
+- Fungsi `runTests()`, `TEXT_TESTS` dan `jrGabung()` dibuang; ujian kekal dalam `tools/test-jawi.js`.
+- Skrip pembangunan sekali jalan, laporan visual sementara dan metadata alat pembangunan dibuang.
+
 ## [1.7.0] - 2026-12-13
 
 ### Added
