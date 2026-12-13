@@ -6,6 +6,10 @@ Kamus Jawi ialah aplikasi ringkas untuk menukar tulisan Rumi kepada tulisan Jawi
 
 Anda boleh menghantar fail ini kepada pelajar atau rakan melalui WhatsApp. Selepas fail dimuat turun ke peranti, aplikasi boleh digunakan **tanpa sambungan internet**.
 
+**Cuba dalam talian:** [ittihadiahtanjungpagar.github.io/jawi-converter-v2](https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/)
+
+**Muat turun untuk luar talian:** [jawi-converter.html](https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/latest/download/jawi-converter.html)
+
 ---
 
 ## Untuk pelajar
