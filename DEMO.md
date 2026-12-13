@@ -1,6 +1,6 @@
 # Demo ringkas
 
-Gunakan ini untuk tunjukkan aplikasi dalam masa satu atau dua minit.
+Gunakan panduan ini untuk menunjukkan aplikasi dalam masa satu atau dua minit.
 
 ## 1. Buka
 
@@ -26,7 +26,7 @@ Taip:
 Zebra dan pensel.
 ```
 
-Perkataan `زبرا` akan ditanda dan lencana **1 perlu semak** muncul. Tekan lencana untuk senarai tertapis.
+Perkataan `زبرا` akan ditanda dan lencana **1 perlu semak** muncul. Tekan lencana untuk senarai tertapis. Tekan perkataan itu, kemudian tekan **Semak di DBP** untuk semak ejaan dengan PRPM DBP.
 
 ## 4. Dengar
 
@@ -34,7 +34,7 @@ Buka kad kata `Zebra`, tekan **Dengar**. Jika suara Melayu dipasang, sebutan gun
 
 ## 5. Latihan
 
-Buka panel **Latihan ejaan**, tekan **Mula semula**, taip Jawi untuk 10 soalan, tekan **Semak**. Di telefon, guna papan kekunci Jawi di bawah kotak jawapan.
+Buka tab **Latihan Jawi**, tekan **Mula semula**, jawab 10 soalan, tekan **Semak**. Di telefon, guna papan kekunci Jawi di bawah kotak jawapan.
 
 ## 6. Jawi → Rumi
 
@@ -44,13 +44,8 @@ Buka panel **Latihan ejaan**, tekan **Mula semula**, taip Jawi untuk 10 soalan, 
 | بسم الله | bismillah |
 | سنة | sunnah — **anggaran**, alternatif: sunat |
 
-## 7. Tangkapan skrin
-
-- Desktop: `tools/visual/desktop.png`
-- Telefon 360px: `tools/visual/mobile-full.png`
-
-## 8. Ayat untuk dihantar via WhatsApp
+## 7. Ayat untuk dihantar melalui WhatsApp
 
 > Assalamualaikum. Ini fail Penukar Jawi. Buka dengan Chrome, bukan preview WhatsApp. Taip Rumi di kiri, Jawi di kanan. Tekan kata Jawi untuk lihat suku kata. Ada latihan 10 kata dan papan kekunci Jawi. Tak perlu internet.
 
-Untuk ujian peranti sebenar, guna `DEVICE-CHECKLIST.md`.
+Untuk ujian peranti sebenar, guna [`DEVICE-CHECKLIST.md`](DEVICE-CHECKLIST.md).

@@ -2,18 +2,27 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
-## [Unreleased]
-
-### Changed
-
-- README ditulis semula dengan panduan ringkas untuk pelajar, guru dan penyumbang; nombor ujian serta dakwaan peranti lama dibuang.
-- Ujian Jawi → Rumi kini hanya menerima sumber asal jika muncul dalam hasil atau pilihan alternatif. Kehilangan maklumat yang diluluskan direkod sebagai baseline berasingan berdasarkan Rumi, Jawi dan output; kes baharu, output berubah atau baseline lapuk menggagalkan ujian.
+## [1.7.0] - 2026-12-13
 
 ### Added
 
-- `npm test` menyemak kesepadanan versi README dengan `package.json` dan mengesan aksara rosak U+FFFD dalam README serta changelog.
-- `npm run check:docs` untuk menjalankan semakan dokumentasi secara berasingan.
-- `tools/gate-regression.test.js` mengesahkan perubahan output dalam baseline songsang menggagalkan ujian.
+- Ranking homograf: calon Jawi disusun mengikut kekerapan dan konteks supaya kata berhomograf memilih ejaan yang lebih tepat.
+- Varian ejaan dan 65 alias manual: enjin menerima bentuk ejaan alternatif yang sah tanpa menukar output rujukan.
+- Butang **Semak di DBP** dalam kad kata membuka PRPM DBP untuk semakan ejaan rasmi.
+- README ditulis semula dengan panduan langkah demi langkah untuk pelajar sekolah menengah, guru dan penyumbang.
+
+### Changed
+
+- `npm test` kini menjalankan `test-jawi.js`, `test-jawi-rumi.js` dan `check-ids.js` sahaja.
+- Baseline Jawi → Rumi dikemas: 24 kes kehilangan maklumat yang diketahui didokumenkan; kes baharu menggagalkan ujian.
+- Tata letak `.pane-head` membalut baris supaya butang alat tidak terpotong pada skrin sempit.
+- `DEMO.md` dikemas kini: rujukan tangkapan skrin yang tiada dibuang, butang Semak di DBP ditambah.
+
+### Removed
+
+- Panel "Analisis perkataan", statistik audit dan panel "Tentang enjin" (jadual 709 ujian dalam UI) dibuang daripada antara muka.
+- Fungsi `runTests()`, `TEXT_TESTS` dan `jrGabung()` dibuang; ujian kekal dalam `tools/test-jawi.js`.
+- Skrip pembangunan sekali jalan, laporan visual sementara, metadata alat pembangunan dan `tools/gate-regression.test.js` dibuang.
 
 ## [1.6.2] - 2026-12-08
 

@@ -1,0 +1,352 @@
+{
+  "tarikh": "2026-12-07T20:23:35.831Z",
+  "input": "C:/Users/SufiGamerZ/Downloads/rumi-jawi.tsv",
+  "output": "C:\\Users\\SufiGamerZ\\Desktop\\Webapps\\jawiconverterv2\\rumijawi.tsv",
+  "barisAsal": 66321,
+  "barisBaru": 66667,
+  "kataUnik": 65953,
+  "entriCache": 66015,
+  "lookupLangsung": 15738,
+  "sumber": {
+    "DBP": 15992,
+    "MUIP": 48945,
+    "asal": 1384
+  },
+  "barisDiubah": 4035,
+  "pasanganBaru": 3454,
+  "contohPerubahan": [
+    {
+      "rumi": "aba-daba",
+      "lama": "اب-داب",
+      "baru": [
+        "ابا-داب"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "abid",
+      "lama": "عابد",
+      "baru": [
+        "عابد",
+        "عبيد"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "abras",
+      "lama": "ابرس",
+      "baru": [
+        "ابرص"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "abvolt",
+      "lama": "ابۏولت",
+      "baru": [
+        "ابۏول ت"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ada-berada",
+      "lama": "اد-براد",
+      "baru": [
+        "ادا-براد"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "adan",
+      "lama": "ادن",
+      "baru": [
+        "عدن"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "addin",
+      "lama": "الدين",
+      "baru": [
+        "عدين"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "adegan",
+      "lama": "اديݢن",
+      "baru": [
+        "ادݢن"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "seperadian",
+      "lama": "سڤرادين",
+      "baru": [
+        "سڤراديان",
+        "سڤرادين"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "seperadian",
+      "lama": "سڤراديان",
+      "baru": [
+        "سڤراديان",
+        "سڤرادين"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "adikarya",
+      "lama": "اديکاريا",
+      "baru": [
+        "اديکريا"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "adjuster",
+      "lama": "ايدجوستر",
+      "baru": [
+        "ادجوستر"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "aeroponik",
+      "lama": "ايروفونيک",
+      "baru": [
+        "ايروڤونيک"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "mengafiatkan",
+      "lama": "مڠعافيتکن",
+      "baru": [
+        "مڠافيتکن"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "afiks",
+      "lama": "افيک‌س",
+      "baru": [
+        "افيک س"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "afrikaans",
+      "lama": "افريکن‌س",
+      "baru": [
+        "افريکن س"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ahad",
+      "lama": "اهد",
+      "baru": [
+        "احد",
+        "عهد"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "ahad",
+      "lama": "عهد",
+      "baru": [
+        "احد",
+        "عهد"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "mengahadkan",
+      "lama": "مڠاهدکن",
+      "baru": [
+        "مڠعهدکن",
+        "مڠاحدکن"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "ahadah",
+      "lama": "اهده",
+      "baru": [
+        "احده"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ahadiat",
+      "lama": "اهدية",
+      "baru": [
+        "احدية"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ahkam",
+      "lama": "اهکام",
+      "baru": [
+        "احکام"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ahlilbait",
+      "lama": "اهلالبيت",
+      "baru": [
+        "اهل البيت"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "aikido",
+      "lama": "ايکيدو",
+      "baru": [
+        "اءيکيدو"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "ain-al-banat",
+      "lama": "عينالبنات",
+      "baru": [
+        "عين البنات"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ainulbanat",
+      "lama": "عينالبنات",
+      "baru": [
+        "عين البنات"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "aisberg",
+      "lama": "اءسبرݢ",
+      "baru": [
+        "اءيسبرݢ"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ajab",
+      "lama": "عجب",
+      "baru": [
+        "اجب",
+        "عجب"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "ajab",
+      "lama": "اجب",
+      "baru": [
+        "اجب",
+        "عجب"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "akademi",
+      "lama": "اکاديمي",
+      "baru": [
+        "اکادمي"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "akal",
+      "lama": "اکل",
+      "baru": [
+        "عقل"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "akal-akal",
+      "lama": "عقل٢",
+      "baru": [
+        "اکل",
+        "عقل٢"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "akal-akalan",
+      "lama": "عقل-عقلن",
+      "baru": [
+        "عقل ـ عقلن"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "akas",
+      "lama": "عکس",
+      "baru": [
+        "اکس",
+        "عکس"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "akas",
+      "lama": "اکس",
+      "baru": [
+        "اکس",
+        "عکس"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "aken",
+      "lama": "اکين",
+      "baru": [
+        "اکن",
+        "اکين"
+      ],
+      "sumber": "DBP"
+    },
+    {
+      "rumi": "akhirat",
+      "lama": "اخيرة",
+      "baru": [
+        "اخرة"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "keakhiratan",
+      "lama": "کأخيرتن",
+      "baru": [
+        "کأخرتن"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "mengakomodasikan",
+      "lama": "مڠاکوموداسيکن",
+      "baru": [
+        "مڠاکوموداسي"
+      ],
+      "sumber": "MUIP"
+    },
+    {
+      "rumi": "akrab",
+      "lama": "اقرب",
+      "baru": [
+        "عقرب",
+        "اقرب"
+      ],
+      "sumber": "DBP"
+    }
+  ]
+}

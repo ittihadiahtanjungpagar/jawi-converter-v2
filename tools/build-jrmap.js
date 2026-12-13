@@ -9,6 +9,10 @@ const CACHE = path.join(__dirname, 'audit', 'rumijawi-cache.json');
 const REPORT = path.join(__dirname, 'audit', 'rumijawi-report.json');
 const COMMON = path.join(__dirname, 'audit', 'audit-words.txt');
 const CORPUS = path.join(__dirname, 'visual', 'karangan-rumi.txt');
+const CORPUS_FALLBACK = [
+  path.join(ROOT, 'contohkarangan.txt'),
+  path.join(ROOT, 'contohkarangan2.txt')
+];
 const ALIAS = path.join(__dirname, 'jr-varian.json');
 const HTML = path.join(ROOT, 'jawi-converter.html');
 const FIXTURE = path.join(__dirname, 'jrmap-node.json');
@@ -25,7 +29,7 @@ function normJawi(s) {
 
 const tsv = fs.readFileSync(TSV, 'utf8').split(/\r?\n/).filter(Boolean).slice(1);
 const cache = JSON.parse(fs.readFileSync(CACHE, 'utf8'));
-const report = JSON.parse(fs.readFileSync(REPORT, 'utf8'));
+const report = fs.existsSync(REPORT) ? JSON.parse(fs.readFileSync(REPORT, 'utf8')) : {};
 
 function rank(rumi, jawi) {
   const c = cache[rumi];
@@ -42,7 +46,10 @@ const commonText = fs.readFileSync(COMMON, 'utf8')
 for (const w of commonText) if (!commonRank.has(w)) commonRank.set(w, commonRank.size);
 
 const kekerapan = new Map();
-const corpus = fs.readFileSync(CORPUS, 'utf8')
+const corpusFiles = [CORPUS].concat(CORPUS_FALLBACK).filter(f => fs.existsSync(f));
+const corpus = corpusFiles
+  .map(f => fs.readFileSync(f, 'utf8'))
+  .join('\n')
   .toLowerCase().match(/[a-z']+/g) || [];
 for (const w of corpus) kekerapan.set(w, (kekerapan.get(w) || 0) + 1);
 
@@ -115,7 +122,7 @@ if (/var JRMAP_GZIP = "[^"]*";/.test(html)) {
 }
 fs.writeFileSync(HTML, html, 'utf8');
 
-console.log('pasangan TSV:', report.barisBaru, 'cache:', report.entriCache);
+console.log('pasangan TSV:', report.barisBaru || tsv.length, 'cache:', report.entriCache || Object.keys(cache).length);
 console.log('jrmap Jawi unik:', pairs.length, 'compact:', Buffer.byteLength(compact), 'gzip:', gz.length, 'base64:', b64.length);
 for (const w of ['ڤولاو', 'تولق', 'کلينيک', 'ساودارا', 'سمبيلن', 'عابد', 'عبيد']) {
   console.log(w, JSON.stringify(map.get(normJawi(w)) || null));

@@ -157,11 +157,14 @@ tools/
   ui-smoke.spec.js       ← ujian Playwright UI
   jrmap-node.json        ← peta Jawi → Rumi (terbina)
   jr-varian.json         ← varian ejaan Jawi
+  visual/
+    karangan-rumi.txt    ← korpus kekerapan untuk ranking
   audit/
-    load-engine.js       ← pemuat enjin untuk audit
-    audit-words.txt      ← senarai kata audit
-    rumijawi-cache.json  ← cache carian Rumi-Jawi
-    README.md            ← dokumentasi audit
+    load-engine.js       ← pemuat enjin untuk skrip Node
+    audit-words.txt      ← senarai kata lazim
+    rumijawi-cache.json  ← cache jawapan DBP/MUIP
+    rumijawi-report.json ← statistik laporan build
+    README.md            ← dokumentasi audit dan build
 ```
 
 ### Jalankan ujian
@@ -189,6 +192,16 @@ npm run test:ui
 - `test-jawi.js`: 691/691 ujian lulus, 100%
 - `test-jawi-rumi.js`: 44/44 ujian lulus
 - `check-ids.js`: 76 ID, 0 tiada
+
+### Jana semula peta Jawi → Rumi
+
+Jika `rumijawi.tsv`, cache audit atau `jr-varian.json` berubah:
+
+```sh
+node tools/build-jrmap.js
+```
+
+Skrip ini menulis `tools/jrmap-node.json` dan mengemas kini `JRMAP_GZIP` dalam `jawi-converter.html`. Jalankan ujian selepas build. Butiran ada dalam [`tools/audit/README.md`](tools/audit/README.md).
 
 ### Pelayan ujian setempat
 
