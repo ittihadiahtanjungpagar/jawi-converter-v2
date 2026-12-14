@@ -179,6 +179,7 @@ tools/
   test-jawi.js           ← Ujian utama enjin (691 ujian)
   test-jawi-rumi.js      ← Ujian fungsi Jawi → Rumi (44 ujian)
   check-ids.js           ← Semakan ID HTML yang digunakan oleh JavaScript
+  check-data.js          ← Semakan struktur rumijawi.tsv (lajur, medan, ruang tepi)
   serve.js               ← Pelayan untuk ujian setempat
   bahasa-larangan.js     ← Data kata larangan yang digunakan oleh ujian
   build-jrmap.js         ← Skrip membina peta Jawi → Rumi
@@ -217,6 +218,7 @@ npm ci
 node tools/test-jawi.js
 node tools/test-jawi-rumi.js
 node tools/check-ids.js
+node tools/check-data.js
 ```
 
 Anda juga boleh menjalankan ujian utama menggunakan:
@@ -241,6 +243,7 @@ npm run test:ui
 | `test-jawi.js` | 691 daripada 691 ujian lulus (100%) |
 | `test-jawi-rumi.js` | 44 daripada 44 ujian lulus |
 | `check-ids.js` | 76 ID diperiksa, tiada ID yang hilang |
+| `check-data.js` | 66,668 baris data sah, 714 pendua Rumi (laporan sahaja) |
 
 Keputusan di atas ialah keputusan yang dijangka berdasarkan konfigurasi projek. Jalankan ujian semula selepas membuat perubahan untuk mengetahui keputusan sebenar.
 
@@ -290,6 +293,7 @@ Gunakan [`DEVICE-CHECKLIST.md`](DEVICE-CHECKLIST.md) sebagai panduan semasa meng
 | `tools/test-jawi-rumi.js` | Ujian khusus bagi fungsi Jawi > Rumi. |
 | `tools/ui-smoke.spec.js` | Ujian antara muka menggunakan Playwright. |
 | `tools/check-ids.js` | Memastikan ID HTML yang dirujuk oleh skrip memang wujud. |
+| `tools/check-data.js` | Memastikan struktur `rumijawi.tsv` sah (lajur, medan, ruang tepi). |
 | `tools/audit/` | Mengandungi alat dan data audit ejaan. Rujuk `tools/audit/README.md`. |
 | `CHANGELOG.md` | Rekod perubahan bagi setiap versi. |
 | `DESIGN.md` | Panduan reka bentuk aplikasi. |
