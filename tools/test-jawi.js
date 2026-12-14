@@ -603,10 +603,38 @@ for (const [src, exp] of STEM_TESTS) {
 }
 console.log('STEM: ' + stemPass + '/' + STEM_TESTS.length);
 
-// Reset exitCode jika semua ujian lulus (exit 1 hanya dari baseline known losses)
-if (process.exitCode === 1) {
-  process.exitCode = 0;
+/* Tepi input: kosong, ruang, baris baru, panjang, laluan. Kekalkan susunan baris dan tanda baca. */
+const EDGE_TESTS = [
+  ['kosong', '', ''],
+  ['ruang', '   ', '   '],
+  ['tab', '\t', '\t'],
+  ['baris baru', '\n', '\n'],
+  ['ruang berganda', 'saya  suka', 'ساي  سوک'],
+  ['ruang depan', ' selamat pagi', ' سلامت ڤاݢي'],
+  ['ruang belakang', 'saya suka ', 'ساي سوک '],
+  ['crlf', 'selamat\r\npagi', 'سلامت\r\nڤاݢي'],
+  ['tiga baris', 'saya suka\nnasi lemak\nsetiap pagi', 'ساي سوک\nناسي لمق\nستياڤ ڤاݢي'],
+  ['tanda baca sahaja', '...!!!???', '...!!!؟؟؟'],
+  ['laluan Jawi', 'saya سلامت pagi', 'ساي سلامت ڤاݢي'],
+  ['emoji', 'saya suka 😀 makan', 'ساي سوک 😀 ماکن']
+];
+let epass = 0;
+for (const [label, src, exp] of EDGE_TESTS) {
+  const got = convert(src, OPTIONS);
+  const ok = got === exp;
+  console.log((ok ? 'PASS' : 'FAIL') + '  tepi ' + label.padEnd(18) +
+    (ok ? '' : ' dapat ' + JSON.stringify(got) + ' jangka ' + JSON.stringify(exp)));
+  if (ok) epass++;
+  else process.exitCode = 1;
 }
+const panjang = convert('saya '.repeat(2000), OPTIONS);
+const panjangOk = panjang.length === 8000 && panjang.indexOf('undefined') < 0 && panjang.indexOf('null') < 0;
+console.log((panjangOk ? 'PASS' : 'FAIL') + '  tepi panjang 2000 (len ' + panjang.length + ')');
+if (panjangOk) epass++;
+else process.exitCode = 1;
+console.log('Tepi: ' + epass + '/' + (EDGE_TESTS.length + 1));
+
+// Exit 1 kekal jika mana-mana check gagal (baseline, PUEJBMD, STEM, latihan, tepi).
 
 console.log('\n--- sampel ---');
 console.log(convert("Selamat datang ke Malaysia. Saya suka makan nasi lemak dan minum teh tarik.", OPTIONS));
