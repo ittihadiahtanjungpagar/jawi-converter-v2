@@ -247,6 +247,18 @@ npm run test:ui
 
 Keputusan di atas ialah keputusan yang dijangka berdasarkan konfigurasi projek. Jalankan ujian semula selepas membuat perubahan untuk mengetahui keputusan sebenar.
 
+## 9. Senarai semak penerimaan
+
+- [ ] Pengguna baharu boleh mengenal pasti langkah pertama tanpa membaca semua topik.
+- [ ] Kandungan dibahagi antara asas membaca, kaedah ejaan, tutorial aplikasi dan semakan hasil.
+- [ ] Setiap contoh Jawi/Rumi telah diperiksa oleh penyemak yang berkelayakan dan mempunyai rujukan.
+- [ ] Penerangan membezakan pedoman rasmi daripada sokongan sebenar enjin.
+- [ ] Label "perlu semak" diterangkan dengan tepat.
+- [ ] Tutorial luar talian dan privasi sepadan dengan tingkah laku aplikasi yang sebenar.
+- [ ] Semua fungsi yang disebut masih wujud dan nama tab/butang sepadan dengan UI sebenar.
+- [ ] Nota boleh digunakan pada telefon, dengan papan kekunci dan teknologi bantuan.
+- [ ] Tiada dakwaan prestasi, ketepatan, bilangan ujian atau ciri yang tidak disahkan.
+
 ### Membina semula peta Jawi kepada Rumi
 
 Jika fail `rumijawi.tsv`, cache audit atau `jr-varian.json` diubah, jana semula peta Jawi kepada Rumi dengan arahan:
