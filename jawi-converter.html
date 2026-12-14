@@ -4440,8 +4440,27 @@ function paparJawiRumi() {
     $("jawiRumiKeluaran").innerHTML = '<p class="jawi-rumi-label">Memuat kamus…</p>';
     return;
   }
-  var r = tukarJawiRumi($("jawiRumiMasukan").value, JRMAP);
-  var html = '<p class="jawi-rumi-teks">' + esc(r.teks || "—") + "</p>";
+  var masuk = $("jawiRumiMasukan").value;
+  // Reset pilihan pengguna jika teks berubah
+  if (masuk !== inputJrSblm) {
+    pilihAlt = {}; bukaAlt = null; inputJrSblm = masuk;
+  }
+  var r = tukarJawiRumi(masuk, JRMAP);
+  var html = '<p class="jawi-rumi-teks">';
+  r.perkataan.forEach(function (p, i) {
+    if (i) html += ' ';
+    // dapatipun suffix tanda baca dari rumi
+    var pun = /[،؛؟.,!?;:]$/.test(p.rumi) ? p.rumi.match(/[،؛؟.,!?;:]$/)[0] : '';
+    var teks = (i in pilihAlt) ? (pilihAlt[i] + pun) : p.rumi;
+    if (p.alternatif.length) {
+      html += '<button type="button" class="kata-alt' + (bukaAlt === i ? ' buka' : '') +
+        '" data-i="' + i + '" aria-expanded="' + (bukaAlt === i) + '">' + esc(teks) + '</button>';
+    } else {
+      html += esc(teks);
+    }
+  });
+  html += '</p>';
+  // Label anggaran / perlu semak / [tekaan] kekal
   if (r.anggaran) html += '<p class="jawi-rumi-label">anggaran</p>';
   if ((r.perkataan || []).some(function (p) { return p.status === "perlu semak"; })) {
     html += '<p class="jawi-rumi-label">perlu semak</p>';
@@ -4449,6 +4468,21 @@ function paparJawiRumi() {
   if ((r.perkataan || []).some(function (p) { return p.sumber === "tekaan"; })) {
     html += '<p class="jawi-rumi-label">[tekaan]</p>';
   }
+  // Penampal alternatif per kata (ke atas output utama)
+  if (bukaAlt != null && r.perkataan[bukaAlt]) {
+    var p = r.perkataan[bukaAlt];
+    // Extract trailing punct from p.rumi and append to each alternative
+    var pun = /[،؛؟.,!?;:]$/.test(p.rumi) ? p.rumi.match(/[،؛؟.,!?;:]$/)[0] : '';
+    var ops = [p.rumi].concat(p.alternatif.map(function (o) { return o + pun; }));
+    html += '<div class="alt-pilih" role="group" aria-label="Pilih bacaan">';
+    ops.forEach(function (o) {
+      var dipilih = (bukaAlt in pilihAlt) ? pilihAlt[bukaAlt] === o : false;
+      html += '<button type="button" class="btn btn-ghost' + (dipilih ? ' is-done' : '') +
+        '" data-alt-pilih="' + esc(o) + '">' + esc(o) + '</button>';
+    });
+    html += '</div>';
+  }
+  // <details> alternatif global kekal (harness ui-smoke.html baris 495)
   if (r.alternatif.length) {
     html += '<details class="jawi-rumi-alt"><summary>Alternatif</summary><p>' +
       esc(r.alternatif.join(" · ")) + "</p></details>";
@@ -4456,8 +4490,31 @@ function paparJawiRumi() {
   $("jawiRumiKeluaran").innerHTML = html;
 }
 
+// Reset state bila teks input berubah
+var inputJrSblm = null;
+var pilihAlt = {};    // indeks -> rumi dipilih pengguna
+var bukaAlt = null;   // indeks kata sedang buka pemilih
+
+// Pemilih klik: butang kata & pilihan
+$("jawiRumiKeluaran").addEventListener("click", function (e) {
+  var t = e.target.closest ? e.target.closest("[data-i],[data-alt-pilih]") : null;
+  if (!t) return;
+  if (t.hasAttribute("data-i")) {
+    // Klik butang kata — tukar status buka
+    var i = +t.getAttribute("data-i");
+    bukaAlt = (bukaAlt === i) ? null : i;
+  } else if (t.hasAttribute("data-alt-pilih")) {
+    // Klik pilihan — simpan dan tutup
+    var o = t.getAttribute("data-alt-pilih");
+    pilihAlt[bukaAlt] = o; bukaAlt = null;
+  }
+  paparJawiRumi();
+});
+
 $("jawiRumiButang").addEventListener("click", paparJawiRumi);
 $("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
+
+initJrmap();
 initJrmap();
 
 syncThemeIcon();

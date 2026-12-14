@@ -60,6 +60,29 @@ test('Jawi → Rumi: kamus penuh dimuat dan kes penerimaan', async ({ page }) =>
   }
 });
 
+test('Jawi → Rumi: alternatif kata boleh dipilih pengguna', async ({ page }) => {
+  await page.goto('/jawi-converter.html');
+  await page.locator('#navRail [data-tab="jawiRumi"]').click();
+  const inp = page.locator('#jawiRumiMasukan');
+  await inp.fill('سنة');
+  await expect(page.locator('#jawiRumiKeluaran')).toContainText('sanat');
+
+  // Kata beralternatif jadi butang klik
+  const kata = page.locator('#jawiRumiKeluaran .jawi-rumi-teks .kata-alt');
+  await expect(kata).toHaveCount(1);
+  await kata.first().click();
+
+  // Senarai pilihan muncul
+  const pilihan = page.locator('#jawiRumiKeluaran .alt-pilih .btn');
+  await expect(pilihan).not.toHaveCount(0);
+
+  // Pilih alternatif: teks utama bertukar
+  await pilihan.filter({ hasText: 'sunnah' }).click();
+  const teks = page.locator('#jawiRumiKeluaran .jawi-rumi-teks');
+  await expect(teks).toContainText('sunnah');
+  await expect(teks).not.toContainText('sanat');
+});
+
 test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   let text = '';
