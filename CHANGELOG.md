@@ -2,6 +2,16 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.7.4] - 2026-12-15
+
+### Changed
+
+- Saiz `jawi-converter.html` dikecilkan 1,061,541 → 746,192 bait (−30%):
+  - `JRMAP_GZIP`: 64,563 entri disort ikut kunci dan didepan-kod (front-coding), dua blob gzip berasingan (kunci/nilai), format baharu dipisah `String.fromCharCode(1)`; penyahhut `initJrmap()` dan parser ujian dikemas kini.
+  - Logo PNG diperkecil ke 359×132 (paparan sebenar 104px/88px lebar) dengan pilihan penapis optimal.
+  - Font woff2 di-subset ke julat Arab + Latin yang dipakai (94,032 → 83,512 bait).
+- `tools/test-jawi-rumi.js`: parser fixture ikut format JRMAP baharu.
+
 ## [1.7.3] - 2026-12-15
 
 ### Fixed

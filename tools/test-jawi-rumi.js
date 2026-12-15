@@ -46,10 +46,24 @@ let embedded = null;
 try {
   if (!gzMatch) throw new Error('JRMAP_GZIP tiada');
   const txt = zlib.gunzipSync(Buffer.from(gzMatch[1], 'base64')).toString('utf8');
-  embedded = new Map(txt.split('\n').filter(Boolean).map(line => {
-    const i = line.indexOf('|');
-    return [line.slice(0, i), line.slice(i + 1).split(',')];
-  }));
+  // Format: kunci front-code + String.fromCharCode(1) + nilai front-code (disort ikut kunci).
+  // Awalan setiap baris = panjang prefix bersama dengan baris sebelum + 32.
+  const sep = txt.indexOf(String.fromCharCode(1));
+  if (sep < 0) throw new Error('separateur hilang');
+  const unfc = part => {
+    const out = [];
+    let prev = '';
+    for (const line of part.split('\n')) {
+      const p = line.charCodeAt(0) - 32;
+      const cur = prev.slice(0, p) + line.slice(1);
+      out.push(cur);
+      prev = cur;
+    }
+    return out;
+  };
+  const keys = unfc(txt.slice(0, sep));
+  const vals = unfc(txt.slice(sep + 1));
+  embedded = new Map(keys.map((k, i) => [k, vals[i].split(',')]));
 } catch (e) {}
 ok('JRMAP_GZIP embedded + boleh dinyahmampat', !!embedded);
 ok('JRMAP_GZIP sepadan dengan fixture',
