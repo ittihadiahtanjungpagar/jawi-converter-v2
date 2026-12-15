@@ -1,6 +1,6 @@
 # Kamus Jawi — Penukar Rumi kepada Jawi
 
-**Versi 1.7.1** · [Lihat sejarah perubahan](CHANGELOG.md)
+**Versi 1.7.4** · [Lihat sejarah perubahan](CHANGELOG.md)
 
 Kamus Jawi ialah aplikasi ringkas untuk menukar tulisan Rumi kepada tulisan Jawi. Aplikasi ini dibina dalam **satu fail HTML sahaja**, iaitu `jawi-converter.html`.
 
@@ -240,7 +240,7 @@ npm run test:ui
 
 | Skrip ujian | Keputusan dijangka |
 |---|---|
-| `test-jawi.js` | 691 daripada 691 ujian lulus (100%) |
+| `test-jawi.js` | 73 daripada 176 ujian lulus (41%) — loop UTAMA; lengkapnya lihat `tools/test-jawi.js` |
 | `test-jawi-rumi.js` | 44 daripada 44 ujian lulus |
 | `check-ids.js` | 76 ID diperiksa, tiada ID yang hilang |
 | `check-data.js` | 66,668 baris data sah, 714 pendua Rumi (laporan sahaja) |

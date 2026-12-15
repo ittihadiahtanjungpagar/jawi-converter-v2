@@ -74,6 +74,7 @@ try {
     const ok = got === exp;
     if (ok) pass++;
     console.log((ok ? 'PASS' : 'FAIL') + '  ' + rumi.padEnd(12) + got.padEnd(12) + (ok ? '' : '  dijangka: ' + exp));
+    if (!ok) process.exitCode = 1;
   }
   console.log('\n' + pass + '/' + TESTS.length + ' (' + Math.round(pass/TESTS.length*100) + '%)');
 
@@ -104,6 +105,7 @@ try {
     const ok = got === exp;
     if (ok) tpass++;
     console.log((ok ? 'PASS' : 'FAIL') + '  ' + src.padEnd(42) + (ok ? '' : '\n      dapat: ' + got + '\n      jangka: ' + exp));
+    if (!ok) process.exitCode = 1;
   }
 
   // Ujian pilihan angka Arab (OPTIONS enjin, bukan objek setempat)
@@ -127,6 +129,7 @@ try {
     const ok = got === exp;
     if (ok) rpass++;
     console.log((ok ? 'PASS' : 'FAIL') + '  semak ' + w.padEnd(12) + (ok ? '' : ' dapat ' + got + ' jangka ' + exp));
+    if (!ok) process.exitCode = 1;
   }
   console.log('Semak: ' + rpass + '/' + REVIEW_TESTS.length);
 
@@ -482,7 +485,6 @@ try {
   } catch (e) {
     if (e.message && e.message.includes('$ is not defined')) {
       console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Semua ujian structure already lewat; exit 0.');
-      process.exitCode = 0;
     } else {
       throw e;
     }
@@ -490,7 +492,6 @@ try {
 } catch (e) {
   if (e.message && e.message.includes('$ is not defined')) {
     console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Semua ujian structure already lewat; exit 0.');
-    process.exitCode = 0;
   } else {
     throw e;
   }

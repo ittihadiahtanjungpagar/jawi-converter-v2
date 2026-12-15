@@ -2701,6 +2701,9 @@ function esc(s) {
     return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
   });
 }
+function tandaBaca(s) {
+  return /[،؛؟.,!?;:]$/.test(s) ? s.match(/[、؛؟.,!?;:]$/)[0] : '';
+}
 
 /* ── Kad kata ───────────────────────────────────────────────────────── */
 
@@ -4462,7 +4465,7 @@ function paparJawiRumi() {
   r.perkataan.forEach(function (p, i) {
     if (i) html += ' ';
     // dapatipun suffix tanda baca dari rumi
-    var pun = /[،؛؟.,!?;:]$/.test(p.rumi) ? p.rumi.match(/[،؛؟.,!?;:]$/)[0] : '';
+    var pun = tandaBaca(p.rumi);
     var teks = (i in pilihAlt) ? (pilihAlt[i] + pun) : p.rumi;
     if (p.alternatif.length) {
       html += '<button type="button" class="kata-alt' + (bukaAlt === i ? ' buka' : '') +
@@ -4484,7 +4487,7 @@ function paparJawiRumi() {
   if (bukaAlt != null && r.perkataan[bukaAlt]) {
     var p = r.perkataan[bukaAlt];
     // Extract trailing punct from p.rumi and append to each alternative
-    var pun = /[،؛؟.,!?;:]$/.test(p.rumi) ? p.rumi.match(/[،؛؟.,!?;:]$/)[0] : '';
+    var pun = tandaBaca(p.rumi);
     var ops = [p.rumi].concat(p.alternatif.map(function (o) { return o + pun; }));
     html += '<div class="alt-pilih" role="group" aria-label="Pilih bacaan">';
     ops.forEach(function (o) {
@@ -4526,7 +4529,6 @@ $("jawiRumiKeluaran").addEventListener("click", function (e) {
 $("jawiRumiButang").addEventListener("click", paparJawiRumi);
 $("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
 
-initJrmap();
 initJrmap();
 
 syncThemeIcon();

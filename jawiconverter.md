@@ -297,7 +297,7 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Luar talian | 0 rujukan `http`, `@import` atau `url(http)` |
 | Saiz fail | 414,057 bait (~404 KB) |
 | Pelayar | Muat semula bersih, tiada ralat konsol, 1000px dan 360px tiada limpahan mendatar |
-| Ujian UI (`ui-smoke.html`) | **46/46** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, JawiRumi, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
+| Ujian UI (`ui-smoke.html`) | **44/44** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, JawiRumi, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
 Contoh output halaman:

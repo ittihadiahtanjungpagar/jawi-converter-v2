@@ -106,8 +106,32 @@ const pairs = [...map].map(([jawi, list]) => {
     (a.rumi < b.rumi ? -1 : a.rumi > b.rumi ? 1 : 0));
   return [jawi, list.map(x => x.rumi)];
 });
-const compact = pairs.map(([j, rs]) => j + '|' + rs.join(',')).join('\n');
-const gz = zlib.gzipSync(Buffer.from(compact, 'utf8'), { level: 9 });
+// Sort pairs by Jawi key for deterministic front‑coding
+pairs.sort((a, b) => (a[0] < b[0] ? -1 : a[0] > b[0] ? 1 : 0));
+
+// Front‑code keys: each line starts with charCode(prefixLen+32) then the key
+let keyTxt = '';
+let prevKey = '';
+for (const [j] of pairs) {
+  let p = 0;
+  while (p < prevKey.length && p < j.length && prevKey[p] === j[p]) p++;
+  keyTxt += String.fromCharCode(p + 32) + j + '\n';
+  prevKey = j;
+}
+
+// Front‑code values: each line is rumi list joined by comma, with same scheme
+let valTxt = '';
+let prevVal = '';
+for (const [, rs] of pairs) {
+  const val = rs.join(',');
+  let p = 0;
+  while (p < prevVal.length && p < val.length && prevVal[p] === val[p]) p++;
+  valTxt += String.fromCharCode(p + 32) + val + '\n';
+  prevVal = val;
+}
+
+const combined = keyTxt + String.fromCharCode(1) + valTxt;
+const gz = zlib.gzipSync(Buffer.from(combined, 'utf8'), { level: 9 });
 const b64 = gz.toString('base64');
 
 fs.writeFileSync(FIXTURE, JSON.stringify({ count: pairs.length, pairs }, null, 1), 'utf8');
