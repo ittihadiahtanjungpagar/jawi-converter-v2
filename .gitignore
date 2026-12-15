@@ -3,4 +3,7 @@ test-results/
 playwright-report/
 .DS_Store
 graphify-out/
+.venv/
+*-output.txt
+*.bak
 
