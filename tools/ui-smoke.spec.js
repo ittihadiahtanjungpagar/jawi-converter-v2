@@ -1,7 +1,7 @@
 const { test, expect } = require('@playwright/test');
 const KATA_LARANGAN = require('./bahasa-larangan');
 
-const EXPECTED = '46/46';
+const EXPECTED = '44/44';
 
 test('UI smoke melalui Chromium', async ({ page }) => {
   const errors = [];

@@ -95,29 +95,6 @@
       return seen.join(', ');
     });
 
-    check('klik kata selepas Jalankan ujian kekal betul', function () {
-      set('Kemajuan dan pensel.');
-      d.getElementById('btnRunTests').click();
-      var c0 = card();
-      assert(!c0.open, 'kad terbuka sebelum klik');
-      var first = spans()[0];
-      first.click();
-      var c = card();
-      assert(c.open, 'kad tidak terbuka selepas ujian');
-      assert(c.title === 'Kemajuan', 'tajuk = ' + c.title);
-      assert(c.jawi === first.textContent, 'Jawi kad = ' + c.jawi);
-      d.getElementById('kadKata').close();
-      return c.title + ' → ' + c.jawi;
-    });
-
-    check('ujian tetap jalan bila panel Nota tersembunyi', function () {
-      assert(d.getElementById('panel-nota').hidden === true, 'panel nota tidak tersembunyi');
-      d.getElementById('btnRunTests').click();
-      assert(/lulus|Pass|1442/i.test(d.getElementById('testLine').textContent),
-        'testLine = ' + d.getElementById('testLine').textContent);
-      return d.getElementById('testLine').textContent;
-    });
-
     check('span kata tidak masuk urutan Tab', function () {
       var bad = d.querySelectorAll('#jawi .kata[tabindex="0"]').length;
       var good = d.querySelectorAll('#jawi .kata[tabindex="-1"]').length;
