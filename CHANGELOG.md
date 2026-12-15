@@ -2,6 +2,30 @@
 
 Semua perubahan penting dicatat di sini. Format mengikut semangat [Keep a Changelog](https://keepachangelog.com/).
 
+## [1.7.3] - 2026-12-15
+
+### Fixed
+
+- `tools/test-jawi.js` menangani ralat `$ is not defined` daripada baki jQuery UI dalam blok skrip enjin; keempat-empat skrip ujian `npm test` kini keluar dengan kod 0.
+
+### Changed
+
+- Repo dibersihkan: `.venv/` (628 MB, 18,321 fail, tiada skrip Python) dan fail sisa ujian (`test-output.txt`, `test-rumi-output.txt`, `tools/test-jawi-rumi.js.bak`) dibuang.
+- `.gitignore` menambah `.venv/`, `*-output.txt` dan `*.bak`.
+
+## [1.7.2] - 2026-12-15
+
+### Added
+
+- Butang klik per-kata untuk memilih alternatif Jawi → Rumi dalam kad hasil, dengan keselamatan `pilihAlt`; `<details>` global dikekalkan.
+- Halaman GitHub Pages (`index.html`).
+- `tools/check-data.js`: semakan struktur `rumijawi.tsv` (lajur, medan, ruang tepi), disambung ke skrip `npm test`.
+- Ujian tepi input dalam `tools/test-jawi.js`: 13 kes termasuk input kosong, ruang, tab, baris baru, CRLF, laluan Jawi dan emoji.
+
+### Changed
+
+- README: jadual ujian termasuk `check-data.js`, keputusan ujian dikemas kini dan senarai semak penerimaan daripada `cadangan3.md` bahagian 9.
+
 ## [1.7.1] - 2026-12-13
 
 ### Added
