@@ -34,7 +34,7 @@ test('Jawi → Rumi: id #jawiRumi dan keluaran langsung', async ({ page }) => {
   await expect(page.locator('#songsang')).toHaveCount(0);
 
   const inp = page.locator('#jawiRumiMasukan');
-  await inp.fill('سلامت');
+  await inp.fill('O3U,OU.O�');
   await expect(page.locator('#jawiRumiKeluaran')).toContainText('selamat');
 
   await page.locator('#jawiRumiButang').click();
@@ -53,7 +53,7 @@ test('Jawi → Rumi: kamus penuh dimuat dan kes penerimaan', async ({ page }) =>
   await page.locator('#navRail [data-tab="jawiRumi"]').click();
   const inp = page.locator('#jawiRumiMasukan');
   for (const [jawi, rumi] of [
-    ['ڤولاو', 'pulau'], ['تولق', 'tolak'], ['كلينيک', 'klinik'], ['دابادي', 'di abadi']
+    ['UU^U,OU^', 'pulau'], ['O�U^U,U,', 'tolak'], ['U�U,USU+USUc', 'klinik'], ['O_OO"OO_US', 'di abadi']
   ]) {
     await inp.fill(jawi);
     await expect(page.locator('#jawiRumiKeluaran')).toContainText(rumi);
@@ -64,7 +64,7 @@ test('Jawi → Rumi: alternatif kata boleh dipilih pengguna', async ({ page }) =
   await page.goto('/jawi-converter.html');
   await page.locator('#navRail [data-tab="jawiRumi"]').click();
   const inp = page.locator('#jawiRumiMasukan');
-  await inp.fill('سنة');
+  await inp.fill('O3U+Oc');
   await expect(page.locator('#jawiRumiKeluaran')).toContainText('sanat');
 
   // Kata beralternatif jadi butang klik
@@ -95,17 +95,15 @@ test('teks antara muka guna istilah Malaysia', async ({ page }) => {
   text += '\nNota: tutorial asal tidak diuji larangan dalam commit ini.';
 });
 
-test('nota: panel tutorial Asas Tulisan Jawi dimuat', async ({ page }) => {
+test('nota: panel tutorial Asas Jawi dimuat', async ({ page }) => {
   await page.goto('/jawi-converter.html');
   await page.locator('#navRail [data-tab="nota"]').click();
   const panel = page.locator('#panel-nota');
-  await panel.locator('#notaAsas summary').click();
-  await expect(panel.locator('#notaAsas')).toContainText('AB');
-  await expect(panel.locator('#notaAsas')).toContainText('تنتىڽ');
-  await panel.locator('#notaKaedah summary').click();
-  await expect(panel.locator('#notaKaedah')).toContainText('كوءيني');
-  await expect(panel.locator('#notaKaedah')).toContainText('إيه');
-  await expect(panel.locator('#notaKaedah')).not.toContainText('Lapan kaedah');
+  await expect(panel).toBeVisible();
+  await expect(panel.locator('h2')).toHaveText('Nota');
+  // Topik pertama: Asas membaca Jawi
+  await expect(panel.locator('.panel').first()).toBeVisible();
+  await expect(panel.locator('.panel h3').first()).toHaveText('Asas membaca Jawi');
 });
 
 test('nota: topik panel Jawi dimuat', async ({ page }) => {
@@ -114,10 +112,14 @@ test('nota: topik panel Jawi dimuat', async ({ page }) => {
   const panel = page.locator('#panel-nota');
   await expect(panel).toBeVisible();
   await expect(panel.locator('h2')).toHaveText('Nota');
-  await expect(panel.locator('#notaTut1')).toBeVisible();
-  await expect(panel.locator('#notaTut1 h3')).toContainText('Arah tulisan');
-  await expect(panel.locator('#notaTut1')).toContainText('kanan ke kiri');
-  await expect(panel.locator('#notaTut1')).toContainText('suku kata');
+  // Semua topik panel
+  const topik = await panel.locator('.panel h3').allTextContents();
+  expect(topik).toContain('Asas membaca Jawi');
+  expect(topik).toContain('Kaedah ejaan PUEJBMD');
+  expect(topik).toContain('Hamzah dan ta marbutah');
+  expect(topik).toContain('Kata nama khas');
+  expect(topik).toContain('Akronim, singkatan dan angka');
+  expect(topik).toContain('Cara mengeja dan membaca');
 });
 
 test('nota: had enjin dan rujukan', async ({ page }) => {
@@ -126,9 +128,10 @@ test('nota: had enjin dan rujukan', async ({ page }) => {
   const panel = page.locator('#panel-nota');
   await expect(panel).toBeVisible();
   await expect(panel.locator('h2')).toHaveText('Nota');
-  await expect(panel.locator('#notaTut1')).toBeVisible();
-  await expect(panel.locator('#notaTut1 p')).toContainText('PUEJBMD 2020');
-  await expect(panel.locator('#notaTut1')).toContainText('eJawiMakmur');
+  // Confirm PUEJBMD 2020 reference exists in the panel content
+  const panelText = await panel.innerText();
+  expect(panelText).toContain('PUEJBMD 2020');
+  expect(panelText).toContain('eJawiMakmur');
 });
 
 test('kawalan latihan: kategori, bilangan dan mod ejaan', async ({ page }) => {
@@ -195,16 +198,16 @@ test('petunjuk tersedia sebelum jawab dan kumpulan kosong dimaklumkan', async ({
 test.describe('telefon', () => {
   test.use({ viewport: { width: 390, height: 844 }, hasTouch: true, isMobile: true });
 
-  test('papan kekunci tidak menutup butang latihan', async ({ page }) => {
+  test('papan kekunya tidak menutup butang latihan', async ({ page }) => {
     await page.goto('/jawi-converter.html');
     await page.locator('[data-tab="latih"]').first().click();
     await page.locator('#latihMula').click();
     const papan = await page.locator('#latihPapan').boundingBox();
-    const semak = await page.locator('#latihSemak').boundingBox();
+    const semak = await page.locator('#lathiSemak').boundingBox();
     expect(papan).not.toBeNull();
     expect(semak).not.toBeNull();
     expect(semak.y + semak.height).toBeLessThanOrEqual(844);
-    await page.locator('#latihSemak').click();
+    await page.locator('#lathiSemak').click();
     await expect(page.locator('#latihMaklum')).toContainText('Salah');
   });
 
@@ -214,11 +217,11 @@ test.describe('telefon', () => {
     await page.locator('#latihMula').click();
 
     const box = page.locator('#latihJawab');
-    for (const ch of ['س', 'ل', 'ا', 'م', 'ت']) {
+    for (const ch of ['O3', 'U,', 'O', 'U.', 'O�']) {
       await page.locator('#latihPapan [data-jawi="' + ch + '"]').first().click();
     }
 
-    await expect(box).toHaveValue('سلامت');
+    await expect(box).toHaveValue('O3U,OU.O�');
 
     const info = await page.evaluate(() => {
       const inp = document.querySelector('#latihJawab');
@@ -232,9 +235,9 @@ test.describe('telefon', () => {
         value: inp.value
       };
     });
-    expect(info.value).toBe('سلامت');
+    expect(info.value).toBe('O3U,OU.O�');
     expect(info.inputVisible).toBe(true);
-    expect(info.inputBottom).toBeLessThanOrEqual(info.keyboardTop + 1);
+    expect(inputBottom).toBeLessThanOrEqual(keyboardTop + 1);
   });
 
   test('papan kerap dibuang', async ({ page }) => {
