@@ -709,6 +709,17 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
 }
 
 </style>
+<style>
+#panel-nota .body h3{margin:22px 0 8px;font-size:1.05em}
+#panel-nota .body h4{margin:16px 0 6px}
+#panel-nota .body{overflow-wrap:anywhere}
+#panel-nota .j{font-family:var(--jawi)}
+#panel-nota th,#panel-nota td{overflow-wrap:normal}
+#panel-nota blockquote{margin:0;padding:2px 12px;border-left:4px solid var(--line)}
+#panel-nota .nota-huruf{display:flex;flex-wrap:wrap;gap:6px}
+#panel-nota .nota-huruf button{width:44px;height:48px;font:1.6rem var(--jawi);color:var(--ink);background:var(--surface-2);border:1px solid var(--line);border-radius:8px;cursor:pointer}
+#panel-nota .nota-huruf button[aria-pressed="true"]{background:var(--ink);color:var(--surface)}
+</style>
 </head>
 <body>
 <div class="app">
@@ -886,79 +897,1956 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
     </section>
 
     <!-- Panel Nota -->
-    <section class="tab-panel"
-         data-panel="nota"
-         aria-label="Nota"
-         hidden
-         id="panel-nota">
-
+    <section class="tab-panel" data-panel="nota" aria-label="Nota" hidden id="panel-nota">
       <h2 class="sr" tabindex="-1">Nota</h2>
-
       <div class="stack">
-
-        <div class="panel">
-          <h3>Asas membaca Jawi</h3>
-          <p>Jawi ditulis dan dibaca dari <b>kanan ke kiri</b>. Tiada huruf besar atau kecil; bentuk huruf bergantung pada kedudukannya dalam perkataan. Sistem ejaan mengutamakan <b>ekonomi</b> (huruf secukupnya), <b>kepastian</b> (ejaan jelas mengurangkan kesamaran) dan <b>ramai pengguna</b> (ejaan yang lazim digunakan).</p>
-          <p>Vokal Jawi: <code>ا</code> (a), <code>ي</code> (i/e taling), <code>و</code> (u/o). Setiap vokal mempunyai tapak khas dalam suku kata.</p>
-          <p>Sambungan huruf: ada kumpulan huruf boleh dan tidak boleh bersambung ke huruf selepasnya.</p>
-        </div>
-
-        <div class="panel">
-          <h3>Kaedah ejaan PUEJBMD</h3>
-          <ol style="margin:0;padding-left:1.5rem;line-height:1.6">
-            <li><b>1. Ejaan lazim.</b> Kata Melayu jati dieja dengan sistem vokal alif, ya dan wau.</li>
-            <li><b>2. Suku kata tertutup (KVK).</b> Bunyi <b>a</b> dalam suku kata tertutup tidak ditulis dengan alif.</li>
-            <li><b>3. E pepet.</b> Di tengah kata, e pepet tidak ditulis dengan huruf vokal; di awal kata ditulis dengan alif.</li>
-            <li><b>4. Hentian glotis.</b> Bunyi <b>k</b> akhir kata Melayu jati ditulis dengan qaf <b>ق</b>, bukan kaf.</li>
-            <li><b>5. Diftong.</b> /ai/, /au/ dan /oi/ ditulis dengan dua huruf vokal supaya tidak keliru dengan /i/ dan /u/.</li>
-            <li><b>6. Hamzah pemisah.</b> Hamzah dipisahkan dengan huruf lain untuk memisahkan bunyi vokal dalam dua suku kata.</li>
-            <li><b>7. Geluncuran.</b> Bunyi luncur [y] dan [w] tidak ditulis berasingan daripada vokal; mengikut bentuk kata dan entri kamus.</li>
-            <li><b>8. Homograf.</b> Hamzah di atas atau di bawah alif boleh membezakan ejaan kata yang sama bunyinya atau nama khas.</li>
-          </ol>
-        </div>
-
-        <div class="panel">
-          <h3>Hamzah dan ta marbutah</h3>
-          <p>Hamzah boleh menjadi pemisah antara dua bunyi vokal atau dikekalkan mengikut ejaan Arab dalam istilah keislaman.</p>
-          <p>Ta marbutah <span class="j">ة</span> pada istilah keislaman dikekalkan mengikut ejaan sumber, seperti <span class="j">اخرة</span> akhirat dan <span class="j">كلمة</span> kalimah. Kata umum yang disebut [t] menggunakan ta <span class="j">ت</span>, seperti <span class="j">عاقبت</span> akibat, <span class="j">سورت</span> surat dan <span class="j">طبيعت</span> tabiat. Kata umum yang disebut [h] menggunakan ha <span class="j">ه</span>, seperti <span class="j">فلسفه</span> falsafah.</p>
-        </div>
-
-        <div class="panel">
-          <h3>Kata nama khas</h3>
-          <p>Nama khas Arab dikekalkan sedekat mungkin dengan ejaan asal walaupun sebutan Melayu berbeza.</p>
-          <p><b>Nama Arab:</b> Abdullah (عبد الله), Aisyah (عائشة), Fatimah (فاطمة), Uthman (عثمان).</p>
-          <p><b>Nama Inggeris:</b> Yvonne (ایۏون), James Bond (جيمز بوند), Nelson Mandela (نيلسن منديلا). Pada sebutan pertama, Jawi boleh disertai nama Rumi dalam kurungan.</p>
-        </div>
-
-        <div class="panel">
-          <h3>Akronim, singkatan dan angka</h3>
-          <p>Akronim yang boleh disebut sebagai perkataan dieja mengikut bunyi dalam bahasa asalnya.</p>
-          <p><b>Akronim:</b> PLUS (ڤلوس), UNESCO (يونيسکو), ASEAN (اسيان).</p>
-          <p><b>Singkatan:</b> DBP (دی.بي.ڤي.), UPM (يو.ڤي.عيم.).</p>
-          <p>Angka yang lazim digunakan dalam teks Jawi ialah angka Arab <b>0–9</b>, dibaca dari kiri ke kanan. Abjad Jawi, abjad Rumi atau angka Roman boleh digunakan untuk penomboran senarai.</p>
-        </div>
-
-        <div class="panel">
-          <h3>Cara mengeja dan membaca</h3>
-          <ol style="margin:0;padding-left:1.5rem;line-height:1.6">
-            <li>Kenal pasti kelompok kata: Melayu jati, serapan Arab atau serapan Inggeris.</li>
-            <li>Baca huruf dan sambungannya dari <b>kanan ke kiri</b>.</li>
-            <li>Gabungkan huruf menjadi suku kata, kemudian baca hingga menjadi perkataan penuh.</li>
-            <li>Semak makna dan ejaan dalam tab <b>Latihan Jawi</b>; rujuk PUEJBMD, KDP atau PRPM jika ragu-ragu.</li>
-          </ol>
-          <p style="margin-top:1rem">Mulakan dengan perkataan mudah seperti <span class="j">بوكو</span> (buku), kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan).</p>
-        </div>
-
-        <div class="panel">
-          <h3>Had enjin dan sumber</h3>
-          <p>Rujukan ejaan mengikut keutamaan: <b>PUEJBMD 2020</b> sebagai pedoman, <b>Kamus Dewan Perdana (KDP 2020)</b> untuk bentuk kata, <b>Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi (DKBM 2016)</b> sebagai daftar kata, kemudian <b>PRPM</b> untuk semakan dalam talian. Audit projek turut membandingkan 1,271 kata dengan <i>eJawiMakmur</i> (MUIP), iaitu rujukan silang, bukan pengganti pedoman.</p>
-          <p>Enjin melaksanakan sebahagian kaedah PUEJBMD 2020, termasuk alif suku kata terbuka, dua belas konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>.</p>
-          <p>Tanda baca Jawi ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
-          <p>Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
-        </div>
-
+<details class="panel" id="notaTut1">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Asas Tulisan Jawi
+<span class="hint">huruf, nombor dan vokal</span></summary>
+<div class="body"><h3>Pengenalan</h3>
+<p>Tutorial ini menghimpunkan kaedah asas dan lanjutan ejaan Jawi Bahasa Melayu berdasarkan bahan rujukan yang diberikan. Susunannya disusun semula daripada pengenalan huruf, sistem bunyi dan suku kata kepada hukum ejaan, imbuhan, kata majmuk, kata pinjaman dan akronim.</p>
+<p>Tujuan tutorial ini adalah untuk membantu pembaca:</p>
+<ul>
+<li>mengenali huruf Jawi dan padanannya dalam tulisan Rumi;</li>
+<li>memahami hubungan antara huruf vokal, konsonan dan suku kata;</li>
+<li>menggunakan hukum ejaan Jawi dalam perkataan Melayu;</li>
+<li>mengeja perkataan berimbuhan, kata ulang dan rangkai kata; dan</li>
+<li>membezakan kaedah ejaan kata Melayu jati daripada kata pinjaman.</li>
+</ul>
+<blockquote>
+<p><strong>Nota penggunaan:</strong> Contoh Jawi dikekalkan berdasarkan bahan sumber yang diberikan. Bagi penerbitan rasmi, pengajaran atau penilaian, semak contoh dan bentuk ejaan dengan naskhah rasmi pedoman DBP kerana sesetengah contoh dalam bahan asal mungkin memerlukan pengesahan atau penyelarasan.</p>
+</blockquote>
+<h3>Carta huruf</h3><div class="nota-huruf" dir="rtl"><button type="button" lang="ms-Arab" data-n="Alif" data-p="a; dalam keadaan tertentu mewakili e pepet">ا</button><button type="button" lang="ms-Arab" data-n="Ba" data-p="b">ب</button><button type="button" lang="ms-Arab" data-n="Ta" data-p="t">ت</button><button type="button" lang="ms-Arab" data-n="Ta Marbutah" data-p="ta marbutah; lazimnya berkaitan bunyi t atau h dalam kata serapan">ة</button><button type="button" lang="ms-Arab" data-n="Tha" data-p="s (th dalam transliterasi tertentu)">ث</button><button type="button" lang="ms-Arab" data-n="Jim" data-p="j">ج</button><button type="button" lang="ms-Arab" data-n="Ca" data-p="c">چ</button><button type="button" lang="ms-Arab" data-n="Ha" data-p="h">ح</button><button type="button" lang="ms-Arab" data-n="Kha" data-p="kh">خ</button><button type="button" lang="ms-Arab" data-n="Dal" data-p="d">د</button><button type="button" lang="ms-Arab" data-n="Dhal" data-p="z (dh dalam transliterasi tertentu)">ذ</button><button type="button" lang="ms-Arab" data-n="Ra" data-p="r">ر</button><button type="button" lang="ms-Arab" data-n="Zai" data-p="z">ز</button><button type="button" lang="ms-Arab" data-n="Sin" data-p="s">س</button><button type="button" lang="ms-Arab" data-n="Syin" data-p="sy">ش</button><button type="button" lang="ms-Arab" data-n="Sad" data-p="s">ص</button><button type="button" lang="ms-Arab" data-n="Dad" data-p="d (dh dalam transliterasi tertentu)">ض</button><button type="button" lang="ms-Arab" data-n="Ta" data-p="t">ط</button><button type="button" lang="ms-Arab" data-n="Za" data-p="z">ظ</button><button type="button" lang="ms-Arab" data-n="Ain" data-p="ain; nilai bunyinya bergantung pada kedudukan dan asal kata">ع</button><button type="button" lang="ms-Arab" data-n="Ghain" data-p="gh">غ</button><button type="button" lang="ms-Arab" data-n="Nga" data-p="ng">ڠ</button><button type="button" lang="ms-Arab" data-n="Fa" data-p="f">ف</button><button type="button" lang="ms-Arab" data-n="Pa" data-p="p">ڤ</button><button type="button" lang="ms-Arab" data-n="Qaf" data-p="k atau q, mengikut jenis perkataan">ق</button><button type="button" lang="ms-Arab" data-n="Kaf" data-p="k">ک</button><button type="button" lang="ms-Arab" data-n="Ga" data-p="g">ݢ</button><button type="button" lang="ms-Arab" data-n="Lam" data-p="l">ل</button><button type="button" lang="ms-Arab" data-n="Mim" data-p="m">م</button><button type="button" lang="ms-Arab" data-n="Nun" data-p="n">ن</button><button type="button" lang="ms-Arab" data-n="Wau" data-p="w, u atau o">و</button><button type="button" lang="ms-Arab" data-n="Va" data-p="v">ۏ</button><button type="button" lang="ms-Arab" data-n="Ha" data-p="h">ه</button><button type="button" lang="ms-Arab" data-n="Hamzah" data-p="hamzah">ء</button><button type="button" lang="ms-Arab" data-n="Ya" data-p="y, i atau e taling">ي</button><button type="button" lang="ms-Arab" data-n="Ya Maqsurah" data-p="e pepet pada akhir perkataan dalam kaedah yang dinyatakan">ى</button><button type="button" lang="ms-Arab" data-n="Nya" data-p="ny">ڽ</button></div><p class="nota-info" aria-live="polite">Tekan satu huruf untuk melihat nama dan padanan Ruminya.</p>
+<h3>1. Arah Tulisan dan Bilangan Huruf</h3>
+<p>Tulisan Jawi ditulis dari <strong>kanan ke kiri</strong>, berbeza daripada tulisan Rumi yang ditulis dari kiri ke kanan. Walau bagaimanapun, angka dalam teks Jawi ditulis dari <strong>kiri ke kanan</strong>.</p>
+<p>Bahan rujukan menyenaraikan 37 huruf Jawi seperti berikut:</p>
+<p><span class="j" dir="rtl" lang="ms-Arab">ا ، ب ، ت ، ة ، ث ، ج ، چ ، ح ، خ ، د ، ذ ، ر ، ز ، س ، ش ، ص ، ض ، ط ، ظ ، ع ، غ ، ڠ ، ف ، ڤ ، ق ، ک ، ݢ ، ل ، م ، ن ، و ، ۏ ، ه ، ء ، ي ، ى ، ڽ</span></p>
+<p>Huruf-huruf ini merangkumi huruf yang digunakan dalam perkataan Melayu serta huruf yang dikekalkan untuk mengeja kata serapan, khususnya daripada bahasa Arab.</p>
+<h3>2. Sistem Penomboran</h3>
+<p>Dalam tulisan Jawi, angka digunakan seperti angka Arab moden: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9. Angka ditulis dari kiri ke kanan walaupun ayat Jawi bergerak dari kanan ke kiri.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">5 نوويمبر 2019</span> — 5 November 2019</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">7.30 - 8.00 ڤاݢي ڤندفترن</span> — 7.30 hingga 8.00 pagi, pendaftaran</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">8.00 - 8.30 ڤاݢي اوچڤن الوان</span> — 8.00 hingga 8.30 pagi, ucapan alu-aluan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سمبوتن کمرديکاءن کالي ک-62</span> — sambutan kemerdekaan kali ke-62</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اولڠ تاهون يڠ ک-21</span> — ulang tahun yang ke-21</li>
+</ul>
+<h3>3. Padanan Huruf Jawi dengan Rumi</h3>
+<p>Padanan huruf membantu pembaca mengenal pasti bunyi yang diwakili oleh sesuatu huruf Jawi. Satu huruf Jawi boleh mempunyai lebih daripada satu padanan Rumi, bergantung pada asal perkataan dan kedudukannya.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Huruf Jawi</th>
+<th>Padanan Rumi / fungsi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ا</span></td>
+<td>a; dalam keadaan tertentu mewakili e pepet</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ب</span></td>
+<td>b</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ت</span></td>
+<td>t</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ة</span></td>
+<td>ta marbutah; lazimnya berkaitan bunyi t atau h dalam kata serapan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ث</span></td>
+<td>s (th dalam transliterasi tertentu)</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ج</span></td>
+<td>j</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">چ</span></td>
+<td>c</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ح</span></td>
+<td>h</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">خ</span></td>
+<td>kh</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">د</span></td>
+<td>d</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ذ</span></td>
+<td>z (dh dalam transliterasi tertentu)</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ر</span></td>
+<td>r</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ز</span></td>
+<td>z</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">س</span></td>
+<td>s</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ش</span></td>
+<td>sy</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ص</span></td>
+<td>s</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ض</span></td>
+<td>d (dh dalam transliterasi tertentu)</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ط</span></td>
+<td>t</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ظ</span></td>
+<td>z</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ع</span></td>
+<td>ain; nilai bunyinya bergantung pada kedudukan dan asal kata</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">غ</span></td>
+<td>gh</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڠ</span></td>
+<td>ng</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ف</span></td>
+<td>f</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤ</span></td>
+<td>p</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ق</span></td>
+<td>k atau q, mengikut jenis perkataan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ک</span></td>
+<td>k</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢ</span></td>
+<td>g</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ل</span></td>
+<td>l</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">م</span></td>
+<td>m</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ن</span></td>
+<td>n</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">و</span></td>
+<td>w, u atau o</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ۏ</span></td>
+<td>v</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ه</span></td>
+<td>h</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ء</span></td>
+<td>hamzah</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ي</span></td>
+<td>y, i atau e taling</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ى</span></td>
+<td>e pepet pada akhir perkataan dalam kaedah yang dinyatakan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڽ</span></td>
+<td>ny</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Perhatian:</strong> Jangan menentukan ejaan hanya dengan menukar setiap huruf Rumi kepada satu huruf Jawi. Ejaan Jawi turut bergantung pada pola suku kata, hukum tertentu dan asal-usul perkataan.</p>
+<h3>4. Nama Huruf Jawi</h3>
+<p>Mengenali nama huruf memudahkan pembelajaran, pengejaan secara lisan dan penerangan tentang bentuk tulisan.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Huruf</th>
+<th>Nama Jawi</th>
+<th>Nama Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ا</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">اليف</span></td>
+<td>Alif</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ب</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">باء</span></td>
+<td>Ba</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ت</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">تاء</span></td>
+<td>Ta</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ة</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">تاء مربوطه</span></td>
+<td>Ta Marbutah</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ث</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ثاء</span></td>
+<td>Tha</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ج</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">جيم</span></td>
+<td>Jim</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">چ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">چا</span></td>
+<td>Ca</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ح</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">حاء</span></td>
+<td>Ha</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">خ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">خاء</span></td>
+<td>Kha</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">د</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">دال</span></td>
+<td>Dal</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ذ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ذال</span></td>
+<td>Dhal</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ر</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">راء</span></td>
+<td>Ra</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ز</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">زاي</span></td>
+<td>Zai</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">س</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">سين</span></td>
+<td>Sin</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ش</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">شين</span></td>
+<td>Syin</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ص</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">صاد</span></td>
+<td>Sad</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ض</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ضاد</span></td>
+<td>Dad</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ط</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">طاء</span></td>
+<td>Ta</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ظ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ظاء</span></td>
+<td>Za</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ع</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">عين</span></td>
+<td>Ain</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">غ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">غين</span></td>
+<td>Ghain</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڠ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڠا</span></td>
+<td>Nga</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ف</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">فاء</span></td>
+<td>Fa</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤا</span></td>
+<td>Pa</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ق</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">قاف</span></td>
+<td>Qaf</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ک</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کاف</span></td>
+<td>Kaf</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢا</span></td>
+<td>Ga</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ل</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">لام</span></td>
+<td>Lam</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">م</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ميم</span></td>
+<td>Mim</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ن</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">نون</span></td>
+<td>Nun</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">و</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">واو</span></td>
+<td>Wau</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ۏ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ۏا</span></td>
+<td>Va</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ه</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">هاء</span></td>
+<td>Ha</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ء</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">همزه</span></td>
+<td>Hamzah</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ي</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ياء</span></td>
+<td>Ya</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ى</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ياء مقصوره</span></td>
+<td>Ya Maqsurah</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڽ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڽا</span></td>
+<td>Nya</td>
+</tr>
+</tbody>
+</table></div>
+<h3>5. Konsonan Melayu Jati</h3>
+<p>Bahan rujukan menyenaraikan 20 huruf sebagai konsonan Melayu jati, termasuk hamzah dan huruf Jawi tambahan:</p>
+<p><span class="j" dir="rtl" lang="ms-Arab">ب ، ت ، ج ، چ ، د ، ر ، س ، ڠ ، ڤ ، ق ، ک ، ݢ ، ل ، م ، ن ، و ، ه ، ء ، ي ، ڽ</span></p>
+<p>Senarai ini perlu difahami dalam konteks pengelasan yang digunakan oleh bahan rujukan. Dalam penggunaan sebenar, huruf Jawi juga digunakan untuk mengeja kata pinjaman yang mempunyai bunyi atau bentuk ejaan tersendiri.</p>
+<h3>6. Jenis Huruf: Vokal dan Konsonan</h3>
+<p>Huruf Jawi boleh dibahagikan secara asas kepada dua kumpulan:</p>
+<ol>
+<li><strong>Huruf vokal utama:</strong> <span class="j" dir="rtl" lang="ms-Arab">ا</span> (alif), <span class="j" dir="rtl" lang="ms-Arab">و</span> (wau) dan <span class="j" dir="rtl" lang="ms-Arab">ي</span> (ya). Ketiga-tiganya digunakan untuk mewakili bunyi vokal dalam perkataan Melayu.</li>
+<li><strong>Huruf konsonan:</strong> Huruf selain huruf vokal utama yang berfungsi mewakili bunyi konsonan.</li>
+</ol>
+<p>Huruf <strong><span class="j" dir="rtl" lang="ms-Arab">ى</span> (ya tanpa titik)</strong> mempunyai fungsi khusus dalam kaedah yang dihuraikan di sini, iaitu mewakili bunyi <strong>e pepet pada akhir perkataan</strong>. Contoh yang diberikan ialah:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ۏنداليسمى</span> — vandalisme</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ناسيوناليسمى</span> — nasionalisme</li>
+</ul>
+<h3>7. Bunyi Vokal dan Gabungan Huruf</h3>
+<p>Dalam tulisan Jawi, bunyi vokal tidak semestinya ditulis dengan cara yang sama seperti ejaan Rumi. Huruf vokal yang digunakan bergantung pada bunyi dan kedudukan vokal dalam suku kata.</p>
+<p>Padanan asas yang dinyatakan dalam bahan rujukan:</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Huruf Jawi</th>
+<th>Bunyi vokal</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ا</span></td>
+<td>a dan e pepet</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ي</span></td>
+<td>i dan e taling</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">و</span></td>
+<td>u dan o</td>
+</tr>
+</tbody>
+</table></div>
+<p>Contoh gabungan huruf <span class="j" dir="rtl" lang="ms-Arab">ب</span> dengan vokal:</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Ejaan Jawi</th>
+<th>Bacaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">با</span></td>
+<td>ba</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ب</span></td>
+<td>be (e pepet)</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بي</span></td>
+<td>be (e taling)</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بي</span></td>
+<td>bi</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بو</span></td>
+<td>bo</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بو</span></td>
+<td>bu</td>
+</tr>
+</tbody>
+</table></div>
+<p>Sesetengah gabungan kelihatan sama dalam tulisan Jawi tetapi mempunyai bacaan berbeza. Oleh itu, pembaca perlu menggunakan konteks perkataan untuk menentukan sebutan yang tepat.</p>
+<p><strong>Alif tunggal:</strong> Huruf <span class="j" dir="rtl" lang="ms-Arab">ا</span> boleh mewakili bunyi a atau e pepet dalam keadaan tertentu.</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">اڤي</span> — api</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">امق</span> — emak</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut2">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Struktur Suku Kata dan Ejaan Lazim
+<span class="hint">suku kata dan ejaan lazim</span></summary>
+<div class="body">
+<h3>8. Kaedah Ejaan Lazim</h3>
+<p>Ejaan lazim ialah kaedah umum mengeja perkataan dengan menggunakan huruf Jawi yang bersesuaian dengan bunyi dan pola suku katanya. Kaedah ini menjadi asas sebelum seseorang mempelajari hukum ejaan yang lebih khusus.</p>
+<p>Untuk menentukan ejaan, kenal pasti:</p>
+<ol>
+<li>bilangan suku kata;</li>
+<li>sama ada setiap suku kata terbuka atau tertutup; dan</li>
+<li>bunyi vokal yang terdapat dalam setiap suku kata.</li>
+</ol>
+<p><strong>Suku kata terbuka</strong> berakhir dengan bunyi vokal, manakala <strong>suku kata tertutup</strong> berakhir dengan bunyi konsonan.</p>
+<h3>9. Pola Tertutup + Terbuka</h3>
+<p>Pola ini mempunyai suku kata pertama yang berakhir dengan konsonan, diikuti suku kata kedua yang berakhir dengan vokal.</p>
+<p><strong>Contoh:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سرتا</span></td>
+<td>serta</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">هربا</span></td>
+<td>herba</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤينتو</span></td>
+<td>pintu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بوندا</span></td>
+<td>bonda</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">توڠݢو</span></td>
+<td>tunggu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بنتو</span></td>
+<td>bantu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تڠکي</span></td>
+<td>tangki</td>
+</tr>
+</tbody>
+</table></div>
+<h3>10. Pola Terbuka + Terbuka</h3>
+<p>Kedua-dua suku kata dalam pola ini berakhir dengan bunyi vokal.</p>
+<p><strong>Contoh:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بيلا</span></td>
+<td>bila</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">لادا</span></td>
+<td>lada</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢولا</span></td>
+<td>gula</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">جاتي</span></td>
+<td>jati</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بولو</span></td>
+<td>bulu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">باتو</span></td>
+<td>batu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کوکو</span></td>
+<td>kuku</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بيسو</span></td>
+<td>bisu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢيݢي</span></td>
+<td>gigi</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کولي</span></td>
+<td>kuli</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">رودا</span></td>
+<td>roda</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سيلا</span></td>
+<td>sila</td>
+</tr>
+</tbody>
+</table></div>
+<h3>11. Pola Tertutup + Tertutup</h3>
+<p>Pola ini terdiri daripada dua suku kata yang masing-masing berakhir dengan konsonan.</p>
+<p><strong>Contoh:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بڠکيت</span></td>
+<td>bangkit</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">دعوت</span></td>
+<td>dakwat</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بنتل</span></td>
+<td>bantal</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">توندوق</span></td>
+<td>tunduk</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بينتڠ</span></td>
+<td>bintang</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">چينچين</span></td>
+<td>cincin</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تيڠکڤ</span></td>
+<td>tingkap</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ݢڠݢم</span></td>
+<td>genggam</td>
+</tr>
+</tbody>
+</table></div>
+<h3>12. Pola Terbuka + Tertutup</h3>
+<p>Suku kata pertama berakhir dengan vokal, manakala suku kata kedua berakhir dengan konsonan.</p>
+<p><strong>Contoh:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تاهون</span></td>
+<td>tahun</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بوروڠ</span></td>
+<td>burung</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">باڠون</span></td>
+<td>bangun</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سيکيت</span></td>
+<td>sikit</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">باليق</span></td>
+<td>balik</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بوکيت</span></td>
+<td>bukit</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">جالن</span></td>
+<td>jalan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤيکول</span></td>
+<td>pikul</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بولن</span></td>
+<td>bulan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بيلڠ</span></td>
+<td>bilang</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ماکن</span></td>
+<td>makan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تيلم</span></td>
+<td>tilam</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کاون</span></td>
+<td>kawan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سيکڤ</span></td>
+<td>sikap</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تاکوت</span></td>
+<td>takut</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سوکن</span></td>
+<td>sukan</td>
+</tr>
+</tbody>
+</table></div>
+<h3>13. Suku Kata Tertutup KVK yang Tidak Menggunakan Alif</h3>
+<p>Bagi satu suku kata tertutup berpola <strong>KVK</strong> yang mempunyai vokal <strong>a</strong>, huruf alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>) lazimnya tidak ditulis. Kaedah ini dikenali dalam bahan rujukan sebagai hukum KVK.</p>
+<p><strong>Pengecualian yang dinyatakan:</strong></p>
+<ol>
+<li>kata serapan daripada bahasa Arab;</li>
+<li>perkataan tradisi <span class="j" dir="rtl" lang="ms-Arab">دان</span> (dan); dan</li>
+<li>suku kata tertutup yang bermula dengan huruf wau (<span class="j" dir="rtl" lang="ms-Arab">و</span>).</li>
+</ol>
+<p><strong>Contoh tanpa alif:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">تس</span> — tas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جݢ</span> — jag</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بس</span> — bas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چت</span> — cat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مچ</span> — mac</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤس</span> — pas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">رق</span> — rak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">وس</span> — was</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کد</span> — kad</li>
+</ul>
+<p><strong>Contoh pengecualian yang menggunakan alif:</strong></p>
+<ul>
+<li>Perkataan bermula dengan wau: <span class="j" dir="rtl" lang="ms-Arab">واو</span> (wau), <span class="j" dir="rtl" lang="ms-Arab">واڠ</span> (wang), <span class="j" dir="rtl" lang="ms-Arab">واد</span> (wad).</li>
+<li>Kata serapan Arab: <span class="j" dir="rtl" lang="ms-Arab">حال</span> (hal), <span class="j" dir="rtl" lang="ms-Arab">عام</span> (am), <span class="j" dir="rtl" lang="ms-Arab">باب</span> (bab).</li>
+</ul>
+<h3>14. Suku Kata Tertutup yang Mempunyai Dua Huruf</h3>
+<p>Bagi suku kata tertutup KVK yang vokalnya ialah <strong>a</strong> atau <strong>e pepet</strong>, huruf vokal alif tidak diletakkan di tengah suku kata. Huruf kedua ialah konsonan. Pengecualian boleh berlaku apabila alif diperlukan untuk membezakan homograf.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">بڠ</span> (bang) dalam <span class="j" dir="rtl" lang="ms-Arab">بڠسل</span> (bangsal), dan <span class="j" dir="rtl" lang="ms-Arab">بکڠ</span> (bekang).</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چم</span> (cam) dalam <span class="j" dir="rtl" lang="ms-Arab">چمڤور</span> (campur), dan <span class="j" dir="rtl" lang="ms-Arab">چمڤق</span> (campak).</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بن</span> (ban) dalam <span class="j" dir="rtl" lang="ms-Arab">بنتو</span> (bantu), dan <span class="j" dir="rtl" lang="ms-Arab">بنته</span> (bantah).</li>
+</ul>
+<h3>15. Suku Kata Tertutup yang Mempunyai Tiga Huruf</h3>
+<p>Dalam suku kata tertutup yang mempunyai tiga huruf, huruf vokal di tengah ditentukan oleh bunyi vokalnya.</p>
+<h3>15.1 Vokal i dan e taling</h3>
+<p>Huruf ya (<span class="j" dir="rtl" lang="ms-Arab">ي</span>) digunakan untuk mewakili bunyi i dan e taling dalam pola yang diterangkan.</p>
+<p><strong>Contoh bunyi e taling:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">جيم</span> — jem</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سين</span> — sen</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤينديق</span> — pendek</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤينسيل</span> — pensel</li>
+</ul>
+<p><strong>Contoh bunyi i:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤينتس</span> — pintas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چينچين</span> — cincin</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تيندس</span> — tindas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤينتو</span> — pintu</li>
+</ul>
+<h3>15.2 Vokal u dan o</h3>
+<p>Huruf wau (<span class="j" dir="rtl" lang="ms-Arab">و</span>) digunakan untuk mewakili bunyi u dan o.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوڠکوق</span> — songkok</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">لونتور</span> — luntur</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">توڠݢق</span> — tonggak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢونتيڠ</span> — gunting</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بوڠکول</span> — bonggol</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موندور</span> — mundur</li>
+</ul>
+<h3>15.3 Perkataan tiga suku kata atau lebih</h3>
+<p>Bagi perkataan yang mempunyai tiga suku kata atau lebih, huruf alif pada huruf terakhir lazimnya tidak ditulis, kecuali apabila diperlukan untuk membezakan homograf.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سواس</span> — suasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سنتياس</span> — sentiasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤورنام</span> — purnama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤرچاي</span> — percaya</li>
+</ul>
+<p><strong>Contoh pengecualian untuk membezakan homograf:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سراي</span> — serai; <span class="j" dir="rtl" lang="ms-Arab">سرايا</span> — seraya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوڤاي</span> — supai; <span class="j" dir="rtl" lang="ms-Arab">سوڤايا</span> — supaya</li>
+</ul>
+<p>Bagi kata dasar Melayu jati yang mempunyai tiga suku kata atau lebih, alif juga tidak ditulis pada suku kata pertama yang berbunyi <strong>a</strong>, berdasarkan kaedah dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهاݢيا</span> — bahagia</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهاس</span> — bahasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سهاج</span> — sahaja</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دهولو</span> — dahulu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢهارو</span> — gaharu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هلوبا</span> — haloba</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤدوک</span> — paduka</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هلامن</span> — halaman</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut3">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Bentuk Huruf dan Hamzah
+<span class="hint">sambungan huruf dan hamzah</span></summary>
+<div class="body">
+<h3>16. Kelompok Huruf Jawi Berdasarkan Sambungan</h3>
+<p>Bentuk huruf Jawi berubah mengikut kedudukannya dalam perkataan. Ada huruf yang boleh bersambung dengan huruf di kedua-dua belah, manakala ada huruf yang tidak boleh disambung pada bahagian tertentu.</p>
+<h3>16.1 Huruf yang tidak boleh disambung selepasnya</h3>
+<p>Lapan huruf berikut tidak boleh disambung dengan huruf yang datang selepasnya:</p>
+<p><strong><span class="j" dir="rtl" lang="ms-Arab">ا ، ة ، د ، ذ ، ر ، ز ، و ، ۏ</span></strong></p>
+<p>Contoh: <span class="j" dir="rtl" lang="ms-Arab">دوا</span> (dua), <span class="j" dir="rtl" lang="ms-Arab">رودا</span> (roda).</p>
+<h3>16.2 Huruf yang boleh disambung sebelum dan selepasnya</h3>
+<p>Huruf dalam kumpulan ini boleh disambung dengan huruf sebelumnya dan huruf selepasnya:</p>
+<p><strong><span class="j" dir="rtl" lang="ms-Arab">ب ، ت ، ث ، ج ، چ ، ح ، خ ، س ، ش ، ص ، ض ، ط ، ظ ، ع ، غ ، ڠ ، ف ، ڤ ، ق ، ک ، ݢ ، ل ، م ، ن ، ه ، ي ، ى ، ڽ</span></strong></p>
+<p>Contoh: <span class="j" dir="rtl" lang="ms-Arab">بيسيڠ</span> (bising), <span class="j" dir="rtl" lang="ms-Arab">سيمڤن</span> (simpan).</p>
+<h3>16.3 Hamzah tunggal</h3>
+<p>Hamzah (<span class="j" dir="rtl" lang="ms-Arab">ء</span>) ialah huruf yang tidak bersambung dengan huruf sebelum atau selepasnya dalam bentuk tunggal yang dihuraikan.</p>
+<p>Contoh: <span class="j" dir="rtl" lang="ms-Arab">باءيق</span> (baik), <span class="j" dir="rtl" lang="ms-Arab">سوءالن</span> (soalan), <span class="j" dir="rtl" lang="ms-Arab">لاءين</span> (lain).</p>
+<h3>17. Kedudukan dan Penggunaan Hamzah</h3>
+<p>Hamzah mempunyai beberapa kedudukan dalam perkataan. Bentuk dan kedudukannya perlu diperhatikan kerana tidak semua hamzah ditulis dengan cara yang sama.</p>
+<h3>17.1 Hamzah pada awal perkataan</h3>
+<p>Menurut bahan rujukan, hamzah pada awal perkataan digunakan secara khusus untuk nama orang Cina dan diletakkan pada kedudukan tiga perempat di atas garisan.</p>
+<p>Contoh: <em>Ong</em> — <span class="j" dir="rtl" lang="ms-Arab">ءوڠ</span>.</p>
+<h3>17.2 Hamzah di tengah perkataan dengan rumah</h3>
+<p>Bagi kata serapan Arab tertentu, hamzah ditulis dengan rumah, iaitu bentuk yang dikaitkan dengan ya tanpa titik dalam penerangan bahan rujukan.</p>
+<p>Contoh:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ملائكة</span> — malaikat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مسئله</span> — masalah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">الفائزين</span> — al-Faizin</li>
+</ul>
+<h3>17.3 Hamzah di tengah perkataan tanpa rumah</h3>
+<p>Dalam perkataan Melayu yang mempunyai pertemuan dua bunyi vokal, hamzah boleh digunakan pada kedudukan tiga perempat tanpa rumah untuk menjelaskan pemisahan bunyi dan mengelakkan kekeliruan.</p>
+<p>Contoh:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">باءيق</span> — baik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">كاءيت</span> — kait</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هاءوس</span> — haus</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">داءون</span> — daun</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساءوه</span> — sauh</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">لاءون</span> — laun</li>
+</ul>
+<h3>17.4 Hamzah di akhir perkataan</h3>
+<p>Bagi kata serapan Arab yang mempunyai hamzah di akhir perkataan, bentuk ejaan asal dikekalkan seperti yang dinyatakan dalam bahan rujukan.</p>
+<p>Contoh:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">وضوء</span> — wuduk</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">املاء</span> — imlak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">عشاء</span> — isyak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دعاء</span> — doa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">انبياء</span> — anbia</li>
+</ul>
+<h3>17.5 Hamzah di bawah alif (<span class="j" dir="rtl" lang="ms-Arab">إ</span>)</h3>
+<p>Hamzah di bawah alif digunakan pada perkataan tertentu, termasuk perkataan <em>Islam</em> dan bentuk ejaan yang menggunakan awalan <em>e-</em>.</p>
+<p>Contoh:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">إسلام</span> — Islam</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">إيه!</span> — Eh!</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">إي-ڤمبلاجرن</span> — e-pembelajaran</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">إي-ميل</span> — e-mel</li>
+</ul>
+<h3>18. Hamzah apabila Menerima Awalan se-, ke- dan Kata Sendi di</h3>
+<p>Apabila kata dasar bermula dengan alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>) menerima awalan <strong>se-</strong>, <strong>ke-</strong> atau kata sendi <strong>di</strong>, hamzah diletakkan di atas alif (<span class="j" dir="rtl" lang="ms-Arab">أ</span>) seperti kaedah dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايکور</span> (ekor) → <span class="j" dir="rtl" lang="ms-Arab">سأيكور</span> (seekor)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اتس</span> (atas) → <span class="j" dir="rtl" lang="ms-Arab">دأتس</span> (di atas)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايڠين</span> (ingin) → <span class="j" dir="rtl" lang="ms-Arab">کأينڠينن</span> (keinginan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اوتس</span> (utas) → <span class="j" dir="rtl" lang="ms-Arab">سأوتس</span> (seutas)</li>
+</ul>
+<p><strong>Pengecualian bagi perkataan Islam:</strong> Hamzah dikekalkan di bawah alif (<span class="j" dir="rtl" lang="ms-Arab">إ</span>).</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سإسلام</span> — se-Islam</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کإسلامن</span> — keislaman</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دإسلامکن</span> — diislamkan</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut4">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Hukum Ejaan Khusus Bahasa Melayu
+<span class="hint">Darlung, ka/ga, a-ha, tradisi</span></summary>
+<div class="body">
+<h3>19. Hukum Darlung</h3>
+<p>Hukum Darlung berkaitan perkataan dua suku kata terbuka yang mempunyai pola <strong>a + a</strong>. Huruf alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>) dikekalkan pada akhir perkataan apabila suku kata kedua bermula dengan salah satu daripada lima huruf berikut:</p>
+<p><strong><span class="j" dir="rtl" lang="ms-Arab">د ، ر ، ل ، و ، ڠ</span></strong></p>
+<p>Nama Darlung digunakan sebagai petua mengingat huruf-huruf tersebut.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">دادا</span> — dada</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دارا</span> — dara</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باوا</span> — bawa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڠاڠا</span> — nganga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جالا</span> — jala</li>
+</ul>
+<h3>20. Hukum Luar Darlung</h3>
+<p>Bagi perkataan dua suku kata terbuka berpola <strong>a + a</strong>, alif tidak ditulis pada akhir perkataan apabila suku kata kedua bermula dengan huruf di luar kumpulan Darlung.</p>
+<p>Dua belas huruf yang disenaraikan dalam bahan rujukan ialah:</p>
+<p><strong><span class="j" dir="rtl" lang="ms-Arab">ب ، ت ، ڤ ، س ، ݢ ، ن ، ڽ ، چ ، ک ، ج ، م ، ي</span></strong></p>
+<p>Petua hafalan yang digunakan dalam bahan ialah <strong>Be Ta Pa Se Ga Nya Cik Jam</strong>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">راب</span> — raba</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مات</span> — mata</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باڤ</span> — bapa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">راس</span> — rasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساݢ</span> — saga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مان</span> — mana</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هاڽ</span> — hanya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باچ</span> — baca</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">راي</span> — raya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باک</span> — baka</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باج</span> — baja</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سام</span> — sama</li>
+</ul>
+<h3>21. Pengecualian Hukum Luar Darlung: Homograf</h3>
+<p>Walaupun sesuatu perkataan tertakluk pada Hukum Luar Darlung, alif boleh ditambah pada suku kata terakhir apabila perlu membezakan dua perkataan yang mempunyai ejaan hampir sama tetapi makna atau sebutan berbeza.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤواس</span> — puas; <span class="j" dir="rtl" lang="ms-Arab">ڤواسا</span> — puasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بواي</span> — buai; <span class="j" dir="rtl" lang="ms-Arab">بوايا</span> — buaya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بياس</span> — bias; <span class="j" dir="rtl" lang="ms-Arab">بياسا</span> — biasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سراي</span> — serai; <span class="j" dir="rtl" lang="ms-Arab">سرايا</span> — seraya</li>
+</ul>
+<h3>22. Hukum Bunyi ka dan ga di Akhir Perkataan</h3>
+<p>Bagi perkataan Melayu jati yang berakhir dengan bunyi <strong>ka</strong> atau <strong>ga</strong>, alif tidak ditulis pada hujung kata dasar dalam kaedah yang diterangkan.</p>
+<p><strong>Contoh bunyi ka:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساک</span> — saka</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تيک</span> — tika</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موک</span> — muka</li>
+</ul>
+<p><strong>Contoh bunyi ga:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">لاݢ</span> — laga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موݢ</span> — moga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هيڠݢ</span> — hingga</li>
+</ul>
+<h3>Apabila menerima imbuhan atau partikel</h3>
+<p>Apabila kata dasar tersebut menerima imbuhan akhiran atau partikel, alif ditambah semula sebelum imbuhan atau partikel berkenaan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوک</span> (suka) + <span class="j" dir="rtl" lang="ms-Arab">کن</span> → <span class="j" dir="rtl" lang="ms-Arab">سوکاکـن</span> (sukakan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">لوک</span> (luka) + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">لوکاءن</span> (lukaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موک</span> (muka) + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">موکاءن</span> (mukaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هيڠݢ</span> (hingga) + <span class="j" dir="rtl" lang="ms-Arab">له</span> → <span class="j" dir="rtl" lang="ms-Arab">هيڠݢاله</span> (hinggalah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جاݢ</span> (jaga) + <span class="j" dir="rtl" lang="ms-Arab">له</span> → <span class="j" dir="rtl" lang="ms-Arab">جاݢاله</span> (jagalah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هرݢ</span> (harga) + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">هرݢاءن</span> (hargaan)</li>
+</ul>
+<h3>23. Ejaan Perkataan Berakhir dengan Bunyi rama</h3>
+<p>Perkataan yang berakhir dengan suku kata <strong>rama</strong> dieja dengan menambahkan alif selepas huruf mim (<span class="j" dir="rtl" lang="ms-Arab">م</span>), seperti pola contoh dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤانوراما</span> — panorama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اسراما</span> — asrama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢيمراما</span> — gema rama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چريکاراما</span> — cerekarama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايراما</span> — irama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دراما</span> — drama</li>
+</ul>
+<h3>24. Hukum Bunyi e-wa dan i-wa</h3>
+<p>Bagi perkataan yang mengandungi bunyi <strong>e-wa</strong> dan <strong>i-wa</strong>, alif ditambah selepas wau dalam suku kata tertutup berdasarkan kaedah yang dinyatakan.</p>
+<p><strong>Contoh bunyi e-wa:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ليوات</span> — lewat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ميواه</span> — mewah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سيواه</span> — sewah</li>
+</ul>
+<p><strong>Contoh bunyi i-wa:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">کليواڠ</span> — keliwang</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جيواڠ</span> — jiwang</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايواق</span> — iwak</li>
+</ul>
+<h3>25. Hukum a-ha</h3>
+<p>Hukum ini menerangkan penulisan bunyi <strong>a-ha</strong> dalam perkataan Melayu.</p>
+<h3>25.1 Bunyi a-ha pada akhir perkataan</h3>
+<p>Bagi perkataan yang mempunyai dua suku kata atau lebih dan berakhir dengan bunyi <strong>ha</strong>, alif tidak ditulis selepas huruf ha (<span class="j" dir="rtl" lang="ms-Arab">هـ</span>).</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤها</span> — paha</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مها</span> — maha</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اوسها</span> — usaha</li>
+</ul>
+<h3>25.2 Bunyi a-ha di tengah perkataan</h3>
+<p>Bagi perkataan yang mempunyai tiga suku kata atau lebih dan mengandungi bunyi <strong>a-ha</strong> di tengah perkataan, alif tidak ditulis selepas huruf ha (<span class="j" dir="rtl" lang="ms-Arab">هـ</span>).</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤهالا</span> — pahala</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢهارو</span> — gaharu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهاس</span> — bahasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهاي</span> — bahaya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهاݢيا</span> — bahagia</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چهاي</span> — cahaya</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بهارو</span> — baharu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سهاج</span> — sahaja</li>
+</ul>
+<h3>26. Perkataan Tradisi</h3>
+<p>Perkataan tradisi ialah perkataan yang mengekalkan bentuk ejaan lama, seperti yang dikaitkan dengan sistem ejaan Za'ba. Bentuk ini tidak semestinya mengikut pola ejaan lazim yang digunakan bagi perkataan lain.</p>
+<p><strong>Antara contoh perkataan tradisi:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کيت</span></td>
+<td>kita</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">جک</span></td>
+<td>jika</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">اي</span></td>
+<td>ia</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ليم</span></td>
+<td>lima</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">جکالاو</span></td>
+<td>jikalau</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">اد</span></td>
+<td>ada</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤد</span></td>
+<td>pada</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">اين</span></td>
+<td>ini</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">دي</span></td>
+<td>dia</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايت</span></td>
+<td>itu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">مک</span></td>
+<td>maka</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">درڤد</span></td>
+<td>daripada</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کڤد</span></td>
+<td>kepada</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">دري</span></td>
+<td>dari</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ياءيت</span></td>
+<td>iaitu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">دمکين</span></td>
+<td>demikian</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ماءنسي</span></td>
+<td>manusia</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ماءنسياوي</span></td>
+<td>manusiawi</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤريکماءنسياءن</span></td>
+<td>perikemanusiaan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">دان</span></td>
+<td>dan</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بن</span></td>
+<td>bin</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بنت</span></td>
+<td>binti</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">شرݢ</span></td>
+<td>syurga</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">شرݢالوک</span></td>
+<td>syurgaloka</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Perkataan tradisi apabila menerima imbuhan atau partikel</h3>
+<p>Apabila perkataan tradisi menerima imbuhan akhiran atau partikel, huruf vokal tertentu ditambah berdasarkan bunyi yang terhasil:</p>
+<ul>
+<li>alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>) bagi bunyi a;</li>
+<li>wau (<span class="j" dir="rtl" lang="ms-Arab">و</span>) bagi bunyi o atau u; dan</li>
+<li>ya (<span class="j" dir="rtl" lang="ms-Arab">ي</span>) bagi bunyi e atau i.</li>
+</ul>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">اد</span> + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">اداءن</span> (adaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايت</span> + <span class="j" dir="rtl" lang="ms-Arab">له</span> → <span class="j" dir="rtl" lang="ms-Arab">ايتوله</span> (itulah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اين</span> + <span class="j" dir="rtl" lang="ms-Arab">له</span> → <span class="j" dir="rtl" lang="ms-Arab">اينيله</span> (inilah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کڤد</span> + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">کڤداءن</span> (kepadaan)</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut5">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Diftong, Imbuhan dan Pembentukan Kata
+<span class="hint">diftong dan imbuhan</span></summary>
+<div class="body">
+<h3>27. Diftong</h3>
+<p>Diftong ialah gabungan dua bunyi vokal yang disebut dalam satu suku kata. Tiga diftong utama yang diterangkan ialah <strong>ai</strong>, <strong>au</strong> dan <strong>oi</strong>. Kaedah ini tidak digunakan pada kata serapan bahasa Arab menurut bahan rujukan.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Diftong</th>
+<th>Bentuk Jawi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ai</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">اي</span></td>
+</tr>
+<tr>
+<td>au</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">او</span></td>
+</tr>
+<tr>
+<td>oi</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">وي</span></td>
+</tr>
+</tbody>
+</table></div>
+<p>Bentuk penulisannya boleh berubah mengikut kedudukan dalam perkataan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li>Awal perkataan: <span class="j" dir="rtl" lang="ms-Arab">اءيسيڠ</span> (aising), <span class="j" dir="rtl" lang="ms-Arab">اءوديت</span> (audit), <span class="j" dir="rtl" lang="ms-Arab">اءويديوم</span> (oidium).</li>
+<li>Tengah perkataan: <span class="j" dir="rtl" lang="ms-Arab">امڤاين</span> (ampaian), <span class="j" dir="rtl" lang="ms-Arab">ساودارا</span> (saudara), <span class="j" dir="rtl" lang="ms-Arab">بويکوت</span> (boikot).</li>
+<li>Akhir perkataan: <span class="j" dir="rtl" lang="ms-Arab">سسواي</span> (sesuai), <span class="j" dir="rtl" lang="ms-Arab">ڤولاو</span> (pulau), <span class="j" dir="rtl" lang="ms-Arab">کالوي</span> (kaloi).</li>
+</ul>
+<h3>28. Imbuhan Awalan</h3>
+<p>Ejaan imbuhan awalan perlu mengambil kira huruf pertama kata dasar. Perubahan atau pengekalan alif bergantung pada jenis imbuhan dan bunyi vokal kata dasar.</p>
+<h3>28.1 Awalan ber-, ter- dan per-</h3>
+<p>Apabila awalan <strong>ber-</strong>, <strong>ter-</strong> atau <strong>per-</strong> bertemu kata dasar yang bermula dengan alif, alif pada kata dasar dikekalkan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">بر</span> + <span class="j" dir="rtl" lang="ms-Arab">اد</span> → <span class="j" dir="rtl" lang="ms-Arab">براد</span> (berada)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تر</span> + <span class="j" dir="rtl" lang="ms-Arab">ايکوت</span> → <span class="j" dir="rtl" lang="ms-Arab">ترايکوت</span> (terikut)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤر</span> + <span class="j" dir="rtl" lang="ms-Arab">اوسها</span> + <span class="j" dir="rtl" lang="ms-Arab">ان</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤراوسهاءن</span> (perusahaan)</li>
+</ul>
+<h3>28.2 Awalan meng- dan peng- sebelum bunyi i atau u</h3>
+<p>Apabila awalan <strong>meng-</strong> atau <strong>peng-</strong> bertemu kata dasar yang bermula dengan alif yang mewakili bunyi <strong>i</strong> atau <strong>u</strong>, alif awal kata dasar digugurkan seperti contoh dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">مڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اينتاي</span> → <span class="j" dir="rtl" lang="ms-Arab">مڠينتاي</span> (mengintai)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اوتوس</span> → <span class="j" dir="rtl" lang="ms-Arab">مڠوتوس</span> (mengutus)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اوروس</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤڠوروس</span> (pengurus)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">ايدر</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤڠيدر</span> (pengedar)</li>
+</ul>
+<h3>28.3 Awalan meng- dan peng- sebelum bunyi a</h3>
+<p>Apabila awalan <strong>meng-</strong> atau <strong>peng-</strong> bertemu kata dasar yang bermula dengan alif berbunyi <strong>a</strong>, alif tersebut dikekalkan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">مڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اره</span> → <span class="j" dir="rtl" lang="ms-Arab">مڠاره</span> (mengarah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اسوه</span> → <span class="j" dir="rtl" lang="ms-Arab">مڠاسوه</span> (mengasuh)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اچارا</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤڠاچارا</span> (pengacara)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤڠ</span> + <span class="j" dir="rtl" lang="ms-Arab">اتور</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤڠاتور</span> (pengatur)</li>
+</ul>
+<h3>29. Imbuhan Akhiran</h3>
+<p>Ejaan akhiran ditentukan oleh huruf terakhir atau bunyi akhir kata dasar.</p>
+<h3>29.1 Akhiran -an selepas kata dasar berakhir dengan alif</h3>
+<p>Apabila kata dasar berakhir dengan alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>), akhiran <strong>-an</strong> ditulis dengan bentuk <span class="j" dir="rtl" lang="ms-Arab">ءن</span>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤقسا</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤقساءن</span> (paksaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کيرا</span> → <span class="j" dir="rtl" lang="ms-Arab">کيراءن</span> (kiraan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢندا</span> → <span class="j" dir="rtl" lang="ms-Arab">ݢنداءن</span> (gandaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جوتا</span> → <span class="j" dir="rtl" lang="ms-Arab">جوتاءن</span> (jutaan)</li>
+</ul>
+<h3>29.2 Akhiran -an selepas kata dasar berakhir dengan bunyi a tanpa alif</h3>
+<p>Jika kata dasar berakhir dengan bunyi <strong>a</strong> tetapi tidak mempunyai alif, alif ditambah terlebih dahulu sebelum akhiran <span class="j" dir="rtl" lang="ms-Arab">ءن</span>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساڤ</span> → <span class="j" dir="rtl" lang="ms-Arab">ساڤاءن</span> (sapaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جاݢ</span> → <span class="j" dir="rtl" lang="ms-Arab">جاݢاءن</span> (jagaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باچ</span> → <span class="j" dir="rtl" lang="ms-Arab">باچاءن</span> (bacaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">دوک</span> → <span class="j" dir="rtl" lang="ms-Arab">دوکاءن</span> (dukaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بوک</span> → <span class="j" dir="rtl" lang="ms-Arab">بوکاءن</span> (bukaan)</li>
+</ul>
+<h3>29.3 Akhiran -an selepas kata dasar berakhir dengan wau</h3>
+<p>Jika kata dasar berakhir dengan wau (<span class="j" dir="rtl" lang="ms-Arab">و</span>), akhiran <strong>-an</strong> ditambah sebagai <span class="j" dir="rtl" lang="ms-Arab">ان</span>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ريندو</span> → <span class="j" dir="rtl" lang="ms-Arab">ريندوان</span> (rinduan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بورو</span> → <span class="j" dir="rtl" lang="ms-Arab">بوروان</span> (buruan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢوراو</span> → <span class="j" dir="rtl" lang="ms-Arab">ݢوراوان</span> (gurauan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تينجاو</span> → <span class="j" dir="rtl" lang="ms-Arab">تينجاوان</span> (tinjauan)</li>
+</ul>
+<h3>29.4 Akhiran -an selepas huruf selain alif dan wau</h3>
+<p>Jika kata dasar berakhir dengan huruf selain alif dan wau, akhiran ditulis dengan nun (<span class="j" dir="rtl" lang="ms-Arab">ن</span>).</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ماکن</span> → <span class="j" dir="rtl" lang="ms-Arab">ماکنن</span> (makanan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جابت</span> → <span class="j" dir="rtl" lang="ms-Arab">جابتن</span> (jabatan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">چوچي</span> → <span class="j" dir="rtl" lang="ms-Arab">چوچين</span> (cucian)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جالن</span> → <span class="j" dir="rtl" lang="ms-Arab">جالنن</span> (jalanan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤاکاي</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤاکاين</span> (pakaian)</li>
+</ul>
+<h3>29.5 Akhiran -kan</h3>
+<p>Akhiran <strong>-kan</strong> ditulis dengan bentuk <span class="j" dir="rtl" lang="ms-Arab">کن</span>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ماسقکن</span> — masakkan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">لتقکن</span> — letakkan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جارقکن</span> — jarakkan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سمارقکن</span> — semarakkan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بيڠکوقکن</span> — bengkokkan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تونجوقکن</span> — tunjukkan</li>
+</ul>
+<h3>30. Imbuhan Apitan</h3>
+<p>Imbuhan apitan ialah imbuhan yang hadir serentak pada awal dan akhir kata dasar. Ejaan perkataan berapitan dibentuk dengan menggabungkan kaedah ejaan awalan dan akhiran yang berkaitan.</p>
+<p><strong>Contoh:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Kata dasar</th>
+<th>Bentuk berimbuhan Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>galak</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">مڠݢالقکن</span></td>
+<td>menggalakkan</td>
+</tr>
+<tr>
+<td>baris</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤرباريسن</span></td>
+<td>perbarisan</td>
+</tr>
+<tr>
+<td>keras</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ککراسن</span></td>
+<td>kekerasan</td>
+</tr>
+<tr>
+<td>berani</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کبرانين</span></td>
+<td>keberanian</td>
+</tr>
+<tr>
+<td>kasih</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">دکاسيهي</span></td>
+<td>dikasihi</td>
+</tr>
+<tr>
+<td>sakit</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کساكيتن</span></td>
+<td>kesakitan</td>
+</tr>
+<tr>
+<td>kenal</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤڠنلن</span></td>
+<td>pengenalan</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</details>
+<details class="panel" id="notaTut6">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Kata Ulang, Rangkai Kata dan Homograf
+<span class="hint">kata ganda, rangkai kata, homograf</span></summary>
+<div class="body">
+<h3>31. Kata Ulangan</h3>
+<p>Kata ulang dalam tulisan Jawi boleh ditulis dengan angka dua Arab atau tanda sempang, bergantung pada jenis pengulangannya.</p>
+<h3>31.1 Kata ulang penuh</h3>
+<p>Kata ulang penuh ditulis dengan angka dua Arab <strong><span class="j" dir="rtl" lang="ms-Arab">٢</span></strong> tanpa tanda sempang.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">منتري٢</span> — menteri-menteri</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">نݢارا٢</span> — negara-negara</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اناي٢</span> — anai-anai</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موريد٢</span> — murid-murid</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">رام٢</span> — rama-rama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ماکن٢</span> — makan-makan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">توڤاي٢</span> — tupai-tupai</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سبب٢</span> — sebab-sebab</li>
+</ul>
+<h3>31.2 Kata ulang berimbuhan</h3>
+<p>Kata ulang yang menerima imbuhan awalan atau akhiran ditulis menggunakan tanda sempang. Bagi bentuk yang dinyatakan dalam bahan rujukan, huruf alif dikembalikan pada suku kata akhir yang berbunyi <strong>a</strong> dalam perkataan pertama sebelum tanda sempang.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">کليما-ليم</span> — kelima-lima</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">برکاتا-کات</span> — berkata-kata</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">برساما-سام</span> — bersama-sama</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">برجاݢا-جاݢ</span> — berjaga-jaga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سايور-سايورن</span> — sayur-sayuran</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بواه-بواهن</span> — buah-buahan</li>
+</ul>
+<h3>31.3 Kata ulang berirama</h3>
+<p>Kata ulang berirama ditulis menggunakan tanda sempang.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">لاوءوق-ڤاءوق</span> — lauk-pauk</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سيمڤڠ-سيور</span> — simpang-siur</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤاکو-ڤاکيس</span> — paku-pakis</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢونوڠ-ݢانڠ</span> — gunung-ganang</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کويه-مويه</span> — kuih-muih</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ريوه-رنده</span> — riuh-rendah</li>
+</ul>
+<h3>32. Rangkai Kata</h3>
+<p>Rangkai kata tidak semuanya ditulis dengan cara yang sama. Ada rangkai kata yang ditulis terpisah dan ada yang telah mantap lalu ditulis bersambung.</p>
+<h3>32.1 Rangkai kata setara dan simpulan bahasa</h3>
+<p>Rangkai kata setara dan simpulan bahasa ditulis <strong>berjarak</strong>, sebagaimana ejaan Rumi.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ايبو باڤ</span> — ibu bapa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢورو بسر</span> — guru besar</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">توا مودا</span> — tua muda</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بيجق ڤنداي</span> — bijak pandai</li>
+</ul>
+<h3>32.2 Rangkai kata umum yang telah mantap</h3>
+<p>Rangkai kata yang telah mantap ditulis <strong>bersambung</strong>.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">کاکيتاڠن</span> — kakitangan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تڠݢوڠجواب</span> — tanggungjawab</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جاوتنکواس</span> — jawatankuasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اولهرݢ</span> — olahraga</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوکاريلا</span> — sukarela</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بوميڤوترا</span> — bumiputera</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ماتاهاري</span> — matahari</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تنداتاڠن</span> — tandatangan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ورݢانݢارا</span> — warganegara</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بارڠکالي</span> — barangkali</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کرجاسام</span> — kerjasama</li>
+</ul>
+<h3>32.3 Rangkai kata yang menerima imbuhan apitan</h3>
+<p>Rangkai kata yang pada asalnya ditulis terpisah akan ditulis bersambung apabila menerima imbuhan apitan, mengikut contoh dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">اوروس ستيا</span> (urus setia) → <span class="j" dir="rtl" lang="ms-Arab">کأوروستياءن</span> (keurusetiaan)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ليڤت ݢندا</span> (lipat ganda) → <span class="j" dir="rtl" lang="ms-Arab">مليڤتݢنداکن</span> (melipatgandakan)</li>
+</ul>
+<h3>33. Kaedah Homograf</h3>
+<p>Homograf ialah perkataan yang mempunyai ejaan yang sama atau hampir sama tetapi berbeza sebutan dan makna. Dalam tulisan Jawi, alif boleh digunakan pada suku kata tertutup yang berbunyi <strong>a</strong> untuk membezakan perkataan tertentu.</p>
+<p><strong>Contoh pasangan:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Ejaan pertama</th>
+<th>Ejaan kedua</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بنچي</span> — benci</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">بانچي</span> — banci</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کمبر</span> — kembar</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کامبر</span> — kambar</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">لنتيق</span> — lentik</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">لانتيق</span> — lantik</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايدم</span> — idam</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايدام</span> — edam</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤنتس</span> — pentas</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤانتس</span> — pantas</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">رنچڠ</span> — rencang</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">رانچڠ</span> — rancang</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">تندس</span> — tendas</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">تاندس</span> — tandas</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کمڤوڠ</span> — kempung</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کامڤوڠ</span> — kampung</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">لنتڠ</span> — lentang</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">لانتڠ</span> — lantang</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کندوڠ</span> — kendung</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کاندوڠ</span> — kandung</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">همڤس</span> — hempas</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">هامڤس</span> — hampas</td>
+</tr>
+</tbody>
+</table></div>
+<h3>34. Homograf Hakiki</h3>
+<p>Homograf hakiki ialah perkataan yang kekal sama ejaan Jawinya tetapi mempunyai sebutan dan makna yang berlainan. Pembaca menentukan bacaan yang betul melalui konteks ayat.</p>
+<p><strong>Contoh kata dasar:</strong></p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Ejaan Jawi</th>
+<th>Kemungkinan bacaan</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">کوکو</span></td>
+<td>kuku / koko</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">سيسي</span></td>
+<td>sisi / sesi</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بيرو</span></td>
+<td>biru / biro</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">بوروڠ</span></td>
+<td>burung / borong</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">منتڤ</span></td>
+<td>mantap / menetap</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤين</span></td>
+<td>pin / pen</td>
+</tr>
+</tbody>
+</table></div>
+<p>Homograf hakiki juga boleh terhasil apabila imbuhan menyebabkan dua bentuk perkataan mempunyai ejaan Jawi yang sama.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">مرکه</span> — markah (kata dasar) / merekah (me- + rekah)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مريک</span> — mereka (kata ganti nama) / mereka (me- + reka)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">منتڤ</span> — mantap (kata dasar) / menetap (me- + tetap)</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سمبيلن</span> — sembilan (kata dasar) / sambilan (sambil + -an)</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut7">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Akronim dan Kata Pinjaman
+<span class="hint">singkatan, Inggeris, Arab</span></summary>
+<div class="body">
+<h3>35. Padanan Huruf Rumi untuk Akronim</h3>
+<p>Apabila singkatan atau akronim dieja dengan menyebut nama setiap huruf Rumi, nama huruf tersebut perlu dipadankan dengan bentuk Jawi yang bersesuaian.</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Rumi</th>
+<th>Jawi</th>
+<th>Rumi</th>
+<th>Jawi</th>
+<th>Rumi</th>
+<th>Jawi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">أي</span></td>
+<td>J</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">جيه</span></td>
+<td>S</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايس</span></td>
+</tr>
+<tr>
+<td>B</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">بي</span></td>
+<td>K</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">کي</span></td>
+<td>T</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">تي</span></td>
+</tr>
+<tr>
+<td>C</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">سي</span></td>
+<td>L</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايل</span></td>
+<td>U</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">يو</span></td>
+</tr>
+<tr>
+<td>D</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">دي</span></td>
+<td>M</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">عيم</span></td>
+<td>V</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ۏي</span></td>
+</tr>
+<tr>
+<td>E</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">إي</span></td>
+<td>N</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">عين</span></td>
+<td>W</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">دبليو</span></td>
+</tr>
+<tr>
+<td>F</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايف</span></td>
+<td>O</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">او</span></td>
+<td>X</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايکس</span></td>
+</tr>
+<tr>
+<td>G</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">جي</span></td>
+<td>P</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ڤي</span></td>
+<td>Y</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">واي</span></td>
+</tr>
+<tr>
+<td>H</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ايچ</span></td>
+<td>Q</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">قيو</span></td>
+<td>Z</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">زيت</span></td>
+</tr>
+<tr>
+<td>I</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">اءي</span></td>
+<td>R</td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ار</span></td>
+<td></td>
+<td></td>
+</tr>
+</tbody>
+</table></div>
+<h3>36. Ejaan Singkatan dan Akronim</h3>
+<p>Cara mengeja singkatan atau akronim bergantung pada cara singkatan itu disebut.</p>
+<h3>36.1 Singkatan nama khas Bahasa Melayu yang disebut huruf demi huruf</h3>
+<p>Singkatan ditulis menggunakan huruf Jawi yang sepadan dengan huruf Rumi. Tanda titik diletakkan selepas setiap huruf tanpa jarak.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li>DBKL = <span class="j" dir="rtl" lang="ms-Arab">د.ب.ک.ل</span></li>
+<li>TNB = <span class="j" dir="rtl" lang="ms-Arab">ت.ن.ب</span></li>
+<li>DBP = <span class="j" dir="rtl" lang="ms-Arab">د.ب.ڤ</span></li>
+<li>JPN = <span class="j" dir="rtl" lang="ms-Arab">ج.ڤ.ن</span></li>
+<li>PPD = <span class="j" dir="rtl" lang="ms-Arab">ڤ.ڤ.د</span></li>
+<li>UKM = <span class="j" dir="rtl" lang="ms-Arab">او.ک.م</span></li>
+<li>BNM = <span class="j" dir="rtl" lang="ms-Arab">ب.ن.م</span></li>
+<li>UIAM = <span class="j" dir="rtl" lang="ms-Arab">او.إ.ا.م</span></li>
+</ul>
+<h3>36.2 Singkatan nama khas Bahasa Inggeris yang disebut huruf demi huruf</h3>
+<p>Nama setiap huruf dieja penuh mengikut sebutan huruf Rumi dan dipisahkan dengan tanda titik.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li>KFC = <span class="j" dir="rtl" lang="ms-Arab">کي.ايف.سي</span></li>
+<li>MIC = <span class="j" dir="rtl" lang="ms-Arab">عيم.اءي.سي</span></li>
+<li>KLCC = <span class="j" dir="rtl" lang="ms-Arab">کي.ايل.سي.سي</span></li>
+<li>OIC = <span class="j" dir="rtl" lang="ms-Arab">او.اءي.سي</span></li>
+<li>WHO = <span class="j" dir="rtl" lang="ms-Arab">دبليو.ايچ.او</span></li>
+<li>MCA = <span class="j" dir="rtl" lang="ms-Arab">عيم.سي.أي</span></li>
+<li>USA = <span class="j" dir="rtl" lang="ms-Arab">يو.ايس.أي</span></li>
+<li>UTC = <span class="j" dir="rtl" lang="ms-Arab">يو.تي.سي</span></li>
+</ul>
+<h3>36.3 Akronim Bahasa Melayu yang disebut sebagai suku kata</h3>
+<p>Akronim yang disebut seperti perkataan biasa ditulis bersambung mengikut sebutannya.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li>TASKA = <span class="j" dir="rtl" lang="ms-Arab">تسکا</span></li>
+<li>MARA = <span class="j" dir="rtl" lang="ms-Arab">مارا</span></li>
+<li>KAGAT = <span class="j" dir="rtl" lang="ms-Arab">کاݢت</span></li>
+<li>JAKIM = <span class="j" dir="rtl" lang="ms-Arab">جاکيم</span></li>
+<li>TABIKA = <span class="j" dir="rtl" lang="ms-Arab">تابيکا</span></li>
+<li>PLUS = <span class="j" dir="rtl" lang="ms-Arab">ڤلوس</span></li>
+<li>IKIM = <span class="j" dir="rtl" lang="ms-Arab">ايکيم</span></li>
+<li>PETRONAS = <span class="j" dir="rtl" lang="ms-Arab">ڤيترونس</span></li>
+</ul>
+<h3>36.4 Akronim Bahasa Inggeris yang telah terserap ke dalam Bahasa Melayu</h3>
+<p>Akronim yang telah digunakan sebagai perkataan dalam Bahasa Melayu dieja mengikut sebutan Melayunya.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li>MAS = <span class="j" dir="rtl" lang="ms-Arab">مس</span></li>
+<li>ASEAN = <span class="j" dir="rtl" lang="ms-Arab">اسيان</span></li>
+<li>UNESCO = <span class="j" dir="rtl" lang="ms-Arab">يونيسکو</span></li>
+<li>ICERD = <span class="j" dir="rtl" lang="ms-Arab">اءيسرد</span></li>
+<li>MEPS = <span class="j" dir="rtl" lang="ms-Arab">ميڤس</span></li>
+<li>UMNO = <span class="j" dir="rtl" lang="ms-Arab">امنو</span></li>
+</ul>
+<h3>37. Kata Pinjaman Bahasa Inggeris</h3>
+<p>Ejaan kata pinjaman Bahasa Inggeris dalam Jawi bergantung pada bilangan suku kata dan cara perkataan itu digunakan dalam Bahasa Melayu.</p>
+<h3>37.1 Kata pinjaman yang mempunyai dua suku kata atau lebih</h3>
+<p>Bahan rujukan menerangkan bahawa perkataan dalam kumpulan ini dieja berdasarkan bentuk tulisan Rumi secara huruf demi huruf.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢينيراسي</span> — generasi</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باتاليون</span> — batalion</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تيکنولوݢي</span> — teknologi</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ناسيونل</span> — nasional</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سيکشن</span> — seksyen</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ابسترک</span> — abstrak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فاناتيک</span> — fanatik</li>
+</ul>
+<h3>37.2 Kata pinjaman satu suku kata</h3>
+<p>Perkataan satu suku kata dieja berdasarkan bunyi sebutannya.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">بيݢ</span> — beg</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ۏولت</span> — volt</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تيکس</span> — teks</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ݢولف</span> — golf</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بڠک</span> — bank</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">زيڠک</span> — zink</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تريند</span> — trend</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سکور</span> — skor</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جيم</span> — jem</li>
+</ul>
+<h3>37.3 Nama khas dan ungkapan Bahasa Inggeris</h3>
+<p>Nama khas atau ungkapan Bahasa Inggeris dieja berdasarkan bunyi sebutannya dalam Bahasa Inggeris seperti yang dihuraikan dalam bahan rujukan.</p>
+<p>Contoh:</p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">سنورکليڠ</span> — snorkeling</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤوليميک</span> — polemik</li>
+</ul>
+<p><strong>Perhatikan perbezaan sebutan:</strong></p>
+<ul>
+<li><em>Universiti</em> dalam Bahasa Melayu, dengan bunyi awal <strong>u</strong>: <span class="j" dir="rtl" lang="ms-Arab">اونيۏرسيتي کبڠساءن مليسيا</span> — Universiti Kebangsaan Malaysia.</li>
+<li><em>University</em> dalam Bahasa Inggeris, dengan bunyi awal <strong>yu</strong>: <span class="j" dir="rtl" lang="ms-Arab">يونيۏرسيتي اوف کيمبريج</span> — University of Cambridge.</li>
+</ul>
+<h3>38. Kata Serapan Bahasa Arab</h3>
+<p>Sebahagian huruf Jawi dikekalkan untuk mengeja kata serapan daripada bahasa Arab. Bahan rujukan menyenaraikan 12 huruf berikut:</p>
+<div class="tbl-wrap"><table>
+<thead>
+<tr>
+<th>Huruf</th>
+<th>Contoh Jawi</th>
+<th>Rumi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ث</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ميثل</span></td>
+<td>misal</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ح</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">بحث</span></td>
+<td>bahas</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">خ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">خميس</span></td>
+<td>Khamis</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ذ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ذات</span></td>
+<td>zat</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ص</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">صلاة</span></td>
+<td>solat</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ض</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">فرض</span></td>
+<td>fardu</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ط</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">طاعة</span></td>
+<td>taat</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ظ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">ظاليم</span></td>
+<td>zalim</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ع</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">عقل</span></td>
+<td>akal</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">غ</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">غاءيب</span></td>
+<td>ghaib</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ة</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">صلاة</span></td>
+<td>solat</td>
+</tr>
+<tr>
+<td><span class="j" dir="rtl" lang="ms-Arab">ى</span></td>
+<td><span class="j" dir="rtl" lang="ms-Arab">فتوى</span></td>
+<td>fatwa</td>
+</tr>
+</tbody>
+</table></div>
+<h3>39. Istilah Keislaman</h3>
+<p>Kata serapan Arab yang berkaitan rapat dengan akidah, syariah, akhlak dan amalan agama dikekalkan ejaan asalnya menurut kaedah yang diterangkan dalam bahan rujukan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">وضوء</span> — wuduk</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هجرة</span> — hijrah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">قدرة</span> — kudrat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حديث</span> — hadis</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بطل</span> — batal</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">نية</span> — niat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فتوى</span> — fatwa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فرض</span> — fardu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">احسان</span> — ihsan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">قيام الليل</span> — qiamullail</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ان شاء الله</span> — insya-Allah</li>
+</ul>
+<h3>40. Kata Umum daripada Bahasa Arab</h3>
+<p>Kata umum yang berasal daripada bahasa Arab dan telah mantap penggunaannya dalam Bahasa Melayu dieja mengikut bentuk yang telah diterima dalam Bahasa Melayu, seperti contoh berikut.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">عسکر</span> — askar</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اعلان</span> — iklan</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">قبور</span> — kubur</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حروف</span> — huruf</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اساس</span> — asas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اصول</span> — usul</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">احد</span> — Ahad</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باقي</span> — baki</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">خميس</span> — Khamis</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حال</span> — hal</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اثنين</span> — Isnin</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ثلاث</span> — Selasa</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جمعة</span> — Jumaat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باب</span> — bab</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ميت</span> — mayat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حد</span> — had</li>
+</ul>
+<h3>41. Ejaan Kata Arab yang Disesuaikan dengan Sistem Melayu</h3>
+<p>Sesetengah kata umum pinjaman Arab disesuaikan dengan sistem ejaan Melayu melalui penambahan huruf vokal seperti alif (<span class="j" dir="rtl" lang="ms-Arab">ا</span>), wau (<span class="j" dir="rtl" lang="ms-Arab">و</span>) dan ya (<span class="j" dir="rtl" lang="ms-Arab">ي</span>).</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ميليق</span> — milik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اخير</span> — akhir</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">غاءيب</span> — ghaib</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ظاليم</span> — zalim</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اهلي</span> — ahli</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">عمور</span> — umur</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">عاديل</span> — adil</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">وقتو</span> — waktu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">واريث</span> — waris</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سبتو</span> — Sabtu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">علمو</span> — ilmu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حاکيم</span> — hakim</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">روکون</span> — rukun</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صيفت</span> — sifat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صيحت</span> — sihat</li>
+</ul>
+<h3>42. Perubahan Konsonan dalam Kata Serapan Arab</h3>
+<p>Sebahagian kata umum yang berasal daripada bahasa Arab mengalami penyesuaian konsonan apabila digunakan dalam Bahasa Melayu. Penyesuaian ini berkait dengan bentuk ejaan yang telah mantap atau keperluan mengelakkan kekeliruan bacaan.</p>
+<p><strong>Contoh perubahan:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ممكن</span> → <span class="j" dir="rtl" lang="ms-Arab">موڠکين</span> — mungkin</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ملک</span> → <span class="j" dir="rtl" lang="ms-Arab">ميليق</span> — milik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فضولي</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤدولي</span> — peduli</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فرض</span> → <span class="j" dir="rtl" lang="ms-Arab">ڤرلو</span> — perlu</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">الكحول</span> → <span class="j" dir="rtl" lang="ms-Arab">الکوهول</span> — alkohol</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">منكر</span> → <span class="j" dir="rtl" lang="ms-Arab">موڠکر</span> — mungkar</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">رضا</span> → <span class="j" dir="rtl" lang="ms-Arab">ريلا</span> — rela</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صابون</span> → <span class="j" dir="rtl" lang="ms-Arab">سابون</span> — sabun</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">شبهة</span> → <span class="j" dir="rtl" lang="ms-Arab">سوباهت</span> — subahat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">خلاف</span> → <span class="j" dir="rtl" lang="ms-Arab">سيلف</span> — silap</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">قرطس</span> → <span class="j" dir="rtl" lang="ms-Arab">کرتس</span> — kertas</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حسود</span> → <span class="j" dir="rtl" lang="ms-Arab">هاسوت</span> — hasut</li>
+</ul>
+<h3>42.1 Penyesuaian ta marbutah</h3>
+<p>Ta marbutah (<span class="j" dir="rtl" lang="ms-Arab">ة</span>) dalam sesetengah kata pinjaman berubah kepada ta (<span class="j" dir="rtl" lang="ms-Arab">ت</span>) atau ha (<span class="j" dir="rtl" lang="ms-Arab">ه</span>) dalam ejaan Melayu.</p>
+<p><strong>Perubahan kepada ta (<span class="j" dir="rtl" lang="ms-Arab">ت</span>):</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساعت</span> — saat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">موافقت</span> — muafakat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سورت</span> — surat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صيحت</span> — sihat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صيفت</span> — sifat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کليمت</span> — kalimat</li>
+</ul>
+<p><strong>Perubahan kepada ha (<span class="j" dir="rtl" lang="ms-Arab">ه</span>):</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">جسمانيه</span> — jasmaniah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">نفقه</span> — nafkah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هديه</span> — hadiah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تهنيئه</span> — tahniah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">فاءيده</span> — faedah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">زياره</span> — ziarah</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut8">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Pemilihan Huruf dalam Ejaan
+<span class="hint">ha, ta, qaf dan kaf</span></summary>
+<div class="body">
+<h3>43. Penggunaan Huruf ha (<span class="j" dir="rtl" lang="ms-Arab">هـ</span>) dan ha pedas (<span class="j" dir="rtl" lang="ms-Arab">ح</span>)</h3>
+<p>Dua huruf ini mewakili bunyi yang hampir sama dalam Rumi, tetapi penggunaannya berbeza berdasarkan asal perkataan.</p>
+<h3>43.1 Ha simpul (<span class="j" dir="rtl" lang="ms-Arab">هـ</span>)</h3>
+<p>Huruf ha simpul digunakan bagi perkataan Melayu jati dan kata serapan bukan Arab.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">هريماو</span> — harimau</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هاروم</span> — harum</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هنچور</span> — hancur</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">همڤس</span> — hempas</li>
+</ul>
+<h3>43.2 Ha pedas (<span class="j" dir="rtl" lang="ms-Arab">ح</span>)</h3>
+<p>Huruf ha pedas digunakan khusus bagi kata serapan bahasa Arab dalam kaedah yang dihuraikan.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">حساب</span> — hisab</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حال</span> — hal</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">حلال</span> — halal</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">احسان</span> — ihsan</li>
+</ul>
+<h3>44. Penggunaan ta (<span class="j" dir="rtl" lang="ms-Arab">ت</span>) dan ta marbutah (<span class="j" dir="rtl" lang="ms-Arab">ة</span>)</h3>
+<p>Pemilihan antara ta (<span class="j" dir="rtl" lang="ms-Arab">ت</span>) dengan ta marbutah (<span class="j" dir="rtl" lang="ms-Arab">ة</span>) bergantung pada asal dan jenis perkataan.</p>
+<h3>44.1 Ta (<span class="j" dir="rtl" lang="ms-Arab">ت</span>)</h3>
+<p>Huruf ta digunakan bagi perkataan Melayu.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤاهت</span> — pahat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوکت</span> — sukat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باکت</span> — bakat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ساڠت</span> — sangat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">جاهت</span> — jahat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سيکت</span> — sikat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">لبت</span> — lebat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کلت</span> — kelat</li>
+</ul>
+<h3>44.2 Ta marbutah (<span class="j" dir="rtl" lang="ms-Arab">ة</span>)</h3>
+<p>Ta marbutah digunakan bagi perkataan yang dikekalkan bentuk asal Arabnya.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">صلاة</span> — solat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سورة</span> — surah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">عمرة</span> — umrah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سنة</span> — sunah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کعبة</span> — Kaabah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">مدينة</span> — Madinah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">هجرة</span> — hijrah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">رحمة</span> — rahmat</li>
+</ul>
+<h3>45. Pengekalan Ta Marbutah dalam Istilah Agama</h3>
+<p>Ta marbutah dikekalkan dalam ejaan Jawi bagi istilah khusus agama Islam yang mengekalkan bentuk asalnya.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">عورة</span> — aurat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">رحمة</span> — rahmat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">صلاة</span> — solat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">عمرة</span> — umrah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">زکاة</span> — zakat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اقامة</span> — iqamat</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کعبة</span> — Kaabah</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">نية</span> — niat</li>
+</ul>
+<h3>46. Penggunaan qaf (<span class="j" dir="rtl" lang="ms-Arab">ق</span>) dan kaf (<span class="j" dir="rtl" lang="ms-Arab">ک</span>) bagi Bunyi k</h3>
+<p>Bunyi <strong>k</strong> pada akhir perkataan boleh dieja dengan qaf (<span class="j" dir="rtl" lang="ms-Arab">ق</span>) atau kaf (<span class="j" dir="rtl" lang="ms-Arab">ک</span>), bergantung pada jenis dan asal perkataan.</p>
+<h3>46.1 Qaf (<span class="j" dir="rtl" lang="ms-Arab">ق</span>)</h3>
+<p>Menurut bahan rujukan, qaf digunakan untuk mengeja bunyi <strong>k</strong> di akhir perkataan Bahasa Melayu jati.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">باتيق</span> — batik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">باتوق</span> — batuk</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سيڤق</span> — sepak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">کاکق</span> — kakak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تولق</span> — tolak</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">بوڠکوق</span> — bongkok</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ڤوکوق</span> — pokok</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">سوڠکوق</span> — songkok</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تاريق</span> — tarik</li>
+</ul>
+<h3>46.2 Kaf (<span class="j" dir="rtl" lang="ms-Arab">ک</span>)</h3>
+<p>Kaf digunakan untuk mengeja bunyi <strong>k</strong> di akhir kata pinjaman Bahasa Inggeris.</p>
+<p><strong>Contoh:</strong></p>
+<ul>
+<li><span class="j" dir="rtl" lang="ms-Arab">کلينيک</span> — klinik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ستاتيک</span> — statik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اسڤيک</span> — aspek</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اونيک</span> — unik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اوبجيک</span> — objek</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">تيکنيک</span> — teknik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اکادميک</span> — akademik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">اوتوماتيک</span> — automatik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ديڤلوماتيک</span> — diplomatik</li>
+<li><span class="j" dir="rtl" lang="ms-Arab">ماتماتيک</span> — matematik</li>
+</ul>
+</div>
+</details>
+<details class="panel" id="notaTut9">
+<summary><svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 6l6 6-6 6"></path></svg>
+Panduan ringkas
+<span class="hint">langkah semakan dan penutup</span></summary>
+<div class="body">
+<p>Apabila hendak mengeja perkataan Rumi dalam tulisan Jawi, gunakan urutan semakan berikut:</p>
+<ol>
+<li><strong>Kenal pasti asal perkataan.</strong> Tentukan sama ada perkataan itu Melayu jati, kata serapan Arab, kata pinjaman Inggeris atau nama khas.</li>
+<li><strong>Pisahkan perkataan kepada suku kata.</strong> Kenal pasti suku kata terbuka dan tertutup.</li>
+<li><strong>Tentukan bunyi vokal.</strong> Bezakan a, e pepet, e taling, i, o dan u.</li>
+<li><strong>Gunakan kaedah ejaan lazim.</strong> Padankan bunyi dengan huruf vokal dan konsonan Jawi.</li>
+<li><strong>Semak hukum khusus.</strong> Perhatikan hukum KVK, Darlung, Luar Darlung, ka/ga, a-ha dan peraturan lain yang berkaitan.</li>
+<li><strong>Semak bentuk huruf.</strong> Pastikan huruf yang dipilih boleh bersambung atau perlu dipisahkan.</li>
+<li><strong>Semak hamzah dan imbuhan.</strong> Tentukan kedudukan hamzah serta perubahan ejaan apabila menerima awalan, akhiran atau apitan.</li>
+<li><strong>Semak kata ulang dan rangkai kata.</strong> Tentukan sama ada perlu menggunakan angka dua, tanda sempang, jarak atau ejaan bersambung.</li>
+<li><strong>Semak homograf.</strong> Tambahkan huruf pembeza jika kaedah berkenaan menetapkannya.</li>
+<li><strong>Baca semula dalam konteks ayat.</strong> Pastikan ejaan tidak menimbulkan kekeliruan makna atau sebutan.</li>
+</ol>
+<h3>Penutup</h3>
+<p>Penguasaan tulisan Jawi memerlukan pemahaman tentang huruf, bunyi, pola suku kata dan hukum ejaan. Menghafal padanan huruf sahaja belum mencukupi kerana ejaan sesuatu perkataan turut dipengaruhi oleh asal perkataan, kedudukan huruf, imbuhan dan konteks makna.</p>
+<p>Kaedah terbaik ialah mempelajari asas huruf dan suku kata terlebih dahulu, kemudian berlatih menggunakan hukum ejaan khusus. Semakin kerap seseorang membaca dan menulis Jawi, semakin mudah dia mengenal pola ejaan dan memilih bentuk yang tepat.</p></div>
+</details>
       </div>
-
     </section>
   </main>
 
@@ -4378,6 +6266,12 @@ syncThemeIcon();
 render();
 
 })();
+</script>
+<script>
+(function(){var p=document.getElementById("panel-nota"),g=p.querySelector(".nota-huruf");
+g.addEventListener("click",function(e){var b=e.target.closest("button");if(!b)return;
+g.querySelectorAll("button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+p.querySelector(".nota-info").textContent=b.getAttribute("data-n")+": "+b.getAttribute("data-p");});})();
 </script>
 </body>
 </html>
