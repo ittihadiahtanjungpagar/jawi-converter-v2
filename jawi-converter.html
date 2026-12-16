@@ -894,7 +894,65 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
 
       <h2 class="sr" tabindex="-1">Nota</h2>
 
-      <!-- Kandungan nota baharu akan dibina di sini -->
+      <!-- 1. Search bar -->
+      <div class="nota-search">
+        <input type="text" id="notaSearch" placeholder="Cari topik nota..." aria-label="Cari topik">
+        <button class="btn-search" aria-label="Cari topik nota">🔍</button>
+      </div>
+
+      <!-- 2. Important notes / introduction -->
+      <div class="nota-intro">
+        <h3>Pengenalan Cepat</h3>
+        <p>Tulisan Jawi dibaca <b>kanan ke kiri</b>, angka <b>kiri ke kanan</b>. Sistem ejaan mengutamakan ekonomi, kepastian, dan ramai pengguna <i>(Kaedah PUEJBMD 2020)</i>.</p>
+        <p>Huruf vokal utama: <b>ا</b> (a/e pepet), <b>و</b> (u/o), <b>ي</b> (i/e taling). <i>Lainnya bergantung konteks perkataan.</i></p>
+      </div>
+
+      <!-- 3. Grid category cards (2 columns) -->
+      <div class="nota-grid">
+        <div class="nota-card" data-category="asas">
+          <div class="card-icon">🔤</div>
+          <h3>Arah &amp; Struktur</h3>
+          <p>• Dari kanan ke kiri</p>
+          <p>• 37 huruf Jawi</p>
+        </div>
+        <div class="nota-card" data-category="hurufl">
+          <div class="card-icon">📖</div>
+          <h3>Padanan Huruf</h3>
+          <p>• Setiap huruf punya bacaan</p>
+          <p>• Bergantung asal kata</p>
+        </div>
+        <div class="nota-card" data-category="hukum">
+          <div class="card-icon">⚖️</div>
+          <h3>Hukum Ejaan</h3>
+          <p>• KVK, Darlung, Luar Darlung</p>
+          <p>• Kaedah a-ha, ka/ga</p>
+        </div>
+        <div class="nota-card" data-category="imbuhan">
+          <div class="card-icon">⛓️</div>
+          <h3>Imbuhan</h3>
+          <p>• Awalan: ber-, meng-, ter-</p>
+          <p>• Akhiran: -an, -kan</p>
+        </div>
+        <div class="nota-card" data-category="diftong">
+          <div class="card-icon">🌊</div>
+          <h3>Diftong</h3>
+          <p>• Ai, au, oi</p>
+          <p>• Contoh: bakar, gau, laut</p>
+        </div>
+        <div class="nota-card" data-category="rangkai">
+          <div class="card-icon">🔗</div>
+          <h3>Rangkai Kata</h3>
+          <p>• Dipisah: ibu bapa</p>
+          <p>• Bersambung: kakitangan</p>
+        </div>
+      </div>
+
+      <!-- 4. Full content display area -->
+      <div class="nota-fullcontent" hidden>
+        <div class="nota-scroll">
+          <p>Topik dipilih akan muncul di sini...</p>
+        </div>
+      </div>
 
     </section>
   </main>
