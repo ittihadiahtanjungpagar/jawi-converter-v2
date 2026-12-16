@@ -894,64 +894,69 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
 
       <h2 class="sr" tabindex="-1">Nota</h2>
 
-      <!-- 1. Search bar -->
-      <div class="nota-search">
-        <input type="text" id="notaSearch" placeholder="Cari topik nota..." aria-label="Cari topik">
-        <button class="btn-search" aria-label="Cari topik nota">🔍</button>
-      </div>
+      <div class="stack">
 
-      <!-- 2. Important notes / introduction -->
-      <div class="nota-intro">
-        <h3>Pengenalan Cepat</h3>
-        <p>Tulisan Jawi dibaca <b>kanan ke kiri</b>, angka <b>kiri ke kanan</b>. Sistem ejaan mengutamakan ekonomi, kepastian, dan ramai pengguna <i>(Kaedah PUEJBMD 2020)</i>.</p>
-        <p>Huruf vokal utama: <b>ا</b> (a/e pepet), <b>و</b> (u/o), <b>ي</b> (i/e taling). <i>Lainnya bergantung konteks perkataan.</i></p>
-      </div>
+        <div class="panel">
+          <h3>Asas membaca Jawi</h3>
+          <p>Jawi ditulis dan dibaca dari <b>kanan ke kiri</b>. Tiada huruf besar atau kecil; bentuk huruf bergantung pada kedudukannya dalam perkataan. Sistem ejaan mengutamakan <b>ekonomi</b> (huruf secukupnya), <b>kepastian</b> (ejaan jelas mengurangkan kesamaran) dan <b>ramai pengguna</b> (ejaan yang lazim digunakan).</p>
+          <p>Vokal Jawi: <code>ا</code> (a), <code>ي</code> (i/e taling), <code>و</code> (u/o). Setiap vokal mempunyai tapak khas dalam suku kata.</p>
+          <p>Sambungan huruf: ada kumpulan huruf boleh dan tidak boleh bersambung ke huruf selepasnya.</p>
+        </div>
 
-      <!-- 3. Grid category cards (2 columns) -->
-      <div class="nota-grid">
-        <div class="nota-card" data-category="asas">
-          <div class="card-icon">🔤</div>
-          <h3>Arah &amp; Struktur</h3>
-          <p>• Dari kanan ke kiri</p>
-          <p>• 37 huruf Jawi</p>
+        <div class="panel">
+          <h3>Kaedah ejaan PUEJBMD</h3>
+          <ol style="margin:0;padding-left:1.5rem;line-height:1.6">
+            <li><b>1. Ejaan lazim.</b> Kata Melayu jati dieja dengan sistem vokal alif, ya dan wau.</li>
+            <li><b>2. Suku kata tertutup (KVK).</b> Bunyi <b>a</b> dalam suku kata tertutup tidak ditulis dengan alif.</li>
+            <li><b>3. E pepet.</b> Di tengah kata, e pepet tidak ditulis dengan huruf vokal; di awal kata ditulis dengan alif.</li>
+            <li><b>4. Hentian glotis.</b> Bunyi <b>k</b> akhir kata Melayu jati ditulis dengan qaf <b>ق</b>, bukan kaf.</li>
+            <li><b>5. Diftong.</b> /ai/, /au/ dan /oi/ ditulis dengan dua huruf vokal supaya tidak keliru dengan /i/ dan /u/.</li>
+            <li><b>6. Hamzah pemisah.</b> Hamzah dipisahkan dengan huruf lain untuk memisahkan bunyi vokal dalam dua suku kata.</li>
+            <li><b>7. Geluncuran.</b> Bunyi luncur [y] dan [w] tidak ditulis berasingan daripada vokal; mengikut bentuk kata dan entri kamus.</li>
+            <li><b>8. Homograf.</b> Hamzah di atas atau di bawah alif boleh membezakan ejaan kata yang sama bunyinya atau nama khas.</li>
+          </ol>
         </div>
-        <div class="nota-card" data-category="hurufl">
-          <div class="card-icon">📖</div>
-          <h3>Padanan Huruf</h3>
-          <p>• Setiap huruf punya bacaan</p>
-          <p>• Bergantung asal kata</p>
-        </div>
-        <div class="nota-card" data-category="hukum">
-          <div class="card-icon">⚖️</div>
-          <h3>Hukum Ejaan</h3>
-          <p>• KVK, Darlung, Luar Darlung</p>
-          <p>• Kaedah a-ha, ka/ga</p>
-        </div>
-        <div class="nota-card" data-category="imbuhan">
-          <div class="card-icon">⛓️</div>
-          <h3>Imbuhan</h3>
-          <p>• Awalan: ber-, meng-, ter-</p>
-          <p>• Akhiran: -an, -kan</p>
-        </div>
-        <div class="nota-card" data-category="diftong">
-          <div class="card-icon">🌊</div>
-          <h3>Diftong</h3>
-          <p>• Ai, au, oi</p>
-          <p>• Contoh: bakar, gau, laut</p>
-        </div>
-        <div class="nota-card" data-category="rangkai">
-          <div class="card-icon">🔗</div>
-          <h3>Rangkai Kata</h3>
-          <p>• Dipisah: ibu bapa</p>
-          <p>• Bersambung: kakitangan</p>
-        </div>
-      </div>
 
-      <!-- 4. Full content display area -->
-      <div class="nota-fullcontent" hidden>
-        <div class="nota-scroll">
-          <p>Topik dipilih akan muncul di sini...</p>
+        <div class="panel">
+          <h3>Hamzah dan ta marbutah</h3>
+          <p>Hamzah boleh menjadi pemisah antara dua bunyi vokal atau dikekalkan mengikut ejaan Arab dalam istilah keislaman.</p>
+          <p>Ta marbutah <span class="j">ة</span> pada istilah keislaman dikekalkan mengikut ejaan sumber, seperti <span class="j">اخرة</span> akhirat dan <span class="j">كلمة</span> kalimah. Kata umum yang disebut [t] menggunakan ta <span class="j">ت</span>, seperti <span class="j">عاقبت</span> akibat, <span class="j">سورت</span> surat dan <span class="j">طبيعت</span> tabiat. Kata umum yang disebut [h] menggunakan ha <span class="j">ه</span>, seperti <span class="j">فلسفه</span> falsafah.</p>
         </div>
+
+        <div class="panel">
+          <h3>Kata nama khas</h3>
+          <p>Nama khas Arab dikekalkan sedekat mungkin dengan ejaan asal walaupun sebutan Melayu berbeza.</p>
+          <p><b>Nama Arab:</b> Abdullah (عبد الله), Aisyah (عائشة), Fatimah (فاطمة), Uthman (عثمان).</p>
+          <p><b>Nama Inggeris:</b> Yvonne (ایۏون), James Bond (جيمز بوند), Nelson Mandela (نيلسن منديلا). Pada sebutan pertama, Jawi boleh disertai nama Rumi dalam kurungan.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Akronim, singkatan dan angka</h3>
+          <p>Akronim yang boleh disebut sebagai perkataan dieja mengikut bunyi dalam bahasa asalnya.</p>
+          <p><b>Akronim:</b> PLUS (ڤلوس), UNESCO (يونيسکو), ASEAN (اسيان).</p>
+          <p><b>Singkatan:</b> DBP (دی.بي.ڤي.), UPM (يو.ڤي.عيم.).</p>
+          <p>Angka yang lazim digunakan dalam teks Jawi ialah angka Arab <b>0–9</b>, dibaca dari kiri ke kanan. Abjad Jawi, abjad Rumi atau angka Roman boleh digunakan untuk penomboran senarai.</p>
+        </div>
+
+        <div class="panel">
+          <h3>Cara mengeja dan membaca</h3>
+          <ol style="margin:0;padding-left:1.5rem;line-height:1.6">
+            <li>Kenal pasti kelompok kata: Melayu jati, serapan Arab atau serapan Inggeris.</li>
+            <li>Baca huruf dan sambungannya dari <b>kanan ke kiri</b>.</li>
+            <li>Gabungkan huruf menjadi suku kata, kemudian baca hingga menjadi perkataan penuh.</li>
+            <li>Semak makna dan ejaan dalam tab <b>Latihan Jawi</b>; rujuk PUEJBMD, KDP atau PRPM jika ragu-ragu.</li>
+          </ol>
+          <p style="margin-top:1rem">Mulakan dengan perkataan mudah seperti <span class="j">بوكو</span> (buku), kemudian naik ke kata KVK seperti <span class="j">ماكن</span> (makan).</p>
+        </div>
+
+        <div class="panel">
+          <h3>Had enjin dan sumber</h3>
+          <p>Rujukan ejaan mengikut keutamaan: <b>PUEJBMD 2020</b> sebagai pedoman, <b>Kamus Dewan Perdana (KDP 2020)</b> untuk bentuk kata, <b>Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi (DKBM 2016)</b> sebagai daftar kata, kemudian <b>PRPM</b> untuk semakan dalam talian. Audit projek turut membandingkan 1,271 kata dengan <i>eJawiMakmur</i> (MUIP), iaitu rujukan silang, bukan pengganti pedoman.</p>
+          <p>Enjin melaksanakan sebahagian kaedah PUEJBMD 2020, termasuk alif suku kata terbuka, dua belas konsonan <code>بتڤسݢنڽچکجمي</code>, konsonan saksi dan imbuhan. Kata ganda penuh ditulis dengan <code>٢</code>, contohnya <i>kanak-kanak</i> → <span class="j">کانق٢</span>.</p>
+          <p>Tanda baca Jawi ialah <code>، ؛ ؟</code>. Enjin menyatukan kata <i>al-</i> yang ada entri kamus.</p>
+          <p>Semua pemprosesan berlaku dalam pelayar anda, dan teks tidak dihantar ke mana-mana pelayan.</p>
+        </div>
+
       </div>
 
     </section>
