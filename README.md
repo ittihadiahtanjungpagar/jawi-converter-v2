@@ -1,348 +1,498 @@
-# Kamus Jawi — Penukar Rumi kepada Jawi
+# 📖 Kamus Jawi
+### Aplikasi Penukar Rumi ↔ Jawi dan Platform Pembelajaran Tulisan Jawi
 
-**Versi 1.7.4** · [Lihat sejarah perubahan](CHANGELOG.md)
+<p align="center">
+  <strong>Belajar Jawi. Fahami Ejaan. Kuasai Tulisan.</strong>
+</p>
 
-Kamus Jawi ialah aplikasi ringkas untuk menukar tulisan Rumi kepada tulisan Jawi. Aplikasi ini dibina dalam **satu fail HTML sahaja**, iaitu `jawi-converter.html`.
+Kamus Jawi ialah aplikasi pendidikan digital yang membantu pengguna menukar tulisan Rumi kepada tulisan Jawi, menyemak bentuk ejaan, memahami struktur perkataan dan meningkatkan kemahiran membaca serta menulis Jawi.
 
-Anda boleh menghantar fail ini kepada pelajar atau rakan melalui WhatsApp. Selepas fail dimuat turun ke peranti, aplikasi boleh digunakan **tanpa sambungan internet**.
+Dibangunkan dengan pendekatan **Offline-First**, aplikasi ini boleh digunakan terus melalui pelayar web tanpa memerlukan pemasangan aplikasi, akaun pengguna atau sambungan internet selepas fail dimuat turun.
 
-**Cuba dalam talian:** [ittihadiahtanjungpagar.github.io/jawi-converter-v2](https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/)
+**Cuba aplikasi:**  
+https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/
 
-**Muat turun untuk luar talian:** [jawi-converter.html](https://github.com/ittihadiahtanjungpagar/jawi-converter-v2/releases/latest/download/jawi-converter.html)
+**Repositori GitHub:**  
+https://github.com/ittihadiahtanjungpagar/jawi-converter-v2
+
+**Versi:** 1.7.4
 
 ---
 
-## Untuk pelajar
+## ✨ 1. Pengenalan Projek
 
-### Apakah kegunaan aplikasi ini?
+Tulisan Jawi merupakan warisan penting dalam perkembangan bahasa Melayu dan tamadun Islam di Alam Melayu.
 
-Bayangkan anda mahu menukar ayat Rumi kepada Jawi, tetapi pada masa itu tiada internet untuk mencari kamus. Dengan aplikasi ini, anda boleh membuat penukaran terus melalui telefon atau komputer.
+Namun, penguasaan tulisan Jawi memerlukan kefahaman terhadap bentuk huruf, kaedah penyambungan, sistem ejaan, suku kata dan penggunaan huruf tertentu.
 
-Cara mudah menggunakannya:
+Kamus Jawi dibangunkan bagi membantu menangani cabaran tersebut melalui sebuah aplikasi yang menggabungkan fungsi penukaran tulisan dengan pendekatan pembelajaran interaktif.
 
-1. Terima fail `jawi-converter.html` daripada guru atau rakan.
-2. Simpan fail tersebut pada telefon atau komputer.
-3. Buka fail menggunakan Google Chrome atau pelayar yang menyokong HTML dan JavaScript.
-4. Taip atau tampal ayat dalam tulisan Rumi.
-5. Hasil tulisan Jawi akan dipaparkan secara terus.
+Berbeza daripada penukar tulisan biasa, Kamus Jawi turut menyediakan:
 
-**Tidak perlu log masuk, memasang aplikasi tambahan atau menggunakan Wi-Fi selepas fail diterima.**
+- Penukaran Rumi kepada Jawi.
+- Carian dan anggaran bacaan Jawi kepada Rumi.
+- Kad kata yang menerangkan struktur perkataan.
+- Penanda ejaan yang memerlukan semakan.
+- Latihan membaca dan menulis Jawi.
+- Papan kekunci Jawi terbina dalam.
+- Panduan dan nota pembelajaran.
+- Fungsi audio menggunakan suara peranti.
 
-Semua komponen utama disertakan dalam satu fail:
+Matlamat utamanya adalah menjadikan pembelajaran Jawi lebih mudah dicapai, khususnya dalam kalangan pelajar sekolah dan guru.
 
+## 🎯 2. Objektif Pembangunan
+
+1. Memudahkan pengguna menukar teks bahasa Melayu daripada tulisan Rumi kepada tulisan Jawi.
+2. Membantu pengguna memahami kaedah dan struktur ejaan Jawi.
+3. Menyediakan kemudahan latihan membaca dan menulis Jawi.
+4. Menggalakkan penggunaan sumber rujukan ejaan yang berautoriti, khususnya DBP.
+5. Membolehkan pembelajaran Jawi dilaksanakan tanpa bergantung pada sambungan internet.
+6. Menyediakan bahan pembelajaran digital yang mudah dikongsi melalui WhatsApp.
+
+## 🚀 3. Ciri-ciri Utama
+
+### 3.1 Rumi → Jawi
+
+Fungsi utama aplikasi untuk menukarkan perkataan dan ayat bahasa Melayu daripada tulisan Rumi kepada tulisan Jawi.
+
+Ciri yang disediakan:
+
+- Penukaran teks secara langsung.
+- Pemprosesan perkataan dan ayat.
+- Pengendalian imbuhan.
+- Sokongan kaedah ejaan dan huruf tertentu berdasarkan peraturan yang dilaksanakan.
+- Pengendalian tanda baca Jawi.
+- Sokongan kata ganda.
+- Paparan perkataan yang memerlukan semakan.
+- Fungsi salin hasil penukaran.
+- Muat turun hasil dalam format TXT.
+
+### 3.2 Kad Kata (Word Cards)
+
+Pengguna boleh memilih perkataan Jawi yang dipaparkan untuk mendapatkan penerangan lanjut.
+
+Kad kata membantu pengguna memahami perkataan, bukan sekadar melihat hasil penukaran.
+
+Antara maklumat yang disediakan:
+
+- Perkataan dalam tulisan Rumi dan Jawi.
+- Pecahan suku kata.
+- Penerangan ejaan yang mesra pelajar.
+- Maklumat berkaitan kaedah pembentukan ejaan.
+- Fungsi audio, tertakluk pada sokongan suara peranti.
+- Pautan semakan melalui PRPM DBP.
+
+### 3.3 Jawi → Rumi
+
+Aplikasi menyediakan fungsi songsangan untuk membantu pengguna mendapatkan anggaran bacaan tulisan Jawi dalam Rumi.
+
+Fungsi ini menggunakan data kamus terbina dalam.
+
+Ciri-ciri:
+
+- Carian berdasarkan perkataan Jawi.
+- Padanan frasa sehingga empat token.
+- Paparan calon bacaan.
+- Pilihan alternatif bacaan.
+- Penandaan hasil yang bersifat anggaran.
+
+**Nota:** Satu perkataan Jawi boleh mempunyai lebih daripada satu kemungkinan bacaan Rumi. Oleh itu, hasil fungsi ini merupakan anggaran dan bukan jaminan bahawa hanya satu bacaan adalah betul.
+
+### 3.4 Latihan Jawi
+
+Modul latihan direka untuk membantu pengguna mengukuhkan kemahiran Jawi melalui aktiviti interaktif.
+
+Terdapat tiga pendekatan latihan:
+
+| Mod | Penerangan |
+|---|---|
+| Tulis | Pengguna menaip jawapan menggunakan papan kekunci Jawi terbina dalam. |
+| Baca | Pengguna berlatih mengenal dan membaca tulisan Jawi. |
+| Ejaan betul | Pengguna mengenal pasti bentuk ejaan yang betul. |
+
+Modul latihan turut menyediakan:
+
+- Petunjuk jawapan.
+- Semakan jawapan berdasarkan rujukan latihan.
+- Rekod markah terbaik.
+- Penyimpanan skor pada peranti.
+
+### 3.5 Papan Kekunci Jawi
+
+Aplikasi mempunyai papan kekunci Jawi tersendiri untuk memudahkan pengguna menaip tulisan Jawi.
+
+Pengguna tidak perlu memasang papan kekunci Jawi tambahan pada telefon untuk menggunakan fungsi latihan menaip.
+
+Papan kekunci ini menyediakan:
+
+- Huruf Jawi.
+- Kekunci ruang.
+- Fungsi padam.
+- Paparan mesra telefon.
+- Kekunci yang kerap digunakan dan aksara terkini.
+
+### 3.6 Nota Pembelajaran
+
+Modul Nota menyediakan penerangan tentang tulisan Jawi dan kaedah ejaannya.
+
+Ia berfungsi sebagai bahan rujukan tambahan kepada pengguna yang ingin memahami asas dan peraturan penulisan Jawi.
+
+### 3.7 Fungsi Audio
+
+Aplikasi menggunakan keupayaan pertuturan yang disediakan oleh peranti dan pelayar untuk membantu pengguna mendengar sebutan.
+
+Ketersediaan suara Bahasa Melayu bergantung pada sistem operasi dan suara yang dipasang pada peranti.
+
+### 3.8 Tema Paparan
+
+Aplikasi menyediakan tema terang dan gelap bagi meningkatkan keselesaan penggunaan.
+
+Beberapa pilihan dan maklumat pengguna turut disimpan secara setempat supaya pengalaman penggunaan dapat diteruskan pada peranti yang sama.
+
+---
+
+## 📚 4. Rujukan dan Piawaian Ejaan
+
+Ketepatan ejaan merupakan aspek utama dalam pembangunan Kamus Jawi.
+
+Enjin penukaran dibangunkan dengan mengambil kira rujukan ejaan bahasa Melayu dan Jawi.
+
+Antara sumber rujukan yang menjadi asas pembangunan ialah:
+
+1. **Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD 2020)** – panduan kaedah ejaan Jawi.
+2. **Kamus Dewan Perdana (2020)** – rujukan bentuk dan penggunaan kata.
+3. **Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi (2016)** – rujukan padanan perkataan.
+4. **Pusat Rujukan Persuratan Melayu (PRPM), DBP** – kemudahan semakan dalam talian.
+
+Portal semakan rasmi:
+
+https://prpm.dbp.gov.my/
+
+Enjin aplikasi melaksanakan kaedah dan data rujukan yang telah diterapkan dalam sistem. Walau bagaimanapun, aplikasi ini bukan pengganti kamus atau pengesahan rasmi DBP.
+
+### Apakah maksud label "Perlu Semak"?
+
+Label ini dipaparkan apabila enjin tidak mempunyai tahap kepastian yang mencukupi terhadap sesuatu ejaan.
+
+Ia tidak bermaksud perkataan tersebut semestinya salah.
+
+Pengguna disarankan menyemak perkataan melalui kad kata dan merujuk sumber DBP apabila perlu.
+
+---
+
+## 📱 5. Cara Menggunakan Aplikasi
+
+### Pilihan A: Menggunakan versi dalam talian
+
+1. Buka pautan aplikasi melalui Google Chrome atau pelayar web.
+2. Pilih fungsi yang ingin digunakan.
+3. Masukkan perkataan atau ayat Rumi.
+4. Lihat hasil tulisan Jawi.
+5. Gunakan fungsi salin atau muat turun.
+
+Pautan: https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/
+
+### Pilihan B: Menggunakan versi luar talian
+
+1. Muat turun fail `jawi-converter.html` daripada repositori GitHub.
+2. Simpan fail dalam telefon atau komputer.
+3. Jika menerima fail melalui WhatsApp, pastikan fail dihantar sebagai dokumen.
+4. Buka fail menggunakan Google Chrome atau pelayar yang menyokong HTML dan JavaScript.
+5. Gunakan aplikasi seperti biasa.
+
+**Penting:** Jangan gunakan paparan pratonton WhatsApp. Muat turun fail terlebih dahulu dan buka melalui pelayar.
+
+Selepas fail diterima dan disimpan, penggunaan asas tidak memerlukan internet.
+
+---
+
+## 🔐 6. Privasi dan Keselamatan Data
+
+Kamus Jawi dibina dengan prinsip pemprosesan setempat (*Local Processing*).
+
+Ini bermaksud:
+
+- Tiada akaun pengguna diperlukan.
+- Teks yang dimasukkan diproses dalam pelayar pada peranti.
+- Teks pengguna tidak dihantar ke pelayan luar untuk proses penukaran.
+- Tiada pelayan aplikasi diperlukan untuk penggunaan luar talian.
+- Draf dan rekod latihan disimpan dalam storan setempat pelayar.
+
+Maklumat yang disimpan pada peranti termasuk:
+
+- Draf teks.
+- Tema paparan.
+- Saiz paparan.
+- Pilihan suara.
+- Kelajuan suara.
+- Skor terbaik latihan.
+- Rekod aksara Jawi terkini.
+
+Data tersebut disimpan menggunakan storan pelayar seperti `localStorage`.
+
+Pengguna perlu mengambil perhatian bahawa data setempat mungkin hilang apabila storan pelayar dipadam atau apabila menggunakan peranti dan pelayar yang berbeza.
+
+---
+
+## 🛠️ 7. Teknologi dan Seni Bina
+
+Kamus Jawi menggunakan pendekatan aplikasi web kendiri (*Standalone Web Application*).
+
+Teknologi utama:
+
+| Teknologi | Kegunaan |
+|---|---|
+| HTML5 | Struktur aplikasi |
+| CSS3 | Reka bentuk dan susun atur |
+| JavaScript | Logik aplikasi dan enjin penukaran |
+| LocalStorage | Penyimpanan data setempat |
+| Web Speech API | Fungsi audio, bergantung pada sokongan peranti |
+| Playwright | Ujian antara muka |
+| Node.js | Menjalankan skrip pembangunan dan ujian |
+
+### Seni bina aplikasi
+
+Fail utama ialah `jawi-converter.html`.
+
+Fail ini mengandungi komponen utama aplikasi, termasuk:
+
+- Antara muka pengguna.
 - Enjin penukaran Rumi kepada Jawi.
-- Fon Jawi Noto Naskh.
-- Data kamus dan bahan latihan.
-- Papan kekunci Jawi dalam aplikasi.
+- Data kamus terbina dalam.
+- Data Jawi kepada Rumi.
+- Fon tulisan Jawi.
+- Papan kekunci Jawi.
+- Modul latihan.
 
-> **Apakah maksud luar talian?** Semua teks yang ditaip diproses terus dalam pelayar pada peranti anda. Teks tersebut tidak dihantar ke pelayan luar.
-
-### Panduan penggunaan
-
-**1. Terima fail**
-
-Guru atau rakan perlu menghantar `jawi-converter.html` melalui WhatsApp sebagai **dokumen atau fail**, bukan menyalin kandungannya ke ruang sembang.
-
-**2. Simpan dan buka fail**
-
-- Muat turun dan simpan fail ke dalam peranti.
-- Buka fail menggunakan Google Chrome (digalakkan) atau pelayar lain yang menyokong HTML dan JavaScript.
-- Jangan gunakan paparan pratonton WhatsApp. Buka fail yang telah disimpan.
-
-**3. Tukar Rumi kepada Jawi**
-
-- Pilih tab **Rumi > Jawi**.
-- Taip atau tampal perkataan dan ayat Rumi.
-- Hasil Jawi akan muncul secara automatik di sebelah kanan.
-
-**4. Lihat maklumat sesuatu perkataan**
-
-Tekan mana-mana perkataan Jawi yang dipaparkan untuk membuka **kad kata**. Kad ini memaparkan maklumat seperti suku kata, cara ejaan dan butiran berkaitan.
-
-Jika mahu menyemak ejaan melalui sumber DBP, tekan butang **Semak di DBP**. Butang ini akan membuka laman PRPM DBP.
-
-**5. Salin atau simpan hasil**
-
-- Tekan **Salin** untuk menyalin hasil Jawi.
-- Tekan **Muat turun fail teks** untuk menyimpan hasil dalam format `.txt`.
-
-**6. Buat latihan Jawi**
-
-Buka tab **Latihan Jawi** dan pilih salah satu daripada tiga mod:
-
-- **Tulis** — taip jawapan menggunakan papan kekunci Jawi dalam aplikasi.
-- **Baca** — latihan membaca tulisan Jawi.
-- **Ejaan betul** — latihan mengenal pasti ejaan yang betul.
-
-Anda tidak perlu memasang papan kekunci Jawi pada telefon untuk menggunakan mod Tulis. Skor latihan disimpan pada peranti yang digunakan.
-
-**7. Tukar Jawi kepada Rumi**
-
-- Buka tab **Jawi > Rumi**.
-- Taip atau tampal teks Jawi.
-- Aplikasi akan memberikan anggaran bacaan dalam Rumi.
-
-**Penting:** Hasil Jawi kepada Rumi ialah anggaran, bukan semestinya satu-satunya bacaan yang betul. Sesetengah ejaan Jawi boleh mempunyai lebih daripada satu bacaan Rumi.
-
-**8. Rujuk nota**
-
-Tab **Nota** menyediakan panduan membaca Jawi, penerangan tentang ejaan dan maklumat mengenai batas keupayaan enjin penukaran.
-
-### Mengapa ada perkataan ditandakan "perlu semak"?
-
-Tanda **perlu semak** muncul apabila enjin tidak cukup pasti tentang ejaan sesuatu perkataan. Tanda ini **tidak bermaksud perkataan itu semestinya salah**. Ia ialah peringatan supaya pengguna membuat semakan lanjut.
-
-Anda boleh:
-
-- Tekan butang **Semak di DBP** pada kad kata.
-- Rujuk **Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD) 2020**.
-- Semak melalui Kamus Dewan atau portal PRPM DBP.
-
-### Rujukan ejaan yang digunakan
-
-Enjin menggunakan sumber rujukan mengikut keutamaan berikut:
-
-| Keutamaan | Sumber rujukan | Kegunaan |
-|---|---|---|
-| 1 | PUEJBMD 2020 | Pedoman ejaan Jawi |
-| 2 | Kamus Dewan Perdana (KDP 2020) | Rujukan bentuk kata |
-| 3 | Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi (DKBM 2016) | Rujukan daftar kata |
-| 4 | PRPM DBP — https://prpm.dbp.gov.my/ | Semakan dalam talian |
-
-Enjin ini melaksanakan **sebahagian kaedah PUEJBMD 2020**. Oleh itu, aplikasi ini ialah alat bantuan dan bukan pengganti kamus atau semakan rasmi DBP.
+Pendekatan ini membolehkan aplikasi diedarkan sebagai satu fail HTML yang boleh digunakan secara kendiri.
 
 ---
 
-## Untuk guru
-
-### Cara berkongsi aplikasi dengan pelajar
-
-1. Hantar fail `jawi-converter.html` melalui WhatsApp sebagai **dokumen atau fail**.
-2. Minta pelajar memuat turun dan menyimpan fail tersebut.
-3. Minta pelajar membuka fail menggunakan Google Chrome.
-4. Selepas dimuat turun, aplikasi boleh digunakan tanpa internet.
-
-### Keupayaan dan batasan enjin
-
-**Perkara yang boleh dilakukan:**
-
-- Menukar teks Rumi kepada Jawi berdasarkan peraturan asas PUEJBMD 2020.
-- Mengendalikan alif bagi suku kata terbuka, dua belas konsonan (بتڤسݢنڽچکجمي), konsonan saksi dan imbuhan.
-- Menulis kata ganda penuh menggunakan tanda ٢, contohnya `kanak-kanak` menjadi `کانق٢`.
-- Memaparkan tanda baca Jawi seperti ، ؛ ؟
-- Menyediakan latihan dalam tiga mod berserta rekod skor.
-- Memberikan anggaran bacaan daripada Jawi kepada Rumi.
-
-**Perkara yang tidak boleh dilakukan:**
-
-- Menggantikan semakan kamus atau pengesahan rasmi DBP.
-- Menentukan satu bacaan Rumi yang tepat bagi semua perkataan Jawi, kerana sesetengah ejaan boleh mempunyai lebih daripada satu bacaan.
-- Menukar papan kekunci sistem telefon secara automatik kepada Jawi.
-- Dipasang sebagai aplikasi telefon melalui kaedah PWA.
-
-### Ciri-ciri utama aplikasi
-
-- **Rumi > Jawi:** Menukar teks secara langsung, memaparkan kad kata dan perkataan yang perlu disemak, serta menyediakan fungsi salin dan muat turun.
-- **Latihan Jawi:** Tiga mod latihan — Tulis, Baca dan Ejaan betul — dengan petunjuk serta rekod skor pada peranti.
-- **Papan kekunci Jawi:** Membolehkan pengguna menaip Jawi terus dalam aplikasi tanpa memasang papan kekunci Jawi tambahan.
-- **Jawi > Rumi:** Menggunakan data kamus terbina dalam untuk memberikan anggaran bacaan Rumi.
-- **Semak di DBP:** Membuka PRPM DBP untuk membantu pengguna menyemak ejaan.
-- **Audio:** Menggunakan suara yang tersedia pada peranti. Suara Bahasa Melayu mungkin tidak tersedia pada sesetengah peranti.
-- **Tema paparan:** Menyokong tema terang dan gelap. Draf teks disimpan dalam storan pelayar.
-
-### Privasi dan perkara yang perlu diketahui
-
-- Aplikasi tidak memerlukan akaun pengguna, pelayan, CDN atau sambungan internet selepas fail diterima.
-- Teks diproses dalam pelayar pada peranti pengguna.
-- Draf dan skor latihan disimpan dalam storan pelayar pada peranti tersebut.
-- Paparan tulisan Jawi, fungsi audio dan fungsi papan klip bergantung pada sokongan pelayar serta sistem operasi.
-- Tanda **perlu semak** bermaksud enjin tidak pasti; tanda tersebut bukan pengesahan bahawa ejaan itu salah.
-- Fungsi Jawi > Rumi memberikan anggaran kerana satu ejaan Jawi mungkin mempunyai lebih daripada satu bacaan Rumi.
-
----
-
-## Untuk penyumbang dan pembangun
-
-Bahagian ini menerangkan struktur fail projek dan cara menjalankan ujian teknikal.
-
-### Struktur projek
+## 📂 8. Struktur Repositori
 
 ```text
-jawi-converter.html      ← Aplikasi utama dalam satu fail (~1 MB)
-package.json             ← Konfigurasi npm dan skrip projek
-playwright.config.js     ← Konfigurasi ujian antara muka
-rumijawi.tsv             ← Data kamus Rumi-Jawi (sumber)
-contohkarangan.txt       ← Teks contoh untuk audit
-contohkarangan2.txt      ← Teks contoh kedua untuk audit
+jawi-converter-v2/
+│
+├── .github/
+│   └── workflows/
+│
+├── docs/
+│   └── Dokumentasi dan rekod pembangunan
+│
+├── tools/
+│   ├── test-jawi.js
+│   ├── test-jawi-rumi.js
+│   ├── check-ids.js
+│   ├── check-data.js
+│   ├── build-jrmap.js
+│   ├── serve.js
+│   ├── ui-smoke.html
+│   ├── ui-smoke.spec.js
+│   ├── audit/
+│   └── visual/
+│
+├── index.html
+├── jawi-converter.html
+├── rumijawi.tsv
+│
+├── CHANGELOG.md
+├── DESIGN.md
+├── DEVICE-CHECKLIST.md
+├── DEMO.md
+├── PRODUCT.md
+├── FINAL_SUMMARY.md
+│
+├── jawiconverter.md
+├── package.json
+└── README.md
+```
 
-tools/
-  test-jawi.js           ← Ujian utama enjin (691 ujian)
-  test-jawi-rumi.js      ← Ujian fungsi Jawi → Rumi (44 ujian)
-  check-ids.js           ← Semakan ID HTML yang digunakan oleh JavaScript
-  check-data.js          ← Semakan struktur rumijawi.tsv (lajur, medan, ruang tepi)
-  serve.js               ← Pelayan untuk ujian setempat
-  bahasa-larangan.js     ← Data kata larangan yang digunakan oleh ujian
-  build-jrmap.js         ← Skrip membina peta Jawi → Rumi
-  audit-karangan-rumi.js ← Skrip audit teks contoh
-  ui-smoke.html          ← Halaman ujian antara muka
-  ui-smoke.spec.js       ← Ujian antara muka menggunakan Playwright
-  jrmap-node.json        ← Fail peta Jawi → Rumi yang dijana
-  jr-varian.json         ← Data varian ejaan Jawi
-  visual/
-    karangan-rumi.txt    ← Data kekerapan perkataan untuk proses susunan
-  audit/
-    load-engine.js       ← Pemuat enjin untuk skrip Node
-    audit-words.txt      ← Senarai perkataan lazim untuk audit
-    rumijawi-cache.json  ← Cache jawapan DBP/MUIP
-    rumijawi-report.json ← Statistik laporan build
-    README.md            ← Dokumentasi proses audit dan build
+**Fail penting:**
+
+| Fail | Fungsi |
+|---|---|
+| `jawi-converter.html` | Aplikasi utama |
+| `index.html` | Halaman kemasukan untuk versi GitHub Pages |
+| `rumijawi.tsv` | Data pasangan Rumi-Jawi |
+| `PRODUCT.md` | Spesifikasi dan hala tuju produk |
+| `DESIGN.md` | Dokumentasi reka bentuk |
+| `CHANGELOG.md` | Rekod perubahan versi |
+| `DEVICE-CHECKLIST.md` | Senarai semak pengujian peranti |
+| `tools/test-jawi.js` | Ujian enjin penukaran |
+| `tools/test-jawi-rumi.js` | Ujian fungsi Jawi kepada Rumi |
+| `tools/build-jrmap.js` | Pembinaan semula peta Jawi kepada Rumi |
+
+---
+
+## 👨‍💻 9. Panduan Pembangunan
+
+### Keperluan
+
+Untuk menjalankan ujian dan membangunkan projek, sediakan:
+
+- Node.js.
+- npm.
+- Git.
+- Pelayar Chromium untuk ujian antara muka.
+
+### Mendapatkan projek
+
+```bash
+git clone https://github.com/ittihadiahtanjungpagar/jawi-converter-v2.git
+
+cd jawi-converter-v2
+```
+
+### Memasang kebergantungan
+
+```bash
+npm ci
 ```
 
 ### Menjalankan ujian
 
-Ujian teknikal memerlukan **Node.js**.
-
-Jika PowerShell menghalang arahan `npm` atau `npx`, cuba jalankan skrip menggunakan arahan `node` seperti contoh di bawah.
-
-**1. Pasang kebergantungan projek**
-
-Jalankan sekali sahaja selepas mendapatkan projek:
-
-```sh
-npm ci
-```
-
-**2. Jalankan ujian enjin dan semakan ID**
-
-```sh
-node tools/test-jawi.js
-node tools/test-jawi-rumi.js
-node tools/check-ids.js
-node tools/check-data.js
-```
-
-Anda juga boleh menjalankan ujian utama menggunakan:
-
-```sh
+```bash
 npm test
 ```
 
-**3. Jalankan ujian antara muka**
+Ujian khusus:
 
-Ujian ini menggunakan Playwright dan memerlukan Chromium:
+```bash
+node tools/test-jawi.js
 
-```sh
+node tools/test-jawi-rumi.js
+
+node tools/check-ids.js
+
+node tools/check-data.js
+```
+
+### Menjalankan ujian antara muka
+
+```bash
 npx playwright install chromium
+
 npm run test:ui
 ```
 
-**Keputusan ujian yang dijangka dalam projek ini:**
+### Menjalankan pelayan setempat
 
-| Skrip ujian | Keputusan dijangka |
-|---|---|
-| `test-jawi.js` | 73 daripada 176 ujian lulus (41%) — loop UTAMA; lengkapnya lihat `tools/test-jawi.js` |
-| `test-jawi-rumi.js` | 44 daripada 44 ujian lulus |
-| `check-ids.js` | 76 ID diperiksa, tiada ID yang hilang |
-| `check-data.js` | 66,668 baris data sah, 714 pendua Rumi (laporan sahaja) |
-
-Keputusan di atas ialah keputusan yang dijangka berdasarkan konfigurasi projek. Jalankan ujian semula selepas membuat perubahan untuk mengetahui keputusan sebenar.
-
-## 9. Senarai semak penerimaan
-
-- [ ] Pengguna baharu boleh mengenal pasti langkah pertama tanpa membaca semua topik.
-- [ ] Kandungan dibahagi antara asas membaca, kaedah ejaan, tutorial aplikasi dan semakan hasil.
-- [ ] Setiap contoh Jawi/Rumi telah diperiksa oleh penyemak yang berkelayakan dan mempunyai rujukan.
-- [ ] Penerangan membezakan pedoman rasmi daripada sokongan sebenar enjin.
-- [ ] Label "perlu semak" diterangkan dengan tepat.
-- [ ] Tutorial luar talian dan privasi sepadan dengan tingkah laku aplikasi yang sebenar.
-- [ ] Semua fungsi yang disebut masih wujud dan nama tab/butang sepadan dengan UI sebenar.
-- [ ] Nota boleh digunakan pada telefon, dengan papan kekunci dan teknologi bantuan.
-- [ ] Tiada dakwaan prestasi, ketepatan, bilangan ujian atau ciri yang tidak disahkan.
-
-### Membina semula peta Jawi kepada Rumi
-
-Jika fail `rumijawi.tsv`, cache audit atau `jr-varian.json` diubah, jana semula peta Jawi kepada Rumi dengan arahan:
-
-```sh
-node tools/build-jrmap.js
-```
-
-Skrip ini akan:
-
-- Menghasilkan fail `tools/jrmap-node.json`.
-- Mengemas kini data `JRMAP_GZIP` dalam `jawi-converter.html`.
-
-Selepas proses ini selesai, jalankan semula ujian untuk memastikan perubahan tidak menjejaskan fungsi aplikasi.
-
-Penerangan lanjut boleh didapati dalam [`tools/audit/README.md`](tools/audit/README.md).
-
-### Menjalankan pelayan ujian setempat
-
-Untuk membuka aplikasi melalui pelayan setempat, jalankan:
-
-```sh
+```bash
 node tools/serve.js 8765
 ```
 
-Kemudian buka alamat berikut dalam pelayar:
+Kemudian buka:
 
 ```text
 http://localhost:8765/jawi-converter.html
 ```
 
-### Menguji pada peranti sebenar
+### Membina semula data Jawi kepada Rumi
 
-Ujian Playwright dijalankan menggunakan Chromium. Ujian ini tidak menggantikan ujian pada telefon sebenar atau Safari untuk iOS.
+Sekiranya data sumber atau data varian ejaan diubah, jalankan:
 
-Gunakan [`DEVICE-CHECKLIST.md`](DEVICE-CHECKLIST.md) sebagai panduan semasa menguji aplikasi pada peranti sebenar.
+```bash
+node tools/build-jrmap.js
+```
 
-### Fail penting dalam projek
+Proses ini membina semula peta Jawi kepada Rumi dan mengemas kini data terbina dalam fail HTML utama.
 
-| Fail | Penerangan |
-|---|---|
-| `jawi-converter.html` | Aplikasi utama yang dikongsi dengan pengguna. |
-| `tools/test-jawi.js` | Ujian enjin, latihan dan carian Jawi > Rumi. |
-| `tools/test-jawi-rumi.js` | Ujian khusus bagi fungsi Jawi > Rumi. |
-| `tools/ui-smoke.spec.js` | Ujian antara muka menggunakan Playwright. |
-| `tools/check-ids.js` | Memastikan ID HTML yang dirujuk oleh skrip memang wujud. |
-| `tools/check-data.js` | Memastikan struktur `rumijawi.tsv` sah (lajur, medan, ruang tepi). |
-| `tools/audit/` | Mengandungi alat dan data audit ejaan. Rujuk `tools/audit/README.md`. |
-| `CHANGELOG.md` | Rekod perubahan bagi setiap versi. |
-| `DESIGN.md` | Panduan reka bentuk aplikasi. |
-| `PRODUCT.md` | Penerangan produk dan kumpulan pengguna sasaran. |
-| `DEVICE-CHECKLIST.md` | Senarai semak ujian pada peranti sebenar. |
-| `DEMO.md` | Panduan untuk membuat demonstrasi ringkas. |
+Selepas proses pembangunan, jalankan semula ujian bagi memastikan perubahan tidak menyebabkan regresi.
 
 ---
 
-## Soalan lazim (FAQ)
+## ⚠️ 10. Batasan Aplikasi
 
-**Saya buka fail melalui WhatsApp, tetapi paparannya kelihatan pelik. Mengapa?**
+Kamus Jawi ialah alat bantuan pembelajaran dan penukaran tulisan. Pengguna perlu memahami beberapa batasan berikut:
 
-Jangan buka fail melalui pratonton WhatsApp. Muat turun fail sebagai dokumen, simpan pada peranti dan buka menggunakan Chrome.
+1. Hasil penukaran Rumi kepada Jawi bergantung pada peraturan dan data yang tersedia dalam enjin.
+2. Tidak semua perkataan atau konteks bahasa dapat ditentukan dengan kepastian mutlak.
+3. Fungsi Jawi kepada Rumi memberikan anggaran kerana sesetengah perkataan mempunyai pelbagai kemungkinan bacaan.
+4. Aplikasi tidak boleh menggantikan semakan kamus dan pengesahan ejaan rasmi DBP.
+5. Fungsi audio bergantung pada sokongan suara peranti.
+6. Papan kekunci Jawi dalam aplikasi tidak mengubah papan kekunci sistem operasi.
+7. Aplikasi ini tidak direka sebagai PWA dan tidak menyediakan pemasangan melalui service worker.
+8. Kad kata mempunyai had paparan untuk teks yang terlalu panjang.
 
-**Tulisan Jawi kelihatan seperti kotak kosong. Apa yang perlu saya buat?**
-
-Kemungkinan pelayar atau peranti tidak memaparkan fon Jawi dengan betul. Aplikasi telah menyertakan fon Noto Naskh, tetapi sesetengah pelayar lama mungkin tidak menyokongnya sepenuhnya. Cuba gunakan versi Google Chrome yang terkini.
-
-**Bolehkah aplikasi digunakan tanpa internet?**
-
-Ya. Selepas fail dimuat turun, proses penukaran dan latihan berlaku dalam pelayar pada peranti. Sambungan internet tidak diperlukan untuk penggunaan asas aplikasi.
-
-**Saya nampak tanda "perlu semak". Adakah ejaan itu salah?**
-
-Tidak semestinya. Tanda tersebut menunjukkan bahawa enjin tidak pasti tentang ejaan berkenaan. Buka kad kata dan tekan **Semak di DBP** untuk membuat semakan melalui PRPM DBP.
-
-**Bolehkah saya mencadangkan perkataan baharu untuk dimasukkan ke dalam kamus?**
-
-Boleh. Semak dahulu ejaan perkataan tersebut berdasarkan PUEJBMD 2020 atau sumber DBP. Selepas itu, anda boleh mengemukakan cadangan penambahan melalui saluran sumbangan projek.
+Pengguna digalakkan menyemak ejaan yang meragukan melalui PRPM DBP.
 
 ---
 
-## Lesen dan sumber rujukan
+## 🤝 11. Sumbangan dan Penambahbaikan
 
-- **Fon:** Noto Naskh oleh Google, menggunakan lesen SIL Open Font License (OFL).
-- **Pedoman ejaan:** Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD 2020), Dewan Bahasa dan Pustaka.
-- **Portal semakan:** [Pusat Rujukan Persuratan Melayu (PRPM), DBP](https://prpm.dbp.gov.my/).
+Projek ini boleh diperkembangkan melalui sumbangan daripada guru, pakar bahasa Melayu, pakar tulisan Jawi dan pembangun perisian.
 
-Aplikasi ini **bukan produk rasmi Dewan Bahasa dan Pustaka (DBP)** dan tidak mempunyai hubungan rasmi dengan DBP. Hasil penukaran ialah cadangan berdasarkan kaedah dan data yang dimasukkan ke dalam enjin. Untuk kepastian ejaan, rujuk sumber rasmi DBP.
+Antara bentuk sumbangan yang dialu-alukan:
+
+- Cadangan pembetulan ejaan.
+- Penambahan data kamus.
+- Penambahbaikan kaedah penukaran.
+- Penambahbaikan nota pembelajaran.
+- Penambahbaikan pengalaman pengguna.
+- Pengujian pada pelbagai peranti.
+- Penambahbaikan aksesibiliti.
+
+### Panduan mencadangkan ejaan
+
+Sebelum mencadangkan sesuatu ejaan:
+
+1. Semak bentuk ejaan melalui sumber rujukan DBP.
+2. Sertakan perkataan Rumi dan bentuk Jawi yang dicadangkan.
+3. Berikan rujukan atau penjelasan kaedah ejaan.
+4. Nyatakan konteks penggunaan jika perkataan mempunyai lebih daripada satu bentuk.
+
+Cadangan boleh dikemukakan melalui GitHub Issues atau Pull Requests.
+
+---
+
+## 📋 12. Perancangan Pengembangan
+
+Kamus Jawi mempunyai potensi untuk berkembang sebagai platform pembelajaran Jawi yang lebih menyeluruh.
+
+Antara ruang pengembangan yang boleh dipertimbangkan:
+
+- Penambahan kandungan tutorial mengikut tahap penguasaan pelajar.
+- Pengayaan latihan berdasarkan tahap kesukaran.
+- Penambahbaikan penjelasan kaedah ejaan.
+- Penambahan bahan pembelajaran untuk guru.
+- Penambahbaikan aksesibiliti bagi pengguna papan kekunci dan teknologi bantuan.
+- Pengukuhan pengesahan data kamus.
+- Pengembangan modul penilaian pembelajaran.
+
+Cadangan ini merupakan ruang pengembangan dan bukan dakwaan bahawa fungsi tersebut sudah tersedia.
+
+---
+
+## 📜 13. Lesen dan Penghargaan
+
+Kamus Jawi menggunakan fon Noto Naskh yang disediakan oleh Google dan dilesenkan di bawah SIL Open Font License (OFL).
+
+Rujukan bahasa dan ejaan:
+
+- Dewan Bahasa dan Pustaka (DBP).
+- Pedoman Umum Ejaan Jawi Bahasa Melayu Dewan (PUEJBMD 2020).
+- Kamus Dewan Perdana.
+- Daftar Kata Bahasa Melayu: Rumi-Sebutan-Jawi.
+- Pusat Rujukan Persuratan Melayu (PRPM).
+
+Kamus Jawi bukan produk rasmi Dewan Bahasa dan Pustaka dan tidak mempunyai hubungan rasmi dengan DBP.
+
+---
+
+## 💚 14. Penutup
+
+Kamus Jawi dibangunkan dengan satu matlamat: memudahkan masyarakat mempelajari, memahami dan menggunakan tulisan Jawi melalui teknologi digital.
+
+Dengan menggabungkan penukaran tulisan, rujukan ejaan, kad kata dan latihan interaktif dalam sebuah aplikasi luar talian, projek ini berusaha menjadikan pembelajaran Jawi lebih mudah dicapai oleh pelajar dan guru.
+
+**Kamus Jawi — Teknologi untuk memelihara warisan tulisan.**
+
+---
+
+<p align="center">
+  <strong>Jawi bukan sekadar tulisan, tetapi warisan ilmu yang perlu terus dipelajari dan dipelihara.</strong>
+</p>
+
+**Repository:** https://github.com/ittihadiahtanjungpagar/jawi-converter-v2
+
+**Live Application:** https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/
