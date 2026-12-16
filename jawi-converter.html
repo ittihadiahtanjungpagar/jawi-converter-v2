@@ -889,9 +889,13 @@ body.keyboard-open .app{padding-bottom:calc(var(--papan-h,0px) + var(--nav-h,76p
             </div>
           </details>
           <div class="latih-actions" style="margin-top:10px">
+            <button class="btn" id="jawiRumiTampal" type="button">Tampal</button>
             <button class="btn btn-primary" id="jawiRumiButang" type="button">Tukar</button>
           </div>
           <div id="jawiRumiKeluaran" class="jawi-rumi-keluaran" role="status" aria-live="polite"></div>
+          <div class="latih-actions" style="margin-top:10px">
+            <button class="btn" id="jawiRumiSalin" type="button">Salin hasil</button>
+          </div>
         </div>
       </div>
     </section>
@@ -6183,6 +6187,7 @@ function initJrmap() {
 function paparJawiRumi() {
   if (window.JRMAP_READY !== true) {
     $("jawiRumiKeluaran").innerHTML = '<p class="jawi-rumi-label">Memuat kamus…</p>';
+    teksSalinJr = "";
     return;
   }
   var masuk = $("jawiRumiMasukan").value;
@@ -6233,12 +6238,15 @@ function paparJawiRumi() {
       esc(r.alternatif.join(" · ")) + "</p></details>";
   }
   $("jawiRumiKeluaran").innerHTML = html;
+  var pTeks = $("jawiRumiKeluaran").querySelector(".jawi-rumi-teks");
+  teksSalinJr = pTeks ? pTeks.textContent.trim() : "";
 }
 
 // Reset state bila teks input berubah
 var inputJrSblm = null;
 var pilihAlt = {};    // indeks -> rumi dipilih pengguna
 var bukaAlt = null;   // indeks kata sedang buka pemilih
+var teksSalinJr = ""; // teks hasil Jawi -> Rumi untuk butang Salin
 
 // Pemilih klik: butang kata & pilihan
 $("jawiRumiKeluaran").addEventListener("click", function (e) {
@@ -6258,6 +6266,33 @@ $("jawiRumiKeluaran").addEventListener("click", function (e) {
 
 $("jawiRumiButang").addEventListener("click", paparJawiRumi);
 $("jawiRumiMasukan").addEventListener("input", paparJawiRumi);
+
+// Tampal: baca papan klip, masukkan Jawi ke textarea, lalu tukar
+$("jawiRumiTampal").addEventListener("click", function () {
+  var ta = $("jawiRumiMasukan");
+  var apply = function (txt) {
+    if (!txt) { toast("Papan klip kosong"); return; }
+    ta.value = txt;
+    paparJawiRumi();
+    ta.focus();
+    toast("Jawi ditampal", true);
+  };
+  if (navigator.clipboard && navigator.clipboard.readText) {
+    navigator.clipboard.readText().then(apply, function () {
+      ta.focus();
+      toast("Guna Ctrl+V / tekan lama untuk tampal");
+    });
+  } else {
+    ta.focus();
+    toast("Guna Ctrl+V / tekan lama untuk tampal");
+  }
+});
+
+// Salin: copy hasil Jawi -> Rumi (teks dipaparkan, ikut pilihan alternatif)
+$("jawiRumiSalin").addEventListener("click", function () {
+  if (!teksSalinJr) { toast("Tiada hasil untuk disalin"); return; }
+  copyText(teksSalinJr, function () { toast("Hasil disalin ke papan klip", true); });
+});
 
 initJrmap();
 
