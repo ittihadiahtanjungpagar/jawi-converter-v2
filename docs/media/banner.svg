@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-label="Kamus Jawi" xmlns:c2pa="http://c2pa.org/manifest">
+  <style>
+    text { fill: #fff; text-anchor: middle; font-family: sans-serif; }
+    .jawi { font-size: 68px; font-family: 'Noto Naskh Arabic', serif; }
+    .rumi { font-size: 28px; font-weight: bold; }
+    .a { animation: muncul 1.4s ease-out both; }
+    .b { animation: muncul 1.4s .6s ease-out both; }
+    .huruf { font-size: 46px; font-family: 'Noto Naskh Arabic', serif; opacity: .18; animation: apung 5s ease-in-out infinite; }
+    @keyframes muncul { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes apung { 50% { transform: translateY(-14px); } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect width="900" height="220" rx="20" fill="#0b5d4a"/>
+  <text class="huruf" x="80" y="80">چ</text>
+  <text class="huruf" x="160" y="170" style="animation-delay:1s">ڠ</text>
+  <text class="huruf" x="750" y="70" style="animation-delay:2s">ڤ</text>
+  <text class="huruf" x="825" y="170" style="animation-delay:3s">ڽ</text>
+  <g class="a"><text class="jawi" x="450" y="108" direction="rtl">قاموس جاوي</text></g>
+  <g class="b"><text class="rumi" x="450" y="172">Kamus Jawi · Rumi ↔ Jawi</text></g>
+  <metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo4MTljNzcyZi02MjEzLTQ5NmYtOTBlMy0zNWQ3ZjMzNDJlZjAAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52mwAAAAAYYzJzaF96Qh6jFP1UldUeBv5boOMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpkMGE3ZGM2Yi1mYmVkLTQ4YzUtOTYyYS1kMzQwMmRhNTQ1ZDVscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAAABanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNoKxCGfldogrtJDZDq75SLfgAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggGeFwJB2m2JlndTO1fJ4iUsRuDjxkXU6rRQyXiTyyoAqkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaMWewBEcEjoK5f3LhAOFWJYAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIKfTAuz5oPhMPOxaw3waW24XHCWKQqlbSO38RGm124PAZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXj0GQVqZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VyjpjMnBhOjgxOWM3NzJmLTYyMTMtNDk2Zi05MGUzLTM1ZDdmMzM0MmVmMC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjJkZWMzZjMxLTdjY2YtNGNkZC1iZWNhLTcxNmQ5YWIzMDcwMHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAZ4XAkHabYmWd1M7V8niJSxG4OPGRdTqtFDJeJPLKgCqJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggjNxKS9ZKrA8vUcCbNCWihOQsFMOutl40uiv9OMfKfJaiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnM... 
