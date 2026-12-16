@@ -15,7 +15,7 @@ https://ittihadiahtanjungpagar.github.io/jawi-converter-v2/
 **Repositori GitHub:**  
 https://github.com/ittihadiahtanjungpagar/jawi-converter-v2
 
-**Versi:** 1.8,1
+**Versi:** 1.8.1
 
 ---
 
