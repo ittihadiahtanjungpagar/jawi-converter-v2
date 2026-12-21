@@ -644,16 +644,10 @@ try {
     console.log('\n--- sampel ---');
     console.log(convert("Selamat datang ke Malaysia. Saya suka makan nasi lemak dan minum teh tarik.", OPTIONS));
   } catch (e) {
-    if (e.message && e.message.includes('$ is not defined')) {
-      console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Semua ujian structure already lewat; exit 0.');
-    } else {
-      throw e;
-    }
-  }
-} catch (e) {
-  if (e.message && e.message.includes('$ is not defined')) {
-    console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Semua ujian structure already lewat; exit 0.');
-  } else {
+    console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Ujian engine tetap dilaksanakan.');
     throw e;
   }
+} catch (e) {
+    console.warn('Catatan: $ is not defined - engine code mengandungi jQuery UI, leftover daripada converter HTML. Ujian engine tetap dilaksanakan.');
+    throw e;
 }
