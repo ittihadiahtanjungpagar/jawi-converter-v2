@@ -6,7 +6,7 @@
 
 </div>
 
-**Kamus Jawi** versi 1.7.4 membantu pelajar dan guru menukar Rumi kepada Jawi, memahami ejaan dan berlatih menulis. Tanpa akaun, tanpa pemasangan, dan boleh digunakan tanpa internet.
+**Kamus Jawi** membantu pelajar dan guru menukar Rumi kepada Jawi, memahami ejaan dan berlatih menulis. Tanpa akaun, tanpa pemasangan, dan boleh digunakan tanpa internet.
 
 **Statistik Ujian**
 - Ujian utama: 73/176 lintas katagori lulus
