@@ -300,6 +300,18 @@ Kaedah pengesahan yang dijalankan pada akhir pusingan keempat:
 | Ujian UI (`ui-smoke.html`) | **44/44** — kad, klik selepas ujian, Tab, lencana, 200 kata, chip, tema, audio, storan, latihan, varian Jawi, papan kekunci, JawiRumi, langkau, skor terbaik, aria-live, fokus telefon, sebab ringkas, skrol kekunci, tanda baca frasa, salin manual, pepijat RBT |
 | Kontras | Terang 15.42:1, gelap 15.37:1 untuk teks badan; muted 6.1:1 / 7.28:1 |
 
+### Status semasa (disahkan 20 Dis 2026)
+
+Jadual di atas ialah rekod pusingan keempat. Angka di bawah ialah hasil ujian pada versi `1.8.1` selepas pemulihan harness ujian.
+
+| Semakan | Keputusan |
+|---|---|
+| `test-jawi.js` | **691/691** perkataan; **18/18** teks; **31/31** kes khas; **13/13** PUEJBMD; **13/13** STEM; **13/13** tepi; jumlah **1418/1442** — 24 kehilangan songsang Jawi→Rumi memang didaftarkan sebagai `reverseKnownLosses` dan `roundTripKnownLosses` |
+| `test-jawi-rumi.js` | **44/44** |
+| `check-ids.js` / `check-data.js` | lulus (79 id, 58 rujukan; 66,668 baris data) |
+| `npm run test:ui` (Playwright) | **17/17** |
+| Saiz `jawi-converter.html` | **834,463 bait** (had CI 1,500,000 bait) |
+
 Contoh output halaman:
 
 - Input: `Semalam kami bersolat zuhur di masjid; imam membaca surah Yasin. Selepas itu kami makan rambutan dan membeli pensel.`

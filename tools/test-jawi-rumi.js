@@ -8,11 +8,10 @@ const html = fs.readFileSync(path.join(ROOT, 'jawi-converter.html'), 'utf8');
 const blocks = [...html.matchAll(/<script>([\s\S]*?)<\/script>/g)].map(m => m[1]);
 const fullJs = blocks.find(b => b.indexOf('JADUAL HURUF') >= 0);
 const start = fullJs ? fullJs.indexOf('/* ── Jawi → Rumi') : -1;
-const end = start >= 0 ? fullJs.indexOf('$("jawiRumiButang")', start) : -1;
+const end = start >= 0 ? fullJs.indexOf('function paparJawiRumi()', start) : -1;
 const fixturePath = path.join(__dirname, 'jrmap-node.json');
 
 let engine = null;
-let engineLoadFailed = false;
 try {
   if (start < 0 || end < start) throw new Error('blok Jawi→Rumi tidak dijumpai');
   if (!fs.existsSync(fixturePath)) throw new Error('jrmap-node.json belum wujud');
@@ -23,12 +22,8 @@ try {
   engine = new Function('JRMAP', src +
     '\nreturn { normalizeJawiRumi, jawiRumiCari, tukarJawiRumi };')(new Map);
 } catch (e) {
-  if (e.message && e.message.includes('$ is not defined')) {
-    console.warn('Ujian: engine load failed due to $ is not defined (environment limit), melanjutkan dengan ujian JRMAP_GZIP saja');
-    engineLoadFailed = true;
-  } else {
-    console.error('GAGAL memuat enjin Jawi→Rumi:', e.message);
-  }
+  console.error('GAGAL memuat enjin Jawi→Rumi:', e.message);
+  process.exitCode = 1;
 }
 
 let pass = 0;

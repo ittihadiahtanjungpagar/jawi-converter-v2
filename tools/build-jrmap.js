@@ -115,7 +115,7 @@ let prevKey = '';
 for (const [j] of pairs) {
   let p = 0;
   while (p < prevKey.length && p < j.length && prevKey[p] === j[p]) p++;
-  keyTxt += String.fromCharCode(p + 32) + j + '\n';
+  keyTxt += String.fromCharCode(p + 32) + j.slice(p) + '\n';
   prevKey = j;
 }
 
@@ -126,15 +126,18 @@ for (const [, rs] of pairs) {
   const val = rs.join(',');
   let p = 0;
   while (p < prevVal.length && p < val.length && prevVal[p] === val[p]) p++;
-  valTxt += String.fromCharCode(p + 32) + val + '\n';
+  valTxt += String.fromCharCode(p + 32) + val.slice(p) + '\n';
   prevVal = val;
 }
 
+// Tiada newline akhir: decoder split('\n') akan hasilkan entri kosong.
+keyTxt = keyTxt.replace(/\n$/, '');
+valTxt = valTxt.replace(/\n$/, '');
 const combined = keyTxt + String.fromCharCode(1) + valTxt;
 const gz = zlib.gzipSync(Buffer.from(combined, 'utf8'), { level: 9 });
 const b64 = gz.toString('base64');
 
-fs.writeFileSync(FIXTURE, JSON.stringify({ count: pairs.length, pairs }, null, 1), 'utf8');
+fs.writeFileSync(FIXTURE, JSON.stringify({ count: pairs.length, pairs }), 'utf8');
 
 let html = fs.readFileSync(HTML, 'utf8');
 const assign = 'var JRMAP_GZIP = "' + b64 + '";';
@@ -147,7 +150,7 @@ if (/var JRMAP_GZIP = "[^"]*";/.test(html)) {
 fs.writeFileSync(HTML, html, 'utf8');
 
 console.log('pasangan TSV:', report.barisBaru || tsv.length, 'cache:', report.entriCache || Object.keys(cache).length);
-console.log('jrmap Jawi unik:', pairs.length, 'compact:', Buffer.byteLength(compact), 'gzip:', gz.length, 'base64:', b64.length);
+console.log('jrmap Jawi unik:', pairs.length, 'compact:', Buffer.byteLength(combined), 'gzip:', gz.length, 'base64:', b64.length);
 for (const w of ['ڤولاو', 'تولق', 'کلينيک', 'ساودارا', 'سمبيلن', 'عابد', 'عبيد']) {
   console.log(w, JSON.stringify(map.get(normJawi(w)) || null));
 }

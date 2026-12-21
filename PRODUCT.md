@@ -53,10 +53,10 @@ The product combines an audited PUEJBMD 2020 engine with word-level teaching. Ea
 - `README.md`: usage, features, repository structure, test commands, and limitations.
 - `jawiconverter.md`: audit history, spelling rules, and version log.
 - `DEVICE-CHECKLIST.md`: physical-device checks for WhatsApp, Chrome, and Safari.
-- `docs/superpowers/specs/` and `docs/superpowers/plans/`: design and implementation records.
-- `tools/test-jawi.js`: 1442 engine tests plus 691 reverse tests.
-- `tools/ui-smoke.html`: 46 browser checks.
-- `.impeccable/critique/`: latest design critique snapshot and score.
+- `docs/`: development objectives, plans, and Playwright migration notes.
+- `tools/test-jawi.js`: 691 word conversions, 18 text cases, 31 special cases, PUEJBMD/STEM/edge checks (1418/1442 counted checks; the other 24 are registered Jawi→Rumi losses).
+- `tools/test-jawi-rumi.js`: 44 Jawi→Rumi acceptance checks.
+- `tools/ui-smoke.spec.js`: 17 Playwright UI checks (run with `npm run test:ui`).
 
 ## Product Principles
 
