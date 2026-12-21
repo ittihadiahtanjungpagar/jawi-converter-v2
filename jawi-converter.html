@@ -3283,9 +3283,9 @@ function renderRoot(word, o, flags) {
     let piece = "";
 
     // Hamzah pada hiat, mis. baik → باءيق, daun → داءون
-    if (o.hamzah && i > 0 && s.onset.length === 0 && syls[i - 1].coda.length === 0 && !loan) {
+    if (o.hamzah && i > 0 && s.onset.length === 0 && syls[i - 1].coda.length === 0) {
       const pv = syls[i - 1].vow.s, cv = s.vow.s;
-      if ((pv === "a" || pv === "u") && (cv === "i" || cv === "u")) {
+      if (((pv === "a") || (pv === "u" && hasCoda)) && (cv === "i" || cv === "u")) {
         piece += "ء";
         dbg.notes.push("hamzah hiat " + pv + cv);
       }
